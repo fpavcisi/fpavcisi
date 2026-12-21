@@ -8,6 +8,7 @@
 
 import affiliateRulesData from '@/data/affiliate-links.json';
 import { AffiliateRule } from '@/data/types';
+import { claim24HourAction, isLikelyBot } from '@/lib/antiBot';
 
 const AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_TAG || '';
 const UTM_SOURCE = process.env.NEXT_PUBLIC_AFFILIATE_UTM || 'fpavcisi';
@@ -88,6 +89,11 @@ export function trackStoreClick(params: {
 }) {
   try {
     if (typeof window !== 'undefined') {
+      // Botları, sahte tıklamaları ve aynı cihazdan 24 saat içindeki mükerrer tıklamaları engelle
+      if (isLikelyBot()) return;
+      const isUnique24hClick = claim24HourAction('click');
+      if (!isUnique24hClick) return;
+
       if (typeof window.gtag === 'function') {
         window.gtag('event', 'store_click', {
           store_name: params.store,
@@ -99,7 +105,7 @@ export function trackStoreClick(params: {
         });
       }
 
-      // Global mağaza tıklama sayacını artır (Admin panelinde canlı görünür)
+      // Global mağaza tıklama sayacını artır (her cihaz 24 saatte en fazla 1 kez sayılır)
       fetch('https://abacus.jasoncameron.dev/hit/fpavcisi.com/store-clicks', {
         keepalive: true,
       }).catch(() => {});

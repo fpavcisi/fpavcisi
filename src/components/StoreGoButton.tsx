@@ -29,15 +29,16 @@ export function StoreGoButton({
       href={href}
       target="_blank"
       rel="noopener noreferrer sponsored"
-      onClick={() =>
+      onClick={(e) => {
+        if (!e.isTrusted) return;
         trackStoreClick({
           store,
           productName,
           category,
           price,
           url: href,
-        })
-      }
+        });
+      }}
       className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-extrabold transition-colors ${
         isPrimary
           ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400'

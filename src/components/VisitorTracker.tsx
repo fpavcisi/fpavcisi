@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { claim24HourAction, isLikelyBot } from '@/lib/antiBot';
 
 const NAMESPACE = 'fpavcisi.com';
 const API_BASE = 'https://abacus.jasoncameron.dev';
@@ -44,27 +45,55 @@ export function VisitorTracker() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
     if (window.location.pathname.startsWith('/admin')) return;
+    if (isLikelyBot()) return;
 
-    const { liveKey, dayKey, totalKey } = getVisitorBucketKeys();
+    let interacted = false;
+    let timePassed = false;
+    let counted = false;
 
-    try {
-      // Her 5 dakikalık aktif pencerede tekil ziyaretçiyi 1 kez say
-      if (!sessionStorage.getItem(`fp_hit_${liveKey}`)) {
-        sessionStorage.setItem(`fp_hit_${liveKey}`, '1');
-        hitAbacusKey(liveKey);
+    const tryRecordVisit = () => {
+      if (counted || !interacted || !timePassed) return;
+      if (isLikelyBot()) return;
+      counted = true;
+      cleanup();
+
+      const { liveKey, dayKey, totalKey } = getVisitorBucketKeys();
+
+      // Şu an sitede (son 5 dk aktif gerçek insan)
+      try {
+        if (!sessionStorage.getItem(`fp_hit_${liveKey}`)) {
+          sessionStorage.setItem(`fp_hit_${liveKey}`, '1');
+          hitAbacusKey(liveKey);
+        }
+      } catch {
+        // ignore
       }
-      // Günlük tekil ziyaretçi ve toplam ziyaret
-      if (!localStorage.getItem(`fp_hit_${dayKey}`)) {
-        localStorage.setItem(`fp_hit_${dayKey}`, '1');
+
+      // Aynı cihaz 24 saatte en fazla 1 kez günlük/toplam ziyaret olarak sayılır
+      if (claim24HourAction('visit')) {
         hitAbacusKey(dayKey);
-      }
-      if (!sessionStorage.getItem('fp_hit_session')) {
-        sessionStorage.setItem('fp_hit_session', '1');
         hitAbacusKey(totalKey);
       }
-    } catch {
-      // ignore storage errors
-    }
+    };
+
+    const onHumanActivity = () => {
+      interacted = true;
+      tryRecordVisit();
+    };
+
+    const timer = window.setTimeout(() => {
+      timePassed = true;
+      tryRecordVisit();
+    }, 1500);
+
+    const events: (keyof WindowEventMap)[] = ['pointerdown', 'mousemove', 'scroll', 'keydown', 'touchstart'];
+    const cleanup = () => {
+      window.clearTimeout(timer);
+      events.forEach((ev) => window.removeEventListener(ev, onHumanActivity));
+    };
+
+    events.forEach((ev) => window.addEventListener(ev, onHumanActivity, { passive: true, once: true }));
+    return cleanup;
   }, []);
 
   return null;

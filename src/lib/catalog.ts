@@ -71,6 +71,31 @@ export function formatTRY(amount: number): string {
   }).format(amount);
 }
 
+/**
+ * Türkçe ses uyumuna göre "'dan / 'den / 'tan / 'ten başlayan fiyatlarla" ekini üretir.
+ * Örn: ₺4.299'dan başlayan fiyatlarla, ₺1.278'den başlayan fiyatlarla, ₺1.245'ten başlayan fiyatlarla
+ */
+export function formatStartingPrice(amount: number): string {
+  const n = Math.max(0, Math.round(amount));
+  const formatted = formatTRY(n);
+  const lastDigit = n % 10;
+
+  let suffix = "'den";
+  if (lastDigit === 6 || lastDigit === 9) {
+    suffix = "'dan";
+  } else if (lastDigit === 3 || lastDigit === 4 || lastDigit === 5) {
+    suffix = "'ten";
+  } else if (lastDigit === 0 && n > 0) {
+    const lastTwo = n % 100;
+    if (lastTwo === 10 || lastTwo === 30 || lastTwo === 90) suffix = "'dan";
+    else if (lastTwo === 40 || lastTwo === 60) suffix = "'tan";
+    else if (lastTwo === 70) suffix = "'ten";
+    else suffix = "'den"; // 20, 50, 80, 00 (yüz), 000 (bin)
+  }
+
+  return `${formatted}${suffix} başlayan fiyatlarla`;
+}
+
 export function getCategoryLabel(id: CategoryId): string {
   return CATEGORIES.find((c) => c.id === id)?.label ?? id;
 }

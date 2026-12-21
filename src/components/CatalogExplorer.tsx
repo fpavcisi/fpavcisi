@@ -16,7 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import { Product } from '@/data/types';
-import { CATEGORIES, formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
+import { CATEGORIES, formatStartingPrice, formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
 import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
 import { ProductImage } from '@/components/ProductImage';
@@ -248,7 +248,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
                 </div>
                 <p className="mt-0.5 truncate text-xs text-slate-400">{cat.description}</p>
                 <div className="mt-1.5 text-xs font-semibold text-emerald-400 tabular-nums">
-                  {formatTRY(cat.minPrice)}&apos;den başlayan
+                  {formatStartingPrice(cat.minPrice)}
                 </div>
               </div>
 

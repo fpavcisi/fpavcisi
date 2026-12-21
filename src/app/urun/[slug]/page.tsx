@@ -132,52 +132,45 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 return (
                   <div
                     key={`${offer.store}-${offer.url}`}
-                    className={`flex flex-wrap items-center justify-between gap-4 px-5 py-4 transition-colors hover:bg-slate-800/40 ${
+                    className={`flex flex-col gap-2.5 px-5 py-4 transition-colors hover:bg-slate-800/40 ${
                       idx === 0 ? 'bg-emerald-500/5' : ''
                     }`}
                   >
-                    <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="text-sm sm:text-base font-bold text-white">
-                          {offer.store}
+                    {/* 1. Satır: Mağaza adı + En Ucuz rozeti */}
+                    <div className="flex flex-wrap items-center gap-2">
+                      {idx === 0 && (
+                        <span className="rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                          EN UCUZ
                         </span>
-                        {idx === 0 && (
-                          <span className="rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
-                            EN UCUZ
-                          </span>
-                        )}
-                        {offer.badge && idx !== 0 && (
-                          <span className="rounded-md bg-amber-500/20 px-2 py-0.5 text-[10px] font-bold text-amber-300">
-                            {offer.badge}
-                          </span>
-                        )}
-                      </div>
-                      <p className="mt-1 text-xs text-slate-300 leading-snug break-words">
-                        {offer.variantTitle || product.name}
-                      </p>
-                      <div className="mt-1.5 flex flex-wrap items-center gap-3 text-xs text-slate-400">
-                        <span className="inline-flex items-center gap-1">
-                          <Truck className="h-3.5 w-3.5 text-slate-500" />
-                          {offer.shipping}
+                      )}
+                      <span className="text-sm sm:text-base font-bold text-white">
+                        {offer.store}
+                      </span>
+                      {offer.badge && idx !== 0 && (
+                        <span className="rounded-md bg-amber-500/20 px-2 py-0.5 text-[10px] font-bold text-amber-300">
+                          {offer.badge}
                         </span>
-                        <span className="inline-flex items-center gap-1 text-emerald-400">
-                          <CheckCircle2 className="h-3.5 w-3.5" />
-                          Stokta
-                        </span>
-                      </div>
+                      )}
                     </div>
 
-                    <div className="flex items-center gap-4">
-                      <div className="text-right">
-                        <div className="text-lg sm:text-xl font-extrabold text-white tabular-nums">
+                    {/* 2. Satır: Ürün adı (tam görünür) */}
+                    <p className="text-xs sm:text-sm text-slate-300 leading-snug break-words">
+                      {offer.variantTitle || product.name}
+                    </p>
+
+                    {/* 3. Satır: Sol tarafta fiyat, sağ tarafta Mağazaya Git butonu */}
+                    <div className="flex items-center justify-between gap-3 pt-0.5">
+                      <div className="flex flex-wrap items-baseline gap-2">
+                        <span className="text-xl sm:text-2xl font-extrabold text-white tabular-nums">
                           {formatTRY(offer.price)}
-                        </div>
+                        </span>
                         {diffFromBest > 0 && (
-                          <div className="text-[11px] text-slate-400 tabular-nums">
+                          <span className="text-[11px] text-slate-400 tabular-nums">
                             +{formatTRY(diffFromBest)} fark
-                          </div>
+                          </span>
                         )}
                       </div>
+
                       <a
                         href={offer.url}
                         target="_blank"
@@ -191,6 +184,18 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         Mağazaya Git
                         <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
+                    </div>
+
+                    {/* 4. Satır: Stokta yanında Ücretsiz Kargo */}
+                    <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                      <span className="inline-flex items-center gap-1 rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-400">
+                        <CheckCircle2 className="h-3.5 w-3.5" />
+                        Stokta
+                      </span>
+                      <span className="inline-flex items-center gap-1 rounded-lg border border-slate-700/80 bg-slate-800/70 px-2.5 py-1 text-[11px] font-medium text-slate-300">
+                        <Truck className="h-3.5 w-3.5 text-slate-400" />
+                        {offer.shipping}
+                      </span>
                     </div>
                   </div>
                 );

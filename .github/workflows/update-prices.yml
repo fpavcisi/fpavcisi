@@ -28,6 +28,9 @@ jobs:
       - name: Run 6-hour product & price discovery bot
         run: node scripts/discover-products.mjs
 
+      - name: Run affiliate & sponsored XML feed importer
+        run: node scripts/import-xml-feeds.mjs
+
       - name: Run 6-hour price & stock verification bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -39,9 +42,9 @@ jobs:
         run: |
           git config user.name "fpavcisi-bot"
           git config user.email "bot@fpavcisi.com"
-          if [ -n "$(git status --porcelain src/data/products.json)" ]; then
-            git add src/data/products.json
-            git commit -m "chore(prices): automated 6-hour price update"
+          if [ -n "$(git status --porcelain src/data/products.json src/data/xml-feeds.json)" ]; then
+            git add src/data/products.json src/data/xml-feeds.json
+            git commit -m "chore(prices): automated 6-hour price & XML feed update"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else

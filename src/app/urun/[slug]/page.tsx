@@ -7,6 +7,7 @@ import {
   Cpu,
   Flame,
   Info,
+  Megaphone,
   Scale,
   ShoppingBag,
   Store,
@@ -24,6 +25,7 @@ import {
   getBestOffer,
   getCategoryLabel,
   getProductBySlug,
+  sortOffersWithSponsored,
 } from '@/lib/catalog';
 import { getDetailedSpecs } from '@/lib/specs';
 
@@ -52,9 +54,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const product = getProductBySlug(slug);
   if (!product) notFound();
 
-  const sortedOffers = [...product.offers].sort((a, b) => a.price - b.price);
+  const sortedOffers = sortOffersWithSponsored(product.offers);
   const best = getBestOffer(product);
-  const highest = sortedOffers[sortedOffers.length - 1];
+  const priceSorted = [...product.offers].sort((a, b) => a.price - b.price);
+  const highest = priceSorted[priceSorted.length - 1];
   const storeSpread = highest ? highest.price - best.price : 0;
   const specGroups = getDetailedSpecs(product);
 
@@ -160,18 +163,29 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </div>
 
             <div className="divide-y divide-slate-800/80">
-              {sortedOffers.map((offer, idx) => {
+              {sortedOffers.map((offer) => {
                 const diffFromBest = offer.price - best.price;
+                const isCheapest = offer.price === best.price;
                 return (
                   <div
                     key={`${offer.store}-${offer.url}`}
                     className={`flex flex-col gap-2.5 px-5 py-4 transition-colors hover:bg-slate-800/40 ${
-                      idx === 0 ? 'bg-emerald-500/5' : ''
+                      offer.sponsored
+                        ? 'bg-amber-500/10'
+                        : isCheapest
+                          ? 'bg-emerald-500/5'
+                          : ''
                     }`}
                   >
-                    {/* 1. Satır: Mağaza adı + En Ucuz rozeti */}
+                    {/* 1. Satır: Sponsorlu / En Ucuz rozetleri + Mağaza adı */}
                     <div className="flex flex-wrap items-center gap-2">
-                      {idx === 0 && (
+                      {offer.sponsored && (
+                        <span className="inline-flex items-center gap-1 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                          <Megaphone className="h-3 w-3 stroke-[2.5]" />
+                          SPONSORLU MAĞAZA
+                        </span>
+                      )}
+                      {isCheapest && (
                         <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
                           <ShoppingBag className="h-3 w-3 stroke-[2.5]" />
                           EN UCUZ
@@ -180,7 +194,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                       <span className="text-sm sm:text-base font-bold text-white">
                         {offer.store}
                       </span>
-                      {offer.badge && idx !== 0 && (
+                      {offer.badge && !isCheapest && !offer.sponsored && (
                         <span className="rounded-md bg-amber-500/20 px-2 py-0.5 text-[10px] font-bold text-amber-300">
                           {offer.badge}
                         </span>
@@ -211,7 +225,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         productName={product.name}
                         category={product.category}
                         price={offer.price}
-                        isPrimary={idx === 0}
+                        isPrimary={isCheapest || Boolean(offer.sponsored)}
                       />
                     </div>
 

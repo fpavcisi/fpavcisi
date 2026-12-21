@@ -11,7 +11,7 @@ import {
   X,
 } from 'lucide-react';
 import { CategoryInfo, Product } from '@/data/types';
-import { formatTRY, getBestOffer } from '@/lib/catalog';
+import { formatTRY, getBestOffer, isSponsoredProduct } from '@/lib/catalog';
 import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
 
@@ -66,6 +66,9 @@ export function CategoryView({ category, products }: CategoryViewProps) {
         return true;
       })
       .sort((a, b) => {
+        const sa = isSponsoredProduct(a) ? 1 : 0;
+        const sb = isSponsoredProduct(b) ? 1 : 0;
+        if (sa !== sb) return sb - sa;
         if (sortBy === 'price-asc') return getBestOffer(a).price - getBestOffer(b).price;
         if (sortBy === 'price-desc') return getBestOffer(b).price - getBestOffer(a).price;
         return b.fpScore - a.fpScore || getBestOffer(a).price - getBestOffer(b).price;

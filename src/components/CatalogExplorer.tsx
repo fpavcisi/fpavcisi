@@ -16,7 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import { Product } from '@/data/types';
-import { CATEGORIES, formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
+import { CATEGORIES, formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
 import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
 import { ProductImage } from '@/components/ProductImage';
@@ -62,7 +62,12 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
     for (const cat of CATEGORIES) {
       const inCat = products
         .filter((p) => p.category === cat.id)
-        .sort((a, b) => getBestOffer(a).price - getBestOffer(b).price);
+        .sort((a, b) => {
+        const sa = isSponsoredProduct(a) ? 1 : 0;
+        const sb = isSponsoredProduct(b) ? 1 : 0;
+        if (sa !== sb) return sb - sa;
+        return getBestOffer(a).price - getBestOffer(b).price;
+      });
       if (inCat.length > 0) {
         list.push(inCat[0]);
       }
@@ -78,7 +83,12 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         const hay = `${p.name} ${p.brand} ${p.shortDesc} ${Object.values(p.specs).join(' ')}`.toLowerCase();
         return hay.includes(q);
       })
-      .sort((a, b) => getBestOffer(a).price - getBestOffer(b).price);
+      .sort((a, b) => {
+        const sa = isSponsoredProduct(a) ? 1 : 0;
+        const sb = isSponsoredProduct(b) ? 1 : 0;
+        if (sa !== sb) return sb - sa;
+        return getBestOffer(a).price - getBestOffer(b).price;
+      });
   }, [products, query]);
 
   const totalOfferCount = useMemo(() => {

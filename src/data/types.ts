@@ -20,10 +20,24 @@ export interface StoreOffer {
   shipping: 'Ücretsiz Kargo' | string;
   inStock: boolean;
   verified?: boolean;
+  sponsored?: boolean;
+  xmlFeedId?: string;
   variantTitle?: string;
   url: string;
   badge?: string;
   updatedAt: string;
+}
+
+export interface XmlFeedConfig {
+  id: string;
+  storeName: string;
+  xmlUrl: string;
+  affiliateParam?: string;
+  sponsored: boolean;
+  active: boolean;
+  addedAt: string;
+  lastImportedCount?: number;
+  lastImportedAt?: string;
 }
 
 export interface PricePoint {
@@ -45,6 +59,7 @@ export interface Product {
   brand: string;
   category: CategoryId;
   image?: string;
+  sponsored?: boolean;
   shortDesc: string;
   fpScore: number;
   marketAvgPrice: number;

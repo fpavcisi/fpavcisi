@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import { ChevronRight, Flame, Store } from 'lucide-react';
+import { ChevronRight, Flame, Megaphone, Store } from 'lucide-react';
 import { Product } from '@/data/types';
-import { formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
+import { formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
 import { ProductImage } from '@/components/ProductImage';
 
 interface ProductCardProps {
@@ -14,18 +14,31 @@ export function ProductCard({ product }: ProductCardProps) {
   const highest = sortedOffers[sortedOffers.length - 1];
   const storeSpread = highest ? highest.price - best.price : 0;
   const specEntries = Object.entries(product.specs).slice(0, 3);
+  const sponsored = isSponsoredProduct(product);
 
   return (
     <Link
       href={`/urun/${product.slug}/`}
-      className="group flex min-w-0 flex-col justify-between overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/60 p-4 sm:p-5 transition-all hover:border-emerald-500/60 hover:bg-slate-900/95 hover:shadow-xl hover:shadow-emerald-950/30"
+      className={`group flex min-w-0 flex-col justify-between overflow-hidden rounded-2xl border p-4 sm:p-5 transition-all hover:shadow-xl ${
+        sponsored
+          ? 'border-amber-500/50 bg-gradient-to-b from-amber-500/10 via-slate-900/80 to-slate-900/70 hover:border-amber-400 hover:shadow-amber-950/30'
+          : 'border-slate-800/90 bg-slate-900/60 hover:border-emerald-500/60 hover:bg-slate-900/95 hover:shadow-emerald-950/30'
+      }`}
     >
       <div>
         {/* Top Badges */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <span className="rounded-md bg-slate-800 px-2.5 py-1 text-[11px] font-semibold text-slate-300">
-            {getCategoryLabel(product.category)}
-          </span>
+          <div className="flex flex-wrap items-center gap-1.5">
+            {sponsored && (
+              <span className="inline-flex items-center gap-1 rounded-md bg-amber-500 px-2 py-1 text-[10px] font-extrabold text-slate-950 shadow-sm">
+                <Megaphone className="h-3 w-3" />
+                SPONSORLU MAĞAZA
+              </span>
+            )}
+            <span className="rounded-md bg-slate-800 px-2.5 py-1 text-[11px] font-semibold text-slate-300">
+              {getCategoryLabel(product.category)}
+            </span>
+          </div>
           <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">
             <Flame className="h-3 w-3" />
             F/P {product.fpScore}

@@ -39,6 +39,23 @@ export function getBestOffer(product: Product): StoreOffer {
   return [...product.offers].sort((a, b) => a.price - b.price)[0];
 }
 
+export function isSponsoredProduct(product: Product): boolean {
+  return Boolean(product.sponsored || product.offers.some((o) => o.sponsored));
+}
+
+export function getSponsoredStoreName(product: Product): string | undefined {
+  return product.offers.find((o) => o.sponsored)?.store;
+}
+
+export function sortOffersWithSponsored(offers: StoreOffer[]): StoreOffer[] {
+  return [...offers].sort((a, b) => {
+    const sa = a.sponsored ? 1 : 0;
+    const sb = b.sponsored ? 1 : 0;
+    if (sa !== sb) return sb - sa;
+    return a.price - b.price;
+  });
+}
+
 export function getDiscountPercent(product: Product): number {
   const best = getBestOffer(product);
   if (!best || product.marketAvgPrice <= 0) return 0;

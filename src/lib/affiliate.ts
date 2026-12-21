@@ -42,15 +42,32 @@ export function trackStoreClick(params: {
   url: string;
 }) {
   try {
-    if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-      window.gtag('event', 'store_click', {
-        store_name: params.store,
-        product_name: params.productName,
-        product_category: params.category,
-        value: params.price,
-        currency: 'TRY',
-        outbound_url: params.url,
-      });
+    if (typeof window !== 'undefined') {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'store_click', {
+          store_name: params.store,
+          product_name: params.productName,
+          product_category: params.category,
+          value: params.price,
+          currency: 'TRY',
+          outbound_url: params.url,
+        });
+      }
+
+      // Admin panelinde hızlı doğrulama için son 50 mağaza tıklamasını kaydet
+      const key = 'fpavcisi_click_log';
+      const existing = JSON.parse(localStorage.getItem(key) || '[]');
+      const next = [
+        {
+          store: params.store,
+          productName: params.productName,
+          category: params.category,
+          price: params.price,
+          at: new Date().toISOString(),
+        },
+        ...(Array.isArray(existing) ? existing : []),
+      ].slice(0, 50);
+      localStorage.setItem(key, JSON.stringify(next));
     }
   } catch {
     // ignore analytics errors

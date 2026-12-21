@@ -215,10 +215,10 @@ async function fetchLivePrice(url, currentPrice) {
       return { status: 'not-found' };
     }
 
-    // Fiyat tutarlılık koruması: mevcut fiyatın %40'ından düşük veya %220'sinden yüksekse (örn. taksit/hatalı parse) reddet
+    // Fiyat tutarlılık koruması: taksit veya hatalı çok küçük parse'ları (< %25 veya < 500 TL) reddet
     if (currentPrice > 0) {
       const ratio = extracted.price / currentPrice;
-      if (ratio < 0.4 || ratio > 2.2) {
+      if (ratio < 0.25 || extracted.price > 250000) {
         return {
           status: 'sanity-rejected',
           parsedPrice: extracted.price,

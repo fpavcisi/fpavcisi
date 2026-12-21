@@ -4,9 +4,12 @@ import { CompareView } from '@/components/CompareView';
 import { ALL_PRODUCTS } from '@/lib/catalog';
 
 export const metadata: Metadata = {
-  title: 'Yan Yana Bilgisayar Parçası Karşılaştırma',
+  title: 'Yan Yana Bilgisayar Parçası Karşılaştırma 2026',
   description:
     'Ekran kartı, işlemci, anakart, RAM, monitör ve oyuncu ekipmanlarını canlı mağaza fiyatları ve teknik özellikleriyle yan yana karşılaştır.',
+  alternates: {
+    canonical: 'https://fpavcisi.com/karsilastir/',
+  },
 };
 
 export default function ComparePage() {

@@ -15,23 +15,57 @@ export const metadata: Metadata = {
     template: '%s | F/P Avcısı',
   },
   description:
-    'Ekran kartı, işlemci, anakart, RAM, SSD, gaming laptop ve hazır sistemlerde Türkiye mağazalarındaki en ucuz fiyatları anlık karşılaştır. Gerçek F/P fırsatlarını yakala.',
+    'Ekran kartı, işlemci, anakart, RAM, SSD, monitör, gaming laptop ve hazır sistemlerde Türkiye mağazalarındaki en ucuz canlı fiyatları karşılaştır.',
   keywords: [
     'bilgisayar parçaları fiyat karşılaştırma',
     'en ucuz ekran kartı',
     'en ucuz hazır sistem',
+    'en ucuz işlemci fiyatları',
     'f/p pc toplama',
     'gaming laptop fırsatları',
     'fpavcisi',
   ],
+  alternates: {
+    canonical: 'https://fpavcisi.com/',
+  },
+  icons: {
+    icon: '/icon.jpg',
+    apple: '/icon.jpg',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: {
     title: 'F/P Avcısı — Bilgisayar & Donanım En Ucuz Fiyat Karşılaştırma',
     description:
       'Türkiye’nin önde gelen bilgisayar mağazalarındaki en ucuz donanım ve hazır sistem fiyatlarını tek ekranda karşılaştır.',
-    url: 'https://fpavcisi.com',
+    url: 'https://fpavcisi.com/',
     siteName: 'F/P Avcısı',
     locale: 'tr_TR',
     type: 'website',
+    images: [
+      {
+        url: 'https://fpavcisi.com/og-image.jpg',
+        width: 1024,
+        height: 1024,
+        alt: 'F/P Avcısı — Bilgisayar & Donanım Fiyat Karşılaştırma',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'F/P Avcısı — Bilgisayar & Donanım En Ucuz Fiyat Karşılaştırma',
+    description:
+      'Ekran kartı, işlemci, anakart, RAM, SSD, monitör ve hazır sistemlerde en ucuz canlı fiyatları karşılaştır.',
+    images: ['https://fpavcisi.com/og-image.jpg'],
   },
   ...(GSC_VERIFICATION
     ? {
@@ -42,6 +76,32 @@ export const metadata: Metadata = {
     : {}),
 };
 
+const SITE_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': 'https://fpavcisi.com/#organization',
+      name: 'F/P Avcısı',
+      url: 'https://fpavcisi.com/',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://fpavcisi.com/icon.jpg',
+      },
+      sameAs: ['https://t.me/fpavcisi'],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': 'https://fpavcisi.com/#website',
+      url: 'https://fpavcisi.com/',
+      name: 'F/P Avcısı',
+      description: 'Türkiye bilgisayar parçaları ve donanım fiyat karşılaştırma motoru',
+      inLanguage: 'tr-TR',
+      publisher: { '@id': 'https://fpavcisi.com/#organization' },
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -50,6 +110,10 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(SITE_JSON_LD) }}
+        />
         <GoogleAnalytics />
         <VisitorTracker />
         <header className="sticky top-0 z-40 w-full transform-gpu border-b border-slate-800/80 bg-slate-950/95 backdrop-blur-md">

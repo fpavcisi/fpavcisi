@@ -82,6 +82,78 @@ export const SEO_LANDING_PAGES: SeoLandingConfig[] = [
     category: 'cooling',
     keywords: ['240', '360', 'sıvı', 'sivi', 'liquid'],
   },
+  {
+    slug: 'rtx-4060',
+    title: 'En Ucuz RTX 4060 Ekran Kartı Fiyatları',
+    h1: 'En Ucuz RTX 4060 Ekran Kartları',
+    description:
+      'NVIDIA GeForce RTX 4060 ve RTX 4060 Ti 8GB/16GB ekran kartlarının Türkiye mağazalarındaki en ucuz canlı fiyatları.',
+    category: 'gpu',
+    keywords: ['rtx 4060', 'rtx4060'],
+  },
+  {
+    slug: 'rtx-5080',
+    title: 'En Ucuz RTX 5080 ve RTX 5090 Ekran Kartı Fiyatları',
+    h1: 'En Ucuz RTX 5080 / 5090 Ekran Kartları',
+    description:
+      'Üst seviye NVIDIA GeForce RTX 5080 ve RTX 5090 GDDR7 ekran kartlarının stoktaki en ucuz mağaza fiyatları.',
+    category: 'gpu',
+    keywords: ['rtx 5080', 'rtx5080', 'rtx 5090', 'rtx5090'],
+  },
+  {
+    slug: 'rx-7800-xt',
+    title: 'En Ucuz AMD Radeon RX Ekran Kartı Fiyatları',
+    h1: 'En Ucuz AMD Radeon RX Ekran Kartları',
+    description:
+      'AMD Radeon RX 7600, RX 7700 XT, RX 7800 XT ve RX 9060/9070 ekran kartlarının en ucuz canlı fiyatları.',
+    category: 'gpu',
+    keywords: ['radeon', 'rx 7600', 'rx 7700', 'rx 7800', 'rx 9060'],
+  },
+  {
+    slug: '1tb-nvme-ssd',
+    title: 'En Ucuz 1TB NVMe M.2 SSD Fiyatları',
+    h1: 'En Ucuz 1TB NVMe M.2 SSD Modelleri',
+    description:
+      'PCIe 4.0 yüksek hızlı 1TB NVMe M.2 SSD modellerinin stoktaki en ucuz mağaza fiyatları.',
+    category: 'ssd',
+    keywords: ['1tb', '1 tb', '1000gb'],
+  },
+  {
+    slug: '2k-gaming-monitor',
+    title: 'En Ucuz 2K QHD Gaming Monitör Fiyatları',
+    h1: 'En Ucuz 2K QHD Oyuncu Monitörleri',
+    description:
+      '27 inç 2560x1440 (2K QHD) yüksek yenileme hızlı IPS ve OLED gaming monitörlerin en ucuz canlı fiyatları.',
+    category: 'monitor',
+    keywords: ['2k', 'qhd', 'wqhd', '2560'],
+  },
+  {
+    slug: 'oyuncu-laptop',
+    title: 'En Ucuz RTX Gaming Laptop Fiyatları',
+    h1: 'En Ucuz RTX Oyuncu Laptopları',
+    description:
+      'RTX 4050, RTX 4060, RTX 5060 ve RTX 5070 ekran kartlı gaming dizüstü bilgisayarların en ucuz canlı fiyatları.',
+    category: 'laptop',
+    keywords: ['rtx', 'gaming', 'loq', 'excalibur', 'cyborg', 'crosshair'],
+  },
+  {
+    slug: 'hazir-sistem',
+    title: 'En Ucuz Hazır Sistem Oyun Bilgisayarı Fiyatları',
+    h1: 'En Ucuz Hazır Sistem Oyun Bilgisayarları',
+    description:
+      'RTX 5060, RTX 5070 ve AMD Ryzen işlemcili kampanyalı OEM hazır oyuncu bilgisayarlarının en ucuz fiyatları.',
+    category: 'prebuilt',
+    keywords: ['rtx', 'ryzen', 'intel', 'ssd', 'ram'],
+  },
+  {
+    slug: 'mekanik-klavye',
+    title: 'En Ucuz Mekanik Oyuncu Klavyesi Fiyatları',
+    h1: 'En Ucuz Mekanik Oyuncu Klavyeleri',
+    description:
+      'RGB, TKL, kablosuz ve Türkçe Q mekanik oyuncu klavyelerinin stoktaki en ucuz mağaza fiyatları.',
+    category: 'keyboard',
+    keywords: ['mekanik', 'mechanical', 'switch', 'tkl', 'rgb'],
+  },
 ];
 
 export function matchSeoProducts(allProducts: Product[], config: SeoLandingConfig): Product[] {

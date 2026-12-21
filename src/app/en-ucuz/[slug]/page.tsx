@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, TrendingDown } from 'lucide-react';
 import { ProductCard } from '@/components/ProductCard';
-import { ALL_PRODUCTS, formatTRY, getBestOffer } from '@/lib/catalog';
+import { ALL_PRODUCTS, formatTRY, getBestOffer, isSponsoredProduct } from '@/lib/catalog';
 import { matchSeoProducts, SEO_LANDING_PAGES } from '@/lib/seoLandingPages';
 
 interface SeoLandingPageProps {
@@ -19,9 +19,18 @@ export async function generateMetadata({ params }: SeoLandingPageProps): Promise
   const cfg = SEO_LANDING_PAGES.find((p) => p.slug === slug);
   if (!cfg) return { title: 'Sayfa Bulunamadı' };
 
+  const pageUrl = `https://fpavcisi.com/en-ucuz/${cfg.slug}/`;
   return {
-    title: cfg.title,
+    title: `${cfg.title} 2026`,
     description: cfg.description,
+    alternates: {
+      canonical: pageUrl,
+    },
+    openGraph: {
+      title: `${cfg.title} 2026 | F/P Avcısı`,
+      description: cfg.description,
+      url: pageUrl,
+    },
   };
 }
 
@@ -30,13 +39,49 @@ export default async function SeoLandingPage({ params }: SeoLandingPageProps) {
   const cfg = SEO_LANDING_PAGES.find((p) => p.slug === slug);
   if (!cfg) notFound();
 
-  const matched = matchSeoProducts(ALL_PRODUCTS, cfg).sort(
-    (a, b) => getBestOffer(a).price - getBestOffer(b).price
-  );
-  const minPrice = matched.length > 0 ? getBestOffer(matched[0]).price : 0;
+  const matched = matchSeoProducts(ALL_PRODUCTS, cfg).sort((a, b) => {
+    const sa = isSponsoredProduct(a) ? 1 : 0;
+    const sb = isSponsoredProduct(b) ? 1 : 0;
+    if (sa !== sb) return sb - sa;
+    return getBestOffer(a).price - getBestOffer(b).price;
+  });
+
+  const minPrice =
+    matched.length > 0 ? Math.min(...matched.map((m) => getBestOffer(m).price)) : 0;
+  const pageUrl = `https://fpavcisi.com/en-ucuz/${cfg.slug}/`;
+  const otherPages = SEO_LANDING_PAGES.filter((p) => p.slug !== cfg.slug).slice(0, 8);
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: 'https://fpavcisi.com/' },
+          { '@type': 'ListItem', position: 2, name: cfg.h1, item: pageUrl },
+        ],
+      },
+      {
+        '@type': 'ItemList',
+        name: cfg.h1,
+        numberOfItems: matched.length,
+        itemListElement: matched.slice(0, 12).map((p, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          url: `https://fpavcisi.com/urun/${p.slug}/`,
+          name: p.name,
+        })),
+      },
+    ],
+  };
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       <Link
         href="/"
         className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-400 hover:text-emerald-400 transition-colors"
@@ -75,6 +120,22 @@ export default async function SeoLandingPage({ params }: SeoLandingPageProps) {
           ))}
         </div>
       )}
+
+      {/* Diğer Popüler SEO Sayfaları (İç Linkleme) */}
+      <section className="mt-12 rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+        <h2 className="text-sm font-extrabold text-white mb-3">Diğer En Ucuz Fırsat Aramaları</h2>
+        <div className="flex flex-wrap gap-2">
+          {otherPages.map((p) => (
+            <Link
+              key={p.slug}
+              href={`/en-ucuz/${p.slug}/`}
+              className="rounded-xl border border-slate-800 bg-slate-950/70 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-emerald-500/50 hover:text-emerald-400 transition-colors"
+            >
+              {p.h1} →
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

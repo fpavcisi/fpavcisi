@@ -43,9 +43,27 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   if (!product) return { title: 'Ürün Bulunamadı' };
 
   const best = getBestOffer(product);
+  const pageUrl = `https://fpavcisi.com/urun/${product.slug}/`;
+  const title = `${product.name} En Ucuz Fiyat (${formatTRY(best.price)})`;
+  const description = `${product.name} için ${product.offers.length} mağazada canlı fiyat karşılaştırması. En ucuz fiyat ${best.store} mağazasında ${formatTRY(best.price)} — stokta, anlık güncellenir.`;
+
   return {
-    title: `${product.name} En Ucuz Fiyat (${formatTRY(best.price)})`,
-    description: `${product.name} için ${product.offers.length} mağazada fiyat karşılaştırması. En ucuz fiyat ${best.store} mağazasında ${formatTRY(best.price)}.`,
+    title,
+    description,
+    alternates: {
+      canonical: pageUrl,
+    },
+    openGraph: {
+      title,
+      description,
+      url: pageUrl,
+      type: 'website',
+      ...(product.image
+        ? {
+            images: [{ url: product.image, alt: product.name }],
+          }
+        : {}),
+    },
   };
 }
 
@@ -68,19 +86,74 @@ export default async function ProductPage({ params }: ProductPageProps) {
     .sort((a, b) => Math.abs(getBestOffer(a).price - best.price) - Math.abs(getBestOffer(b).price - best.price))
     .slice(0, 4);
 
+  const pageUrl = `https://fpavcisi.com/urun/${product.slug}/`;
+  const categoryLabel = getCategoryLabel(product.category);
+  const faqItems = [
+    {
+      q: `${product.name} en ucuz hangi mağazada?`,
+      a: `Canlı fiyat karşılaştırmamıza göre ${product.name} şu an en ucuz ${best.store} mağazasında ${formatTRY(best.price)} fiyatla stokta bulunuyor.`,
+    },
+    {
+      q: `${product.name} kaç farklı mağazada satılıyor?`,
+      a: `Bu ürün şu an stokta olan ${product.offers.length} doğrulanmış mağazada (${product.offers.map((o) => o.store).join(', ')}) listelenmektedir.`,
+    },
+    {
+      q: `fpavcisi.com üzerindeki fiyatlar ne sıklıkla güncelleniyor?`,
+      a: `Fiyat ve stok bilgileri Türkiye saatiyle günde 4 kez (00:00, 06:00, 12:00 ve 18:00) otomatik olarak mağazalardan taranıp güncellenir.`,
+    },
+  ];
+
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: product.name,
-    brand: { '@type': 'Brand', name: product.brand },
-    description: product.shortDesc,
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'TRY',
-      lowPrice: best.price,
-      highPrice: highest.price,
-      offerCount: product.offers.length,
-    },
+    '@graph': [
+      {
+        '@type': 'Product',
+        name: product.name,
+        sku: product.id,
+        url: pageUrl,
+        ...(product.image ? { image: [product.image] } : {}),
+        brand: { '@type': 'Brand', name: product.brand },
+        category: categoryLabel,
+        description: product.shortDesc,
+        offers: {
+          '@type': 'AggregateOffer',
+          priceCurrency: 'TRY',
+          lowPrice: best.price,
+          highPrice: highest.price,
+          offerCount: product.offers.length,
+          availability: 'https://schema.org/InStock',
+          offers: sortedOffers.map((o) => ({
+            '@type': 'Offer',
+            price: o.price,
+            priceCurrency: 'TRY',
+            availability: 'https://schema.org/InStock',
+            url: o.url,
+            seller: { '@type': 'Organization', name: o.store },
+          })),
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: 'https://fpavcisi.com/' },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: categoryLabel,
+            item: `https://fpavcisi.com/kategori/${product.category}/`,
+          },
+          { '@type': 'ListItem', position: 3, name: product.name, item: pageUrl },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqItems.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      },
+    ],
   };
 
   return (
@@ -312,6 +385,24 @@ export default async function ProductPage({ params }: ProductPageProps) {
           </div>
         </section>
       )}
+
+      {/* SEO Sık Sorulan Sorular */}
+      <section className="mt-10 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6">
+        <h2 className="text-base font-extrabold text-white mb-4">
+          {product.name} Hakkında Sık Sorulan Sorular
+        </h2>
+        <div className="divide-y divide-slate-800/80">
+          {faqItems.map((item) => (
+            <details key={item.q} className="group py-3 first:pt-0 last:pb-0">
+              <summary className="cursor-pointer list-none flex items-center justify-between gap-3 text-sm font-bold text-slate-200 group-open:text-emerald-400">
+                <span>{item.q}</span>
+                <span className="text-slate-500 text-xs group-open:rotate-45 transition-transform">+</span>
+              </summary>
+              <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

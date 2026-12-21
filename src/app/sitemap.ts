@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { ALL_PRODUCTS } from '@/lib/catalog';
+import { ALL_PRODUCTS, CATEGORIES } from '@/lib/catalog';
 
 export const dynamic = 'force-static';
 
@@ -22,6 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES.map((c) => ({
+    url: `${baseUrl}/kategori/${c.id}/`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.9,
+  }));
+
   const productRoutes: MetadataRoute.Sitemap = ALL_PRODUCTS.map((p) => ({
     url: `${baseUrl}/urun/${p.slug}/`,
     lastModified: now,
@@ -29,5 +36,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...staticRoutes, ...productRoutes];
+  return [...staticRoutes, ...categoryRoutes, ...productRoutes];
 }

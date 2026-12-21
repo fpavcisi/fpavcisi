@@ -88,9 +88,12 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {/* Compact Product Title Header */}
       <div className="mt-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
+          <Link
+            href={`/kategori/${product.category}/`}
+            className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 transition-colors"
+          >
             {getCategoryLabel(product.category)}
-          </span>
+          </Link>
           <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
             {product.brand}
           </span>

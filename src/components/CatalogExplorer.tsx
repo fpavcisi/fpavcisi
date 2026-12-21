@@ -246,42 +246,34 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         </div>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {categoryStats.map((cat) => {
-            const isActive = category === cat.id;
-            return (
-              <button
-                key={cat.id}
-                type="button"
-                onClick={() => handleCategorySelect(cat.id)}
-                className={`group flex w-full min-w-0 items-center gap-3.5 rounded-2xl border p-3 text-left transition-all ${
-                  isActive
-                    ? 'border-emerald-500 bg-emerald-500/10 shadow-lg shadow-emerald-950/30'
-                    : 'border-slate-800/90 bg-slate-900/60 hover:border-emerald-500/50 hover:bg-slate-900'
-                }`}
-              >
-                <div className="h-14 w-14 sm:h-16 sm:w-16 shrink-0 overflow-hidden rounded-xl border border-slate-700/80 shadow-md transition-transform group-hover:scale-105">
-                  <CategoryThumbnail category={cat.id} />
-                </div>
+          {categoryStats.map((cat) => (
+            <Link
+              key={cat.id}
+              href={`/kategori/${cat.id}/`}
+              className="group flex w-full min-w-0 items-center gap-3.5 rounded-2xl border border-slate-800/90 bg-slate-900/60 p-3 text-left transition-all hover:border-emerald-500/50 hover:bg-slate-900"
+            >
+              <div className="h-14 w-14 sm:h-16 sm:w-16 shrink-0 overflow-hidden rounded-xl border border-slate-700/80 shadow-md transition-transform group-hover:scale-105">
+                <CategoryThumbnail category={cat.id} />
+              </div>
 
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="truncate text-sm sm:text-base font-bold text-white group-hover:text-emerald-400 transition-colors">
-                      {cat.label}
-                    </h3>
-                    <span className="shrink-0 rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-300">
-                      {cat.count} ürün
-                    </span>
-                  </div>
-                  <p className="mt-0.5 truncate text-xs text-slate-400">{cat.description}</p>
-                  <div className="mt-1.5 text-xs font-semibold text-emerald-400 tabular-nums">
-                    {formatTRY(cat.minPrice)}&apos;den başlayan
-                  </div>
+              <div className="min-w-0 flex-1">
+                <div className="flex items-center justify-between gap-2">
+                  <h3 className="truncate text-sm sm:text-base font-bold text-white group-hover:text-emerald-400 transition-colors">
+                    {cat.label}
+                  </h3>
+                  <span className="shrink-0 rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-300">
+                    {cat.count} ürün
+                  </span>
                 </div>
+                <p className="mt-0.5 truncate text-xs text-slate-400">{cat.description}</p>
+                <div className="mt-1.5 text-xs font-semibold text-emerald-400 tabular-nums">
+                  {formatTRY(cat.minPrice)}&apos;den başlayan
+                </div>
+              </div>
 
-                <ChevronRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:text-emerald-400" />
-              </button>
-            );
-          })}
+              <ChevronRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:text-emerald-400" />
+            </Link>
+          ))}
         </div>
       </section>
 

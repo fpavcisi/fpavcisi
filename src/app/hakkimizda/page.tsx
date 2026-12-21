@@ -36,9 +36,9 @@ export default function AboutPage() {
       <div className="grid gap-4 sm:grid-cols-3">
         <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
           <RefreshCw className="h-5 w-5 text-emerald-400" />
-          <h2 className="mt-3 text-sm font-bold text-white">6 Saatte Bir Güncel Fiyat</h2>
+          <h2 className="mt-3 text-sm font-bold text-white">Düzenli Güncellenen Fiyatlar</h2>
           <p className="mt-1.5 text-xs text-slate-400 leading-relaxed">
-            Otomatik fiyat tarama sistemimiz günde 4 kez (00:00, 06:00, 12:00 ve 18:00 TSİ) mağazaları tarar, yalnızca stokta olan güncel ürünleri listeler.
+            Otomatik fiyat tarama sistemimiz mağazaları düzenli olarak tarar, yalnızca stokta olan güncel ürünleri listeler.
           </p>
         </div>
 

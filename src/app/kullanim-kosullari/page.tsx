@@ -44,7 +44,7 @@ export default function TermsPage() {
         <section className="space-y-2">
           <h2 className="text-base font-bold text-white">2. Fiyat ve Stok Doğruluğu</h2>
           <p>
-            Sitemizde listelenen fiyatlar ve stok bilgileri düzenli aralıklarla (6 saatte bir) otomatik olarak güncellenmektedir. Ancak e-ticaret mağazaları fiyat, kampanya ve stok durumlarını anlık olarak değiştirebilir. Satın alma işlemi öncesinde güncel fiyat, kargo ve garanti koşullarını mutlaka yönlendirildiğiniz mağazanın sayfasından teyit etmeniz gerekir.
+            Sitemizde listelenen fiyatlar ve stok bilgileri düzenli aralıklarla otomatik olarak güncellenmektedir. Ancak e-ticaret mağazaları fiyat, kampanya ve stok durumlarını anlık olarak değiştirebilir. Satın alma işlemi öncesinde güncel fiyat, kargo ve garanti koşullarını mutlaka yönlendirildiğiniz mağazanın sayfasından teyit etmeniz gerekir.
           </p>
         </section>
 

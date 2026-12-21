@@ -150,13 +150,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 const diffFromBest = offer.price - best.price;
                 return (
                   <div
-                    key={offer.store}
+                    key={`${offer.store}-${offer.url}`}
                     className={`flex flex-wrap items-center justify-between gap-4 px-5 py-4 transition-colors hover:bg-slate-800/40 ${
                       idx === 0 ? 'bg-emerald-500/5' : ''
                     }`}
                   >
-                    <div>
-                      <div className="flex items-center gap-2">
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center gap-2">
                         <span className="text-sm sm:text-base font-bold text-white">
                           {offer.store}
                         </span>
@@ -171,6 +171,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
                           </span>
                         )}
                       </div>
+                      {offer.variantTitle && offer.variantTitle !== product.name && (
+                        <p className="mt-0.5 text-xs text-slate-300 line-clamp-1">
+                          {offer.variantTitle}
+                        </p>
+                      )}
                       <div className="mt-1 flex flex-wrap items-center gap-3 text-xs text-slate-400">
                         <span className="inline-flex items-center gap-1">
                           <Truck className="h-3.5 w-3.5 text-slate-500" />
@@ -178,7 +183,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         </span>
                         <span className="inline-flex items-center gap-1 text-emerald-400">
                           <CheckCircle2 className="h-3.5 w-3.5" />
-                          {offer.inStock ? 'Stokta' : 'Tükendi'}
+                          Stokta • Canlı Doğrulandı
                         </span>
                       </div>
                     </div>

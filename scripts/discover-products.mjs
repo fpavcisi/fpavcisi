@@ -1,11 +1,11 @@
 /**
- * fpavcisi.com — 6 Saatlik Otomatik Ürün & Fiyat Araştırma Botu
+ * fpavcisi.com — 6 Saatlik Geniş Kapsamlı Ürün Keşif & Çoklu Satıcı Eşleştirme Botu
  *
- * Her 6 saatte bir (GitHub Actions üzerinden) çalışır:
- * 1. Vatan Bilgisayar ve İtopya kategori sayfalarını tarayarak stoktaki güncel ürünleri ve fiyatları keşfeder.
- * 2. Mevcut katalogdaki (src/data/products.json) ürünlerle eşleşenleri otomatik olarak ilgili ürünün mağaza listesine ekler/günceller.
- * 3. Yeni ve stokta olan ürünleri (kategori başına üst limit dahilinde) doğrudan satın alma linkiyle kataloğa ekler.
- * 4. Opsiyonel AFFILIATE_FEEDS_JSON (XML/JSON) feed'leri tanımlıysa onları da tarar.
+ * - Vatan Bilgisayar ve İtopya'daki TÜM donanım kategorilerini tarar (her kategoride 15-25+ ürün)
+ * - Aynı chipset/model ürünlerini (örn. RTX 5060, RTX 4060, Ryzen 5 7500F, B650M vb.) akıllı şekilde gruplar,
+ *   böylece bir ürüne tıklandığında tüm satıcılar en ucuzdan pahalıya alt alta listelenir!
+ * - Yalnızca canlı doğrulanmış (verified: true), stokta olan (inStock: true) ve doğrudan ürün sayfasına giden
+ *   teklifleri ekler/günceller.
  */
 
 import fs from 'node:fs';
@@ -13,47 +13,50 @@ import path from 'node:path';
 
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const REQUEST_TIMEOUT_MS = 12000;
-const DELAY_MS = 600;
-const MAX_PRODUCTS_PER_CATEGORY = 6;
-const MAX_ITOPYA_ITEMS_PER_CAT = 2;
-const MAX_VATAN_ITEMS_PER_CAT = 3;
+const DELAY_MS = 350;
+const MAX_PRODUCTS_PER_CATEGORY = 24;
+const MAX_VATAN_ITEMS_PER_CAT = 18;
+const MAX_ITOPYA_ITEMS_PER_CAT = 8;
 
 const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
 const VATAN_CATEGORIES = [
-  { category: 'gpu', url: 'https://www.vatanbilgisayar.com/ekran-kartlari/', minPrice: 5000 },
+  { category: 'gpu', url: 'https://www.vatanbilgisayar.com/ekran-kartlari/', minPrice: 4000 },
   { category: 'cpu', url: 'https://www.vatanbilgisayar.com/islemciler/', minPrice: 2500 },
   { category: 'motherboard', url: 'https://www.vatanbilgisayar.com/anakartlar/', minPrice: 2000 },
   { category: 'ram', url: 'https://www.vatanbilgisayar.com/bilgisayar-ram-bellek/', minPrice: 800 },
   { category: 'ssd', url: 'https://www.vatanbilgisayar.com/solid-state-disk/', minPrice: 1200 },
   { category: 'psu', url: 'https://www.vatanbilgisayar.com/guc-kaynaklari-power/', minPrice: 1500 },
   { category: 'case', url: 'https://www.vatanbilgisayar.com/bilgisayar-kasasi/', minPrice: 1500 },
-  { category: 'cooling', url: 'https://www.vatanbilgisayar.com/sogutma-sistemleri/', minPrice: 900 },
+  { category: 'cooling', url: 'https://www.vatanbilgisayar.com/sogutma-sistemleri/', minPrice: 700 },
   { category: 'monitor', url: 'https://www.vatanbilgisayar.com/bilgisayar-monitorleri/', minPrice: 2500 },
-  { category: 'keyboard', url: 'https://www.vatanbilgisayar.com/klavyeler/', minPrice: 700 },
-  { category: 'mouse', url: 'https://www.vatanbilgisayar.com/mouse/', minPrice: 600 },
-  { category: 'headset', url: 'https://www.vatanbilgisayar.com/mikrofonlu-kulaklik/', minPrice: 700 },
-  { category: 'laptop', url: 'https://www.vatanbilgisayar.com/notebook/', minPrice: 18000 },
+  { category: 'keyboard', url: 'https://www.vatanbilgisayar.com/klavyeler/', minPrice: 600 },
+  { category: 'mouse', url: 'https://www.vatanbilgisayar.com/mouse/', minPrice: 500 },
+  { category: 'headset', url: 'https://www.vatanbilgisayar.com/mikrofonlu-kulaklik/', minPrice: 600 },
+  { category: 'laptop', url: 'https://www.vatanbilgisayar.com/notebook/', minPrice: 15000 },
 ];
 
 const ITOPYA_CATEGORIES = [
-  { category: 'gpu', url: 'https://www.itopya.com/ekran-karti_k11', minPrice: 5000 },
+  { category: 'gpu', url: 'https://www.itopya.com/ekran-karti_k11', minPrice: 4000 },
   { category: 'cpu', url: 'https://www.itopya.com/islemci_k8', minPrice: 2500 },
   { category: 'motherboard', url: 'https://www.itopya.com/anakart_k9', minPrice: 2000 },
   { category: 'ram', url: 'https://www.itopya.com/ram_k10', minPrice: 800 },
   { category: 'ssd', url: 'https://www.itopya.com/ssd_k23', minPrice: 1200 },
+  { category: 'psu', url: 'https://www.itopya.com/power-supply_k15', minPrice: 1500 },
+  { category: 'case', url: 'https://www.itopya.com/bilgisayar-kasasi_k14', minPrice: 1500 },
+  { category: 'cooling', url: 'https://www.itopya.com/islemci-sogutucular_k17', minPrice: 700 },
   { category: 'monitor', url: 'https://www.itopya.com/monitor_k20', minPrice: 2500 },
-  { category: 'keyboard', url: 'https://www.itopya.com/klavye_k29', minPrice: 700 },
-  { category: 'mouse', url: 'https://www.itopya.com/mouse_k30', minPrice: 600 },
-  { category: 'headset', url: 'https://www.itopya.com/kulaklik_k31', minPrice: 700 },
+  { category: 'keyboard', url: 'https://www.itopya.com/klavye_k29', minPrice: 600 },
+  { category: 'mouse', url: 'https://www.itopya.com/mouse_k30', minPrice: 500 },
+  { category: 'headset', url: 'https://www.itopya.com/kulaklik_k31', minPrice: 600 },
 ];
 
 const KNOWN_BRANDS = [
-  'ASUS', 'MSI', 'Gigabyte', 'Sapphire', 'Palit', 'Gainward', 'Zotac', 'Inno3D', 'XFX', 'PowerColor',
-  'AMD', 'Intel', 'Kingston', 'Corsair', 'G.Skill', 'Crucial', 'Lexar', 'Samsung', 'Kioxia', 'WD',
-  'FSP', 'DeepCool', 'Thermalright', 'NZXT', 'Cooler Master', 'Thermaltake', 'Lian Li', 'Rampage',
-  'AOC', 'LG', 'Dell', 'ViewSonic', 'Acer', 'HP', 'Lenovo', 'Monster', 'Casper',
-  'Logitech', 'Razer', 'SteelSeries', 'HyperX', 'Redragon', 'Aula', 'Wraith',
+  'ASUS', 'MSI', 'Gigabyte', 'Sapphire', 'Palit', 'Gainward', 'Zotac', 'Inno3D', 'XFX', 'PowerColor', 'PNY',
+  'AMD', 'Intel', 'Kingston', 'Corsair', 'G.Skill', 'Crucial', 'Lexar', 'Samsung', 'Kioxia', 'WD', 'Goodram',
+  'FSP', 'DeepCool', 'Thermalright', 'NZXT', 'Cooler Master', 'Thermaltake', 'Lian Li', 'Rampage', 'Cougar', 'BitFenix',
+  'AOC', 'LG', 'Dell', 'ViewSonic', 'Acer', 'HP', 'Lenovo', 'Monster', 'Casper', 'GameBooster',
+  'Logitech', 'Razer', 'SteelSeries', 'HyperX', 'Redragon', 'Aula', 'Wraith', 'ATK', 'VGN', 'Glorious',
 ];
 
 function sleep(ms) {
@@ -123,6 +126,57 @@ function parsePriceNumber(raw) {
   return Number.isFinite(num) && num > 0 ? Math.round(num) : null;
 }
 
+/**
+ * Ekran kartı ve işlemcilerde aynı chipset/modeli tespit ederek
+ * farklı mağaza & marka tekliflerini tek model başlığı altında toplar.
+ * Örn: "MSI GeForce RTX 5060 ..." ve "Gigabyte RTX 5060 ..." -> "NVIDIA GeForce RTX 5060"
+ */
+function extractCanonicalGroup(name, category) {
+  if (category === 'gpu') {
+    const rtx = name.match(/\b(RTX\s*\d{4}(?:\s*Ti)?(?:\s*SUPER)?)\b/i);
+    if (rtx) {
+      const model = rtx[1].replace(/\s+/g, ' ').toUpperCase().replace('TI', 'Ti');
+      return {
+        key: `gpu-${slugify(model)}`,
+        title: `NVIDIA GeForce ${model} Ekran Kartı`,
+        brand: 'NVIDIA',
+      };
+    }
+    const rx = name.match(/\b(RX\s*\d{4}(?:\s*XT|\s*XTX|\s*GRE)?)\b/i);
+    if (rx) {
+      const model = rx[1].replace(/\s+/g, ' ').toUpperCase();
+      return {
+        key: `gpu-${slugify(model)}`,
+        title: `AMD Radeon ${model} Ekran Kartı`,
+        brand: 'AMD',
+      };
+    }
+  }
+
+  if (category === 'cpu') {
+    const ryzen = name.match(/\b(Ryzen\s*[3579]\s*\d{4}[A-Z0-9]*)\b/i);
+    if (ryzen) {
+      const model = ryzen[1].replace(/\s+/g, ' ');
+      return {
+        key: `cpu-${slugify(model)}`,
+        title: `AMD ${model} İşlemci`,
+        brand: 'AMD',
+      };
+    }
+    const intel = name.match(/\b(Core\s*(?:Ultra\s*[579]|i[3579])[-\s]*\d{3,5}[A-Z]*)\b/i);
+    if (intel) {
+      const model = intel[1].replace(/\s+/g, ' ');
+      return {
+        key: `cpu-${slugify(model)}`,
+        title: `Intel ${model} İşlemci`,
+        brand: 'Intel',
+      };
+    }
+  }
+
+  return null;
+}
+
 function extractSpecsFromTitle(name, category) {
   const specs = {};
   const vram = name.match(/\b(\d+\s*GB)\s*(GDDR\dX?)/i);
@@ -153,7 +207,7 @@ function extractSpecsFromTitle(name, category) {
 
   if (Object.keys(specs).length === 0) {
     specs['Marka'] = detectBrand(name);
-    specs['Durum'] = 'Stokta (Otomatik Tarandı)';
+    specs['Durum'] = 'Stokta (Canlı)';
   }
   return specs;
 }
@@ -182,26 +236,28 @@ async function fetchHtml(url) {
 }
 
 /**
- * Vatan Bilgisayar kategori sayfasından stoktaki ürünleri (isim, fiyat, doğrudan .html linki) çıkarır.
+ * Vatan Bilgisayar kategori sayfasındaki TÜM stoktaki ürünleri (isim, fiyat, doğrudan .html linki) çıkarır.
  */
 async function discoverVatanCategory(catConfig) {
   const html = await fetchHtml(catConfig.url);
   if (!html) return [];
 
   const items = [];
-  const blocks = html.split(/class=["']product-list product-list--list-page["']/i).slice(1);
+  // Vatan kartları "product-list--list-page" sınıfıyla ayrılır
+  const blocks = html.split(/product-list--list-page/i).slice(1);
 
   for (const block of blocks) {
     if (items.length >= MAX_VATAN_ITEMS_PER_CAT) break;
-    if (/Tükendi|Stokta Yok/i.test(block.slice(0, 2500))) continue;
+    if (/Tükendi|Stokta Yok|Tükendi!/i.test(block)) continue;
 
-    const hrefMatch = block.match(/href=["'](\/[^"']+\.html)["']/i);
-    const titleMatch = block.match(/class=["']product-list__product-name["'][^>]*>[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/i);
-    const priceMatch = block.match(/class=["']product-list__price["'][^>]*>([\d.,]+)/i);
+    const hrefMatch = block.match(/href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["']/i);
+    const titleMatch = block.match(/product-list__product-name[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/i);
+    const priceMatch = block.match(/product-list__price[^>]*>([\d.,]+)/i);
 
     if (!hrefMatch || !titleMatch || !priceMatch) continue;
 
-    const url = `https://www.vatanbilgisayar.com${hrefMatch[1]}`;
+    const rawHref = hrefMatch[1];
+    const url = rawHref.startsWith('http') ? rawHref : `https://www.vatanbilgisayar.com${rawHref}`;
     const name = decodeHtml(titleMatch[1]);
     const price = parsePriceNumber(priceMatch[1]);
 
@@ -231,7 +287,7 @@ async function discoverItopyaCategory(catConfig) {
   const relLinks = [...new Set([...html.matchAll(/href=["'](\/[a-z0-9-]+_u\d+)["']/gi)].map((m) => m[1]))];
   const items = [];
 
-  for (const rel of relLinks.slice(0, MAX_ITOPYA_ITEMS_PER_CAT + 2)) {
+  for (const rel of relLinks.slice(0, MAX_ITOPYA_ITEMS_PER_CAT + 4)) {
     if (items.length >= MAX_ITOPYA_ITEMS_PER_CAT) break;
     const url = `https://www.itopya.com${rel}`;
     const pHtml = await fetchHtml(url);
@@ -282,13 +338,19 @@ function normalizeTokens(str) {
   );
 }
 
-function findMatchingProduct(products, candidate) {
+function findMatchingProduct(products, candidate, group) {
   // 1. Aynı URL zaten varsa doğrudan eşleştir
   for (const p of products) {
     if (p.offers.some((o) => o.url === candidate.url)) return p;
   }
 
-  // 2. Aynı kategoride yüksek token benzerliği (aynı modelin farklı mağazası)
+  // 2. GPU / CPU gibi aynı chipset/model grubuna (örn. RTX 5060, Ryzen 5 7500F) eşleştir
+  if (group) {
+    const byGroup = products.find((p) => p.id === group.key || p.slug === group.key);
+    if (byGroup) return byGroup;
+  }
+
+  // 3. Aynı kategoride yüksek token benzerliği
   const candTokens = normalizeTokens(candidate.name);
   let bestMatch = null;
   let bestScore = 0;
@@ -338,17 +400,18 @@ async function main() {
   let updatedOffers = 0;
 
   for (const item of discovered) {
-    const existing = findMatchingProduct(products, item);
+    const group = extractCanonicalGroup(item.name, item.category);
+    const existing = findMatchingProduct(products, item, group);
 
     if (existing) {
-      const sameStore = existing.offers.find((o) => o.store === item.store);
-      if (sameStore) {
-        if (sameStore.price !== item.price || sameStore.url !== item.url || !sameStore.inStock || !sameStore.verified) {
-          sameStore.price = item.price;
-          sameStore.url = item.url;
-          sameStore.inStock = true;
-          sameStore.verified = true;
-          sameStore.updatedAt = nowIso;
+      const sameUrl = existing.offers.find((o) => o.url === item.url);
+      if (sameUrl) {
+        if (sameUrl.price !== item.price || !sameUrl.inStock || !sameUrl.verified) {
+          sameUrl.price = item.price;
+          sameUrl.inStock = true;
+          sameUrl.verified = true;
+          sameUrl.variantTitle = item.name;
+          sameUrl.updatedAt = nowIso;
           updatedOffers++;
         }
       } else {
@@ -358,30 +421,44 @@ async function main() {
           shipping: 'Ücretsiz Kargo',
           inStock: true,
           verified: true,
+          variantTitle: item.name,
           url: item.url,
           updatedAt: nowIso,
         });
         addedOffers++;
       }
+
+      // Piyasa ortalaması ve en düşük fiyat geçmişini güncel tut
+      const activeOffers = existing.offers.filter((o) => o.inStock && o.verified && o.price > 0);
+      if (activeOffers.length > 0) {
+        const minP = Math.min(...activeOffers.map((o) => o.price));
+        existing.marketAvgPrice = Math.round(
+          activeOffers.reduce((s, o) => s + o.price, 0) / activeOffers.length
+        );
+        if (Array.isArray(existing.priceHistory) && existing.priceHistory.length > 0) {
+          existing.priceHistory[existing.priceHistory.length - 1].minPrice = minP;
+        }
+      }
       continue;
     }
 
-    // Kategori başına aktif ürün üst sınırını koru (hızlı & düzenli katalog)
     const activeInCat = products.filter(
-      (p) => p.category === item.category && p.offers.some((o) => o.inStock && o.price > 0)
+      (p) => p.category === item.category && p.offers.some((o) => o.inStock && o.verified && o.price > 0)
     ).length;
     if (activeInCat >= MAX_PRODUCTS_PER_CATEGORY) continue;
 
-    const baseSlug = slugify(item.name);
-    if (!baseSlug || products.some((p) => p.slug === baseSlug)) continue;
+    const title = group ? group.title : item.name;
+    const brand = group ? group.brand : item.brand;
+    const slug = group ? group.key : slugify(item.name);
+    if (!slug || products.some((p) => p.slug === slug)) continue;
 
     products.push({
-      id: `${item.category}-${baseSlug.slice(0, 28)}`,
-      slug: baseSlug,
-      name: item.name,
-      brand: item.brand,
+      id: group ? group.key : `${item.category}-${slug.slice(0, 28)}`,
+      slug,
+      name: title,
+      brand,
       category: item.category,
-      shortDesc: `${item.brand} ${item.name} için canlı mağaza fiyatı ve stok takibi.`,
+      shortDesc: `${title} için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.`,
       fpScore: 90,
       marketAvgPrice: item.price,
       specs: extractSpecsFromTitle(item.name, item.category),
@@ -393,6 +470,7 @@ async function main() {
           shipping: 'Ücretsiz Kargo',
           inStock: true,
           verified: true,
+          variantTitle: item.name,
           url: item.url,
           badge: 'Canlı Fiyat',
           updatedAt: nowIso,
@@ -405,7 +483,7 @@ async function main() {
   if (addedProducts > 0 || addedOffers > 0 || updatedOffers > 0) {
     fs.writeFileSync(PRODUCTS_PATH, JSON.stringify(products, null, 2) + '\n', 'utf8');
     console.log(
-      `\nKeşif tamamlandı => Yeni ürün: ${addedProducts} | Yeni mağaza teklifi: ${addedOffers} | Güncellenen teklif: ${updatedOffers}`
+      `\nKeşif tamamlandı => Yeni ürün/model: ${addedProducts} | Yeni satıcı teklifi: ${addedOffers} | Güncellenen teklif: ${updatedOffers}`
     );
   } else {
     console.log('\nKeşif tamamlandı => Yeni değişiklik yok.');

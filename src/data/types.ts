@@ -20,6 +20,7 @@ export interface StoreOffer {
   shipping: 'Ücretsiz Kargo' | string;
   inStock: boolean;
   verified?: boolean;
+  variantTitle?: string;
   url: string;
   badge?: string;
   updatedAt: string;

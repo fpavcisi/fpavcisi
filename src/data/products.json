@@ -2272,5 +2272,500 @@
         "updatedAt": "2026-12-21T13:05:00+03:00"
       }
     ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5060-ti-shad",
+    "slug": "msi-geforce-rtx-5060-ti-shadow-2x-oc-plus-8gb-gddr7-128bit-dlss-4-ekran-",
+    "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC PLUS 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "MSI MSI GEFORCE RTX 5060 TI SHADOW 2X OC PLUS 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 47139,
+    "specs": {
+      "VRAM": "8GB GDDR7"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 47139
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 59999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.vatanbilgisayar.com/iphone-duo-akilli-telefon.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-prime-radeon-rx-9070-gr",
+    "slug": "asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-192-bit-ekran-ka",
+    "name": "ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 192 Bit Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 192 Bit Ekran Kartı için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 69960,
+    "specs": {
+      "VRAM": "12GB GDDR6"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 69960
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 69960,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-192-bit-ekran-karti_u36151",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-radeon-ai-pro-r9700-ai-",
+    "slug": "asus-radeon-ai-pro-r9700-ai-top-32g-gddr6-256-bit-yapay-zeka-destekli-i-",
+    "name": "ASUS RADEON AI PRO R9700 AI TOP 32G GDDR6 256 Bit Yapay Zeka Destekli İş İstasyonu Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS ASUS RADEON AI PRO R9700 AI TOP 32G GDDR6 256 Bit Yapay Zeka Destekli İş İstasyonu Ekran Kartı için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 175760,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 175760
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 175760,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/asus-radeon-ai-pro-r9700-ai-top-32g-gddr6-256-bit-yapay-zeka-destekli-is-istasyonu-ekran-karti_u36052",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5500f-3ghz-16mb-",
+    "slug": "amd-ryzen-5-5500f-3ghz-16mb-onbellek-6-cekirdek-am4-7nm-tray-i-slemci",
+    "name": "AMD Ryzen 5 5500F 3GHz 16MB Önbellek 6 Çekirdek AM4 7nm Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD AMD Ryzen 5 5500F 3GHz 16MB Önbellek 6 Çekirdek AM4 7nm Tray İşlemci için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 5499,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5499
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 5499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/amd-ryzen-5-5500f-3ghz-16mb-onbellek-6-cekirdek-am4-7nm-tray-islemci_u35500",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-7700x3d-4-ghz-10",
+    "slug": "amd-ryzen-7-7700x3d-4-ghz-104mb-onbellek-8-cekirdek-am5-5nm-tray-i-slemc",
+    "name": "AMD Ryzen 7 7700X3D 4 GHz 104MB Önbellek 8 Çekirdek AM5 5nm Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD AMD Ryzen 7 7700X3D 4 GHz 104MB Önbellek 8 Çekirdek AM5 5nm Tray İşlemci için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 19199,
+    "specs": {
+      "Soket": "AM5"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 19199
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 19199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/amd-ryzen-7-7700x3d-4-ghz-104mb-onbellek-8-cekirdek-am5-5nm-tray-islemci_u33903",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-gigabyte-b760m-aorus-elite-w",
+    "slug": "gigabyte-b760m-aorus-elite-wifi6e-gen5-7800mhz-oc-ddr5-lga-1700-dp-hdmi-",
+    "name": "GIGABYTE B760M AORUS ELITE WIFI6E GEN5 7800MHz(OC) DDR5 LGA 1700 DP HDMI M.2 mATX Anakart",
+    "brand": "Gigabyte",
+    "category": "motherboard",
+    "shortDesc": "Gigabyte GIGABYTE B760M AORUS ELITE WIFI6E GEN5 7800MHz(OC) DDR5 LGA 1700 DP HDMI M.2 mATX Anakart için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 11822,
+    "specs": {
+      "Soket": "LGA1700",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "7800 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 11822
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 11822,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/gigabyte-b760m-aorus-elite-wifi6e-gen5-7800mhzoc-ddr5-lga-1700-dp-hdmi-m2-matx-anakart_u36055",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-gigabyte-a520m-ds3h-ac-4733m",
+    "slug": "gigabyte-a520m-ds3h-ac-4733mhz-oc-ddr4-soket-am4-m-2-hdmi-dp-matx-anakar",
+    "name": "GIGABYTE A520M DS3H AC 4733MHz(OC) DDR4 Soket AM4 M.2 HDMI DP mATX Anakart",
+    "brand": "Gigabyte",
+    "category": "motherboard",
+    "shortDesc": "Gigabyte GIGABYTE A520M DS3H AC 4733MHz(OC) DDR4 Soket AM4 M.2 HDMI DP mATX Anakart için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 5300,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "4733 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5300
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 5300,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/gigabyte-a520m-ds3h-ac-4733mhzoc-ddr4-soket-am4-m2-hdmi-dp-matx-anakart_u36027",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-goodram-rival-charge-16gb-56",
+    "slug": "goodram-rival-charge-16gb-5600mhz-cl36-ddr5-siyah-kirmizi-single-kit-ram",
+    "name": "GOODRAM RIVAL Charge 16GB 5600MHz CL36 DDR5 Siyah/Kırmızı Single Kit Ram",
+    "brand": "GOODRAM",
+    "category": "ram",
+    "shortDesc": "GOODRAM GOODRAM RIVAL Charge 16GB 5600MHz CL36 DDR5 Siyah/Kırmızı Single Kit Ram için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 19843,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "5600 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 19843
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 19843,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/goodram-rival-charge-16gb-5600mhz-cl36-ddr5-siyahkirmizi-single-kit-ram_u36159",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-gskill-64gb-2x32gb-trident-z",
+    "slug": "gskill-64gb-2x32gb-trident-z5-royal-neo-rgb-ddr5-6000mhz-cl26-expo-beyaz",
+    "name": "GSKILL 64GB (2x32GB) Trident Z5 Royal Neo RGB DDR5 6000Mhz CL26 EXPO Beyaz Dual Kit Ram",
+    "brand": "GSKILL",
+    "category": "ram",
+    "shortDesc": "GSKILL GSKILL 64GB (2x32GB) Trident Z5 Royal Neo RGB DDR5 6000Mhz CL26 EXPO Beyaz Dual Kit Ram için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 146355,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6000 MHz",
+      "Kapasite": "64GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 146355
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 146355,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/gskill-64gb-2x32gb-trident-z5-royal-neo-rgb-ddr5-6000mhz-cl26-expo-beyaz-dual-kit-ram_u35928",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-msi-spatium-m580-pcie-5-0-m-",
+    "slug": "msi-spatium-m580-pcie-5-0-m-2-2280-2tb-ssd-14600mb-okuma-12700mb-yazma",
+    "name": "MSI SPATIUM M580 PCIe 5.0 M.2 2280 2TB SSD 14600MB Okuma / 12700MB Yazma",
+    "brand": "MSI",
+    "category": "monitor",
+    "shortDesc": "MSI MSI SPATIUM M580 PCIe 5.0 M.2 2280 2TB SSD 14600MB Okuma / 12700MB Yazma için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 33454,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 33454
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 33454,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/msi-spatium-m580-pcie-50-m2-2280-2tb-ssd-14600mb-okuma-12700mb-yazma_u36195",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-gigabyte-2500e-1tb-gen3-nvme",
+    "slug": "gigabyte-2500e-1tb-gen3-nvme-m-2-2280-ssd-2400mb-okuma-1800mb-yazma",
+    "name": "GIGABYTE 2500E 1TB Gen3 NVMe M.2 2280 SSD 2400MB Okuma / 1800MB Yazma",
+    "brand": "Gigabyte",
+    "category": "monitor",
+    "shortDesc": "Gigabyte GIGABYTE 2500E 1TB Gen3 NVMe M.2 2280 SSD 2400MB Okuma / 1800MB Yazma için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 14591,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 14591
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 14591,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/gigabyte-2500e-1tb-gen3-nvme-m2-2280-ssd-2400mb-okuma-1800mb-yazma_u36056",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-sandisk-128-gb-express-micro",
+    "slug": "sandisk-128-gb-express-microsd-hafiza-karti",
+    "name": "SanDisk 128 GB Express MicroSD Hafıza Kartı",
+    "brand": "SanDisk",
+    "category": "keyboard",
+    "shortDesc": "SanDisk SanDisk 128 GB Express MicroSD Hafıza Kartı için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 4199,
+    "specs": {
+      "Marka": "SanDisk",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4199
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 4199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/sandisk-128-gb-express-microsd-hafiza-karti_u35543",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-sandisk-256-gb-cfexpress-typ",
+    "slug": "sandisk-256-gb-cfexpress-type-b-fifa-world-cup-2026-surum-hafiza-karti",
+    "name": "SanDisk 256 GB CFexpress Type B FIFA World Cup 2026 Sürüm Hafıza Kartı",
+    "brand": "SanDisk",
+    "category": "keyboard",
+    "shortDesc": "SanDisk SanDisk 256 GB CFexpress Type B FIFA World Cup 2026 Sürüm Hafıza Kartı için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 13499,
+    "specs": {
+      "Marka": "SanDisk",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 13499
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 13499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/sandisk-256-gb-cfexpress-type-b-fifa-world-cup-2026-surum-hafiza-karti_u33284",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-thonet-vander-kugel-gen2-blu",
+    "slug": "thonet-vander-kugel-gen2-bluetooh-5-3-rca-140w-rms-2-0-hoparlor",
+    "name": "Thonet & Vander Kugel Gen2 Bluetooh 5.3 RCA 140W RMS 2.0 Hoparlör",
+    "brand": "Thonet",
+    "category": "mouse",
+    "shortDesc": "Thonet Thonet & Vander Kugel Gen2 Bluetooh 5.3 RCA 140W RMS 2.0 Hoparlör için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 19999,
+    "specs": {
+      "Güç": "140W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 19999
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 19999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/thonet-vander-kugel-gen2-bluetooh-53-rca-140w-rms-20-hoparlor_u35609",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-gravastar-mars-pro-20w-2000m",
+    "slug": "gravastar-mars-pro-20w-2000mah-led-isikli-siyah-bluetooth-hoparlor",
+    "name": "GravaStar Mars Pro 20W 2000mAh Led Işıklı Siyah Bluetooth Hoparlör",
+    "brand": "GravaStar",
+    "category": "mouse",
+    "shortDesc": "GravaStar GravaStar Mars Pro 20W 2000mAh Led Işıklı Siyah Bluetooth Hoparlör için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 16999,
+    "specs": {
+      "Marka": "GravaStar",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 16999
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 16999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/gravastar-mars-pro-20w-2000mah-led-isikli-siyah-bluetooth-hoparlor_u33493",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
+  },
+  {
+    "id": "headset-logitech-yeti-2-siyah-gaming",
+    "slug": "logitech-yeti-2-siyah-gaming-mikrofon",
+    "name": "LOGITECH YETI 2 Siyah Gaming Mikrofon",
+    "brand": "Logitech",
+    "category": "headset",
+    "shortDesc": "Logitech LOGITECH YETI 2 Siyah Gaming Mikrofon için canlı mağaza fiyatı ve stok takibi.",
+    "fpScore": 90,
+    "marketAvgPrice": 10457,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Otomatik Tarandı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 10457
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 10457,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/logitech-yeti-2-beyaz-gaming-mikrofon_u36040",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:07:23+03:00"
+      }
+    ]
   }
 ]

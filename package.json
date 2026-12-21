@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "discover": "node scripts/discover-products.mjs",
     "update-prices": "node scripts/update-prices.mjs"
   },
   "dependencies": {

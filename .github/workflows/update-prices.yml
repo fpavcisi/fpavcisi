@@ -25,7 +25,10 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Run 6-hour price scanner bot
+      - name: Run 6-hour product & price discovery bot
+        run: node scripts/discover-products.mjs
+
+      - name: Run 6-hour price & stock verification bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

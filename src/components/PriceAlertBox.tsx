@@ -58,7 +58,7 @@ export function PriceAlertBox({ productId, currentBestPrice }: PriceAlertBoxProp
           step={50}
           value={target}
           onChange={(e) => setTarget(e.target.value)}
-          className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white tabular-nums focus:border-emerald-500 focus:outline-none"
+          className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-base sm:text-sm text-white tabular-nums focus:border-emerald-500 focus:outline-none"
           placeholder="Hedef fiyat (TL)"
         />
         <button

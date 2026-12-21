@@ -146,7 +146,7 @@ export default function RootLayout({
               </Link>
               <Link href="/haberler/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Newspaper className="h-4 w-4 text-emerald-400" />
-                Haberler
+                Donanım Haberleri
               </Link>
               <Link href="/pc-topla/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Wrench className="h-4 w-4 text-emerald-400" />

@@ -44,7 +44,7 @@ export default function NewsIndexPage() {
           F/P Gündem &amp; Topluluk Akışı
         </span>
         <h1 className="mt-3 text-2xl sm:text-3xl font-extrabold text-white">
-          Donanım Haberleri &amp; Özgün F/P Yorumları
+          Donanım Haberleri
         </h1>
         <p className="mt-2 max-w-2xl text-sm text-slate-400 leading-relaxed">
           Kopyala-yapıştır bültenler yerine Türkiye mağaza verilerine dayanan özgün piyasa analizleri, ekran kartı/işlemci değerlendirmeleri ve net alım yorumları.

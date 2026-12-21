@@ -1,8 +1,9 @@
 'use client';
 
-import { FormEvent, useMemo, useRef, useState } from 'react';
+import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
+  ChevronLeft,
   ChevronRight,
   Flame,
   LayoutGrid,
@@ -26,11 +27,18 @@ interface CatalogExplorerProps {
 
 type SortKey = 'price-asc' | 'price-desc' | 'fp';
 
+const ITEMS_PER_PAGE = 4;
+
 export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState<CategoryId | 'all'>('all');
   const [sortBy, setSortBy] = useState<SortKey>('price-asc');
+  const [page, setPage] = useState(1);
   const searchInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    setPage(1);
+  }, [query, category, sortBy]);
 
   const isFiltering = query.trim().length > 0 || category !== 'all';
 
@@ -100,6 +108,37 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
   }, [products]);
 
   const displayedProducts = isFiltering ? filteredProducts : topTwoPerCategory;
+  const totalPages = Math.max(1, Math.ceil(displayedProducts.length / ITEMS_PER_PAGE));
+  const safePage = Math.min(page, totalPages);
+  const paginatedProducts = displayedProducts.slice(
+    (safePage - 1) * ITEMS_PER_PAGE,
+    safePage * ITEMS_PER_PAGE
+  );
+
+  const goToPage = (nextPage: number) => {
+    const clamped = Math.max(1, Math.min(nextPage, totalPages));
+    setPage(clamped);
+    const el = document.getElementById('firsatlar');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const visiblePageNumbers = useMemo(() => {
+    const pages: (number | 'dots')[] = [];
+    if (totalPages <= 5) {
+      for (let i = 1; i <= totalPages; i++) pages.push(i);
+      return pages;
+    }
+    pages.push(1);
+    if (safePage > 3) pages.push('dots');
+    const start = Math.max(2, safePage - 1);
+    const end = Math.min(totalPages - 1, safePage + 1);
+    for (let i = start; i <= end; i++) pages.push(i);
+    if (safePage < totalPages - 2) pages.push('dots');
+    pages.push(totalPages);
+    return pages;
+  }, [safePage, totalPages]);
 
   return (
     <div>
@@ -311,11 +350,64 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
             </button>
           </div>
         ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {displayedProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
-          </div>
+          <>
+            <div className="grid gap-5 sm:grid-cols-2">
+              {paginatedProducts.map((product) => (
+                <ProductCard key={product.id} product={product} />
+              ))}
+            </div>
+
+            {totalPages > 1 && (
+              <nav
+                aria-label="Sayfalandırma"
+                className="mt-8 flex flex-wrap items-center justify-center gap-2"
+              >
+                <button
+                  type="button"
+                  onClick={() => goToPage(safePage - 1)}
+                  disabled={safePage === 1}
+                  className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-emerald-500/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  <ChevronLeft className="h-4 w-4" />
+                  Önceki
+                </button>
+
+                <div className="flex items-center gap-1.5">
+                  {visiblePageNumbers.map((item, idx) =>
+                    item === 'dots' ? (
+                      <span key={`dots-${idx}`} className="px-1.5 text-xs text-slate-500">
+                        …
+                      </span>
+                    ) : (
+                      <button
+                        key={item}
+                        type="button"
+                        onClick={() => goToPage(item)}
+                        aria-current={item === safePage ? 'page' : undefined}
+                        className={`h-9 min-w-[36px] rounded-xl px-2.5 text-xs font-bold tabular-nums transition-colors ${
+                          item === safePage
+                            ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20'
+                            : 'border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-700 hover:text-white'
+                        }`}
+                      >
+                        {item}
+                      </button>
+                    )
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => goToPage(safePage + 1)}
+                  disabled={safePage === totalPages}
+                  className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-emerald-500/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  Sonraki
+                  <ChevronRight className="h-4 w-4" />
+                </button>
+              </nav>
+            )}
+          </>
         )}
       </section>
 

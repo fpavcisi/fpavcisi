@@ -419,7 +419,7 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8 space-y-6">
+    <div className="mx-auto w-full max-w-6xl overflow-x-hidden px-4 py-7 sm:px-6 lg:px-8 space-y-6">
       {/* Compact Header + Quick Links */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div>
@@ -559,35 +559,35 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
           </div>
 
           {/* Günlük / Haftalık / Aylık Ziyaretçi İstatistikleri */}
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 space-y-5">
-            <div className="flex items-center justify-between gap-2">
+          <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:p-5 space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2 text-sm font-extrabold text-white">
-                <BarChart3 className="h-4 w-4 text-sky-400" />
-                Ziyaretçi İstatistikleri (Günlük / Haftalık / Aylık)
+                <BarChart3 className="h-4 w-4 shrink-0 text-sky-400" />
+                <span>Ziyaretçi İstatistikleri (Günlük / Haftalık / Aylık)</span>
               </div>
               <span className="text-[11px] text-slate-400">24 saatte 1 tekil cihaz</span>
             </div>
 
-            <div className="grid grid-cols-3 gap-3">
-              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3.5 sm:p-4">
+            <div className="grid grid-cols-3 gap-2 sm:gap-3">
+              <div className="min-w-0 rounded-xl border border-slate-800 bg-slate-950/70 p-3 sm:p-4">
                 <div className="text-[11px] font-semibold text-emerald-400">Günlük</div>
-                <div className="mt-1 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                <div className="mt-1 text-xl sm:text-3xl font-extrabold text-white tabular-nums">
                   {liveStats.loading ? '...' : liveStats.today}
                 </div>
                 <div className="mt-0.5 text-[10px] text-slate-500">Bugün</div>
               </div>
 
-              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3.5 sm:p-4">
+              <div className="min-w-0 rounded-xl border border-slate-800 bg-slate-950/70 p-3 sm:p-4">
                 <div className="text-[11px] font-semibold text-sky-400">Haftalık</div>
-                <div className="mt-1 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                <div className="mt-1 text-xl sm:text-3xl font-extrabold text-white tabular-nums">
                   {liveStats.loading ? '...' : liveStats.weekly}
                 </div>
                 <div className="mt-0.5 text-[10px] text-slate-500">Son 7 gün</div>
               </div>
 
-              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3.5 sm:p-4">
+              <div className="min-w-0 rounded-xl border border-slate-800 bg-slate-950/70 p-3 sm:p-4">
                 <div className="text-[11px] font-semibold text-purple-400">Aylık</div>
-                <div className="mt-1 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                <div className="mt-1 text-xl sm:text-3xl font-extrabold text-white tabular-nums">
                   {liveStats.loading ? '...' : liveStats.monthly}
                 </div>
                 <div className="mt-0.5 text-[10px] text-slate-500">Bu ay</div>
@@ -637,31 +637,33 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 Tarih Aralığına Göre Ziyaretçi Sorgula
               </div>
 
-              <form onSubmit={handleRangeQuery} className="grid gap-2.5 sm:grid-cols-12 items-end">
-                <div className="sm:col-span-4">
+              <form onSubmit={handleRangeQuery} className="grid grid-cols-1 gap-2.5 sm:grid-cols-12 items-end">
+                <div className="min-w-0 sm:col-span-4">
                   <label className="block text-[11px] text-slate-400 mb-1">Başlangıç</label>
                   <input
                     type="date"
                     required
                     value={rangeStart}
                     onChange={(e) => setRangeStart(e.target.value)}
-                    className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-base sm:text-xs text-white focus:border-emerald-500 focus:outline-none"
+                    style={{ colorScheme: 'dark' }}
+                    className="block w-full min-w-0 max-w-full appearance-none box-border rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm sm:text-xs text-white focus:border-emerald-500 focus:outline-none"
                   />
                 </div>
-                <div className="sm:col-span-4">
+                <div className="min-w-0 sm:col-span-4">
                   <label className="block text-[11px] text-slate-400 mb-1">Bitiş</label>
                   <input
                     type="date"
                     required
                     value={rangeEnd}
                     onChange={(e) => setRangeEnd(e.target.value)}
-                    className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-base sm:text-xs text-white focus:border-emerald-500 focus:outline-none"
+                    style={{ colorScheme: 'dark' }}
+                    className="block w-full min-w-0 max-w-full appearance-none box-border rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm sm:text-xs text-white focus:border-emerald-500 focus:outline-none"
                   />
                 </div>
                 <button
                   type="submit"
                   disabled={rangeResult?.loading}
-                  className="sm:col-span-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2.5 sm:py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 disabled:opacity-50"
+                  className="w-full sm:col-span-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2.5 sm:py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 disabled:opacity-50"
                 >
                   <Search className="h-3.5 w-3.5" />
                   {rangeResult?.loading ? 'Sorgulanıyor...' : 'Tarihi Göster'}
@@ -845,14 +847,14 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
               <strong className="text-amber-300">★ SPONSORLU MAĞAZA</strong> olarak gösterir.
             </p>
 
-            <form onSubmit={handleAddXml} className="mt-4 grid gap-3 sm:grid-cols-12">
+            <form onSubmit={handleAddXml} className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-12">
               <input
                 type="text"
                 required
                 value={xmlStoreName}
                 onChange={(e) => setXmlStoreName(e.target.value)}
                 placeholder="Mağaza Adı (ör: İncehesap)"
-                className="sm:col-span-4 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
+                className="w-full min-w-0 max-w-full sm:col-span-4 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
               />
               <input
                 type="url"
@@ -860,12 +862,12 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 value={xmlUrl}
                 onChange={(e) => setXmlUrl(e.target.value)}
                 placeholder="XML Linki (https://...xml)"
-                className="sm:col-span-5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
+                className="w-full min-w-0 max-w-full sm:col-span-5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
               />
               <button
                 type="submit"
                 disabled={xmlMsg.type === 'loading'}
-                className="sm:col-span-3 inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-amber-400 disabled:opacity-50"
+                className="w-full sm:col-span-3 inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-amber-400 disabled:opacity-50"
               >
                 <Plus className="h-4 w-4" />
                 {xmlMsg.type === 'loading' ? 'Çekiliyor...' : 'Ekle & Çek'}
@@ -931,8 +933,8 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
               <strong className="text-slate-200">Mağazaya Git</strong> butonları otomatik olarak sizin affiliate linkinize yönlenir.
             </p>
 
-            <form onSubmit={handleAddAffiliate} className="mt-4 grid gap-3 sm:grid-cols-12">
-              <div className="sm:col-span-4">
+            <form onSubmit={handleAddAffiliate} className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-12">
+              <div className="min-w-0 sm:col-span-4">
                 <input
                   type="text"
                   list="store-suggestions"
@@ -940,7 +942,7 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                   value={affStore}
                   onChange={(e) => setAffStore(e.target.value)}
                   placeholder="Mağaza Adı (ör: Vatan Bilgisayar)"
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-sky-500 focus:outline-none"
+                  className="w-full min-w-0 max-w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-sky-500 focus:outline-none"
                 />
                 <datalist id="store-suggestions">
                   {suggestedStores.map((s) => (
@@ -954,12 +956,12 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 value={affValue}
                 onChange={(e) => setAffValue(e.target.value)}
                 placeholder="Affiliate linki (https://...) veya kodu (ref=fpavcisi / tag=...)"
-                className="sm:col-span-5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-sky-500 focus:outline-none"
+                className="w-full min-w-0 max-w-full sm:col-span-5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-sky-500 focus:outline-none"
               />
               <button
                 type="submit"
                 disabled={affMsg.type === 'loading'}
-                className="sm:col-span-3 inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-sky-400 disabled:opacity-50"
+                className="w-full sm:col-span-3 inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-sky-400 disabled:opacity-50"
               >
                 <Plus className="h-4 w-4" />
                 {affMsg.type === 'loading' ? 'Kaydediliyor...' : 'Affiliate Kaydet'}

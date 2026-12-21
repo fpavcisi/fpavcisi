@@ -19,6 +19,7 @@ import { Product } from '@/data/types';
 import { CATEGORIES, formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
 import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
+import { ProductImage } from '@/components/ProductImage';
 
 interface CatalogExplorerProps {
   products: Product[];
@@ -296,14 +297,19 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               >
                 {/* Visual Top Area */}
                 <div className="relative flex items-center justify-center bg-gradient-to-br from-slate-900 via-slate-950 to-emerald-950/30 p-5 border-b border-slate-800/80">
-                  <span className="absolute left-3 top-3 rounded-md bg-slate-900/90 border border-slate-700/80 px-2 py-0.5 text-[10px] font-bold text-slate-200">
+                  <span className="absolute left-3 top-3 z-10 rounded-md bg-slate-900/90 border border-slate-700/80 px-2 py-0.5 text-[10px] font-bold text-slate-200">
                     {getCategoryLabel(product.category)}
                   </span>
-                  <span className="absolute right-3 top-3 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                  <span className="absolute right-3 top-3 z-10 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
                     EN UCUZ
                   </span>
-                  <div className="mt-4 h-24 w-24 overflow-hidden rounded-2xl border border-slate-700/70 shadow-lg transition-transform duration-300 group-hover:scale-105">
-                    <CategoryThumbnail category={product.category} />
+                  <div className="mt-5 h-28 w-28 overflow-hidden rounded-2xl border border-slate-700/70 shadow-lg">
+                    <ProductImage
+                      src={product.image}
+                      alt={product.name}
+                      category={product.category}
+                      className="h-full w-full"
+                    />
                   </div>
                 </div>
 

@@ -3,11 +3,11 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   ArrowLeft,
-  ArrowUpRight,
   CheckCircle2,
   Cpu,
   Flame,
   Info,
+  Scale,
   ShoppingBag,
   Store,
   TrendingDown,
@@ -15,6 +15,9 @@ import {
 } from 'lucide-react';
 import { PriceAlertBox } from '@/components/PriceAlertBox';
 import { PriceChart } from '@/components/PriceChart';
+import { ProductCard } from '@/components/ProductCard';
+import { ProductImage } from '@/components/ProductImage';
+import { StoreGoButton } from '@/components/StoreGoButton';
 import {
   ALL_PRODUCTS,
   formatTRY,
@@ -55,6 +58,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const storeSpread = highest ? highest.price - best.price : 0;
   const specGroups = getDetailedSpecs(product);
 
+  // Aynı kategorideki en yakın fiyatlı 4 alternatif ürün (SEO iç linkleme + kullanıcı dönüşümü)
+  const similarProducts = ALL_PRODUCTS.filter(
+    (p) => p.category === product.category && p.id !== product.id
+  )
+    .sort((a, b) => Math.abs(getBestOffer(a).price - best.price) - Math.abs(getBestOffer(b).price - best.price))
+    .slice(0, 4);
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -85,36 +95,55 @@ export default async function ProductPage({ params }: ProductPageProps) {
         Tüm Ürünlere Dön
       </Link>
 
-      {/* Compact Product Title Header */}
+      {/* Compact Product Title Header + Real Product Photo */}
       <div className="mt-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6">
-        <div className="flex flex-wrap items-center gap-2">
-          <Link
-            href={`/kategori/${product.category}/`}
-            className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 transition-colors"
-          >
-            {getCategoryLabel(product.category)}
-          </Link>
-          <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
-            {product.brand}
-          </span>
-          <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2.5 py-1 text-xs font-bold text-emerald-400 border border-emerald-500/25">
-            <Flame className="h-3.5 w-3.5" />
-            F/P Skoru: {product.fpScore}/100
-          </span>
-          {storeSpread > 0 && (
-            <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2.5 py-1 text-xs font-bold text-amber-400 border border-amber-500/25">
-              <TrendingDown className="h-3.5 w-3.5" />
-              Mağazalar Arası {formatTRY(storeSpread)} Fark
-            </span>
-          )}
-        </div>
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+          <div className="h-24 w-24 sm:h-28 sm:w-28 shrink-0 overflow-hidden rounded-2xl border border-slate-700/80 shadow-md">
+            <ProductImage
+              src={product.image}
+              alt={product.name}
+              category={product.category}
+              className="h-full w-full"
+            />
+          </div>
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <Link
+                href={`/kategori/${product.category}/`}
+                className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 transition-colors"
+              >
+                {getCategoryLabel(product.category)}
+              </Link>
+              <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
+                {product.brand}
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2.5 py-1 text-xs font-bold text-emerald-400 border border-emerald-500/25">
+                <Flame className="h-3.5 w-3.5" />
+                F/P Skoru: {product.fpScore}/100
+              </span>
+              {storeSpread > 0 && (
+                <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2.5 py-1 text-xs font-bold text-amber-400 border border-amber-500/25">
+                  <TrendingDown className="h-3.5 w-3.5" />
+                  Mağazalar Arası {formatTRY(storeSpread)} Fark
+                </span>
+              )}
+              <Link
+                href={`/karsilastir/?cat=${product.category}&a=${product.slug}`}
+                className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-xs font-semibold text-slate-200 hover:border-emerald-500/60 hover:text-emerald-300 transition-colors"
+              >
+                <Scale className="h-3.5 w-3.5" />
+                Karşılaştır
+              </Link>
+            </div>
 
-        <h1 className="mt-3 text-xl sm:text-3xl font-extrabold text-white leading-tight">
-          {product.name}
-        </h1>
-        <p className="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
-          {product.shortDesc}
-        </p>
+            <h1 className="mt-3 text-xl sm:text-3xl font-extrabold text-white leading-tight">
+              {product.name}
+            </h1>
+            <p className="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+              {product.shortDesc}
+            </p>
+          </div>
+        </div>
       </div>
 
       {/* Main Content Grid — Cheapest Stores Listed Immediately */}
@@ -176,19 +205,14 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         )}
                       </div>
 
-                      <a
-                        href={offer.url}
-                        target="_blank"
-                        rel="noopener noreferrer sponsored"
-                        className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-extrabold transition-colors ${
-                          idx === 0
-                            ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400'
-                            : 'border border-emerald-500/40 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500 hover:text-slate-950'
-                        }`}
-                      >
-                        Mağazaya Git
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </a>
+                      <StoreGoButton
+                        url={offer.url}
+                        store={offer.store}
+                        productName={product.name}
+                        category={product.category}
+                        price={offer.price}
+                        isPrimary={idx === 0}
+                      />
                     </div>
 
                     {/* 4. Satır: Stokta yanında Ücretsiz Kargo */}
@@ -247,6 +271,33 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <PriceAlertBox productId={product.id} currentBestPrice={best.price} />
         </div>
       </div>
+
+      {/* Benzer & En Ucuz Alternatif Ürünler */}
+      {similarProducts.length > 0 && (
+        <section className="mt-12">
+          <div className="mb-5 flex items-center justify-between gap-3">
+            <div>
+              <h2 className="text-lg sm:text-xl font-extrabold text-white">
+                Benzer {getCategoryLabel(product.category)} Alternatifleri
+              </h2>
+              <p className="text-xs text-slate-400">
+                Aynı kategorideki en yakın fiyatlı stoktaki seçenekler
+              </p>
+            </div>
+            <Link
+              href={`/kategori/${product.category}/`}
+              className="text-xs font-bold text-emerald-400 hover:text-emerald-300"
+            >
+              Tümünü Gör →
+            </Link>
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {similarProducts.map((sim) => (
+              <ProductCard key={sim.id} product={sim} />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

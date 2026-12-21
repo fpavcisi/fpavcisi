@@ -44,6 +44,7 @@ export interface Product {
   name: string;
   brand: string;
   category: CategoryId;
+  image?: string;
   shortDesc: string;
   fpScore: number;
   marketAvgPrice: number;

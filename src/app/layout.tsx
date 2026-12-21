@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Cpu, Flame, Send, ShieldCheck, Wrench } from 'lucide-react';
+import { Cpu, Flame, Scale, Send, ShieldCheck, Wrench } from 'lucide-react';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
+import { SEO_LANDING_PAGES } from '@/lib/seoLandingPages';
 import './globals.css';
 
 const GSC_VERIFICATION = process.env.NEXT_PUBLIC_GSC_VERIFICATION || '';
@@ -65,13 +66,17 @@ export default function RootLayout({
               </div>
             </Link>
 
-            <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+            <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
               <Link href="/#firsatlar" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Flame className="h-4 w-4 text-amber-400" />
                 Günün Fırsatları
               </Link>
               <Link href="/#kategoriler" className="whitespace-nowrap hover:text-emerald-400 transition-colors">
                 Kategoriler
+              </Link>
+              <Link href="/karsilastir/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
+                <Scale className="h-4 w-4 text-sky-400" />
+                Karşılaştır
               </Link>
               <Link href="/pc-topla/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Wrench className="h-4 w-4 text-emerald-400" />
@@ -102,7 +107,7 @@ export default function RootLayout({
 
         <footer className="mt-20 border-t border-slate-800/80 bg-slate-900/40">
           <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-            <div className="grid gap-8 md:grid-cols-3">
+            <div className="grid gap-8 md:grid-cols-4">
               <div>
                 <div className="flex items-center gap-2 text-white font-bold text-base">
                   <Cpu className="h-5 w-5 text-emerald-400" />
@@ -117,7 +122,20 @@ export default function RootLayout({
                 <ul className="mt-3 space-y-2 text-sm text-slate-400">
                   <li><Link href="/#firsatlar" className="hover:text-emerald-400">Günün F/P Fırsatları</Link></li>
                   <li><Link href="/#kategoriler" className="hover:text-emerald-400">Tüm Kategoriler</Link></li>
+                  <li><Link href="/karsilastir/" className="hover:text-emerald-400">Yan Yana Karşılaştır</Link></li>
                   <li><Link href="/pc-topla/" className="hover:text-emerald-400">Uyumlu PC Toplama Sihirbazı</Link></li>
+                </ul>
+              </div>
+              <div>
+                <h3 className="text-sm font-semibold text-white">Popüler Aramalar</h3>
+                <ul className="mt-3 space-y-1.5 text-sm text-slate-400">
+                  {SEO_LANDING_PAGES.slice(0, 6).map((page) => (
+                    <li key={page.slug}>
+                      <Link href={`/en-ucuz/${page.slug}/`} className="hover:text-emerald-400">
+                        {page.h1}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div>

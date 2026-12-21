@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ChevronRight, Flame, Store } from 'lucide-react';
 import { Product } from '@/data/types';
 import { formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
+import { ProductImage } from '@/components/ProductImage';
 
 interface ProductCardProps {
   product: Product;
@@ -31,13 +32,25 @@ export function ProductCard({ product }: ProductCardProps) {
           </span>
         </div>
 
-        {/* Title & Desc */}
-        <h3 className="text-base font-bold text-white leading-snug group-hover:text-emerald-400 transition-colors line-clamp-2">
-          {product.name}
-        </h3>
-        <p className="mt-1.5 text-xs text-slate-400 line-clamp-2 leading-relaxed">
-          {product.shortDesc}
-        </p>
+        {/* Image + Title Row */}
+        <div className="flex items-start gap-3.5">
+          <div className="h-20 w-20 sm:h-24 sm:w-24 shrink-0 overflow-hidden rounded-xl border border-slate-800 shadow-sm">
+            <ProductImage
+              src={product.image}
+              alt={product.name}
+              category={product.category}
+              className="h-full w-full"
+            />
+          </div>
+          <div className="min-w-0 flex-1">
+            <h3 className="text-sm sm:text-base font-bold text-white leading-snug group-hover:text-emerald-400 transition-colors line-clamp-3">
+              {product.name}
+            </h3>
+            <p className="mt-1 text-xs text-slate-400 line-clamp-2 leading-relaxed">
+              {product.shortDesc}
+            </p>
+          </div>
+        </div>
 
         {/* Key Specs */}
         <div className="mt-3.5 flex flex-wrap gap-1.5">

@@ -8,11 +8,75 @@ import {
   CheckCircle2,
   Cpu,
   RotateCcw,
+  Sparkles,
   Wrench,
   Zap,
 } from 'lucide-react';
 import { CategoryId, Product } from '@/data/types';
 import { ALL_PRODUCTS, formatTRY, getBestOffer } from '@/lib/catalog';
+import { buildOutboundUrl, trackStoreClick } from '@/lib/affiliate';
+
+const BUDGET_PRESETS = [
+  { amount: 30000, label: '30.000 TL', tag: 'F/P Giriş' },
+  { amount: 45000, label: '45.000 TL', tag: '1080p Oyun' },
+  { amount: 65000, label: '65.000 TL', tag: '2K Performans' },
+  { amount: 90000, label: '90.000 TL', tag: 'Üst Seviye' },
+];
+
+function pickClosest(candidates: Product[], targetPrice: number): Product | undefined {
+  if (candidates.length === 0) return undefined;
+  const sorted = [...candidates].sort((a, b) => getBestOffer(a).price - getBestOffer(b).price);
+  // Prefer the best product at or slightly under targetPrice; otherwise the closest above it
+  const under = sorted.filter((p) => getBestOffer(p).price <= targetPrice * 1.12);
+  if (under.length > 0) return under[under.length - 1];
+  return sorted[0];
+}
+
+function buildSystemForBudget(budget: number): Partial<Record<CategoryId, string>> {
+  const byCat = (cat: CategoryId) => ALL_PRODUCTS.filter((p) => p.category === cat);
+
+  const gpu = pickClosest(byCat('gpu'), budget * 0.36);
+  const cpu = pickClosest(byCat('cpu'), budget * 0.19);
+
+  // Match motherboard socket to CPU if available
+  const cpuSocket = cpu?.compatibility?.socket;
+  const mbCandidates = byCat('motherboard');
+  const compatibleMbs = cpuSocket
+    ? mbCandidates.filter((m) => !m.compatibility?.socket || m.compatibility.socket === cpuSocket)
+    : mbCandidates;
+  const mb = pickClosest(compatibleMbs.length > 0 ? compatibleMbs : mbCandidates, budget * 0.12);
+
+  // Match RAM type to motherboard if available
+  const mbRamType = mb?.compatibility?.ramType;
+  const ramCandidates = byCat('ram');
+  const compatibleRams = mbRamType
+    ? ramCandidates.filter((r) => !r.compatibility?.ramType || r.compatibility.ramType === mbRamType)
+    : ramCandidates;
+  const ram = pickClosest(compatibleRams.length > 0 ? compatibleRams : ramCandidates, budget * 0.09);
+
+  const ssd = pickClosest(byCat('ssd'), budget * 0.07);
+  const cooling = pickClosest(byCat('cooling'), budget * 0.05);
+  const pcCase = pickClosest(byCat('case'), budget * 0.06);
+
+  // Match PSU minimum wattage to GPU recommendation
+  const minPsu = gpu?.compatibility?.recommendedPsu ?? 550;
+  const psuCandidates = byCat('psu');
+  const compatiblePsus = psuCandidates.filter(
+    (p) => !p.compatibility?.wattage || p.compatibility.wattage >= minPsu
+  );
+  const psu = pickClosest(compatiblePsus.length > 0 ? compatiblePsus : psuCandidates, budget * 0.06);
+
+  const result: Partial<Record<CategoryId, string>> = {};
+  if (cpu) result.cpu = cpu.id;
+  if (mb) result.motherboard = mb.id;
+  if (gpu) result.gpu = gpu.id;
+  if (ram) result.ram = ram.id;
+  if (ssd) result.ssd = ssd.id;
+  if (cooling) result.cooling = cooling.id;
+  if (pcCase) result.case = pcCase.id;
+  if (psu) result.psu = psu.id;
+  return result;
+}
 
 const SLOTS: { key: CategoryId; label: string }[] = [
   { key: 'cpu', label: 'İşlemci (CPU)' },
@@ -26,14 +90,15 @@ const SLOTS: { key: CategoryId; label: string }[] = [
 ];
 
 export default function PcBuilderPage() {
-  const [selected, setSelected] = useState<Partial<Record<CategoryId, string>>>({
-    cpu: 'cpu-ryzen-5-7500f',
-    motherboard: 'mb-msi-b650m-p',
-    gpu: 'gpu-rtx-4060-ventus',
-    ram: 'ram-kingston-32gb-ddr5',
-    ssd: 'ssd-kingston-nv3-1tb',
-    psu: 'psu-fsp-hyper-650w',
-  });
+  const [selected, setSelected] = useState<Partial<Record<CategoryId, string>>>(() =>
+    buildSystemForBudget(45000)
+  );
+  const [activeBudget, setActiveBudget] = useState<number | null>(45000);
+
+  const handleApplyBudget = (amount: number) => {
+    setSelected(buildSystemForBudget(amount));
+    setActiveBudget(amount);
+  };
 
   const selectedProducts = useMemo(() => {
     const map: Partial<Record<CategoryId, Product>> = {};
@@ -124,12 +189,48 @@ export default function PcBuilderPage() {
 
         <button
           type="button"
-          onClick={() => setSelected({})}
+          onClick={() => {
+            setSelected({});
+            setActiveBudget(null);
+          }}
           className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-300 hover:border-slate-500 hover:text-white"
         >
           <RotateCcw className="h-3.5 w-3.5" />
           Listeyi Sıfırla
         </button>
+      </div>
+
+      {/* Budget Auto-Recommender */}
+      <div className="mt-6 rounded-2xl border border-emerald-500/25 bg-gradient-to-br from-emerald-500/10 via-slate-900/90 to-slate-900/80 p-4 sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 text-sm font-bold text-white">
+            <Sparkles className="h-4 w-4 text-emerald-400" />
+            Bütçene Göre Otomatik Sistem Diz
+          </div>
+          <span className="text-[11px] text-slate-400">
+            Canlı stoktaki en uyumlu parçalar tek tıkla seçilir
+          </span>
+        </div>
+        <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          {BUDGET_PRESETS.map((preset) => {
+            const isActive = activeBudget === preset.amount;
+            return (
+              <button
+                key={preset.amount}
+                type="button"
+                onClick={() => handleApplyBudget(preset.amount)}
+                className={`rounded-xl border px-3 py-2.5 text-left transition-all ${
+                  isActive
+                    ? 'border-emerald-400 bg-emerald-500/20 text-white shadow-sm shadow-emerald-500/20'
+                    : 'border-slate-800 bg-slate-950/70 text-slate-300 hover:border-emerald-500/50 hover:text-white'
+                }`}
+              >
+                <div className="text-sm font-extrabold tabular-nums">{preset.label}</div>
+                <div className="text-[11px] text-slate-400">{preset.tag}</div>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* Compatibility Banner */}
@@ -175,9 +276,18 @@ export default function PcBuilderPage() {
                   </label>
                   {best && chosen && (
                     <a
-                      href={best.url}
+                      href={buildOutboundUrl(best.url, best.store)}
                       target="_blank"
                       rel="noopener noreferrer sponsored"
+                      onClick={() =>
+                        trackStoreClick({
+                          store: best.store,
+                          productName: chosen.name,
+                          category: chosen.category,
+                          price: best.price,
+                          url: best.url,
+                        })
+                      }
                       className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 hover:text-emerald-300"
                     >
                       {best.store} — {formatTRY(best.price)}
@@ -189,12 +299,13 @@ export default function PcBuilderPage() {
                 <select
                   id={`slot-${slot.key}`}
                   value={selected[slot.key] ?? ''}
-                  onChange={(e) =>
+                  onChange={(e) => {
+                    setActiveBudget(null);
                     setSelected((prev) => ({
                       ...prev,
                       [slot.key]: e.target.value || undefined,
-                    }))
-                  }
+                    }));
+                  }}
                   className="w-full max-w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-slate-100 focus:border-emerald-500 focus:outline-none"
                 >
                   <option value="">— Parça Seçin —</option>
@@ -246,7 +357,7 @@ export default function PcBuilderPage() {
 
           <div className="mt-5 rounded-xl border border-amber-500/25 bg-amber-500/10 p-3.5 text-xs text-amber-200 leading-relaxed">
             <strong>İpucu:</strong> Tek tek parça toplamak yerine{' '}
-            <Link href="/#katalog" className="underline font-bold text-amber-300">
+            <Link href="/kategori/prebuilt/" className="underline font-bold text-amber-300">
               Hazır Sistemler
             </Link>{' '}
             kategorisinde benzer donanımı daha ucuza yakalayabilirsin.

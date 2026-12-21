@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { ALL_PRODUCTS, CATEGORIES } from '@/lib/catalog';
+import { SEO_LANDING_PAGES } from '@/lib/seoLandingPages';
 
 export const dynamic = 'force-static';
 
@@ -20,10 +21,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.9,
     },
+    {
+      url: `${baseUrl}/karsilastir/`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
   ];
 
   const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES.map((c) => ({
     url: `${baseUrl}/kategori/${c.id}/`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.9,
+  }));
+
+  const seoLandingRoutes: MetadataRoute.Sitemap = SEO_LANDING_PAGES.map((p) => ({
+    url: `${baseUrl}/en-ucuz/${p.slug}/`,
     lastModified: now,
     changeFrequency: 'daily',
     priority: 0.9,
@@ -36,5 +50,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...staticRoutes, ...categoryRoutes, ...productRoutes];
+  return [...staticRoutes, ...categoryRoutes, ...seoLandingRoutes, ...productRoutes];
 }

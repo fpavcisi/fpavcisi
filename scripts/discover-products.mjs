@@ -283,6 +283,9 @@ async function discoverVatanCategory(catConfig) {
     const hrefMatch = block.match(/href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["']/i);
     const titleMatch = block.match(/product-list__product-name[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/i);
     const priceMatch = block.match(/product-list__price[^>]*>([\d.,]+)/i);
+    const imgMatch =
+      block.match(/data-src=["'](https?:\/\/[^"']+\.(?:jpg|jpeg|png|webp)[^"']*)["']/i) ||
+      block.match(/<img[^>]+src=["'](https?:\/\/[^"']+\.(?:jpg|jpeg|png|webp)[^"']*)["']/i);
 
     if (!hrefMatch || !titleMatch || !priceMatch) continue;
 
@@ -300,6 +303,7 @@ async function discoverVatanCategory(catConfig) {
       brand: detectBrand(name),
       price,
       url,
+      image: imgMatch ? imgMatch[1] : undefined,
       inStock: true,
     });
   }
@@ -337,6 +341,9 @@ async function discoverN11Category(catConfig) {
         if (!inStock || !url.startsWith('https://www.n11.com/urun/')) continue;
         if (!price || price < catConfig.minPrice || price > 250000) continue;
 
+        const imgRaw = Array.isArray(prod.image) ? prod.image[0] : prod.image;
+        const image = typeof imgRaw === 'string' && imgRaw.startsWith('http') ? imgRaw : undefined;
+
         items.push({
           store: 'N11',
           category: catConfig.category,
@@ -344,6 +351,7 @@ async function discoverN11Category(catConfig) {
           brand: prod.brand?.name ? decodeHtml(prod.brand.name) : detectBrand(name),
           price,
           url,
+          image,
           inStock: true,
         });
       }
@@ -385,6 +393,9 @@ async function discoverItopyaCategory(catConfig) {
           const inStock = avail ? !/OutOfStock|Discontinued|SoldOut/i.test(avail) : true;
           const name = decodeHtml(n.name || '');
 
+          const imgRaw = Array.isArray(n.image) ? n.image[0] : n.image;
+          const image = typeof imgRaw === 'string' && imgRaw.startsWith('http') ? imgRaw : undefined;
+
           if (inStock && name && price && price >= catConfig.minPrice && price <= 250000) {
             items.push({
               store: 'İtopya',
@@ -393,6 +404,7 @@ async function discoverItopyaCategory(catConfig) {
               brand: detectBrand(name),
               price,
               url,
+              image,
               inStock: true,
             });
           }
@@ -459,6 +471,10 @@ async function main() {
     const existing = findMatchingProduct(products, item);
 
     if (existing) {
+      if (!existing.image && item.image) {
+        existing.image = item.image;
+        updatedOffers++;
+      }
       const sameUrl = existing.offers.find((o) => o.url === item.url);
       if (sameUrl) {
         if (sameUrl.price !== item.price || !sameUrl.inStock || !sameUrl.verified) {
@@ -509,6 +525,7 @@ async function main() {
       name: item.name,
       brand: item.brand,
       category: item.category,
+      ...(item.image ? { image: item.image } : {}),
       shortDesc: `${item.name} için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.`,
       fpScore: 90,
       marketAvgPrice: item.price,

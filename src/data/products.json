@@ -1154,5 +1154,142 @@
         "updatedAt": "2026-12-21T09:15:00+03:00"
       }
     ]
+  },
+  {
+    "id": "cool-peerless-assassin-120",
+    "slug": "thermalright-peerless-assassin-120-se-hava-sogutucu",
+    "name": "Thermalright Peerless Assassin 120 SE Çift Kule Hava Soğutucu",
+    "brand": "Thermalright",
+    "category": "cooling",
+    "shortDesc": "6 bakır ısı borusu ve çift 120mm fanıyla 240mm sıvı soğutuculara kafa tutan tartışmasız F/P kralı.",
+    "fpScore": 98,
+    "marketAvgPrice": 1890,
+    "specs": {
+      "Tip": "Çift Kule Hava Soğutucu",
+      "Fan": "2x 120mm TL-C12C PWM",
+      "Isı Borusu": "6x 6mm Bakır (AGHP)",
+      "Soket": "AM5, AM4, LGA1700, LGA1851"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 1949 },
+      { "date": "01 Ara", "minPrice": 1899 },
+      { "date": "06 Ara", "minPrice": 1849 },
+      { "date": "11 Ara", "minPrice": 1799 },
+      { "date": "16 Ara", "minPrice": 1699 },
+      { "date": "21 Ara", "minPrice": 1599 }
+    ],
+    "offers": [
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 1599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.gaming.gen.tr/urun/385073/thermalright-peerless-assassin-120-se-tl-c12c-120mm-intel-amd-uyumlu-hava-sogutucu/",
+        "badge": "F/P Kralı",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Hepsiburada",
+        "price": 1749,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/ara?q=Thermalright+Peerless+Assassin+120+SE",
+        "updatedAt": "2026-12-21T12:20:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 1829,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=Thermalright+Peerless+Assassin+120+SE",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cool-frozen-notte-240",
+    "slug": "thermalright-frozen-notte-240-argb-sivi-sogutucu",
+    "name": "Thermalright Frozen Notte 240 ARGB 240mm Sıvı Soğutucu",
+    "brand": "Thermalright",
+    "category": "cooling",
+    "shortDesc": "5300 RPM yüksek devirli pompa, ARGB ayna blok ve TF7 termal macun dahil 240mm F/P sıvı soğutucu.",
+    "fpScore": 95,
+    "marketAvgPrice": 3290,
+    "specs": {
+      "Tip": "240mm Sıvı Soğutucu (AIO)",
+      "Fan": "2x 120mm ARGB PWM (2000 RPM)",
+      "Pompa Hızı": "5300 RPM",
+      "Soket": "AM5, AM4, LGA1700"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 3399 },
+      { "date": "01 Ara", "minPrice": 3299 },
+      { "date": "06 Ara", "minPrice": 3199 },
+      { "date": "11 Ara", "minPrice": 3099 },
+      { "date": "16 Ara", "minPrice": 2949 },
+      { "date": "21 Ara", "minPrice": 2799 }
+    ],
+    "offers": [
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 2799,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.gaming.gen.tr/urun/383783/thermalright-frozen-notte-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
+        "badge": "Süper Fırsat",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Hepsiburada",
+        "price": 3099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/tr-thermalright-frozen-notte-240-white-argb-su-sogutma-cpu-sogutucu-240-beyaz-cpu-sogutucu-ozellikleri-cift-pwm-fanlar-s-fdb-v2-rulmanlar-amd-am4-am5-intel-lga-1700-1150-1151-1200-2011-icin-uygun-pm-HBC0000S4G5MX",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cool-msi-m240",
+    "slug": "msi-mag-coreliquid-m240-240mm-sivi-sogutucu",
+    "name": "MSI MAG CoreLiquid M240 240mm ARGB İşlemci Sıvı Soğutucu",
+    "brand": "MSI",
+    "category": "cooling",
+    "shortDesc": "Yüksek hava akışlı 78.7 CFM ARGB fanlar ve dayanıklı pompa yapısıyla güvenilir 240mm sıvı soğutma.",
+    "fpScore": 91,
+    "marketAvgPrice": 3990,
+    "specs": {
+      "Tip": "240mm Sıvı Soğutucu (AIO)",
+      "Fan": "2x 120mm ARGB (78.7 CFM)",
+      "Pompa Hızı": "3100 RPM",
+      "Soket": "AM5, AM4, LGA1700"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4099 },
+      { "date": "01 Ara", "minPrice": 3999 },
+      { "date": "06 Ara", "minPrice": 3899 },
+      { "date": "11 Ara", "minPrice": 3799 },
+      { "date": "16 Ara", "minPrice": 3649 },
+      { "date": "21 Ara", "minPrice": 3499 }
+    ],
+    "offers": [
+      {
+        "store": "İncehesap",
+        "price": 3499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/msi-mag-coreliquid-m240-240mm-siyah-islemci-sivi-sogutucu-fiyati-65754/",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 3749,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=MSI+MAG+CoreLiquid+M240",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
   }
 ]

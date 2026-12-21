@@ -20,6 +20,7 @@ const SLOTS: { key: CategoryId; label: string }[] = [
   { key: 'gpu', label: 'Ekran Kartı (GPU)' },
   { key: 'ram', label: 'RAM Bellek' },
   { key: 'ssd', label: 'SSD Depolama' },
+  { key: 'cooling', label: 'Soğutma Sistemi' },
   { key: 'psu', label: 'Güç Kaynağı (PSU)' },
 ];
 

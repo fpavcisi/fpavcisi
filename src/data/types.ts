@@ -5,6 +5,7 @@ export type CategoryId =
   | 'ram'
   | 'ssd'
   | 'psu'
+  | 'cooling'
   | 'monitor'
   | 'laptop'
   | 'prebuilt';

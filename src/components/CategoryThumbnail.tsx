@@ -129,6 +129,28 @@ export function CategoryThumbnail({ category }: CategoryThumbnailProps) {
         </svg>
       );
 
+    case 'cooling':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-cool" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#0e7490" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-cool)" />
+          <rect x="11" y="15" width="58" height="28" rx="5" fill="#0f172a" stroke="#22d3ee" strokeWidth="2.2" />
+          <circle cx="27" cy="29" r="9" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.8" />
+          <circle cx="27" cy="29" r="2.8" fill="#22d3ee" />
+          <circle cx="53" cy="29" r="9" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.8" />
+          <circle cx="53" cy="29" r="2.8" fill="#22d3ee" />
+          <path d="M26 43 C26 55, 34 55, 36 55" fill="none" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M54 43 C54 55, 46 55, 44 55" fill="none" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" />
+          <circle cx="40" cy="57" r="9" fill="#0f172a" stroke="#34d399" strokeWidth="2.2" />
+          <circle cx="40" cy="57" r="3.5" fill="#34d399" />
+        </svg>
+      );
+
     case 'monitor':
       return (
         <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">

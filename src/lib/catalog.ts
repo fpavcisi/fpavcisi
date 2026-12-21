@@ -8,6 +8,7 @@ export const CATEGORIES: CategoryInfo[] = [
   { id: 'ram', label: 'RAM Bellek', shortLabel: 'RAM', description: 'DDR5 ve DDR4 yüksek hızlı RAM kitleri' },
   { id: 'ssd', label: 'SSD Depolama', shortLabel: 'SSD', description: 'PCIe 4.0 NVMe M.2 SSD en iyi fiyatlar' },
   { id: 'psu', label: 'Güç Kaynağı', shortLabel: 'PSU', description: '80+ Bronze ve Gold güvenilir güç kaynakları' },
+  { id: 'cooling', label: 'Soğutma Sistemleri', shortLabel: 'Soğutma', description: 'Kule tipi hava ve 240/360mm sıvı soğutucular' },
   { id: 'monitor', label: 'Monitör', shortLabel: 'Monitör', description: '180Hz+ Fast IPS & 2K gaming monitörler' },
   { id: 'laptop', label: 'Gaming Laptop', shortLabel: 'Laptop', description: 'RTX ekran kartlı F/P oyuncu dizüstüleri' },
   { id: 'prebuilt', label: 'Hazır Sistem', shortLabel: 'Hazır Sistem', description: 'Parça maliyetinden ucuz kampanyalı kasalar' },

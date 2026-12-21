@@ -280,62 +280,28 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
       </section>
 
       {/* Main Catalog */}
-      <section id="katalog" className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
-        {/* Category Pills */}
-        <div className="flex max-w-full items-center gap-2 overflow-x-auto pb-3">
-          <button
-            type="button"
-            onClick={() => setCategory('all')}
-            className={`shrink-0 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-colors ${
-              category === 'all'
-                ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20'
-                : 'border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-700 hover:text-white'
-            }`}
-          >
-            Tümü ({products.length})
-          </button>
-          {CATEGORIES.map((cat) => {
-            const count = products.filter((p) => p.category === cat.id).length;
-            const handleCategorySelect = (catId: CategoryId | 'all') => {
-    setCategory(catId);
-    const catalogEl = document.getElementById('katalog');
-    if (catalogEl) {
-      catalogEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
-  const categoryStats = useMemo(() => {
-    return CATEGORIES.map((cat) => {
-      const items = products.filter((p) => p.category === cat.id);
-      const minPrice = items.length > 0 ? Math.min(...items.map((p) => getBestOffer(p).price)) : 0;
-      return { ...cat, count: items.length, minPrice };
-    }).filter((c) => c.count > 0);
-  }, [products]);
-
-  return (
-              <button
-                key={cat.id}
-                type="button"
-                onClick={() => setCategory(cat.id)}
-                className={`shrink-0 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-colors ${
-                  category === cat.id
-                    ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20'
-                    : 'border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-700 hover:text-white'
-                }`}
-              >
-                {cat.shortLabel} ({count})
-              </button>
-            );
-          })}
-        </div>
-
+      <section id="katalog" className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
         {/* Filters & Sort Bar */}
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-800/80 bg-slate-900/50 p-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-800/80 bg-slate-900/50 p-3.5">
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-400">
               <SlidersHorizontal className="h-3.5 w-3.5" />
               Filtrele:
             </span>
+
+            <select
+              value={category}
+              onChange={(e) => setCategory(e.target.value as CategoryId | 'all')}
+              aria-label="Kategori filtresi"
+              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-base sm:text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
+            >
+              <option value="all">Tüm Kategoriler ({products.length})</option>
+              {categoryStats.map((cat) => (
+                <option key={cat.id} value={cat.id}>
+                  {cat.label} ({cat.count})
+                </option>
+              ))}
+            </select>
 
             <select
               value={storeFilter}

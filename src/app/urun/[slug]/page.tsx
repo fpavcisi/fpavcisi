@@ -7,9 +7,9 @@ import {
   Cpu,
   Flame,
   Info,
-  Megaphone,
   Scale,
   ShoppingBag,
+  Star,
   Store,
   TrendingDown,
   Truck,
@@ -181,7 +181,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                     <div className="flex flex-wrap items-center gap-2">
                       {offer.sponsored && (
                         <span className="inline-flex items-center gap-1 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
-                          <Megaphone className="h-3 w-3 stroke-[2.5]" />
+                          <Star className="h-3 w-3 fill-slate-950 stroke-[2]" />
                           SPONSORLU MAĞAZA
                         </span>
                       )}

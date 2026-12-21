@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ChevronRight, Flame, Megaphone, Store } from 'lucide-react';
+import { ChevronRight, Flame, Star, Store } from 'lucide-react';
 import { Product } from '@/data/types';
 import { formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
 import { ProductImage } from '@/components/ProductImage';
@@ -31,7 +31,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <div className="flex flex-wrap items-center gap-1.5">
             {sponsored && (
               <span className="inline-flex items-center gap-1 rounded-md bg-amber-500 px-2 py-1 text-[10px] font-extrabold text-slate-950 shadow-sm">
-                <Megaphone className="h-3 w-3" />
+                <Star className="h-3 w-3 fill-slate-950 stroke-[2]" />
                 SPONSORLU MAĞAZA
               </span>
             )}

@@ -14,7 +14,6 @@ import {
   KeyRound,
   Lock,
   LogOut,
-  Megaphone,
   MousePointerClick,
   Package,
   PieChart,
@@ -22,6 +21,7 @@ import {
   Plus,
   Radio,
   Search,
+  Star,
   Store,
   Trash2,
   TrendingUp,
@@ -525,7 +525,7 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
             <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-4 sm:p-5">
               <div className="flex items-center justify-between text-xs text-amber-300">
                 <span>Sponsorlu XML Ürün</span>
-                <Megaphone className="h-4 w-4 text-amber-400" />
+                <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
               </div>
               <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
                 {stats.sponsoredProducts}
@@ -901,7 +901,7 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                         <span className="text-sm font-bold text-white">{feed.storeName}</span>
                         {feed.sponsored && (
                           <span className="inline-flex items-center gap-1 rounded bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
-                            <Megaphone className="h-3 w-3" />
+                            <Star className="h-3 w-3 fill-slate-950 stroke-[2]" />
                             SPONSORLU MAĞAZA
                           </span>
                         )}

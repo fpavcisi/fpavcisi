@@ -10,6 +10,9 @@ export const CATEGORIES: CategoryInfo[] = [
   { id: 'psu', label: 'Güç Kaynağı', shortLabel: 'PSU', description: '80+ Bronze ve Gold güvenilir güç kaynakları' },
   { id: 'cooling', label: 'Soğutma Sistemleri', shortLabel: 'Soğutma', description: 'Kule tipi hava ve 240/360mm sıvı soğutucular' },
   { id: 'monitor', label: 'Monitör', shortLabel: 'Monitör', description: '180Hz+ Fast IPS & 2K gaming monitörler' },
+  { id: 'keyboard', label: 'Klavye', shortLabel: 'Klavye', description: 'Mekanik, TKL ve RGB oyuncu klavyeleri' },
+  { id: 'mouse', label: 'Mouse', shortLabel: 'Mouse', description: 'Hafif kablosuz ve optik gaming mouse’lar' },
+  { id: 'headset', label: 'Kulaklık', shortLabel: 'Kulaklık', description: '7.1 surround ve stüdyo netliğinde oyuncu kulaklıkları' },
   { id: 'laptop', label: 'Gaming Laptop', shortLabel: 'Laptop', description: 'RTX ekran kartlı F/P oyuncu dizüstüleri' },
   { id: 'prebuilt', label: 'Hazır Sistem', shortLabel: 'Hazır Sistem', description: 'Parça maliyetinden ucuz kampanyalı kasalar' },
 ];

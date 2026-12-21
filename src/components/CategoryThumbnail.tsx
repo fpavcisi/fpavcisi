@@ -169,6 +169,62 @@ export function CategoryThumbnail({ category }: CategoryThumbnailProps) {
         </svg>
       );
 
+    case 'keyboard':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-kb" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#4c1d95" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-kb)" />
+          <rect x="10" y="25" width="60" height="30" rx="5" fill="#0f172a" stroke="#a78bfa" strokeWidth="2.2" />
+          <rect x="16" y="31" width="8" height="6" rx="1.5" fill="#34d399" />
+          <rect x="27" y="31" width="8" height="6" rx="1.5" fill="#38bdf8" />
+          <rect x="38" y="31" width="8" height="6" rx="1.5" fill="#c084fc" />
+          <rect x="49" y="31" width="15" height="6" rx="1.5" fill="#fbbf24" />
+          <rect x="16" y="41" width="11" height="6" rx="1.5" fill="#64748b" />
+          <rect x="30" y="41" width="22" height="6" rx="1.5" fill="#34d399" />
+          <rect x="55" y="41" width="9" height="6" rx="1.5" fill="#64748b" />
+        </svg>
+      );
+
+    case 'mouse':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-mouse" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#065f46" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-mouse)" />
+          <rect x="24" y="14" width="32" height="52" rx="16" fill="#0f172a" stroke="#34d399" strokeWidth="2.4" />
+          <line x1="40" y1="14" x2="40" y2="35" stroke="#34d399" strokeWidth="1.8" opacity="0.7" />
+          <rect x="37.5" y="21" width="5" height="10" rx="2.5" fill="#38bdf8" />
+          <circle cx="40" cy="48" r="3" fill="#34d399" />
+        </svg>
+      );
+
+    case 'headset':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-headset" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#9f1239" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-headset)" />
+          <path d="M18 42 C18 22, 62 22, 62 42" fill="none" stroke="#fb7185" strokeWidth="3.5" strokeLinecap="round" />
+          <rect x="13" y="38" width="12" height="22" rx="5" fill="#0f172a" stroke="#fda4af" strokeWidth="2.2" />
+          <rect x="55" y="38" width="12" height="22" rx="5" fill="#0f172a" stroke="#fda4af" strokeWidth="2.2" />
+          <path d="M22 57 C26 65, 36 66, 44 65" fill="none" stroke="#34d399" strokeWidth="2.2" strokeLinecap="round" />
+          <circle cx="45" cy="65" r="2.6" fill="#34d399" />
+        </svg>
+      );
+
     case 'laptop':
       return (
         <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">

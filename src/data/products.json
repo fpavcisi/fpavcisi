@@ -1291,5 +1291,244 @@
         "updatedAt": "2026-12-21T12:15:00+03:00"
       }
     ]
+  },
+  {
+    "id": "kb-steelseries-apex-3-tkl",
+    "slug": "steelseries-apex-3-tkl-turkce-rgb-klavye",
+    "name": "SteelSeries Apex 3 TKL Türkçe Q RGB Oyuncu Klavyesi",
+    "brand": "SteelSeries",
+    "category": "keyboard",
+    "shortDesc": "Kompakt TKL tasarım, IP32 suya dayanıklılık ve sessiz Whisper-Quiet tuşlarıyla en popüler F/P klavye.",
+    "fpScore": 94,
+    "marketAvgPrice": 2490,
+    "specs": {
+      "Düzen": "Türkçe Q (TKL)",
+      "Switch": "Whisper-Quiet Sessiz",
+      "Aydınlatma": "8 Bölgeli RGB",
+      "Dayanıklılık": "IP32 Suya Dayanıklı"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2599 },
+      { "date": "01 Ara", "minPrice": 2499 },
+      { "date": "06 Ara", "minPrice": 2399 },
+      { "date": "11 Ara", "minPrice": 2299 },
+      { "date": "16 Ara", "minPrice": 2199 },
+      { "date": "21 Ara", "minPrice": 2099 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 2099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/steelseries-apex-3-tkl-turkce-rgb-gaming-klavye_u15102",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 2299,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.vatanbilgisayar.com/steelseries-apex-3-tkl-turkce-gaming-klavye.html",
+        "updatedAt": "2026-12-21T12:20:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 2390,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=SteelSeries+Apex+3+TKL",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-g305",
+    "slug": "logitech-g305-lightspeed-kablosuz-gaming-mouse",
+    "name": "Logitech G305 Lightspeed 12.000 DPI Kablosuz Oyuncu Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "1ms Lightspeed kablosuz bağlantı, HERO sensör ve 250 saat pil ömrüyle F/P kablosuz mouse efsanesi.",
+    "fpScore": 96,
+    "marketAvgPrice": 1790,
+    "specs": {
+      "Bağlantı": "Kablosuz (1ms Lightspeed)",
+      "Sensör": "HERO 12.000 DPI",
+      "Ağırlık": "99g",
+      "Pil Ömrü": "250 Saat (1x AA)"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 1849 },
+      { "date": "01 Ara", "minPrice": 1799 },
+      { "date": "06 Ara", "minPrice": 1749 },
+      { "date": "11 Ara", "minPrice": 1699 },
+      { "date": "16 Ara", "minPrice": 1599 },
+      { "date": "21 Ara", "minPrice": 1499 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 1499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/logitech-g305-lightspeed-12000-dpi-siyah-kablosuz-gaming-mouse_u7278",
+        "badge": "Süper Fırsat",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 1599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/logitech-g-g305-lightspeed-910-005292-kablosuz-gaming-mouse-fiyati-63828/",
+        "updatedAt": "2026-12-21T12:20:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 1689,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=Logitech+G305+Lightspeed",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-razer-cobra",
+    "slug": "razer-cobra-8500-dpi-optik-rgb-gaming-mouse",
+    "name": "Razer Cobra 8.500 DPI 58g Ultra Hafif RGB Oyuncu Mouse",
+    "brand": "Razer",
+    "category": "mouse",
+    "shortDesc": "58 gram tüy hafifliğinde gövde, Gen-3 optik switch ve Chroma RGB şerit ile FPS oyunlarında yüksek çeviklik.",
+    "fpScore": 93,
+    "marketAvgPrice": 1690,
+    "specs": {
+      "Ağırlık": "58g (Ultra Hafif)",
+      "Sensör": "8.500 DPI Optik",
+      "Switch": "Razer Gen-3 Optik (90M)",
+      "Kablo": "Speedflex Kablolu"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 1749 },
+      { "date": "01 Ara", "minPrice": 1699 },
+      { "date": "06 Ara", "minPrice": 1649 },
+      { "date": "11 Ara", "minPrice": 1599 },
+      { "date": "16 Ara", "minPrice": 1499 },
+      { "date": "21 Ara", "minPrice": 1399 }
+    ],
+    "offers": [
+      {
+        "store": "İncehesap",
+        "price": 1399,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/razer-cobra-rz01-04650100-r3m1-8500-dpi-6-tus-rgb-kablolu-gaming-mouse-fiyati-65253/",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 1549,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=Razer+Cobra+Mouse",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "hs-razer-blackshark-v2x",
+    "slug": "razer-blackshark-v2-x-7-1-oyuncu-kulakligi",
+    "name": "Razer BlackShark V2 X 7.1 Surround Oyuncu Kulaklığı",
+    "brand": "Razer",
+    "category": "headset",
+    "shortDesc": "50mm TriForce sürücüler, 240g hafif tasarım ve net mikrofonuyla bütçe dostu 7.1 kulaklık lideri.",
+    "fpScore": 96,
+    "marketAvgPrice": 2190,
+    "specs": {
+      "Ses": "7.1 Surround / 50mm TriForce",
+      "Ağırlık": "240g",
+      "Bağlantı": "3.5mm Jak (PC/Konsol)",
+      "Mikrofon": "HyperClear Kardioid"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2299 },
+      { "date": "01 Ara", "minPrice": 2199 },
+      { "date": "06 Ara", "minPrice": 2149 },
+      { "date": "11 Ara", "minPrice": 2049 },
+      { "date": "16 Ara", "minPrice": 1949 },
+      { "date": "21 Ara", "minPrice": 1849 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 1849,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/razer-blackshark-v2-x-green-gaming-kulaklik_u19978",
+        "badge": "Süper Fırsat",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Hepsiburada",
+        "price": 1949,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/razer-blackshark-v2-x-kablolu-oyuncu-kulakligi-siyah-rz04-03240100-r3m1-pm-HB00000XAQV1",
+        "updatedAt": "2026-12-21T12:20:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 1999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/razer-blackshark-v2-x-rz04-03240100-r3m1-siyah-kablolu-gaming-oyuncu-kulaklik-fiyati-84959/",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "hs-hyperx-cloud-3",
+    "slug": "hyperx-cloud-iii-dts-x-oyuncu-kulakligi",
+    "name": "HyperX Cloud III 53mm DTS:X Kablolu Oyuncu Kulaklığı",
+    "brand": "HyperX",
+    "category": "headset",
+    "shortDesc": "Açılı 53mm sürücüler, alüminyum gövde ve efsanevi hafızalı köpük yastıklarla uzun oyun seansları için üst düzey konfor.",
+    "fpScore": 94,
+    "marketAvgPrice": 3490,
+    "specs": {
+      "Ses": "DTS Headphone:X / 53mm",
+      "Bağlantı": "USB-C, USB-A, 3.5mm",
+      "Gövde": "Alüminyum Çerçeve",
+      "Mikrofon": "Çıkarılabilir 10mm Gürültü Engelleme"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 3599 },
+      { "date": "01 Ara", "minPrice": 3499 },
+      { "date": "06 Ara", "minPrice": 3399 },
+      { "date": "11 Ara", "minPrice": 3299 },
+      { "date": "16 Ara", "minPrice": 3149 },
+      { "date": "21 Ara", "minPrice": 2999 }
+    ],
+    "offers": [
+      {
+        "store": "Hepsiburada",
+        "price": 2999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/hyperx-cloud-iii-kirmizi-siyah-kablolu-oyuncu-kulakligi-727a9aa-pm-HBC00004P17DF",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 3249,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=HyperX+Cloud+III",
+        "updatedAt": "2026-12-21T12:15:00+03:00"
+      }
+    ]
   }
 ]

@@ -7,6 +7,9 @@ export type CategoryId =
   | 'psu'
   | 'cooling'
   | 'monitor'
+  | 'keyboard'
+  | 'mouse'
+  | 'headset'
   | 'laptop'
   | 'prebuilt';
 

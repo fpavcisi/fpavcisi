@@ -28,6 +28,7 @@ import {
 } from 'lucide-react';
 import { XmlFeedConfig } from '@/data/types';
 import { formatTRY } from '@/lib/catalog';
+import { fetchAbacusValue, getVisitorBucketKeys } from '@/components/VisitorTracker';
 
 export interface CategoryStatRow {
   id: string;
@@ -92,9 +93,14 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
   const [activeTab, setActiveTab] = useState<AdminTab>('overview');
   const [copiedSitemap, setCopiedSitemap] = useState(false);
 
-  // Canlı ziyaretçi / Looker Studio embed + son tıklamalar
-  const [lookerUrl, setLookerUrl] = useState('');
-  const [lookerDraft, setLookerDraft] = useState('');
+  // Canlı ziyaretçi sayıları (15 sn'de bir otomatik güncellenir)
+  const [liveStats, setLiveStats] = useState({
+    online: 0,
+    today: 0,
+    total: 0,
+    clicks: 0,
+    loading: true,
+  });
   const [clickLog, setClickLog] = useState<ClickLogEntry[]>([]);
   const [liveTime, setLiveTime] = useState('');
 
@@ -118,11 +124,6 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       if (sessionStorage.getItem('fpavcisi_admin_auth') === 'ok') {
         setUnlocked(true);
       }
-      const savedLooker = localStorage.getItem('fpavcisi_looker_url') || '';
-      if (savedLooker) {
-        setLookerUrl(savedLooker);
-        setLookerDraft(savedLooker);
-      }
       const savedToken = localStorage.getItem('fpavcisi_gh_pat') || '';
       if (savedToken) setGhToken(savedToken);
 
@@ -140,6 +141,20 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       // ignore
     }
 
+    const loadLiveCounts = async () => {
+      const { liveKey, dayKey, totalKey, clicksKey } = getVisitorBucketKeys();
+      const [online, today, total, clicks] = await Promise.all([
+        fetchAbacusValue(liveKey),
+        fetchAbacusValue(dayKey),
+        fetchAbacusValue(totalKey),
+        fetchAbacusValue(clicksKey),
+      ]);
+      setLiveStats({ online, today, total, clicks, loading: false });
+    };
+
+    loadLiveCounts();
+    const livePoll = setInterval(loadLiveCounts, 15000);
+
     const tick = () => {
       setLiveTime(
         new Date().toLocaleTimeString('tr-TR', {
@@ -151,7 +166,10 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     };
     tick();
     const id = setInterval(tick, 1000);
-    return () => clearInterval(id);
+    return () => {
+      clearInterval(id);
+      clearInterval(livePoll);
+    };
   }, [stats.xmlFeeds.length]);
 
   const handleLogin = (e: FormEvent) => {
@@ -184,18 +202,6 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       await navigator.clipboard.writeText('https://fpavcisi.com/sitemap.xml');
       setCopiedSitemap(true);
       setTimeout(() => setCopiedSitemap(false), 2000);
-    } catch {
-      // ignore
-    }
-  };
-
-  const saveLookerUrl = (e: FormEvent) => {
-    e.preventDefault();
-    const clean = lookerDraft.trim();
-    setLookerUrl(clean);
-    try {
-      if (clean) localStorage.setItem('fpavcisi_looker_url', clean);
-      else localStorage.removeItem('fpavcisi_looker_url');
     } catch {
       // ignore
     }
@@ -550,13 +556,13 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 <MousePointerClick className="h-4 w-4 text-emerald-400" />
               </div>
               <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                {clickLog.length}
+                {liveStats.loading ? '...' : liveStats.clicks}
               </div>
-              <div className="mt-1 text-[11px] text-emerald-300/90">Bu tarayıcıda + GA4 aktif</div>
+              <div className="mt-1 text-[11px] text-emerald-300/90">Tüm ziyaretçiler (canlı)</div>
             </div>
           </div>
 
-          {/* Live Visitors & GA4 Realtime Panel */}
+          {/* Simple Direct Live Visitor Counter */}
           <div className="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-emerald-950/35 via-slate-900/90 to-slate-900 p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
@@ -564,73 +570,62 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                   <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500" />
                 </span>
-                <div>
-                  <h2 className="text-base font-extrabold text-white flex items-center gap-2">
-                    <Radio className="h-4 w-4 text-emerald-400" />
-                    Canlı Ziyaretçi & Gerçek Zamanlı Trafik (GA4)
-                  </h2>
-                  <p className="text-xs text-slate-400">
-                    Ölçüm Kimliği: <code className="text-emerald-300">{stats.gaId || 'Tanımlı Değil'}</code> —
-                    Tüm ziyaretçiler ve <code>store_click</code> affiliate tıklamaları anlık izleniyor.
-                  </p>
-                </div>
+                <h2 className="text-base font-extrabold text-white flex items-center gap-2">
+                  <Radio className="h-4 w-4 text-emerald-400" />
+                  Canlı Ziyaretçi
+                </h2>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
-                <a
-                  href="https://analytics.google.com/analytics/web/#/realtime"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 transition-colors"
-                >
-                  GA4 Canlı Ziyaretçileri Aç
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-                <a
-                  href="https://lookerstudio.google.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-500/50"
-                >
-                  Looker Studio
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              </div>
+              <a
+                href="https://analytics.google.com/analytics/web/#/realtime"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-400 hover:text-emerald-400 transition-colors"
+              >
+                GA4 Detaylı Rapor
+                <ExternalLink className="h-3 w-3" />
+              </a>
             </div>
 
-            {/* Optional Looker Studio Embed for in-panel live GA4 charts */}
-            <form onSubmit={saveLookerUrl} className="mt-4 flex flex-col sm:flex-row gap-2">
-              <input
-                type="url"
-                value={lookerDraft}
-                onChange={(e) => setLookerDraft(e.target.value)}
-                placeholder="İsteğe bağlı: GA4 Looker Studio gömme (embed) URL'sini yapıştırın, canlı grafik burada açılsın..."
-                className="flex-1 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-xs text-white placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
-              />
-              <button
-                type="submit"
-                className="rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 text-xs font-bold text-emerald-300 hover:bg-emerald-500/25"
-              >
-                Canlı Grafiği Bağla
-              </button>
-            </form>
-
-            {lookerUrl && (
-              <div className="mt-4 overflow-hidden rounded-xl border border-slate-800 bg-slate-950">
-                <iframe
-                  src={lookerUrl}
-                  title="GA4 Canlı Ziyaretçi Grafiği"
-                  className="h-[420px] w-full border-0"
-                  allowFullScreen
-                />
+            <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <div className="rounded-xl border border-emerald-500/30 bg-slate-950/70 p-4">
+                <div className="text-[11px] font-semibold text-emerald-300">Şu An Sitede</div>
+                <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.online}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-400">Son 5 dk aktif kişi</div>
               </div>
-            )}
+
+              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+                <div className="text-[11px] font-semibold text-slate-400">Bugünkü Ziyaretçi</div>
+                <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.today}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-500">Günlük tekil giriş</div>
+              </div>
+
+              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+                <div className="text-[11px] font-semibold text-slate-400">Toplam Ziyaret</div>
+                <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.total}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-500">Tüm zamanlar</div>
+              </div>
+
+              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+                <div className="text-[11px] font-semibold text-slate-400">Mağazaya Giden</div>
+                <div className="mt-1 text-3xl font-extrabold text-emerald-400 tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.clicks}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-500">Toplam tıklama</div>
+              </div>
+            </div>
 
             {/* Recent Outbound Store Clicks */}
             {clickLog.length > 0 && (
               <div className="mt-4 rounded-xl border border-slate-800 bg-slate-950/70 p-3.5">
                 <div className="text-xs font-bold text-slate-300 mb-2">
-                  Son Mağaza Yönlendirmeleri (Bu Cihazda Test Edilenler)
+                  Son Mağaza Yönlendirmeleri
                 </div>
                 <div className="space-y-1.5 max-h-36 overflow-y-auto text-xs">
                   {clickLog.slice(0, 8).map((c, i) => (

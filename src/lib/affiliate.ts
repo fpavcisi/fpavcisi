@@ -54,6 +54,11 @@ export function trackStoreClick(params: {
         });
       }
 
+      // Global mağaza tıklama sayacını artır (Admin panelinde canlı görünür)
+      fetch('https://abacus.jasoncameron.dev/hit/fpavcisi.com/store-clicks', {
+        keepalive: true,
+      }).catch(() => {});
+
       // Admin panelinde hızlı doğrulama için son 50 mağaza tıklamasını kaydet
       const key = 'fpavcisi_click_log';
       const existing = JSON.parse(localStorage.getItem(key) || '[]');

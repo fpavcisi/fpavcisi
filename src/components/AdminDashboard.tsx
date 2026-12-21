@@ -127,10 +127,10 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
               <input
                 id="admin-pin"
                 type="password"
-                inputMode="numeric"
+                autoComplete="current-password"
                 value={pin}
                 onChange={(e) => setPin(e.target.value)}
-                placeholder="••••"
+                placeholder="••••••••"
                 className="w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-base text-white tracking-widest focus:border-emerald-500 focus:outline-none"
               />
             </div>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, BookOpen, Clock, Wrench } from 'lucide-react';
+import { renderSeoLinkedParagraph } from '@/components/LinkedText';
 import { ProductCard } from '@/components/ProductCard';
 import { ALL_PRODUCTS, getCategoryLabel } from '@/lib/catalog';
 import { BUYING_GUIDES, getGuideBySlug, getGuideProducts } from '@/lib/guides';
@@ -41,6 +42,7 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
   const pageUrl = `https://fpavcisi.com/rehber/${guide.slug}/`;
   const recommendedProducts = getGuideProducts(ALL_PRODUCTS, guide);
   const otherGuides = BUYING_GUIDES.filter((g) => g.slug !== guide.slug).slice(0, 4);
+  const usedInternalLinks = new Set<string>();
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -113,7 +115,7 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
           <section key={sec.heading} className="space-y-3">
             <h2 className="text-lg font-extrabold text-white">{sec.heading}</h2>
             {sec.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
+              <p key={p}>{renderSeoLinkedParagraph(p, usedInternalLinks)}</p>
             ))}
             {sec.bullets && sec.bullets.length > 0 && (
               <ul className="list-disc pl-5 space-y-1.5 text-slate-300">

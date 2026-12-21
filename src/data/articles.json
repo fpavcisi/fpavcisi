@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "rtx-5060-8gb-turkiye-fiyatlari-gercekten-fp-mi",
+    "title": "RTX 5060 8GB Türkiye Fiyatları: Gerçekten F/P mi Yoksa 8GB Tuzağı mı?",
+    "summary": "Yeni nesil GDDR7 bellekli RTX 5060 Türkiye mağazalarında yaygınlaştı. Peki 8GB VRAM 2026 yılında hâlâ mantıklı mı, yoksa bütçeyi biraz zorlayıp 12GB/16GB kartlara mı geçmeli?",
+    "tag": "Ekran Kartı",
+    "category": "gpu",
+    "publishedAt": "2026-12-21",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "1080p 180Hz monitörde oynuyorsanız ve fiyatı RTX 4060'a yakınsa RTX 5060 kesinlikle mantıklı. Ama 2K monitörünüz varsa 8GB VRAM sizi 1-2 yıl içinde doku kalitesini kısmaya zorlar; orada RTX 5060 Ti 16GB veya RTX 5070/RX 9070 beklemek çok daha akıllıca.",
+    "paragraphs": [
+      "NVIDIA'nın orta segmentteki yeni kartı GeForce RTX 5060, Vatan Bilgisayar, Hepsiburada, İtopya ve Gaming.Gen.TR gibi büyük Türkiye mağazalarında farklı marka seçenekleriyle raflardaki yerini aldı. İlk bakışta GDDR7 bellek ve DLSS 4 Multi Frame Generation desteği kulağa çok hoş geliyor.",
+      "Ancak Türkiye'de donanım alırken sadece teknoloji broşürüne değil, ödediğimiz her 1.000 TL'nin bize kaç yıl sorunsuz oyun ömrü verdiğine bakmak zorundayız. 8GB VRAM sınırı bugün 1080p çözünürlükte hâlâ iş görse de yeni çıkan Unreal Engine 5 tabanlı oyunlarda Ultra doku paketleri bu sınırı kolayca zorluyor.",
+      "Piyasa verilerimizi incelediğimizde aynı RTX 5060 çipine sahip en ucuz çift fanlı model ile en pahalı üç fanlı RGB'li model arasında 5.000 TL'ye varan farklar görüyoruz. Oysa iki kart arasındaki gerçek FPS farkı %2'yi bile geçmiyor. Bizim net tavsiyemiz: Eğer RTX 5060 alacaksanız en pahalı soğutmalı sürüme para dökmek yerine ya en ucuz güvenilir çift fanlı modeli seçin ya da o bütçeyle doğrudan bir üst çipe (RTX 5060 Ti / RTX 5070) çıkın."
+    ],
+    "keyPoints": [
+      "1080p oyunculuk için DLSS 4 + düşük güç tüketimiyle güçlü bir F/P adayı.",
+      "2K (1440p) hedefleyenler için 8GB VRAM uzun vadede darboğaz riski taşıyor.",
+      "Aynı GPU çipinde marka/RGB farkına 4.000-5.000 TL ekstra ödemek F/P açısından mantıksız."
+    ]
+  },
+  {
+    "slug": "am4-sistemi-yukseltmek-mi-am5-ddr5-gecmek-mi",
+    "title": "AM4 Sistemini Yükseltmek mi, Sıfırdan AM5 (DDR5) Toplamak mı?",
+    "summary": "Eski Ryzen 5 3600 / 5500 sistem sahipleri ikilemde: Sadece Ryzen 5 5600 veya X3D takıp devam etmek mi, yoksa anakart + DDR5 RAM ile AM5'e geçmek mi daha kârlı?",
+    "tag": "İşlemci",
+    "category": "cpu",
+    "publishedAt": "2026-12-20",
+    "readMinutes": 5,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Elinizde sağlam bir B450/B550 anakart ve 16GB/32GB DDR4 RAM varsa komple platform değiştirmek yerine işlemci + ekran kartı yükseltmesi cebinizde en az 10.000 TL bırakır. Sıfırdan kasa topluyorsanız ise AM4 devri bitti; kesinlikle AM5 (Ryzen 5 7500F + B650 + DDR5) kurun.",
+    "paragraphs": [
+      "Türkiye bilgisayar topluluklarında her gün en az 20 kez sorulan soru değişmiyor: 'Elimde AM4 anakart var, satıp DDR5'e geçeyim mi?' Sosyal medyadaki popüler yorumlar genelde 'eski sokete yatırım yapılmaz' dese de hesap makinesini elimize aldığımızda tablo her zaman öyle çıkmıyor.",
+      "AM5'e geçmek sadece işlemci almak demek değil; üzerine yeni bir B650/A620 anakart ve DDR5 RAM kiti eklediğinizde maliyet hızla 18.000–22.000 TL bandına tırmanıyor. Eğer elinizde zaten çalışan bir AM4 sistem varsa, o 12.000 TL'lik platform değişim farkını doğrudan ekran kartına aktarmak oyunlarda size çok daha yüksek FPS kazandırır.",
+      "Buna karşılık sıfırdan bilgisayar toplayan bir kullanıcı için durum tam tersi. AM4 ile AM5 arasındaki giriş maliyeti farkı son aylarda ciddi oranda daraldı. Bugün sıfırdan Ryzen 5 7500F + DDR5 bir sistem kurduğunuzda 3 yıl sonra sadece işlemciyi değiştirerek sisteminizi yeniden canlandırabilirsiniz."
+    ],
+    "keyPoints": [
+      "Mevcut AM4 sahipleri için en yüksek FPS/TL hamlesi işlemci + GPU güncellemesidir.",
+      "Sıfırdan sistem toplayanlar için AM5 + DDR5 artık fiyat farkını hak ediyor.",
+      "Ryzen 5 7500F hâlâ Türkiye piyasasının en dengeli AM5 oyun işlemcisi."
+    ]
+  },
+  {
+    "slug": "hazir-sistem-mi-tek-tek-parca-toplamak-mi-2026",
+    "title": "Hazır Sistem mi, Tek Tek Parça Toplamak mı? Türkiye Piyasasında Gerçek Hesap",
+    "summary": "Mağazaların kampanyalı OEM hazır sistemleri gerçekten daha mı ucuz, yoksa içindeki güç kaynağı ve SSD'den kısıp kâr mı ediyorlar? Gerçek rakamlarla inceledik.",
+    "tag": "PC Toplama",
+    "category": "prebuilt",
+    "publishedAt": "2026-12-19",
+    "readMinutes": 5,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Kampanyalı hazır sistemler genellikle %8–15 daha ucuz çıkıyor ama satın almadan önce mutlaka PSU (güç kaynağı) markasına ve anakartın M.2/RAM slot sayısına bakın. Kötü bir PSU'yu özelleştirmeden almak ucuz değil, riskli bir tercihtir.",
+    "paragraphs": [
+      "Son yıllarda Türkiye'deki donanım mağazaları ekran kartlarını tekli satmak yerine işlemci, anakart ve kasa ile paketleyip 'OEM Hazır Sistem' olarak çok daha rekabetçi fiyatlara sunuyor. Bazı kampanyalarda hazır sistemin toplam fiyatı, içindeki parçaların en ucuz tekli toplamından 4.000–6.000 TL daha aşağıda olabiliyor.",
+      "Fakat her hazır sistem göründüğü kadar masum değil. Maliyeti düşürmek için çoğu giriş seviyesi hazır kasada adı sanı duyulmamış 80+ sertifikası zayıf güç kaynakları, DRAM'siz yavaş SSD'ler veya sadece 2 RAM slotlu en baz anakartlar kullanılıyor.",
+      "Bizim önerdiğimiz strateji çok basit: Beğendiğiniz bir hazır sistemi gördüğünüzde hemen fpavcisi.com/pc-topla/ ekranından aynı işlemci ve ekran kartıyla tek tek maliyeti çıkarın. Hazır sistem gerçekten en az %10 daha ucuzsa, özelleştirme kısmından sadece PSU ve SSD'yi güvenilir bir modele yükseltip almak en kârlı yoldur."
+    ],
+    "keyPoints": [
+      "Kampanyalı hazır sistemlerde %8-15 fiyat avantajı yakalanabiliyor.",
+      "Özelleştirme ekranında ilk kontrol edilmesi gereken parça her zaman Güç Kaynağı (PSU) olmalı.",
+      "Tek tek toplama ise her parçada sessizlik, kasa kalitesi ve uzun ömür kontrolü sağlar."
+    ]
+  },
+  {
+    "slug": "180hz-fast-ips-monitorler-neden-bu-kadar-ucuzladi",
+    "title": "180Hz Fast IPS Monitörler Neden Bu Kadar Ucuzladı? Alırken Dikkat Edilecek 3 Tuzak",
+    "summary": "Birkaç yıl önce hayal olan 180Hz IPS oyuncu monitörleri artık giriş seviyesi fiyatlara indi. Peki ucuz 180Hz monitörlerde nelere dikkat etmelisiniz?",
+    "tag": "Monitör",
+    "category": "monitor",
+    "publishedAt": "2026-12-18",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Bugün 75Hz veya 100Hz ofis monitörüne para vermek mantıksız; 180Hz Fast IPS monitörler neredeyse aynı fiyatta. Alırken sadece Hz değerine değil, pivot/yükseklik ayarına, DisplayPort kablosunun kutudan çıkıp çıkmadığına ve ölü piksel iade politikasına bakın.",
+    "paragraphs": [
+      "Panel üreticilerinin seri üretim maliyetlerini düşürmesiyle birlikte 24 inç 180Hz Fast IPS monitörler Türkiye'de 4.000–6.000 TL bandına kadar geriledi. Bu, oyuncular için son yılların en güzel fiyat/performans gelişmesi.",
+      "Ancak ucuz etiketlerin arkasında gözden kaçan 3 kritik detay var: Birincisi, bazı uygun fiyatlı modeller yalnızca sabit ayakla geliyor ve ekranı yukarı-aşağı bile oynatamıyorsunuz (uzun kullanımda boyun ağrısı sebebi). İkincisi, kağıt üstünde '1ms' yazan her panel aynı netliği vermiyor; özellikle ucuz VA panellerde siyah sahnelerde belirgin gölgelenme (ghosting) yaşanabiliyor.",
+      "Üçüncüsü ise 27 inç boyutta 1080p çözünürlük tuzağı. Masanızda monitöre yakından bakıyorsanız 27 inçte 1080p pikselleri fark edilir hale gelir. 24 inç için 1080p, 27 inç için ise mutlaka 2K QHD (2560x1440) tercih etmenizi tavsiye ediyoruz."
+    ],
+    "keyPoints": [
+      "24 inç için 1080p 180Hz Fast IPS, 27 inç için 2K QHD 180Hz en doğru eşleşmedir.",
+      "Sadece '1ms' etiketine kanmayın; Fast IPS paneller VA'ya göre çok daha az ghosting üretir.",
+      "Yükseklik (pivot) ayarı olmayan monitörlerde sonradan monitör kolu almak maliyeti artırır."
+    ]
+  },
+  {
+    "slug": "turkiyede-donanim-fiyatlari-neden-magazalar-arasi-bu-kadar-farkli",
+    "title": "Aynı Ekran Kartı Neden Bir Mağazada 3.000 TL Daha Ucuz? Piyasa Analizi",
+    "summary": "6 büyük Türkiye mağazasından topladığımız yüzlerce canlı teklifi analiz ettik: Aynı marka ve tam modelde bile %15-20'ye varan fiyat farkları nasıl oluşuyor?",
+    "tag": "Piyasa Analizi",
+    "category": "gpu",
+    "publishedAt": "2026-12-17",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Tek bir mağazaya bağlı kalıp alışveriş yapmak Türkiye donanım piyasasında doğrudan para kaybetmek demek. Bir sistemin 6 parçasını en ucuz mağazalardan ayrı ayrı almak, tek mağazadan almaya kıyasla ortalama 4.000–8.000 TL tasarruf sağlıyor.",
+    "paragraphs": [
+      "fpavcisi.com veritabanında Vatan Bilgisayar, Hepsiburada, N11, İtopya, Gaming.Gen.TR ve Teknobiyotik genelinde 870'in üzerinde canlı stok teklifini takip ediyoruz. Verilere yakından baktığımızda şaşırtıcı bir gerçek ortaya çıkıyor: Hiçbir mağaza her kategoride sürekli en ucuz değil.",
+      "Örneğin aynı gün içinde bir ekran kartı İtopya veya Gaming.Gen.TR'de en ucuzken, anakart ve RAM tarafında Vatan Bilgisayar veya Hepsiburada çok daha agresif fiyat verebiliyor. Bunun temel nedeni mağazaların stok giriş tarihleri, kur güncellemeleri ve dönemsel marka kampanyaları.",
+      "Bu yüzden 'X mağazası her zaman ucuzdur' algısı tamamen yanlış. Alışveriş öncesi 30 saniye ayırıp aynı tam modelin tüm mağazalardaki güncel fiyatını kıyaslamak, yıl içinde binlerce lira tasarruf etmenin en garantili yolu."
+    ],
+    "keyPoints": [
+      "Aynı tam modelde mağazalar arası %10-20 fiyat farkı son derece yaygın.",
+      "Kargo ücretsiz teklifleri karşılaştırırken toplam maliyete bakmak gerekir.",
+      "PC toplarken parçaları en ucuz mağazalardan bölmek binlerce TL kazandırır."
+    ]
+  },
+  {
+    "slug": "ddr5-ram-alirken-mhz-mi-cl-gecikme-mi-daha-onemli",
+    "title": "DDR5 RAM Alırken MHz mi Önemli, CL Gecikme Değeri mi? Kısa ve Net Rehber",
+    "summary": "6000MHz CL30 ile 6400MHz CL38 arasında hangisi oyunlarda daha hızlı? Gereksiz pahalı RAM'lere para vermemeniz için gerçek F/P hesabını çıkardık.",
+    "tag": "F/P Yorumu",
+    "category": "ram",
+    "publishedAt": "2026-12-16",
+    "readMinutes": 3,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "AMD AM5 sistemlerde 6000MHz CL30 veya CL36 çift kanal (2x16GB) kitler tartışmasız en stabil ve en F/P noktadır. 7200MHz+ aşırı pahalı RAM'lere ekstra bütçe ayırmak yerine o parayı SSD veya ekran kartına ekleyin.",
+    "paragraphs": [
+      "RAM seçerken kutu üzerinde yazan yüksek MHz rakamları çoğu kullanıcıyı cezbediyor. Oysa bellek performansını belirleyen tek şey frekans (MHz) değil; frekans ile CAS Latency (CL) arasındaki dengedir.",
+      "AMD Ryzen 7000 ve 9000 serisi işlemcilerde bellek kontrolcüsü 6000MHz hızında 1:1 modda en verimli şekilde çalışır. 6400MHz ve üzerine çıkıldığında işlemci bellek kontrolcüsü çoğu zaman 1:2 moda düşer ve daha fazla para ödediğiniz halde oyunlarda daha düşük FPS alabilirsiniz.",
+      "Özetle; RGB ışıkları veya 7000+ MHz pazarlama etiketleri yerine EXPO/XMP destekli, 6000MHz CL30–CL36 aralığında en uygun fiyatlı güvenilir markayı (Kingston, Corsair, G.Skill, Lexar vb.) seçmek en akıllıca hamledir."
+    ],
+    "keyPoints": [
+      "AM5 için altın standart: 2x16GB (32GB) DDR5 6000MHz CL30/CL36 EXPO.",
+      "Tek çubuk 16GB yerine mümkünse çift kanal (2x8GB veya 2x16GB) tercih edin.",
+      "Aşırı yüksek MHz'li RAM'ler oyunlarda fiyat farkını hak edecek FPS artışı vermez."
+    ]
+  }
+]

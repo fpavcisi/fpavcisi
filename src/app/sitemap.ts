@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { ALL_ARTICLES } from '@/lib/articles';
 import { getAllBrandPages } from '@/lib/brands';
 import { ALL_PRODUCTS, CATEGORIES } from '@/lib/catalog';
 import { BUYING_GUIDES } from '@/lib/guides';
@@ -26,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/pc-topla/`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/karsilastir/`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/rehber/`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/haberler/`, lastModified: now, changeFrequency: 'daily', priority: 0.85 },
     { url: `${baseUrl}/iletisim/`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/hakkimizda/`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/gizlilik-politikasi/`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
@@ -68,6 +70,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
+  const articleRoutes: MetadataRoute.Sitemap = ALL_ARTICLES.map((a) => ({
+    url: `${baseUrl}/haberler/${a.slug}/`,
+    lastModified: new Date(a.publishedAt),
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }));
+
   const productRoutes: MetadataRoute.Sitemap = ALL_PRODUCTS.map((p) => ({
     url: `${baseUrl}/urun/${p.slug}/`,
     lastModified: getProductLastMod(p.offers, now),
@@ -82,6 +91,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...brandRoutes,
     ...guideRoutes,
     ...versusRoutes,
+    ...articleRoutes,
     ...productRoutes,
   ];
 }

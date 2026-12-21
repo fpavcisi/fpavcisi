@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Cpu, Flame, Scale, Send, ShieldCheck, Wrench } from 'lucide-react';
+import { Cpu, Flame, Newspaper, Scale, Send, ShieldCheck, Wrench } from 'lucide-react';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 import { VisitorTracker } from '@/components/VisitorTracker';
 import { SEO_LANDING_PAGES } from '@/lib/seoLandingPages';
@@ -144,6 +144,10 @@ export default function RootLayout({
                 <Scale className="h-4 w-4 text-sky-400" />
                 Karşılaştır
               </Link>
+              <Link href="/haberler/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
+                <Newspaper className="h-4 w-4 text-emerald-400" />
+                Haberler
+              </Link>
               <Link href="/pc-topla/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Wrench className="h-4 w-4 text-emerald-400" />
                 PC Topla
@@ -190,6 +194,7 @@ export default function RootLayout({
                   <li><Link href="/#kategoriler" className="hover:text-emerald-400">Tüm Kategoriler</Link></li>
                   <li><Link href="/karsilastir/" className="hover:text-emerald-400">Yan Yana Karşılaştır</Link></li>
                   <li><Link href="/pc-topla/" className="hover:text-emerald-400">Uyumlu PC Toplama Sihirbazı</Link></li>
+                  <li><Link href="/haberler/" className="hover:text-emerald-400">Donanım Haberleri &amp; Yorumlar</Link></li>
                   <li><Link href="/rehber/" className="hover:text-emerald-400">2026 Alım Rehberleri</Link></li>
                 </ul>
               </div>

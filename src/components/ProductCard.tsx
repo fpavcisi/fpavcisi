@@ -1,15 +1,17 @@
 import Link from 'next/link';
-import { ArrowUpRight, Flame, Store, TrendingDown } from 'lucide-react';
+import { ArrowUpRight, Flame, Store } from 'lucide-react';
 import { Product } from '@/data/types';
-import { formatTRY, getBestOffer, getCategoryLabel, getDiscountPercent } from '@/lib/catalog';
+import { formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
 
 interface ProductCardProps {
   product: Product;
 }
 
 export function ProductCard({ product }: ProductCardProps) {
+  const sortedOffers = [...product.offers].sort((a, b) => a.price - b.price);
   const best = getBestOffer(product);
-  const discountPct = getDiscountPercent(product);
+  const highest = sortedOffers[sortedOffers.length - 1];
+  const storeSpread = highest ? highest.price - best.price : 0;
   const specEntries = Object.entries(product.specs).slice(0, 3);
 
   return (
@@ -21,12 +23,6 @@ export function ProductCard({ product }: ProductCardProps) {
             {getCategoryLabel(product.category)}
           </span>
           <div className="flex items-center gap-1.5">
-            {discountPct >= 8 && (
-              <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2 py-1 text-[11px] font-bold text-amber-400 border border-amber-500/25">
-                <TrendingDown className="h-3 w-3" />
-                %{discountPct} Ucuz
-              </span>
-            )}
             <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">
               <Flame className="h-3 w-3" />
               F/P {product.fpScore}
@@ -61,18 +57,18 @@ export function ProductCard({ product }: ProductCardProps) {
       <div className="mt-5 pt-4 border-t border-slate-800/80">
         <div className="flex items-end justify-between gap-2">
           <div>
-            <div className="flex items-center gap-1.5 text-[11px] text-slate-400">
+            <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-400">
               <Store className="h-3.5 w-3.5 text-emerald-400" />
               <span className="font-semibold text-slate-200">{best.store}</span>
-              <span>• {product.offers.length} mağaza</span>
+              <span>• {product.offers.length} mağazada</span>
             </div>
-            <div className="mt-1 flex items-baseline gap-2">
+            <div className="mt-1 flex flex-wrap items-baseline gap-2">
               <span className="text-2xl font-extrabold tracking-tight text-white tabular-nums">
                 {formatTRY(best.price)}
               </span>
-              {product.marketAvgPrice > best.price && (
-                <span className="text-xs text-slate-500 line-through tabular-nums">
-                  {formatTRY(product.marketAvgPrice)}
+              {storeSpread > 0 && (
+                <span className="text-[11px] font-semibold text-emerald-400 tabular-nums">
+                  {formatTRY(storeSpread)}&apos;ye varan fark
                 </span>
               )}
             </div>

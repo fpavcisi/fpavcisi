@@ -16,7 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import { CategoryId, Product } from '@/data/types';
-import { CATEGORIES, formatTRY, getBestOffer, getDiscountPercent } from '@/lib/catalog';
+import { CATEGORIES, formatTRY, getBestOffer } from '@/lib/catalog';
 import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
 
@@ -25,14 +25,13 @@ interface CatalogExplorerProps {
   stores: string[];
 }
 
-type SortKey = 'fp' | 'discount' | 'price-asc' | 'price-desc';
+type SortKey = 'price-asc' | 'price-desc' | 'fp' | 'stores';
 
 export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState<CategoryId | 'all'>('all');
   const [storeFilter, setStoreFilter] = useState<string>('all');
-  const [sortBy, setSortBy] = useState<SortKey>('fp');
-  const [onlySuperDeals, setOnlySuperDeals] = useState(false);
+  const [sortBy, setSortBy] = useState<SortKey>('price-asc');
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   const handleSearchSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -44,9 +43,9 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
     }
   };
 
-  const topDeals = useMemo(() => {
+  const topHighlights = useMemo(() => {
     return [...products]
-      .sort((a, b) => getDiscountPercent(b) - getDiscountPercent(a))
+      .sort((a, b) => b.offers.length - a.offers.length || b.fpScore - a.fpScore)
       .slice(0, 3);
   }, [products]);
 
@@ -56,7 +55,6 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
     return products
       .filter((p) => {
         if (category !== 'all' && p.category !== category) return false;
-        if (onlySuperDeals && getDiscountPercent(p) < 10) return false;
         if (storeFilter !== 'all' && !p.offers.some((o) => o.store === storeFilter)) {
           return false;
         }
@@ -67,16 +65,15 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         return true;
       })
       .sort((a, b) => {
-        if (sortBy === 'fp') return b.fpScore - a.fpScore;
-        if (sortBy === 'discount') return getDiscountPercent(b) - getDiscountPercent(a);
         if (sortBy === 'price-asc') return getBestOffer(a).price - getBestOffer(b).price;
-        return getBestOffer(b).price - getBestOffer(a).price;
+        if (sortBy === 'price-desc') return getBestOffer(b).price - getBestOffer(a).price;
+        if (sortBy === 'stores') return b.offers.length - a.offers.length;
+        return b.fpScore - a.fpScore;
       });
-  }, [products, query, category, storeFilter, sortBy, onlySuperDeals]);
+  }, [products, query, category, storeFilter, sortBy]);
 
-  const avgSavings = useMemo(() => {
-    const total = products.reduce((sum, p) => sum + getDiscountPercent(p), 0);
-    return Math.round(total / Math.max(products.length, 1));
+  const totalOfferCount = useMemo(() => {
+    return products.reduce((sum, p) => sum + p.offers.length, 0);
   }, [products]);
 
   const handleCategorySelect = (catId: CategoryId | 'all') => {
@@ -158,11 +155,12 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
             <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400">
               <span className="flex items-center gap-1.5">
                 <Store className="h-4 w-4 text-emerald-400" />
-                <strong className="text-slate-200">{stores.length}</strong> TR Mağazası Takip Ediliyor
+                <strong className="text-slate-200">{stores.length}</strong> Mağaza •{' '}
+                <strong className="text-slate-200">{totalOfferCount}</strong> Stoktaki Teklif
               </span>
               <span className="flex items-center gap-1.5">
                 <TrendingDown className="h-4 w-4 text-amber-400" />
-                Ortalama <strong className="text-slate-200">%{avgSavings}</strong> Piyasa Altı Fırsat
+                Her Üründe <strong className="text-slate-200">En Ucuz Satıcı</strong> Önde
               </span>
               <Link
                 href="/pc-topla/"
@@ -239,62 +237,40 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         </div>
       </section>
 
-      {/* Top Deals Highlight */}
+      {/* Top Cheapest Highlights */}
       <section id="firsatlar" className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500/15 text-amber-400 border border-amber-500/25">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-400 border border-emerald-500/25">
               <Flame className="h-4 w-4" />
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-extrabold text-white">Günün Süper F/P Fırsatları</h2>
-              <p className="text-xs text-slate-400">30 günlük piyasa ortalamasına göre en yüksek indirim oranına sahip ürünler</p>
+              <h2 className="text-lg sm:text-xl font-extrabold text-white">En Çok Karşılaştırılan En Ucuz Ürünler</h2>
+              <p className="text-xs text-slate-400">İndirim şartı olmadan, tüm mağazalar arasında en düşük fiyatı veren satıcılar</p>
             </div>
           </div>
         </div>
 
         <div className="grid gap-4 md:grid-cols-3">
-          {topDeals.map((product) => {
+          {topHighlights.map((product) => {
             const best = getBestOffer(product);
-            const pct = getDiscountPercent(product);
-            const handleCategorySelect = (catId: CategoryId | 'all') => {
-    setCategory(catId);
-    const catalogEl = document.getElementById('katalog');
-    if (catalogEl) {
-      catalogEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
-  const categoryStats = useMemo(() => {
-    return CATEGORIES.map((cat) => {
-      const items = products.filter((p) => p.category === cat.id);
-      const minPrice = items.length > 0 ? Math.min(...items.map((p) => getBestOffer(p).price)) : 0;
-      return { ...cat, count: items.length, minPrice };
-    }).filter((c) => c.count > 0);
-  }, [products]);
-
-  return (
+            return (
               <Link
                 key={product.id}
                 href={`/urun/${product.slug}/`}
-                className="group relative overflow-hidden rounded-2xl border border-amber-500/30 bg-gradient-to-br from-amber-500/10 via-slate-900 to-slate-900 p-5 transition-all hover:border-amber-400/70 hover:-translate-y-0.5"
+                className="group relative overflow-hidden rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-emerald-500/10 via-slate-900 to-slate-900 p-5 transition-all hover:border-emerald-400/70 hover:-translate-y-0.5"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-md bg-amber-500 px-2 py-0.5 text-[11px] font-extrabold text-slate-950">
-                    %{pct} PİYASA ALTI
+                  <span className="rounded-md bg-emerald-500 px-2 py-0.5 text-[11px] font-extrabold text-slate-950">
+                    EN UCUZ • {product.offers.length} MAĞAZA
                   </span>
                   <span className="text-xs font-semibold text-emerald-400">F/P {product.fpScore}/100</span>
                 </div>
-                <h3 className="mt-3 text-sm sm:text-base font-bold text-white group-hover:text-amber-300 transition-colors line-clamp-2">
+                <h3 className="mt-3 text-sm sm:text-base font-bold text-white group-hover:text-emerald-300 transition-colors line-clamp-2">
                   {product.name}
                 </h3>
                 <div className="mt-3 flex items-baseline justify-between">
-                  <div>
-                    <span className="text-xl font-extrabold text-white tabular-nums">{formatTRY(best.price)}</span>
-                    <span className="ml-2 text-xs text-slate-500 line-through tabular-nums">
-                      {formatTRY(product.marketAvgPrice)}
-                    </span>
-                  </div>
+                  <span className="text-xl font-extrabold text-white tabular-nums">{formatTRY(best.price)}</span>
                   <span className="text-xs font-medium text-slate-300">{best.store}</span>
                 </div>
               </Link>
@@ -374,19 +350,6 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
                 </option>
               ))}
             </select>
-
-            <button
-              type="button"
-              onClick={() => setOnlySuperDeals((v) => !v)}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold border transition-colors ${
-                onlySuperDeals
-                  ? 'border-amber-500/60 bg-amber-500/15 text-amber-300'
-                  : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-600'
-              }`}
-            >
-              <TrendingDown className="h-3.5 w-3.5" />
-              Sadece %10+ İndirim
-            </button>
           </div>
 
           <div className="flex items-center gap-2">
@@ -397,10 +360,10 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               aria-label="Sıralama"
               className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-base sm:text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
             >
-              <option value="fp">En Yüksek F/P Skoru</option>
-              <option value="discount">En Yüksek İndirim (%)</option>
               <option value="price-asc">En Düşük Fiyat</option>
               <option value="price-desc">En Yüksek Fiyat</option>
+              <option value="fp">En Yüksek F/P Skoru</option>
+              <option value="stores">En Çok Mağaza</option>
             </select>
           </div>
         </div>
@@ -416,7 +379,6 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
                 setQuery('');
                 setCategory('all');
                 setStoreFilter('all');
-                setOnlySuperDeals(false);
               }}
               className="mt-4 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
             >

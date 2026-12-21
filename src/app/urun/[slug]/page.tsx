@@ -17,7 +17,6 @@ import {
   formatTRY,
   getBestOffer,
   getCategoryLabel,
-  getDiscountPercent,
   getProductBySlug,
 } from '@/lib/catalog';
 
@@ -49,7 +48,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const sortedOffers = [...product.offers].sort((a, b) => a.price - b.price);
   const best = getBestOffer(product);
   const highest = sortedOffers[sortedOffers.length - 1];
-  const discountPct = getDiscountPercent(product);
+  const storeSpread = highest ? highest.price - best.price : 0;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -94,10 +93,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
             <Flame className="h-3.5 w-3.5" />
             F/P Skoru: {product.fpScore}/100
           </span>
-          {discountPct > 0 && (
+          {storeSpread > 0 && (
             <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2.5 py-1 text-xs font-bold text-amber-400 border border-amber-500/25">
               <TrendingDown className="h-3.5 w-3.5" />
-              Piyasa Ortalamasının %{discountPct} Altında
+              Mağazalar Arası {formatTRY(storeSpread)} Fark
             </span>
           )}
         </div>
@@ -116,11 +115,9 @@ export default async function ProductPage({ params }: ProductPageProps) {
               <span className="text-3xl font-extrabold text-white tabular-nums">
                 {formatTRY(best.price)}
               </span>
-              {product.marketAvgPrice > best.price && (
-                <span className="text-xs text-slate-400 line-through tabular-nums">
-                  {formatTRY(product.marketAvgPrice)}
-                </span>
-              )}
+              <span className="text-xs text-slate-400">
+                ({sortedOffers.length} mağazada en ucuz)
+              </span>
             </div>
             <a
               href={best.url}

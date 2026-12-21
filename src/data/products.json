@@ -95,182 +95,6 @@
     "image": "https://n11scdn.akamaized.net/a1/640/16/34/91/60/IMG-6005143091656635750.jpg"
   },
   {
-    "id": "gpu-rx-7700-xt-pulse",
-    "slug": "sapphire-rx-7700-xt-pulse-12gb",
-    "name": "Sapphire Radeon RX 7700 XT Pulse 12GB GDDR6",
-    "brand": "Sapphire",
-    "category": "gpu",
-    "shortDesc": "1440p (2K) oyunculukta saf kas gücü ve 12GB VRAM avantajıyla lider F/P kartı.",
-    "fpScore": 96,
-    "marketAvgPrice": 17699,
-    "specs": {
-      "VRAM": "12 GB GDDR6",
-      "Veri Yolu": "192-bit",
-      "TDP": "245W",
-      "Çıkışlar": "2x DP 2.1, 2x HDMI 2.1"
-    },
-    "compatibility": {
-      "wattage": 245,
-      "recommendedPsu": 700
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 20499
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 19999
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 19750
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 19299
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 18499
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 17699
-      }
-    ],
-    "offers": [
-      {
-        "store": "Tebilon",
-        "price": 17699,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.tebilon.com/asus-dual-radeon-rx-7700-xt-oc-edition-12gb-gddr6-192bit-amd-fsr-ekran-karti/",
-        "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T09:40:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "gpu-rtx-4070-super-dual",
-    "slug": "asus-dual-rtx-4070-super-evo-12gb",
-    "name": "ASUS Dual GeForce RTX 4070 SUPER EVO 12GB",
-    "brand": "ASUS",
-    "category": "gpu",
-    "shortDesc": "2K Ultra + Ray Tracing + üretkenlik işleri için serin ve sessiz üst orta segment kart.",
-    "fpScore": 91,
-    "marketAvgPrice": 26299,
-    "specs": {
-      "VRAM": "12 GB GDDR6X",
-      "Veri Yolu": "192-bit",
-      "TDP": "220W",
-      "Soğutma": "Çift Axial-Tech Fan"
-    },
-    "compatibility": {
-      "wattage": 220,
-      "recommendedPsu": 650
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 28999
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 28499
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 27999
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 27750
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 26999
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 26299
-      }
-    ],
-    "offers": [
-      {
-        "store": "İncehesap",
-        "price": 26299,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/asus-dual-geforce-rtx-4070-super-evo-12gb-fiyati-66675/",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T09:20:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "cpu-ryzen-5-7500f",
-    "slug": "amd-ryzen-5-7500f-am5-tray",
-    "name": "AMD Ryzen 5 7500F 3.7GHz (5.0GHz Boost) AM5",
-    "brand": "AMD",
-    "category": "cpu",
-    "shortDesc": "DDR5/AM5 platformuna geçişin tartışmasız F/P kralı. 6 çekirdek / 12 izlek.",
-    "fpScore": 98,
-    "marketAvgPrice": 5899,
-    "specs": {
-      "Soket": "AM5",
-      "Çekirdek / İzlek": "6 / 12",
-      "Boost Frekans": "5.0 GHz",
-      "Önbellek": "32 MB L3",
-      "TDP": "65W"
-    },
-    "compatibility": {
-      "socket": "AM5",
-      "ramType": "DDR5",
-      "wattage": 65
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 6899
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 6750
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 6599
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 6399
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 6199
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 5899
-      }
-    ],
-    "offers": [
-      {
-        "store": "Sinerji",
-        "price": 5899,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.sinerji.gen.tr/amd-ryzen-5-7500f-370-ghz-6-cekirdek-38mb-am5-5nm-islemci-trayfansiz-p-55077",
-        "badge": "F/P Kralı",
-        "updatedAt": "2026-12-21T09:45:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
     "id": "cpu-ryzen-7-7800x3d",
     "slug": "amd-ryzen-7-7800x3d-am5",
     "name": "AMD Ryzen 7 7800X3D 4.2GHz 96MB L3 AM5",
@@ -414,140 +238,8 @@
         "updatedAt": "2026-12-21T09:15:00+03:00",
         "verified": false
       }
-    ]
-  },
-  {
-    "id": "mb-msi-b760m-p",
-    "slug": "msi-pro-b760m-p-lga1700-ddr5",
-    "name": "MSI PRO B760M-P LGA1700 DDR5 mATX Anakart",
-    "brand": "MSI",
-    "category": "motherboard",
-    "shortDesc": "Intel 12/13/14. nesil işlemciler için uygun fiyatlı DDR5 anakart çözümü.",
-    "fpScore": 88,
-    "marketAvgPrice": 4570,
-    "specs": {
-      "Soket": "LGA1700",
-      "RAM Desteği": "4x DDR5 (6800+ MHz)",
-      "M.2 Slotu": "2x PCIe 4.0 M.2",
-      "Form Faktörü": "Micro-ATX"
-    },
-    "compatibility": {
-      "socket": "LGA1700",
-      "ramType": "DDR5"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 4999
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 4950
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 4899
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4750
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4599
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 4449
-      }
     ],
-    "offers": [
-      {
-        "store": "Sinerji",
-        "price": 4449,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.sinerji.gen.tr/msi-pro-b760m-p-6800mhzoc-m2-1700p-matx-ddr5-anakart-p-46726",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T09:10:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "Hepsiburada",
-        "price": 4690,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.hepsiburada.com/msi-pro-b760m-p-soket-1700-ddr5-6800-oc-pci-e-m-2-usb3-2-p-HBCV000045YVOT",
-        "updatedAt": "2026-12-21T09:00:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "ram-kingston-32gb-ddr5",
-    "slug": "kingston-fury-beast-32gb-2x16-ddr5-6000-cl30",
-    "name": "Kingston Fury Beast 32GB (2x16GB) DDR5 6000MHz CL30",
-    "brand": "Kingston",
-    "category": "ram",
-    "shortDesc": "AMD EXPO ve Intel XMP destekli, düşük gecikmeli (CL30) tatlı nokta DDR5 kit.",
-    "fpScore": 96,
-    "marketAvgPrice": 4024,
-    "specs": {
-      "Kapasite": "32 GB (2x16 GB)",
-      "Tip": "DDR5",
-      "Hız": "6000 MHz",
-      "Gecikme": "CL30"
-    },
-    "compatibility": {
-      "ramType": "DDR5"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 4699
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 4599
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 4450
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4299
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4099
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 3899
-      }
-    ],
-    "offers": [
-      {
-        "store": "İncehesap",
-        "price": 3899,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/kingston-beast-kf560c30bbek2-32tr-32gb-2x16-ddr5-6000mhz-cl30-siyah-gaming-ram-fiyati-86231/",
-        "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T09:40:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "Trendyol",
-        "price": 4149,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.trendyol.com/kingston/beast-kf560c30bbek2-32tr-32gb-2x16gb-ddr5-6000mhz-cl30-masaustu-bellek-p-870751878",
-        "updatedAt": "2026-12-21T09:20:00+03:00",
-        "verified": false
-      }
-    ]
+    "image": "https://productimages.hepsiburada.net/s/444/424-600/110000478627658.jpg"
   },
   {
     "id": "ssd-kingston-nv3-1tb",
@@ -610,7 +302,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": false
       }
-    ]
+    ],
+    "image": "https://productimages.hepsiburada.net/s/777/424-600/110001193819416.jpg"
   },
   {
     "id": "psu-fsp-hyper-650w",
@@ -740,7 +433,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
+    ],
+    "image": "https://img.yenieera22.com/cdn/1000/prime-h610m-d-2a851b.png"
   },
   {
     "id": "mon-msi-27-2k-180hz",
@@ -794,7 +488,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
+    ],
+    "image": "https://productimages.hepsiburada.net/s/777/424-600/110000689972439.jpg"
   },
   {
     "id": "lap-lenovo-loq-4060",
@@ -848,187 +543,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
-  },
-  {
-    "id": "pre-rtx4060-7500f",
-    "slug": "hazir-sistem-ryzen-5-7500f-rtx-4060-ddr5",
-    "name": "F/P Hazır Sistem: Ryzen 5 7500F + RTX 4060 + 16GB DDR5 + 1TB SSD",
-    "brand": "Hazır Sistem",
-    "category": "prebuilt",
-    "shortDesc": "Tek tek toplandığında ~31.900 TL tutan AM5 DDR5 sistem, hazır kampanyada 3.900 TL daha ucuz!",
-    "fpScore": 97,
-    "marketAvgPrice": 28749,
-    "specs": {
-      "İşlemci": "AMD Ryzen 5 7500F",
-      "Ekran Kartı": "RTX 4060 8GB OC",
-      "RAM / Anakart": "16GB DDR5 / B650M",
-      "SSD / PSU": "1TB Gen4 NVMe / 650W 80+"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 31499
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 30999
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 30499
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 29999
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 28999
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 27999
-      }
     ],
-    "offers": [
-      {
-        "store": "Gaming.Gen.TR",
-        "price": 27999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.gaming.gen.tr/urun/330122/gaming-7500f-amd-ryzen-5-7500f-mpk-asus-dual-geforce-rtx-4060-v2-bulk-oc-8gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
-        "badge": "Parçadan Ucuz",
-        "updatedAt": "2026-12-21T09:45:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "İtopya",
-        "price": 29499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/planet-rapid_h24897",
-        "updatedAt": "2026-12-21T09:00:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "pre-rtx4070s-7500f",
-    "slug": "hazir-sistem-ryzen-5-7500f-rtx-4070-super-32gb",
-    "name": "2K Canavarı Hazır Sistem: Ryzen 5 7500F + RTX 4070 SUPER + 32GB DDR5",
-    "brand": "Hazır Sistem",
-    "category": "prebuilt",
-    "shortDesc": "2K Ultra oyunculuk için hazır toplanmış, parça maliyetinin ~4.500 TL altında kampanyalı sistem.",
-    "fpScore": 96,
-    "marketAvgPrice": 44499,
-    "specs": {
-      "İşlemci": "AMD Ryzen 5 7500F",
-      "Ekran Kartı": "RTX 4070 SUPER 12GB",
-      "RAM / Anakart": "32GB DDR5 6000MHz / B650M",
-      "SSD / PSU": "1TB Gen4 NVMe / 750W 80+"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 48999
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 47999
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 47499
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 46499
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 44999
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 43999
-      }
-    ],
-    "offers": [
-      {
-        "store": "Sinerji",
-        "price": 43999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.sinerji.gen.tr/sinerji-p-ryzen-5-7500f-32gb-1tb-nvme-m2-ssd-asus-geforce-dual-oc-12gb-rtx4070-super-oyun-bilgisayari-p-50728",
-        "badge": "Parçadan Ucuz",
-        "updatedAt": "2026-12-21T09:40:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "Gaming.Gen.TR",
-        "price": 44999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.gaming.gen.tr/urun/416359/gaming-4070superv1-amd-ryzen-5-7500f-mpk-asus-dual-geforce-rtx-4070-super-oc-12gb-16gb-ram-500gb-m-2-ssd-gaming-sistem-tavsiyesi/",
-        "updatedAt": "2026-12-21T09:15:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "cool-peerless-assassin-120",
-    "slug": "thermalright-peerless-assassin-120-se-hava-sogutucu",
-    "name": "Thermalright Peerless Assassin 120 SE Çift Kule Hava Soğutucu",
-    "brand": "Thermalright",
-    "category": "cooling",
-    "shortDesc": "6 bakır ısı borusu ve çift 120mm fanıyla 240mm sıvı soğutuculara kafa tutan tartışmasız F/P kralı.",
-    "fpScore": 98,
-    "marketAvgPrice": 1890,
-    "specs": {
-      "Tip": "Çift Kule Hava Soğutucu",
-      "Fan": "2x 120mm TL-C12C PWM",
-      "Isı Borusu": "6x 6mm Bakır (AGHP)",
-      "Soket": "AM5, AM4, LGA1700, LGA1851"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 1949
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 1899
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 1849
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 1799
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 1699
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 1599
-      }
-    ],
-    "offers": [
-      {
-        "store": "Gaming.Gen.TR",
-        "price": 2199,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": false,
-        "url": "https://www.gaming.gen.tr/urun/385073/thermalright-peerless-assassin-120-se-tl-c12c-120mm-intel-amd-uyumlu-hava-sogutucu/",
-        "badge": "F/P Kralı",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
-      }
-    ]
+    "image": "https://productimages.hepsiburada.net/s/777/375/110002241342364.jpg/format:webp"
   },
   {
     "id": "cool-frozen-notte-240",
@@ -1082,61 +598,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
-  },
-  {
-    "id": "cool-msi-m240",
-    "slug": "msi-mag-coreliquid-m240-240mm-sivi-sogutucu",
-    "name": "MSI MAG CoreLiquid M240 240mm ARGB İşlemci Sıvı Soğutucu",
-    "brand": "MSI",
-    "category": "cooling",
-    "shortDesc": "Yüksek hava akışlı 78.7 CFM ARGB fanlar ve dayanıklı pompa yapısıyla güvenilir 240mm sıvı soğutma.",
-    "fpScore": 91,
-    "marketAvgPrice": 3499,
-    "specs": {
-      "Tip": "240mm Sıvı Soğutucu (AIO)",
-      "Fan": "2x 120mm ARGB (78.7 CFM)",
-      "Pompa Hızı": "3100 RPM",
-      "Soket": "AM5, AM4, LGA1700"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 4099
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 3999
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 3899
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 3799
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 3649
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 3499
-      }
     ],
-    "offers": [
-      {
-        "store": "İncehesap",
-        "price": 3499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/msi-mag-coreliquid-m240-240mm-siyah-islemci-sivi-sogutucu-fiyati-65754/",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:30:00+03:00",
-        "verified": false
-      }
-    ]
+    "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/12/thermalright-frozen-notte-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu.jpg"
   },
   {
     "id": "kb-steelseries-apex-3-tkl",
@@ -1199,7 +662,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
+    ],
+    "image": "https://img.yenieera22.com/cdn/1000/kilo-ce3d6b.png"
   },
   {
     "id": "mouse-logitech-g305",
@@ -1275,60 +739,6 @@
     "image": "https://n11scdn.akamaized.net/a1/640/05/31/05/45/IMG-6160510930706332322.jpg"
   },
   {
-    "id": "mouse-razer-cobra",
-    "slug": "razer-cobra-8500-dpi-optik-rgb-gaming-mouse",
-    "name": "Razer Cobra 8.500 DPI 58g Ultra Hafif RGB Oyuncu Mouse",
-    "brand": "Razer",
-    "category": "mouse",
-    "shortDesc": "58 gram tüy hafifliğinde gövde, Gen-3 optik switch ve Chroma RGB şerit ile FPS oyunlarında yüksek çeviklik.",
-    "fpScore": 93,
-    "marketAvgPrice": 1399,
-    "specs": {
-      "Ağırlık": "58g (Ultra Hafif)",
-      "Sensör": "8.500 DPI Optik",
-      "Switch": "Razer Gen-3 Optik (90M)",
-      "Kablo": "Speedflex Kablolu"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 1749
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 1699
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 1649
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 1599
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 1499
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 1399
-      }
-    ],
-    "offers": [
-      {
-        "store": "İncehesap",
-        "price": 1399,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/razer-cobra-rz01-04650100-r3m1-8500-dpi-6-tus-rgb-kablolu-gaming-mouse-fiyati-65253/",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:30:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
     "id": "hs-razer-blackshark-v2x",
     "slug": "razer-blackshark-v2-x-7-1-oyuncu-kulakligi",
     "name": "Razer BlackShark V2 X 7.1 Surround Oyuncu Kulaklığı",
@@ -1398,7 +808,8 @@
         "updatedAt": "2026-12-21T12:15:00+03:00",
         "verified": false
       }
-    ]
+    ],
+    "image": "https://img.yenieera22.com/cdn/1000/d5cc6b3d-d18c-42ae-b0f3-c61089ccf2eb-b785b6.png"
   },
   {
     "id": "hs-hyperx-cloud-3",
@@ -1452,7 +863,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
+    ],
+    "image": "https://productimages.hepsiburada.net/s/442/424-600/110000475789554.jpg"
   },
   {
     "id": "case-msi-forge-m100a",
@@ -1524,61 +936,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
-  },
-  {
-    "id": "case-deepcool-cc560-v2",
-    "slug": "deepcool-cc560-v2-atx-mid-tower-kasa",
-    "name": "DeepCool CC560 V2 4x120mm LED Fanlı ATX Mid-Tower Oyuncu Kasası",
-    "brand": "DeepCool",
-    "category": "case",
-    "shortDesc": "Geniş ATX iç hacmi, temperli cam yan paneli ve 370mm ekran kartı desteğiyle fiyat/performans ATX kasa.",
-    "fpScore": 94,
-    "marketAvgPrice": 2449,
-    "specs": {
-      "Form": "ATX / mATX / Mini-ITX",
-      "Dahili Fan": "4x 120mm LED Fan",
-      "Yan Panel": "Temperli Cam",
-      "GPU / Radyatör": "370mm GPU / 360mm Ön Radyatör"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 2999
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 2899
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 2799
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 2699
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 2599
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 2449
-      }
     ],
-    "offers": [
-      {
-        "store": "İncehesap",
-        "price": 2449,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/deepcool-cc560-v2-usb-3-0-atx-mid-tower-kasa-fiyati-74116/",
-        "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T12:35:00+03:00",
-        "verified": false
-      }
-    ]
+    "image": "https://img.yenieera22.com/cdn/1000/1-414d93.png"
   },
   {
     "id": "cpu-amd-ryzen-5-5600-3-5ghz-4-4ghz-b",
@@ -1631,7 +990,8 @@
         "updatedAt": "2026-12-21T12:30:00+03:00",
         "verified": false
       }
-    ]
+    ],
+    "image": "https://img.yenieera22.com/cdn/1000/yeni-proje-2022-04-07t153752023-424f86-6d3a85-f23c9a-e9e528.png"
   },
   {
     "id": "cpu-amd-ryzen-5-5600-soket-am4-3-5gh",
@@ -1667,197 +1027,6 @@
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/154429-1_small.jpg"
-  },
-  {
-    "id": "mb-msi-b550m-pro-vdh",
-    "slug": "msi-b550m-pro-vdh-wifi-am4-ddr4-anakart",
-    "name": "MSI B550M PRO-VDH WIFI AM4 DDR4 4400MHz mATX Anakart",
-    "brand": "MSI",
-    "category": "motherboard",
-    "shortDesc": "Dahili Wi-Fi, 4 RAM slotu ve PCIe 4.0 M.2 desteğiyle Ryzen 5 5600 için en dengeli B550 anakart.",
-    "fpScore": 94,
-    "marketAvgPrice": 4224,
-    "specs": {
-      "Soket": "AM4",
-      "RAM Desteği": "4x DDR4 (4400MHz OC)",
-      "Kablosuz": "Dahili Wi-Fi + Bluetooth",
-      "Form Faktörü": "Micro-ATX"
-    },
-    "compatibility": {
-      "socket": "AM4",
-      "ramType": "DDR4"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 4799
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 4699
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 4599
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4449
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4299
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 4149
-      }
-    ],
-    "offers": [
-      {
-        "store": "Sinerji",
-        "price": 4149,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.sinerji.gen.tr/msi-b550m-pro-vdh-wifi-4400mhzoc-m2-am4-matx-anakart-p-37466",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "İncehesap",
-        "price": 4299,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/msi-b550m-pro-vdh-wifi-amd-b550-soket-am4-ddr4-4400-oc-mh-fiyati-47209/",
-        "updatedAt": "2026-12-21T12:35:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "mb-asus-b650m-k",
-    "slug": "asus-prime-b650m-k-am5-ddr5-anakart",
-    "name": "ASUS PRIME B650M-K AM5 DDR5 6400MHz+ PCIe 5.0 M.2 Anakart",
-    "brand": "ASUS",
-    "category": "motherboard",
-    "shortDesc": "PCIe 5.0 M.2 yuvası, 2.5Gb Ethernet ve BIOS FlashBack ile bütçe dostu AM5 DDR5 anakart.",
-    "fpScore": 93,
-    "marketAvgPrice": 4824,
-    "specs": {
-      "Soket": "AM5",
-      "RAM Desteği": "2x DDR5 (6400+ MHz)",
-      "M.2 Slotu": "1x PCIe 5.0 + 1x PCIe 4.0",
-      "Ağ": "Realtek 2.5Gb Ethernet"
-    },
-    "compatibility": {
-      "socket": "AM5",
-      "ramType": "DDR5"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 5499
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 5399
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 5249
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 5099
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4899
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 4749
-      }
-    ],
-    "offers": [
-      {
-        "store": "Sinerji",
-        "price": 4749,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.sinerji.gen.tr/asus-prime-b650m-k-6400mhz-oc-rgb-m2-am5-matx-ddr5-anakart-p-47802",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "İncehesap",
-        "price": 4899,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/asus-prime-b650m-k-soket-am5-ddr5-6400mhz-micro-atx-anakart-fiyati-65637/",
-        "updatedAt": "2026-12-21T12:35:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "ram-corsair-32gb-ddr5",
-    "slug": "corsair-vengeance-32gb-2x16-ddr5-6000-cl36",
-    "name": "Corsair Vengeance 32GB (2x16GB) DDR5 6000MHz CL36 EXPO/XMP",
-    "brand": "Corsair",
-    "category": "ram",
-    "shortDesc": "Hem AMD EXPO hem Intel XMP 3.0 destekli, düşük profilli alüminyum soğutuculu 32GB DDR5 kit.",
-    "fpScore": 93,
-    "marketAvgPrice": 4690,
-    "specs": {
-      "Kapasite": "32 GB (2x16 GB)",
-      "Tip": "DDR5",
-      "Hız": "6000 MHz",
-      "Gecikme": "CL36"
-    },
-    "compatibility": {
-      "ramType": "DDR5"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 4799
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 4699
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 4549
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4399
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4249
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 4099
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 36510,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": false,
-        "url": "https://www.itopya.com/corsair-32gb2x16gb-vengeance-6000mhz-cl36-ddr5-siyah-expoxmp-dual-kit-ram_u25448",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
-      }
-    ]
   },
   {
     "id": "ram-gskill-16gb-ddr4",
@@ -1923,61 +1092,8 @@
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": true
       }
-    ]
-  },
-  {
-    "id": "ssd-kioxia-g3-1tb",
-    "slug": "kioxia-exceria-plus-g3-1tb-nvme-m2-ssd",
-    "name": "Kioxia Exceria Plus G3 1TB PCIe 4.0 NVMe M.2 SSD (5000/3900 MB/s)",
-    "brand": "Kioxia",
-    "category": "ssd",
-    "shortDesc": "Japon BiCS FLASH bellek yongalarıyla uzun ömürlü ve en uygun fiyatlı 1TB PCIe 4.0 NVMe SSD.",
-    "fpScore": 96,
-    "marketAvgPrice": 2590,
-    "specs": {
-      "Kapasite": "1 TB",
-      "Arayüz": "PCIe 4.0 x4 NVMe",
-      "Okuma / Yazma": "5000 / 3900 MB/s",
-      "Form": "M.2 2280"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 2699
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 2599
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 2499
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 2399
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 2299
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 2199
-      }
     ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 9362,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": false,
-        "url": "https://www.itopya.com/kioxia-1tb-exceria-plus-g3-nvme-m2-2280-ssd-5000mb-okuma-3900mb-yazma_u24713",
-        "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
-      }
-    ]
+    "image": "https://img.yenieera22.com/cdn/1000/f4-3200c16s-16gvk-026977.png"
   },
   {
     "id": "psu-msi-a650bn",
@@ -2065,72 +1181,6 @@
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/131083-1_small.jpg"
   },
   {
-    "id": "psu-corsair-rm750e",
-    "slug": "corsair-rm750e-750w-80-gold-full-moduler-psu",
-    "name": "Corsair RM750e 750W 80+ Gold PCIe 5.0 Full Modüler PSU",
-    "brand": "Corsair",
-    "category": "psu",
-    "shortDesc": "ATX 3.0 / PCIe 5.0 12VHPWR kablosu, Zero RPM sessiz modu ve tam modüler yapıyla RTX 4070+ sistemler için ideal.",
-    "fpScore": 93,
-    "marketAvgPrice": 4899,
-    "specs": {
-      "Güç": "750W",
-      "Sertifika": "80+ Gold",
-      "Modülerlik": "Full Modüler (PCIe 5.0)",
-      "Fan Modu": "Zero RPM Sessiz"
-    },
-    "compatibility": {
-      "wattage": 750
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 5499
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 5299
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 5149
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4999
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4849
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 4899
-      }
-    ],
-    "offers": [
-      {
-        "store": "Gaming.Gen.TR",
-        "price": 5524,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": false,
-        "url": "https://www.gaming.gen.tr/urun/600245/corsair-rm750e-750w-80-gold-pcie-5-0-full-moduler-atx-guc-kaynagi-cp-9020262-eu/",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "İncehesap",
-        "price": 4899,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/corsair-rm750-cp-9020195-eu-750w-full-moduler-power-supply-fiyati-46688/",
-        "updatedAt": "2026-12-21T12:30:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
     "id": "case-nzxt-h5-flow",
     "slug": "nzxt-h5-flow-atx-mid-tower-kasa",
     "name": "NZXT H5 Flow Mesh ATX Mid-Tower Oyuncu Kasası",
@@ -2191,7 +1241,8 @@
         "updatedAt": "2026-12-21T12:35:00+03:00",
         "verified": false
       }
-    ]
+    ],
+    "image": "https://img.yenieera22.com/cdn/1000/cc-h52fw-01_clipped_rev_1-39b495.png"
   },
   {
     "id": "kb-logitech-g213",
@@ -2258,154 +1309,6 @@
     "image": "https://n11scdn.akamaized.net/a1/640/03/11/79/58/IMG-4750786770196883250.jpg"
   },
   {
-    "id": "hs-steelseries-nova-1",
-    "slug": "steelseries-arctis-nova-1-hi-fi-oyuncu-kulakligi",
-    "name": "SteelSeries Arctis Nova 1 Hi-Fi 360° Uzamsal Oyuncu Kulaklığı",
-    "brand": "SteelSeries",
-    "category": "headset",
-    "shortDesc": "236g hafif ComfortMAX tasarımı, 360° uzamsal ses ve tamamen gizlenebilir ClearCast Gen 2 mikrofon.",
-    "fpScore": 93,
-    "marketAvgPrice": 2174,
-    "specs": {
-      "Ses": "Hi-Fi 360° Uzamsal Ses",
-      "Ağırlık": "236g (ComfortMAX)",
-      "Bağlantı": "3.5mm Çoklu Platform",
-      "Mikrofon": "Gizlenebilir ClearCast Gen 2"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 2599
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 2499
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 2399
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 2299
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 2199
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 2099
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 2099,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/steelseries-arctis-nova-1-hi-fi-kablolu-siyah-oyuncu-kulakligi_u19777",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00",
-        "verified": false
-      },
-      {
-        "store": "İncehesap",
-        "price": 2249,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.incehesap.com/steelseries-arctis-nova-1-black-mikrofonlu-siyah-kablolu-gaming-oyuncu-kulaklik-fiyati-58474/",
-        "updatedAt": "2026-12-21T12:35:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "lap-asus-tuf-a15-4060",
-    "slug": "asus-tuf-gaming-a15-ryzen-7-7435hs-rtx-4060-140w",
-    "name": "ASUS TUF Gaming A15 Ryzen 7 7435HS 16GB 512GB RTX 4060 140W",
-    "brand": "ASUS",
-    "category": "laptop",
-    "shortDesc": "140W tam güç RTX 4060, MUX Switch ve askeri standart dayanıklı TUF kasasıyla yüksek FPS oyuncu laptopu.",
-    "fpScore": 94,
-    "marketAvgPrice": 42490,
-    "specs": {
-      "İşlemci": "Ryzen 7 7435HS",
-      "Ekran Kartı": "RTX 4060 8GB (140W MUX)",
-      "RAM / SSD": "16GB DDR5 / 512GB NVMe",
-      "Ekran": "15.6\" FHD 144Hz IPS"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 43499
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 42499
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 41999
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 40999
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 39499
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 38499
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 69960,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": false,
-        "url": "https://www.itopya.com/asus-tuf-gaming-a15-fa507nvr-lp029-r7-7435hs-16gb-ddr5-512-gb-ssd-rtx4060-gddr6-8gb-156-full-hd-fr_u27086",
-        "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
-      }
-    ]
-  },
-  {
-    "id": "gpu-msi-geforce-rtx-5060-ti-shad",
-    "slug": "msi-geforce-rtx-5060-ti-shadow-2x-oc-plus-8gb-gddr7-128bit-dlss-4-ekran-",
-    "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC PLUS 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
-    "brand": "MSI",
-    "category": "gpu",
-    "shortDesc": "MSI MSI GEFORCE RTX 5060 TI SHADOW 2X OC PLUS 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için canlı mağaza fiyatı ve stok takibi.",
-    "fpScore": 90,
-    "marketAvgPrice": 47139,
-    "specs": {
-      "VRAM": "8GB GDDR7"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 47139
-      }
-    ],
-    "offers": [
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 59999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.vatanbilgisayar.com/iphone-duo-akilli-telefon.html",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00",
-        "verified": true
-      }
-    ]
-  },
-  {
     "id": "gpu-asus-prime-radeon-rx-9070-gr",
     "slug": "asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-192-bit-ekran-ka",
     "name": "ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 192 Bit Ekran Kartı",
@@ -2467,7 +1370,8 @@
         "updatedAt": "2026-12-21T13:07:23+03:00",
         "verified": true
       }
-    ]
+    ],
+    "image": "https://img.yenieera22.com/cdn/1000/gv-r9700ai-top-32gd-1-931539.png"
   },
   {
     "id": "cpu-amd-ryzen-5-5500f-3ghz-16mb-onbe",
@@ -8318,15 +7222,6 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/logitech-mk295-kablosuz-klavye-mouse-seti-beyaz.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 2069,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.vatanbilgisayar.com/logitech-mk345-wireless-desktop.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
     ],

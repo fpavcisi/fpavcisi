@@ -268,6 +268,26 @@ async function fetchHtml(url) {
   }
 }
 
+function urlMatchesTitle(url, title) {
+  const norm = (s) =>
+    String(s || '')
+      .toLowerCase()
+      .replace(/ğ/g, 'g')
+      .replace(/ü/g, 'u')
+      .replace(/ş/g, 's')
+      .replace(/ı/g, 'i')
+      .replace(/ö/g, 'o')
+      .replace(/ç/g, 'c')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+  const tokens = norm(title)
+    .split(' ')
+    .filter((t) => t.length >= 3);
+  const urlPath = norm(String(url || '').replace(/^https?:\/\/[^/]+/, ''));
+  const overlap = tokens.filter((t) => urlPath.includes(t));
+  return overlap.length >= 2;
+}
+
 /**
  * Vatan Bilgisayar kategori sayfasındaki TÜM stoktaki ürünleri (isim, fiyat, doğrudan .html linki) çıkarır.
  */
@@ -283,7 +303,10 @@ async function discoverVatanCategory(catConfig) {
     if (items.length >= MAX_VATAN_ITEMS_PER_CAT) break;
     if (/Tükendi|Stokta Yok|Tükendi!/i.test(block)) continue;
 
-    const hrefMatch = block.match(/href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["']/i);
+    // Yalnızca ürün kartının kendi product-list__link bağlantısını al (banner/kampanya linklerini asla alma)
+    const hrefMatch =
+      block.match(/<a[^>]+class=["'][^"']*product-list__link[^"']*["'][^>]+href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["']/i) ||
+      block.match(/<a[^>]+href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["'][^>]+class=["'][^"']*product-list__link[^"']*["']/i);
     const titleMatch = block.match(/product-list__product-name[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/i);
     const priceMatch = block.match(/product-list__price[^>]*>([\d.,]+)/i);
     const imgMatch =
@@ -298,6 +321,7 @@ async function discoverVatanCategory(catConfig) {
     const price = parsePriceNumber(priceMatch[1]);
 
     if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+    if (!urlMatchesTitle(url, name)) continue;
 
     items.push({
       store: 'Vatan Bilgisayar',

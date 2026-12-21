@@ -1,0 +1,40 @@
+name: Update Prices & Detect F/P Deals
+
+on:
+  schedule:
+    # Her 6 saatte bir otomatik fiyat & fırsat kontrolü
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run price & deal updater
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/update-prices.mjs
+
+      - name: Commit updated prices if changed
+        run: |
+          git config user.name "fpavcisi-bot"
+          git config user.email "bot@fpavcisi.com"
+          if [ -n "$(git status --porcelain src/data/products.json)" ]; then
+            git add src/data/products.json
+            git commit -m "chore(prices): update hardware prices and deals"
+            git push
+          else
+            echo "Fiyatlarda değişiklik yok."
+          fi

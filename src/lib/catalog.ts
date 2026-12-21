@@ -1,0 +1,55 @@
+import productsData from '@/data/products.json';
+import { CategoryId, CategoryInfo, Product, StoreOffer } from '@/data/types';
+
+export const CATEGORIES: CategoryInfo[] = [
+  { id: 'gpu', label: 'Ekran Kartı', shortLabel: 'Ekran Kartı', description: 'RTX & Radeon en ucuz ekran kartı fiyatları' },
+  { id: 'cpu', label: 'İşlemci', shortLabel: 'İşlemci', description: 'AMD Ryzen & Intel Core işlemci karşılaştırma' },
+  { id: 'motherboard', label: 'Anakart', shortLabel: 'Anakart', description: 'AM5, AM4 ve LGA1700 anakart fırsatları' },
+  { id: 'ram', label: 'RAM Bellek', shortLabel: 'RAM', description: 'DDR5 ve DDR4 yüksek hızlı RAM kitleri' },
+  { id: 'ssd', label: 'SSD Depolama', shortLabel: 'SSD', description: 'PCIe 4.0 NVMe M.2 SSD en iyi fiyatlar' },
+  { id: 'psu', label: 'Güç Kaynağı', shortLabel: 'PSU', description: '80+ Bronze ve Gold güvenilir güç kaynakları' },
+  { id: 'monitor', label: 'Monitör', shortLabel: 'Monitör', description: '180Hz+ Fast IPS & 2K gaming monitörler' },
+  { id: 'laptop', label: 'Gaming Laptop', shortLabel: 'Laptop', description: 'RTX ekran kartlı F/P oyuncu dizüstüleri' },
+  { id: 'prebuilt', label: 'Hazır Sistem', shortLabel: 'Hazır Sistem', description: 'Parça maliyetinden ucuz kampanyalı kasalar' },
+];
+
+export const ALL_PRODUCTS: Product[] = productsData as unknown as Product[];
+
+export function getBestOffer(product: Product): StoreOffer {
+  const inStockOffers = product.offers.filter((o) => o.inStock);
+  const pool = inStockOffers.length > 0 ? inStockOffers : product.offers;
+  return [...pool].sort((a, b) => a.price - b.price)[0];
+}
+
+export function getDiscountPercent(product: Product): number {
+  const best = getBestOffer(product);
+  if (!best || product.marketAvgPrice <= 0) return 0;
+  const pct = Math.round(((product.marketAvgPrice - best.price) / product.marketAvgPrice) * 100);
+  return Math.max(0, pct);
+}
+
+export function formatTRY(amount: number): string {
+  return new Intl.NumberFormat('tr-TR', {
+    style: 'currency',
+    currency: 'TRY',
+    maximumFractionDigits: 0,
+  }).format(amount);
+}
+
+export function getCategoryLabel(id: CategoryId): string {
+  return CATEGORIES.find((c) => c.id === id)?.label ?? id;
+}
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return ALL_PRODUCTS.find((p) => p.slug === slug);
+}
+
+export function getAllStores(): string[] {
+  const set = new Set<string>();
+  for (const p of ALL_PRODUCTS) {
+    for (const o of p.offers) {
+      set.add(o.store);
+    }
+  }
+  return Array.from(set).sort((a, b) => a.localeCompare(b, 'tr'));
+}

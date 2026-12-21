@@ -1,0 +1,28 @@
+{
+  "name": "fpavcisi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "fpavcisi.com — Bilgisayar parçaları, gaming laptop ve hazır sistemler için en uygun fiyat ve F/P karşılaştırma platformu.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "update-prices": "node scripts/update-prices.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2"
+  }
+}

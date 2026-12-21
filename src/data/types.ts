@@ -1,0 +1,54 @@
+export type CategoryId =
+  | 'gpu'
+  | 'cpu'
+  | 'motherboard'
+  | 'ram'
+  | 'ssd'
+  | 'psu'
+  | 'monitor'
+  | 'laptop'
+  | 'prebuilt';
+
+export interface StoreOffer {
+  store: string;
+  price: number;
+  shipping: 'Ücretsiz Kargo' | string;
+  inStock: boolean;
+  url: string;
+  badge?: string;
+  updatedAt: string;
+}
+
+export interface PricePoint {
+  date: string;
+  minPrice: number;
+}
+
+export interface CompatibilityMeta {
+  socket?: 'AM5' | 'AM4' | 'LGA1700';
+  ramType?: 'DDR5' | 'DDR4';
+  wattage?: number;
+  recommendedPsu?: number;
+}
+
+export interface Product {
+  id: string;
+  slug: string;
+  name: string;
+  brand: string;
+  category: CategoryId;
+  shortDesc: string;
+  fpScore: number;
+  marketAvgPrice: number;
+  specs: Record<string, string>;
+  compatibility?: CompatibilityMeta;
+  priceHistory: PricePoint[];
+  offers: StoreOffer[];
+}
+
+export interface CategoryInfo {
+  id: CategoryId;
+  label: string;
+  shortLabel: string;
+  description: string;
+}

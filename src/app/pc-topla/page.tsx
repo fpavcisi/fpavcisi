@@ -1,0 +1,242 @@
+'use client';
+
+import { useMemo, useState } from 'react';
+import Link from 'next/link';
+import {
+  AlertTriangle,
+  ArrowUpRight,
+  CheckCircle2,
+  Cpu,
+  RotateCcw,
+  Wrench,
+  Zap,
+} from 'lucide-react';
+import { CategoryId, Product } from '@/data/types';
+import { ALL_PRODUCTS, formatTRY, getBestOffer } from '@/lib/catalog';
+
+const SLOTS: { key: CategoryId; label: string }[] = [
+  { key: 'cpu', label: 'İşlemci (CPU)' },
+  { key: 'motherboard', label: 'Anakart' },
+  { key: 'gpu', label: 'Ekran Kartı (GPU)' },
+  { key: 'ram', label: 'RAM Bellek' },
+  { key: 'ssd', label: 'SSD Depolama' },
+  { key: 'psu', label: 'Güç Kaynağı (PSU)' },
+];
+
+export default function PcBuilderPage() {
+  const [selected, setSelected] = useState<Partial<Record<CategoryId, string>>>({
+    cpu: 'cpu-ryzen-5-7500f',
+    motherboard: 'mb-msi-b650m-p',
+    gpu: 'gpu-rtx-4060-ventus',
+    ram: 'ram-kingston-32gb-ddr5',
+    ssd: 'ssd-kingston-nv3-1tb',
+    psu: 'psu-fsp-hyper-650w',
+  });
+
+  const selectedProducts = useMemo(() => {
+    const map: Partial<Record<CategoryId, Product>> = {};
+    for (const slot of SLOTS) {
+      const id = selected[slot.key];
+      if (id) {
+        const found = ALL_PRODUCTS.find((p) => p.id === id);
+        if (found) map[slot.key] = found;
+      }
+    }
+    return map;
+  }, [selected]);
+
+  const compatibilityIssues = useMemo(() => {
+    const issues: string[] = [];
+    const cpu = selectedProducts.cpu;
+    const mb = selectedProducts.motherboard;
+    const ram = selectedProducts.ram;
+    const gpu = selectedProducts.gpu;
+    const psu = selectedProducts.psu;
+
+    if (cpu?.compatibility?.socket && mb?.compatibility?.socket) {
+      if (cpu.compatibility.socket !== mb.compatibility.socket) {
+        issues.push(
+          `Soket uyumsuzluğu: ${cpu.name} (${cpu.compatibility.socket}) ile ${mb.name} (${mb.compatibility.socket}) uyumlu değil.`
+        );
+      }
+    }
+
+    if (mb?.compatibility?.ramType && ram?.compatibility?.ramType) {
+      if (mb.compatibility.ramType !== ram.compatibility.ramType) {
+        issues.push(
+          `RAM uyumsuzluğu: Anakart ${mb.compatibility.ramType} destekliyor, seçilen RAM ${ram.compatibility.ramType}.`
+        );
+      }
+    }
+
+    if (gpu?.compatibility?.recommendedPsu && psu?.compatibility?.wattage) {
+      if (psu.compatibility.wattage < gpu.compatibility.recommendedPsu) {
+        issues.push(
+          `Güç kaynağı uyarısı: ${gpu.name} için önerilen minimum PSU ${gpu.compatibility.recommendedPsu}W, seçilen PSU ${psu.compatibility.wattage}W.`
+        );
+      }
+    }
+
+    return issues;
+  }, [selectedProducts]);
+
+  const totals = useMemo(() => {
+    let bestTotal = 0;
+    let marketTotal = 0;
+    let estWatt = 80; // base system
+    for (const p of Object.values(selectedProducts)) {
+      if (!p) continue;
+      bestTotal += getBestOffer(p).price;
+      marketTotal += p.marketAvgPrice;
+      if (p.category !== 'psu' && p.compatibility?.wattage) {
+        estWatt += p.compatibility.wattage;
+      }
+    }
+    return { bestTotal, marketTotal, savings: Math.max(0, marketTotal - bestTotal), estWatt };
+  }, [selectedProducts]);
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300">
+            <Wrench className="h-3.5 w-3.5" />
+            Uyumluluk Kontrollü F/P PC Toplama
+          </span>
+          <h1 className="mt-3 text-2xl sm:text-3xl font-extrabold text-white">
+            En Ucuz Mağazalardan PC Topla
+          </h1>
+          <p className="mt-1 text-sm text-slate-400">
+            Parçalarını seç; soket, RAM ve güç kaynağı uyumluluğunu otomatik kontrol edip en ucuz toplam fiyatı hesaplayalım.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          onClick={() => setSelected({})}
+          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-300 hover:border-slate-500 hover:text-white"
+        >
+          <RotateCcw className="h-3.5 w-3.5" />
+          Listeyi Sıfırla
+        </button>
+      </div>
+
+      {/* Compatibility Banner */}
+      <div className="mt-6">
+        {compatibilityIssues.length === 0 ? (
+          <div className="flex items-center gap-2.5 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-200">
+            <CheckCircle2 className="h-5 w-5 text-emerald-400 shrink-0" />
+            <span>Seçtiğiniz tüm parçalar birbiriyle uyumlu görünüyor.</span>
+          </div>
+        ) : (
+          <div className="space-y-2 rounded-2xl border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-200">
+            {compatibilityIssues.map((issue) => (
+              <div key={issue} className="flex items-start gap-2">
+                <AlertTriangle className="h-5 w-5 text-rose-400 shrink-0 mt-0.5" />
+                <span>{issue}</span>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <div className="mt-8 grid gap-8 lg:grid-cols-3">
+        {/* Part Selectors */}
+        <div className="lg:col-span-2 space-y-4">
+          {SLOTS.map((slot) => {
+            const options = ALL_PRODUCTS.filter((p) => p.category === slot.key);
+            const chosen = selectedProducts[slot.key];
+            const best = chosen ? getBestOffer(chosen) : null;
+
+            return (
+              <div
+                key={slot.key}
+                className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 sm:p-5"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                  <label htmlFor={`slot-${slot.key}`} className="text-sm font-bold text-white">
+                    {slot.label}
+                  </label>
+                  {best && chosen && (
+                    <a
+                      href={best.url}
+                      target="_blank"
+                      rel="noopener noreferrer sponsored"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 hover:text-emerald-300"
+                    >
+                      {best.store} — {formatTRY(best.price)}
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  )}
+                </div>
+
+                <select
+                  id={`slot-${slot.key}`}
+                  value={selected[slot.key] ?? ''}
+                  onChange={(e) =>
+                    setSelected((prev) => ({
+                      ...prev,
+                      [slot.key]: e.target.value || undefined,
+                    }))
+                  }
+                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-slate-100 focus:border-emerald-500 focus:outline-none"
+                >
+                  <option value="">— Parça Seçin —</option>
+                  {options.map((opt) => {
+                    const optBest = getBestOffer(opt);
+                    return (
+                      <option key={opt.id} value={opt.id}>
+                        {opt.name} ({formatTRY(optBest.price)} — {optBest.store})
+                      </option>
+                    );
+                  })}
+                </select>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Summary Card */}
+        <div className="h-fit sticky top-24 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
+          <div className="flex items-center gap-2 text-base font-bold text-white">
+            <Cpu className="h-5 w-5 text-emerald-400" />
+            Sistem Özeti
+          </div>
+
+          <div className="mt-4 space-y-2.5 text-sm">
+            <div className="flex justify-between text-slate-400">
+              <span>Piyasa Ortalaması</span>
+              <span className="line-through tabular-nums">{formatTRY(totals.marketTotal)}</span>
+            </div>
+            <div className="flex justify-between text-emerald-400 font-semibold">
+              <span>F/P Avcısı Tasarrufu</span>
+              <span className="tabular-nums">-{formatTRY(totals.savings)}</span>
+            </div>
+            <div className="flex justify-between text-slate-400">
+              <span className="inline-flex items-center gap-1">
+                <Zap className="h-4 w-4 text-amber-400" />
+                Tahmini Güç Tüketimi
+              </span>
+              <span className="font-semibold text-slate-200 tabular-nums">~{totals.estWatt}W</span>
+            </div>
+          </div>
+
+          <div className="mt-5 border-t border-slate-800 pt-4">
+            <div className="text-xs text-slate-400">En Ucuz Mağazalar Toplamı</div>
+            <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
+              {formatTRY(totals.bestTotal)}
+            </div>
+          </div>
+
+          <div className="mt-5 rounded-xl border border-amber-500/25 bg-amber-500/10 p-3.5 text-xs text-amber-200 leading-relaxed">
+            <strong>İpucu:</strong> Tek tek parça toplamak yerine{' '}
+            <Link href="/#katalog" className="underline font-bold text-amber-300">
+              Hazır Sistemler
+            </Link>{' '}
+            kategorisinde benzer donanımı daha ucuza yakalayabilirsin.
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

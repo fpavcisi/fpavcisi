@@ -1,0 +1,480 @@
+[
+  {
+    "id": "gpu-rtx-4060-ventus",
+    "slug": "msi-rtx-4060-ventus-2x-black-8g-oc",
+    "name": "MSI GeForce RTX 4060 Ventus 2X Black 8G OC",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "1080p yüksek ayarlar ve DLSS 3 Frame Generation için en popüler F/P ekran kartı.",
+    "fpScore": 94,
+    "marketAvgPrice": 14490,
+    "specs": {
+      "VRAM": "8 GB GDDR6",
+      "Veri Yolu": "128-bit",
+      "TDP": "115W",
+      "Çıkışlar": "3x DP 1.4a, 1x HDMI 2.1a"
+    },
+    "compatibility": { "wattage": 115, "recommendedPsu": 550 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 14899 },
+      { "date": "01 Ara", "minPrice": 14599 },
+      { "date": "06 Ara", "minPrice": 14250 },
+      { "date": "11 Ara", "minPrice": 13999 },
+      { "date": "16 Ara", "minPrice": 13499 },
+      { "date": "21 Ara", "minPrice": 12799 }
+    ],
+    "offers": [
+      { "store": "Gaming.Gen.TR", "price": 12799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4060+Ventus+2X", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "İncehesap", "price": 13199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/rtx+4060+ventus/", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "Hepsiburada", "price": 13599, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+RTX+4060+Ventus+2X", "updatedAt": "2026-12-21T09:00:00+03:00" },
+      { "store": "Amazon TR", "price": 13849, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+RTX+4060+Ventus+2X", "updatedAt": "2026-12-21T08:45:00+03:00" },
+      { "store": "İtopya", "price": 14199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=rtx+4060+ventus", "updatedAt": "2026-12-21T08:30:00+03:00" }
+    ]
+  },
+  {
+    "id": "gpu-rx-7700-xt-pulse",
+    "slug": "sapphire-rx-7700-xt-pulse-12gb",
+    "name": "Sapphire Radeon RX 7700 XT Pulse 12GB GDDR6",
+    "brand": "Sapphire",
+    "category": "gpu",
+    "shortDesc": "1440p (2K) oyunculukta saf kas gücü ve 12GB VRAM avantajıyla lider F/P kartı.",
+    "fpScore": 96,
+    "marketAvgPrice": 19950,
+    "specs": {
+      "VRAM": "12 GB GDDR6",
+      "Veri Yolu": "192-bit",
+      "TDP": "245W",
+      "Çıkışlar": "2x DP 2.1, 2x HDMI 2.1"
+    },
+    "compatibility": { "wattage": 245, "recommendedPsu": 700 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 20499 },
+      { "date": "01 Ara", "minPrice": 19999 },
+      { "date": "06 Ara", "minPrice": 19750 },
+      { "date": "11 Ara", "minPrice": 19299 },
+      { "date": "16 Ara", "minPrice": 18499 },
+      { "date": "21 Ara", "minPrice": 17699 }
+    ],
+    "offers": [
+      { "store": "Sinerji", "price": 17699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=RX+7700+XT+Pulse", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Tebilon", "price": 18199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.tebilon.com/arama?q=RX+7700+XT", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Hepsiburada", "price": 18999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Sapphire+RX+7700+XT+Pulse", "updatedAt": "2026-12-21T09:00:00+03:00" },
+      { "store": "Amazon TR", "price": 19490, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Sapphire+RX+7700+XT+Pulse", "updatedAt": "2026-12-21T08:50:00+03:00" }
+    ]
+  },
+  {
+    "id": "gpu-rtx-4070-super-dual",
+    "slug": "asus-dual-rtx-4070-super-evo-12gb",
+    "name": "ASUS Dual GeForce RTX 4070 SUPER EVO 12GB",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "2K Ultra + Ray Tracing + üretkenlik işleri için serin ve sessiz üst orta segment kart.",
+    "fpScore": 91,
+    "marketAvgPrice": 28490,
+    "specs": {
+      "VRAM": "12 GB GDDR6X",
+      "Veri Yolu": "192-bit",
+      "TDP": "220W",
+      "Soğutma": "Çift Axial-Tech Fan"
+    },
+    "compatibility": { "wattage": 220, "recommendedPsu": 650 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 28999 },
+      { "date": "01 Ara", "minPrice": 28499 },
+      { "date": "06 Ara", "minPrice": 27999 },
+      { "date": "11 Ara", "minPrice": 27750 },
+      { "date": "16 Ara", "minPrice": 26999 },
+      { "date": "21 Ara", "minPrice": 26299 }
+    ],
+    "offers": [
+      { "store": "İncehesap", "price": 26299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/rtx+4070+super+asus/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 26899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4070+SUPER+Dual", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Vatan Bilgisayar", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/rtx%204070%20super/", "updatedAt": "2026-12-21T08:40:00+03:00" }
+    ]
+  },
+  {
+    "id": "cpu-ryzen-5-7500f",
+    "slug": "amd-ryzen-5-7500f-am5-tray",
+    "name": "AMD Ryzen 5 7500F 3.7GHz (5.0GHz Boost) AM5",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "DDR5/AM5 platformuna geçişin tartışmasız F/P kralı. 6 çekirdek / 12 izlek.",
+    "fpScore": 98,
+    "marketAvgPrice": 6690,
+    "specs": {
+      "Soket": "AM5",
+      "Çekirdek / İzlek": "6 / 12",
+      "Boost Frekans": "5.0 GHz",
+      "Önbellek": "32 MB L3",
+      "TDP": "65W"
+    },
+    "compatibility": { "socket": "AM5", "ramType": "DDR5", "wattage": 65 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 6899 },
+      { "date": "01 Ara", "minPrice": 6750 },
+      { "date": "06 Ara", "minPrice": 6599 },
+      { "date": "11 Ara", "minPrice": 6399 },
+      { "date": "16 Ara", "minPrice": 6199 },
+      { "date": "21 Ara", "minPrice": 5899 }
+    ],
+    "offers": [
+      { "store": "Gaming.Gen.TR", "price": 5899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=Ryzen+5+7500F", "badge": "F/P Kralı", "updatedAt": "2026-12-21T09:45:00+03:00" },
+      { "store": "Sinerji", "price": 6049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=7500F", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Hepsiburada", "price": 6299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Ryzen+5+7500F", "updatedAt": "2026-12-21T09:05:00+03:00" },
+      { "store": "Trendyol", "price": 6389, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Ryzen+5+7500F", "updatedAt": "2026-12-21T08:50:00+03:00" }
+    ]
+  },
+  {
+    "id": "cpu-ryzen-7-7800x3d",
+    "slug": "amd-ryzen-7-7800x3d-am5",
+    "name": "AMD Ryzen 7 7800X3D 4.2GHz 96MB L3 AM5",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "3D V-Cache mimarisiyle rekabetçi ve AAA oyunlarda en yüksek FPS verimliliği.",
+    "fpScore": 93,
+    "marketAvgPrice": 17890,
+    "specs": {
+      "Soket": "AM5",
+      "Çekirdek / İzlek": "8 / 16",
+      "Boost Frekans": "5.0 GHz",
+      "Önbellek": "96 MB L3",
+      "TDP": "120W"
+    },
+    "compatibility": { "socket": "AM5", "ramType": "DDR5", "wattage": 120 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 18499 },
+      { "date": "01 Ara", "minPrice": 18199 },
+      { "date": "06 Ara", "minPrice": 17799 },
+      { "date": "11 Ara", "minPrice": 17499 },
+      { "date": "16 Ara", "minPrice": 16999 },
+      { "date": "21 Ara", "minPrice": 16499 }
+    ],
+    "offers": [
+      { "store": "Amazon TR", "price": 16499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Ryzen+7+7800X3D", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
+      { "store": "İtopya", "price": 16999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=7800X3D", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "İncehesap", "price": 17299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/7800x3d/", "updatedAt": "2026-12-21T09:00:00+03:00" }
+    ]
+  },
+  {
+    "id": "cpu-i5-14400f",
+    "slug": "intel-core-i5-14400f-lga1700",
+    "name": "Intel Core i5-14400F 10 Çekirdek LGA1700",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "10 çekirdekli hibrit mimari ile hem oyun hem çoklu görevde dengeli orta segment işlemci.",
+    "fpScore": 89,
+    "marketAvgPrice": 7490,
+    "specs": {
+      "Soket": "LGA1700",
+      "Çekirdek / İzlek": "10 (6P+4E) / 16",
+      "Boost Frekans": "4.7 GHz",
+      "Önbellek": "20 MB L3",
+      "TDP": "65W"
+    },
+    "compatibility": { "socket": "LGA1700", "ramType": "DDR5", "wattage": 65 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 7799 },
+      { "date": "01 Ara", "minPrice": 7599 },
+      { "date": "06 Ara", "minPrice": 7450 },
+      { "date": "11 Ara", "minPrice": 7299 },
+      { "date": "16 Ara", "minPrice": 7099 },
+      { "date": "21 Ara", "minPrice": 6849 }
+    ],
+    "offers": [
+      { "store": "Hepsiburada", "price": 6849, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=i5+14400F", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "Amazon TR", "price": 6999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=i5+14400F", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Vatan Bilgisayar", "price": 7299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/14400f/", "updatedAt": "2026-12-21T08:40:00+03:00" }
+    ]
+  },
+  {
+    "id": "mb-msi-b650m-p",
+    "slug": "msi-pro-b650m-p-am5-ddr5",
+    "name": "MSI PRO B650M-P AM5 DDR5 6000MHz+ mATX Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "4 RAM slotu, çift M.2 yuvası ve sağlam VRM yapısıyla en mantıklı AM5 anakart.",
+    "fpScore": 95,
+    "marketAvgPrice": 5290,
+    "specs": {
+      "Soket": "AM5",
+      "RAM Desteği": "4x DDR5 (6000+ MHz)",
+      "M.2 Slotu": "2x PCIe 4.0 M.2",
+      "Form Faktörü": "Micro-ATX"
+    },
+    "compatibility": { "socket": "AM5", "ramType": "DDR5" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 5499 },
+      { "date": "01 Ara", "minPrice": 5399 },
+      { "date": "06 Ara", "minPrice": 5250 },
+      { "date": "11 Ara", "minPrice": 5099 },
+      { "date": "16 Ara", "minPrice": 4899 },
+      { "date": "21 Ara", "minPrice": 4699 }
+    ],
+    "offers": [
+      { "store": "Amazon TR", "price": 4699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+PRO+B650M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "Hepsiburada", "price": 4899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+PRO+B650M-P", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "İncehesap", "price": 5049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/pro+b650m-p/", "updatedAt": "2026-12-21T08:55:00+03:00" }
+    ]
+  },
+  {
+    "id": "mb-msi-b760m-p",
+    "slug": "msi-pro-b760m-p-lga1700-ddr5",
+    "name": "MSI PRO B760M-P LGA1700 DDR5 mATX Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "Intel 12/13/14. nesil işlemciler için uygun fiyatlı DDR5 anakart çözümü.",
+    "fpScore": 88,
+    "marketAvgPrice": 4890,
+    "specs": {
+      "Soket": "LGA1700",
+      "RAM Desteği": "4x DDR5 (6800+ MHz)",
+      "M.2 Slotu": "2x PCIe 4.0 M.2",
+      "Form Faktörü": "Micro-ATX"
+    },
+    "compatibility": { "socket": "LGA1700", "ramType": "DDR5" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4999 },
+      { "date": "01 Ara", "minPrice": 4950 },
+      { "date": "06 Ara", "minPrice": 4899 },
+      { "date": "11 Ara", "minPrice": 4750 },
+      { "date": "16 Ara", "minPrice": 4599 },
+      { "date": "21 Ara", "minPrice": 4449 }
+    ],
+    "offers": [
+      { "store": "Sinerji", "price": 4449, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=MSI+PRO+B760M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Hepsiburada", "price": 4690, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+PRO+B760M-P", "updatedAt": "2026-12-21T09:00:00+03:00" }
+    ]
+  },
+  {
+    "id": "ram-kingston-32gb-ddr5",
+    "slug": "kingston-fury-beast-32gb-2x16-ddr5-6000-cl30",
+    "name": "Kingston Fury Beast 32GB (2x16GB) DDR5 6000MHz CL30",
+    "brand": "Kingston",
+    "category": "ram",
+    "shortDesc": "AMD EXPO ve Intel XMP destekli, düşük gecikmeli (CL30) tatlı nokta DDR5 kit.",
+    "fpScore": 96,
+    "marketAvgPrice": 4490,
+    "specs": {
+      "Kapasite": "32 GB (2x16 GB)",
+      "Tip": "DDR5",
+      "Hız": "6000 MHz",
+      "Gecikme": "CL30"
+    },
+    "compatibility": { "ramType": "DDR5" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4699 },
+      { "date": "01 Ara", "minPrice": 4599 },
+      { "date": "06 Ara", "minPrice": 4450 },
+      { "date": "11 Ara", "minPrice": 4299 },
+      { "date": "16 Ara", "minPrice": 4099 },
+      { "date": "21 Ara", "minPrice": 3899 }
+    ],
+    "offers": [
+      { "store": "Amazon TR", "price": 3899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+Fury+Beast+32GB+6000+CL30", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "İncehesap", "price": 4149, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/kingston+fury+32gb+ddr5/", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Trendyol", "price": 4290, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Kingston+Fury+32GB+DDR5+6000", "updatedAt": "2026-12-21T09:00:00+03:00" }
+    ]
+  },
+  {
+    "id": "ssd-kingston-nv3-1tb",
+    "slug": "kingston-nv3-1tb-pcie-4-nvme-m2",
+    "name": "Kingston NV3 1TB PCIe 4.0 NVMe M.2 SSD (6000/4000 MB/s)",
+    "brand": "Kingston",
+    "category": "ssd",
+    "shortDesc": "6000 MB/s okuma hızıyla bütçe dostu sistemlerin en çok tercih edilen Gen4 SSD'si.",
+    "fpScore": 95,
+    "marketAvgPrice": 2490,
+    "specs": {
+      "Kapasite": "1 TB",
+      "Arayüz": "PCIe 4.0 x4 NVMe",
+      "Okuma / Yazma": "6000 / 4000 MB/s",
+      "Form": "M.2 2280"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2599 },
+      { "date": "01 Ara", "minPrice": 2499 },
+      { "date": "06 Ara", "minPrice": 2449 },
+      { "date": "11 Ara", "minPrice": 2350 },
+      { "date": "16 Ara", "minPrice": 2249 },
+      { "date": "21 Ara", "minPrice": 2099 }
+    ],
+    "offers": [
+      { "store": "Hepsiburada", "price": 2099, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Kingston+NV3+1TB", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
+      { "store": "Amazon TR", "price": 2189, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+NV3+1TB", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "İtopya", "price": 2299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=kingston+nv3+1tb", "updatedAt": "2026-12-21T08:45:00+03:00" }
+    ]
+  },
+  {
+    "id": "psu-fsp-hyper-650w",
+    "slug": "fsp-hyper-80-pro-650w-bronze",
+    "name": "FSP Hyper 80+ Pro 650W 80+ Bronze Güç Kaynağı",
+    "brand": "FSP",
+    "category": "psu",
+    "shortDesc": "Güvenilir tek 12V hattı ve sessiz fanıyla RTX 4060 / 4070 sistemler için sağlam PSU.",
+    "fpScore": 92,
+    "marketAvgPrice": 2390,
+    "specs": {
+      "Güç": "650W",
+      "Sertifika": "80+ Bronze",
+      "Modülerlik": "Sabit Kablolu",
+      "Koruma": "OCP, OVP, OPP, SCP"
+    },
+    "compatibility": { "wattage": 650 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2499 },
+      { "date": "01 Ara", "minPrice": 2449 },
+      { "date": "06 Ara", "minPrice": 2390 },
+      { "date": "11 Ara", "minPrice": 2299 },
+      { "date": "16 Ara", "minPrice": 2199 },
+      { "date": "21 Ara", "minPrice": 2049 }
+    ],
+    "offers": [
+      { "store": "Gaming.Gen.TR", "price": 2049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=FSP+Hyper+650W", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Sinerji", "price": 2190, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=FSP+Hyper+650W", "updatedAt": "2026-12-21T09:05:00+03:00" }
+    ]
+  },
+  {
+    "id": "mon-asus-tuf-24-180hz",
+    "slug": "asus-tuf-gaming-vg249q3a-24-180hz-ips",
+    "name": "ASUS TUF Gaming VG249Q3A 23.8\" 180Hz 1ms Fast IPS",
+    "brand": "ASUS",
+    "category": "monitor",
+    "shortDesc": "180Hz yenileme hızı, Fast IPS panel ve %99 sRGB renk gamıyla rekabetçi F/P monitör.",
+    "fpScore": 94,
+    "marketAvgPrice": 5290,
+    "specs": {
+      "Boyut / Çözünürlük": "23.8\" 1920x1080 (FHD)",
+      "Panel": "Fast IPS",
+      "Yenileme Hızı": "180 Hz",
+      "Tepki Süresi": "1 ms (GTG)"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 5499 },
+      { "date": "01 Ara", "minPrice": 5399 },
+      { "date": "06 Ara", "minPrice": 5199 },
+      { "date": "11 Ara", "minPrice": 4999 },
+      { "date": "16 Ara", "minPrice": 4799 },
+      { "date": "21 Ara", "minPrice": 4499 }
+    ],
+    "offers": [
+      { "store": "İtopya", "price": 4499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=VG249Q3A", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Amazon TR", "price": 4799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=VG249Q3A", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Hepsiburada", "price": 4899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=VG249Q3A", "updatedAt": "2026-12-21T08:55:00+03:00" }
+    ]
+  },
+  {
+    "id": "mon-msi-27-2k-180hz",
+    "slug": "msi-g274qpf-e2-27-qhd-180hz-rapid-ips",
+    "name": "MSI G274QPF E2 27\" 2K QHD 180Hz 1ms Rapid IPS",
+    "brand": "MSI",
+    "category": "monitor",
+    "shortDesc": "2K çözünürlük, pivot ayak ve Rapid IPS panel ile 27 inçte en yüksek F/P oranı.",
+    "fpScore": 93,
+    "marketAvgPrice": 8990,
+    "specs": {
+      "Boyut / Çözünürlük": "27\" 2560x1440 (2K QHD)",
+      "Panel": "Rapid IPS",
+      "Yenileme Hızı": "180 Hz",
+      "Ergonomi": "Pivot + Yükseklik Ayarı"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 9299 },
+      { "date": "01 Ara", "minPrice": 9099 },
+      { "date": "06 Ara", "minPrice": 8899 },
+      { "date": "11 Ara", "minPrice": 8699 },
+      { "date": "16 Ara", "minPrice": 8299 },
+      { "date": "21 Ara", "minPrice": 7899 }
+    ],
+    "offers": [
+      { "store": "Hepsiburada", "price": 7899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+G274QPF+E2", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "Amazon TR", "price": 8199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+G274QPF+E2", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "Vatan Bilgisayar", "price": 8599, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/G274QPF/", "updatedAt": "2026-12-21T08:50:00+03:00" }
+    ]
+  },
+  {
+    "id": "lap-lenovo-loq-4060",
+    "slug": "lenovo-loq-15-ryzen-7-7435hs-rtx-4060-16gb",
+    "name": "Lenovo LOQ 15ARP9 Ryzen 7 7435HS 16GB 512GB RTX 4060 105W",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "%100 sRGB 144Hz ekranı ve 105W tam performans RTX 4060 ile en iyi F/P oyuncu laptopu.",
+    "fpScore": 95,
+    "marketAvgPrice": 39990,
+    "specs": {
+      "İşlemci": "Ryzen 7 7435HS",
+      "Ekran Kartı": "RTX 4060 8GB (105W)",
+      "RAM / SSD": "16GB DDR5 / 512GB NVMe",
+      "Ekran": "15.6\" FHD 144Hz %100 sRGB"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 41499 },
+      { "date": "01 Ara", "minPrice": 40499 },
+      { "date": "06 Ara", "minPrice": 39999 },
+      { "date": "11 Ara", "minPrice": 38999 },
+      { "date": "16 Ara", "minPrice": 37499 },
+      { "date": "21 Ara", "minPrice": 35999 }
+    ],
+    "offers": [
+      { "store": "Hepsiburada", "price": 35999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Lenovo+LOQ+RTX+4060", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Amazon TR", "price": 36999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Lenovo+LOQ+RTX+4060", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Trendyol", "price": 37799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Lenovo+LOQ+RTX+4060", "updatedAt": "2026-12-21T09:00:00+03:00" }
+    ]
+  },
+  {
+    "id": "pre-rtx4060-7500f",
+    "slug": "hazir-sistem-ryzen-5-7500f-rtx-4060-ddr5",
+    "name": "F/P Hazır Sistem: Ryzen 5 7500F + RTX 4060 + 16GB DDR5 + 1TB SSD",
+    "brand": "Hazır Sistem",
+    "category": "prebuilt",
+    "shortDesc": "Tek tek toplandığında ~31.900 TL tutan AM5 DDR5 sistem, hazır kampanyada 3.900 TL daha ucuz!",
+    "fpScore": 97,
+    "marketAvgPrice": 31900,
+    "specs": {
+      "İşlemci": "AMD Ryzen 5 7500F",
+      "Ekran Kartı": "RTX 4060 8GB OC",
+      "RAM / Anakart": "16GB DDR5 / B650M",
+      "SSD / PSU": "1TB Gen4 NVMe / 650W 80+"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 31499 },
+      { "date": "01 Ara", "minPrice": 30999 },
+      { "date": "06 Ara", "minPrice": 30499 },
+      { "date": "11 Ara", "minPrice": 29999 },
+      { "date": "16 Ara", "minPrice": 28999 },
+      { "date": "21 Ara", "minPrice": 27999 }
+    ],
+    "offers": [
+      { "store": "Gaming.Gen.TR", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/kategori/hazir-sistemler/", "badge": "Parçadan Ucuz", "updatedAt": "2026-12-21T09:45:00+03:00" },
+      { "store": "İncehesap", "price": 28999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/hazir-sistemler-fiyatlari/", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "İtopya", "price": 29499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/hazir-sistemler_k16", "updatedAt": "2026-12-21T09:00:00+03:00" }
+    ]
+  },
+  {
+    "id": "pre-rtx4070s-7500f",
+    "slug": "hazir-sistem-ryzen-5-7500f-rtx-4070-super-32gb",
+    "name": "2K Canavarı Hazır Sistem: Ryzen 5 7500F + RTX 4070 SUPER + 32GB DDR5",
+    "brand": "Hazır Sistem",
+    "category": "prebuilt",
+    "shortDesc": "2K Ultra oyunculuk için hazır toplanmış, parça maliyetinin ~4.500 TL altında kampanyalı sistem.",
+    "fpScore": 96,
+    "marketAvgPrice": 48500,
+    "specs": {
+      "İşlemci": "AMD Ryzen 5 7500F",
+      "Ekran Kartı": "RTX 4070 SUPER 12GB",
+      "RAM / Anakart": "32GB DDR5 6000MHz / B650M",
+      "SSD / PSU": "1TB Gen4 NVMe / 750W 80+"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 48999 },
+      { "date": "01 Ara", "minPrice": 47999 },
+      { "date": "06 Ara", "minPrice": 47499 },
+      { "date": "11 Ara", "minPrice": 46499 },
+      { "date": "16 Ara", "minPrice": 44999 },
+      { "date": "21 Ara", "minPrice": 43999 }
+    ],
+    "offers": [
+      { "store": "Sinerji", "price": 43999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/hazir-sistemler-c-2040", "badge": "Parçadan Ucuz", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 44999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/kategori/hazir-sistemler/", "updatedAt": "2026-12-21T09:15:00+03:00" }
+    ]
+  }
+]

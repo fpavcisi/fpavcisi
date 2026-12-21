@@ -99,7 +99,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
     <div>
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-b from-emerald-950/35 via-slate-950 to-slate-950">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mx-auto max-w-7xl px-4 pt-5 pb-10 sm:px-6 sm:pt-8 sm:pb-12 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
               <Sparkles className="h-3.5 w-3.5" />

@@ -13,16 +13,18 @@ import path from 'node:path';
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const REQUEST_TIMEOUT_MS = 12000;
 const DELAY_MS = 350;
-const MAX_PRODUCTS_PER_CATEGORY = 24;
+const MAX_PRODUCTS_PER_CATEGORY = 45;
 const MAX_VATAN_ITEMS_PER_CAT = 18;
+const MAX_N11_ITEMS_PER_CAT = 15;
 const MAX_ITOPYA_ITEMS_PER_CAT = 8;
 
 const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
 const VATAN_CATEGORIES = [
   { category: 'gpu', url: 'https://www.vatanbilgisayar.com/ekran-kartlari/', minPrice: 4000 },
+  { category: 'gpu', url: 'https://www.vatanbilgisayar.com/ekran-kartlari/?srt=NEW', minPrice: 4000 },
   { category: 'cpu', url: 'https://www.vatanbilgisayar.com/islemciler/', minPrice: 2500 },
-  { category: 'motherboard', url: 'https://www.vatanbilgisayar.com/anakartlar/', minPrice: 2000 },
+  { category: 'motherboard', url: 'https://www.vatanbilgisayar.com/anakart/', minPrice: 2000 },
   { category: 'ram', url: 'https://www.vatanbilgisayar.com/bilgisayar-ram-bellek/', minPrice: 800 },
   { category: 'ssd', url: 'https://www.vatanbilgisayar.com/solid-state-disk/', minPrice: 1200 },
   { category: 'psu', url: 'https://www.vatanbilgisayar.com/guc-kaynaklari-power/', minPrice: 1500 },
@@ -31,8 +33,23 @@ const VATAN_CATEGORIES = [
   { category: 'monitor', url: 'https://www.vatanbilgisayar.com/bilgisayar-monitorleri/', minPrice: 2500 },
   { category: 'keyboard', url: 'https://www.vatanbilgisayar.com/klavyeler/', minPrice: 600 },
   { category: 'mouse', url: 'https://www.vatanbilgisayar.com/mouse/', minPrice: 500 },
-  { category: 'headset', url: 'https://www.vatanbilgisayar.com/mikrofonlu-kulaklik/', minPrice: 600 },
   { category: 'laptop', url: 'https://www.vatanbilgisayar.com/notebook/', minPrice: 15000 },
+];
+
+const N11_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/ekran-karti', minPrice: 4000 },
+  { category: 'cpu', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/islemci', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/anakart', minPrice: 2000 },
+  { category: 'ram', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/bellek-ram', minPrice: 800 },
+  { category: 'ssd', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/ssd-solid-state-drive', minPrice: 1200 },
+  { category: 'psu', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/guc-kaynagi', minPrice: 1500 },
+  { category: 'case', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/bilgisayar-kasasi', minPrice: 1500 },
+  { category: 'cooling', url: 'https://www.n11.com/bilgisayar/bilgisayar-bilesenleri/sogutucu-ve-fan', minPrice: 700 },
+  { category: 'monitor', url: 'https://www.n11.com/bilgisayar/cevre-birimleri/monitor-ve-ekran', minPrice: 2500 },
+  { category: 'keyboard', url: 'https://www.n11.com/bilgisayar/cevre-birimleri/klavye', minPrice: 600 },
+  { category: 'mouse', url: 'https://www.n11.com/bilgisayar/cevre-birimleri/mouse', minPrice: 500 },
+  { category: 'headset', url: 'https://www.n11.com/bilgisayar/cevre-birimleri/oyuncu-kulakligi', minPrice: 600 },
+  { category: 'laptop', url: 'https://www.n11.com/bilgisayar/dizustu-bilgisayar', minPrice: 15000 },
 ];
 
 const ITOPYA_CATEGORIES = [
@@ -291,6 +308,54 @@ async function discoverVatanCategory(catConfig) {
 }
 
 /**
+ * N11 kategori sayfasındaki Schema.org ItemList JSON-LD verisinden stoktaki ürünleri çıkarır.
+ */
+async function discoverN11Category(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const ldMatches = [...html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+
+  for (const m of ldMatches) {
+    try {
+      const parsed = JSON.parse(m[1].trim());
+      if (parsed['@type'] !== 'ItemList' || !Array.isArray(parsed.itemListElement)) continue;
+
+      for (const entry of parsed.itemListElement) {
+        if (items.length >= MAX_N11_ITEMS_PER_CAT) break;
+        const prod = entry?.item;
+        if (!prod || !prod.name || !prod.url) continue;
+
+        const off = Array.isArray(prod.offers) ? prod.offers[0] : prod.offers;
+        const price = parsePriceNumber(off?.price) ?? parsePriceNumber(off?.lowPrice);
+        const avail = String(off?.availability || '');
+        const inStock = avail ? !/OutOfStock|Discontinued|SoldOut/i.test(avail) : true;
+        const name = decodeHtml(prod.name);
+        const url = String(off?.url || prod.url);
+
+        if (!inStock || !url.startsWith('https://www.n11.com/urun/')) continue;
+        if (!price || price < catConfig.minPrice || price > 250000) continue;
+
+        items.push({
+          store: 'N11',
+          category: catConfig.category,
+          name,
+          brand: prod.brand?.name ? decodeHtml(prod.brand.name) : detectBrand(name),
+          price,
+          url,
+          inStock: true,
+        });
+      }
+    } catch {
+      // ignore invalid JSON-LD
+    }
+  }
+
+  return items;
+}
+
+/**
  * İtopya kategori sayfasından doğrudan _u... ürün linklerini alıp JSON-LD ile canlı fiyat & stok okur.
  */
 async function discoverItopyaCategory(catConfig) {
@@ -366,6 +431,14 @@ async function main() {
   for (const cat of VATAN_CATEGORIES) {
     const found = await discoverVatanCategory(cat);
     console.log(`  [Vatan] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('N11 kategorileri taranıyor...');
+  for (const cat of N11_CATEGORIES) {
+    const found = await discoverN11Category(cat);
+    console.log(`  [N11] ${cat.category}: ${found.length} stokta ürün bulundu`);
     discovered.push(...found);
     await sleep(DELAY_MS);
   }

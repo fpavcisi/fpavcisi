@@ -7,7 +7,7 @@
     "category": "gpu",
     "shortDesc": "1080p yüksek ayarlar ve DLSS 3 Frame Generation için en popüler F/P ekran kartı.",
     "fpScore": 94,
-    "marketAvgPrice": 13199,
+    "marketAvgPrice": 24439,
     "specs": {
       "VRAM": "8 GB GDDR6",
       "Veri Yolu": "128-bit",
@@ -41,7 +41,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 13199
+        "minPrice": 22878
       }
     ],
     "offers": [
@@ -72,6 +72,24 @@
         "url": "https://www.itopya.com/msi-geforce-rtx-4060-ventus-2x-black-8gb-oc-gddr6-128-bit-ekran-karti_u23701",
         "updatedAt": "2026-12-21T13:05:00+03:00",
         "verified": false
+      },
+      {
+        "store": "N11",
+        "price": 25999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-vga-geforce-rtx-5050-8g-ventus-2x-oc-rtx5050-8gb-gddr6-128b-d-99747532",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 22878,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-nvidia-geforce-rtx-3050-ventus-2x-xs-8g-oc-8-gb-gddr6-128-bit-ekran-karti-42552508",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -600,7 +618,7 @@
     "category": "psu",
     "shortDesc": "Güvenilir tek 12V hattı ve sessiz fanıyla RTX 4060 / 4070 sistemler için sağlam PSU.",
     "fpScore": 92,
-    "marketAvgPrice": 2190,
+    "marketAvgPrice": 3161,
     "specs": {
       "Güç": "650W",
       "Sertifika": "80+ Bronze",
@@ -633,7 +651,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 2190
+        "minPrice": 3161
       }
     ],
     "offers": [
@@ -655,6 +673,15 @@
         "url": "https://www.sinerji.gen.tr/fsp-650w-hyper-80-pro-650w-80-bronze-guc-kaynagi-p-57274",
         "updatedAt": "2026-12-21T09:05:00+03:00",
         "verified": false
+      },
+      {
+        "store": "N11",
+        "price": 3161,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/fsp-hyper-80-pro-h3-650-650w-guc-kaynagi-2002356",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -1179,7 +1206,7 @@
     "category": "mouse",
     "shortDesc": "1ms Lightspeed kablosuz bağlantı, HERO sensör ve 250 saat pil ömrüyle F/P kablosuz mouse efsanesi.",
     "fpScore": 96,
-    "marketAvgPrice": 1574,
+    "marketAvgPrice": 1486,
     "specs": {
       "Bağlantı": "Kablosuz (1ms Lightspeed)",
       "Sensör": "HERO 12.000 DPI",
@@ -1209,7 +1236,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 1549
+        "minPrice": 1422
       }
     ],
     "offers": [
@@ -1231,6 +1258,15 @@
         "url": "https://www.incehesap.com/logitech-g-g305-lightspeed-910-005292-kablosuz-gaming-mouse-fiyati-63828/",
         "updatedAt": "2026-12-21T12:20:00+03:00",
         "verified": false
+      },
+      {
+        "store": "N11",
+        "price": 1422,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-g305-lightspeed-kablosuz-oyuncu-mouse-783581",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -2159,7 +2195,7 @@
     "category": "keyboard",
     "shortDesc": "Entegre bilek desteği, özel medya tuşları ve sıvı dökülmesine dayanıklı tam boyutlu klasik F/P klavye.",
     "fpScore": 93,
-    "marketAvgPrice": 1599,
+    "marketAvgPrice": 1849,
     "specs": {
       "Düzen": "Türkçe Q (Tam Boyut)",
       "Aydınlatma": "5 Bölgeli Lightsync RGB",
@@ -2189,7 +2225,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 1599
+        "minPrice": 1849
       }
     ],
     "offers": [
@@ -2202,6 +2238,15 @@
         "badge": "Süper Fırsat",
         "updatedAt": "2026-12-21T12:40:00+03:00",
         "verified": false
+      },
+      {
+        "store": "N11",
+        "price": 1849,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-g213-prodigy-920-008094-usb-kablolu-rgb-aydinlatmali-oyuncu-turkce-q-klavye-61097",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -2940,7 +2985,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 32899,
+    "marketAvgPrice": 33654,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -2960,6 +3005,15 @@
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 34409,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-dual-rtx5060-o8g-nvidia-geforce-rtx-5060-8gb-gddr7-128bit-o-81357108",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -4108,7 +4162,7 @@
     "category": "ram",
     "shortDesc": "CORSAIR Vengeance 16GB 6000MHz CL38 DDR5 EXPO/XMP Single Kit Ram için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 18337,
+    "marketAvgPrice": 16299,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6000 MHz",
@@ -4202,14 +4256,14 @@
     "category": "psu",
     "shortDesc": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Siyah Kablosuz Gaming Mouse için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 8104,
+    "marketAvgPrice": 8899,
     "specs": {
       "Sensör": "42.000 DPI"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4923
+        "minPrice": 8899
       }
     ],
     "offers": [
@@ -6816,7 +6870,7 @@
     "category": "psu",
     "shortDesc": "MSI MAG A550BNL 550W 80 PLUS BRONZE GÜÇ KAYNAĞI için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 3834,
+    "marketAvgPrice": 3641,
     "specs": {
       "Güç": "550W"
     },
@@ -6845,6 +6899,15 @@
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/msi-mag-a750bn-pcie5-ii-750w-80-plus-bronze-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 3254,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-mag-a550bnl-550w-80-bronz-guc-kaynagi-63599094",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -7070,14 +7133,14 @@
     "category": "case",
     "shortDesc": "MSI MAG FORGE 121A B75 AIRFLOW PCIE5 750W 80 PLUS BRONZE RGB FANLI ATX KASA için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 5419,
+    "marketAvgPrice": 5112,
     "specs": {
       "Güç": "750W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5299
+        "minPrice": 4499
       }
     ],
     "offers": [
@@ -7099,6 +7162,15 @@
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/msi-mag-forge-121a-b75-ii-airflow-750w-80-plus-bronze-rgb-fanli-atx-kasa.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 4499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-forge-121a-b75-750w-bronz-pcie5-gaming-kasa-82480783",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -7679,7 +7751,7 @@
     "category": "monitor",
     "shortDesc": "LG 27\" ULTRAGEAR 27G610A-B 1Ms 200Hz QHD IPS GAMING MONITOR için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 10300,
+    "marketAvgPrice": 10404,
     "specs": {
       "Yenileme Hızı": "200 Hz"
     },
@@ -7699,6 +7771,15 @@
         "url": "https://www.vatanbilgisayar.com/lg-27-ultragear-27g610a-b-1ms-200hz-qhd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 10508,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lg-ultragear-g6-27-27g610a-b-200hz-1ms-gtg-qhd-ips-pivot-srgb-99-vesa-displayhdr-400-gaming-monitor-119647755",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -9180,26 +9261,26 @@
     "category": "laptop",
     "shortDesc": "MacBook Air MDHH4TU/A M5 16Gb-512Gb Ssd-Liquid Retina-13.6inc-Gök Mavisi için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 85000,
+    "marketAvgPrice": 77999,
     "specs": {
       "Kapasite": "16GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 85000
+        "minPrice": 77999
       }
     ],
     "offers": [
       {
         "store": "Vatan Bilgisayar",
-        "price": 85000,
+        "price": 77999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/macbook-air-mdhh4tu-a-m5-16gb-512gb-ssd-liquid-retina-13-6inc-gok-mavisi.html",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   },
@@ -9417,6 +9498,4921 @@
         "url": "https://www.vatanbilgisayar.com/casper-nirvana-x600-7-nesil-ryzen-5-7430u-8gb-500gb-ssd-15-6inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-h610m-e-ddr4-intel-h610-",
+    "slug": "msi-pro-h610m-e-ddr4-intel-h610-soket-1700-3200mhz-oc-m-2-anakart",
+    "name": "MSI PRO H610M-E DDR4 Intel H610 Soket 1700 3200MHz(OC) M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI PRO H610M-E DDR4 Intel H610 Soket 1700 3200MHz(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3929,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3579
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 4279,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-pro-h610m-e-ddr4-3200-oc-soket-1700-m-2-hdmi-vga-usb3-2-1-matx-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3579,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-pro-h610m-g-intel-h610-soket-1700-ddr4-3200mhz-oc-m-2-anakart.html",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-a620am-b-evo-amd-a620-am",
+    "slug": "msi-pro-a620am-b-evo-amd-a620-am5-ddr5-6800mhz-matx-anakart",
+    "name": "MSI PRO A620AM-B EVO AMD A620 AM5 DDR5 6800MHz mATX Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI PRO A620AM-B EVO AMD A620 AM5 DDR5 6800MHz mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4669,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6800 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4669
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 4669,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-pro-a620am-b-evo-amd-a620-am5-ddr5-6800mhz-matx-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-a520m-a-pro-amd-a520-soket-a",
+    "slug": "msi-a520m-a-pro-amd-a520-soket-am4-ddr4-4600-mhz-oc-m-2-anakart",
+    "name": "MSI A520M-A PRO Amd A520 Soket AM4 DDR4 4600 MHz(OC) M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI A520M-A PRO Amd A520 Soket AM4 DDR4 4600 MHz(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3189,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "4600 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2999
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3379,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-a520m-a-pro-amd-a520-soket-am4-ddr4-4600-mhz-oc-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 2999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-a520m-a-pro-amd-a520-4600-mhz-oc-ddr4-soket-am4-matx-anakart-1573495",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-b650m-r-amd-b650m-sok",
+    "slug": "asus-prime-b650m-r-amd-b650m-soket-am5-matx-ddr5-7000mhz-oc-m-2-anakart",
+    "name": "ASUS PRIME B650M-R AMD B650M Soket AM5 mATX DDR5 7000MHz (OC) M.2 Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "shortDesc": "ASUS PRIME B650M-R AMD B650M Soket AM5 mATX DDR5 7000MHz (OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6719,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "7000 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6719
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 6719,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-b650m-r-amd-b650m-soket-am5-matx-ddr5-7000mhz-oc-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-a620m-k-6400mhz-oc-dd",
+    "slug": "asus-prime-a620m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart",
+    "name": "ASUS PRIME A620M-K 6400MHz(OC) DDR5 Soket AM5 M.2 HDMI VGA mATX Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "shortDesc": "ASUS PRIME A620M-K 6400MHz(OC) DDR5 Soket AM5 M.2 HDMI VGA mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5599,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6400 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5599
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 5599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-a620m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-b850m-e-evo-amd-b850-sok",
+    "slug": "msi-pro-b850m-e-evo-amd-b850-soket-am5-ddr5-8200mhz-oc-m-2-anakart",
+    "name": "MSI PRO B850M-E EVO AMD B850 Soket AM5 DDR5 8200MHZ(OC) M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI PRO B850M-E EVO AMD B850 Soket AM5 DDR5 8200MHZ(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8239,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "8200 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 8239
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 8239,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-pro-b850m-e-evo-amd-b850-soket-am5-ddr5-8200mhz-oc-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-h610m-k-argb-5600mhz-",
+    "slug": "asus-prime-h610m-k-argb-5600mhz-ddr5-soket-1700-m-2-hdmi-vga-matx-anakar",
+    "name": "ASUS PRIME H610M-K ARGB 5600MHz DDR5 Soket 1700 M.2 HDMI VGA mATX Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "shortDesc": "ASUS PRIME H610M-K ARGB 5600MHz DDR5 Soket 1700 M.2 HDMI VGA mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3749,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "5600 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3749
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3749,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-h610m-k-argb-5600mhz-ddr5-soket-1700-m-2-hdmi-vga-matx-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-b650m-b-amd-b650-soket-a",
+    "slug": "msi-pro-b650m-b-amd-b650-soket-am5-ddr5-6800mhz-oc-m-2-anakart",
+    "name": "MSI PRO B650M-B AMD B650 Soket AM5 DDR5 6800MHz (OC) M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI PRO B650M-B AMD B650 Soket AM5 DDR5 6800MHz (OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6199,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6800 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6199
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 6199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-pro-b650m-b-amd-b650-soket-am5-ddr5-6800mhz-oc-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-a520m-r-amd-a520-soke",
+    "slug": "asus-prime-a520m-r-amd-a520-soket-am4-ryzen-ddr4-5100mhz-o-c-m-2-anakart",
+    "name": "ASUS PRIME A520M-R AMD A520 Soket AM4 Ryzen DDR4 5100MHz (O.C.) M.2 Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "shortDesc": "ASUS PRIME A520M-R AMD A520 Soket AM4 Ryzen DDR4 5100MHz (O.C.) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3806,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "5100 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3659
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3659,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-a520m-r-amd-a520-soket-am4-ryzen-ddr4-5100mhz-o-c-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3879,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-a520m-k-argb-a520-soket-am4-amd-ryzen-ddr4-5100mhz-o-c-m-2-anakart.html",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3879,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-a520m-k-a520-soket-am4-amd-ryzen-ddr4-4600mhz-o-c-m-2-anakart.html",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-h610m-k-d4-argb-intel",
+    "slug": "asus-prime-h610m-k-d4-argb-intel-h610-lga1700-ddr4-3200-hdmi-m-2-anakart",
+    "name": "ASUS PRIME H610M-K D4 ARGB Intel H610 LGA1700 DDR4 3200 HDMI M.2 Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "shortDesc": "ASUS PRIME H610M-K D4 ARGB Intel H610 LGA1700 DDR4 3200 HDMI M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4925,
+    "specs": {
+      "Soket": "LGA1700",
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4740
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 5109,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-h610m-k-d4-argb-intel-h610-lga1700-ddr4-3200-hdmi-m2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 4740,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-prime-h610m-k-d4-argb-intel-h610-5600-mhz-oc-ddr4-lga1700-matx-anakart-51178706",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-x870-gaming-plus-wifi-amd-x8",
+    "slug": "msi-x870-gaming-plus-wifi-amd-x870-soket-am5-ddr5-8200mhz-oc-m-2-anakart",
+    "name": "MSI X870 GAMING PLUS WIFI AMD X870 Soket AM5 DDR5 8200MHZ(OC) M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI X870 GAMING PLUS WIFI AMD X870 Soket AM5 DDR5 8200MHZ(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 14869,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "8200 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 14869
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 14869,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-x870-gaming-plus-wifi-amd-x870-soket-am5-ddr5-8200mhz-oc-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-mpg-b550-gaming-plus-amd-b55",
+    "slug": "msi-mpg-b550-gaming-plus-amd-b550-soket-am4-ddr4-4400-oc-m-2-anakart",
+    "name": "MSI MPG B550 GAMING PLUS Amd B550 Soket AM4 DDR4 4400(OC) M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI MPG B550 GAMING PLUS Amd B550 Soket AM4 DDR4 4400(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7270,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5560
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 8979,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-mpg-b550-gaming-plus-amd-b550-socket-am4-ddr4-4400-oc-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 5560,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-b550m-pro-vdh-amd-b550-4400-mhz-oc-ddr4-soket-am4-matx-anakart-1725773",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asrock-a520m-hvs-amd-a520m-soket",
+    "slug": "asrock-a520m-hvs-amd-a520m-soket-am4-ddr4-4600mhz-oc-m-2-matx-anakart",
+    "name": "ASROCK A520M HVS AMD A520M Soket AM4 DDR4 4600MHz (OC) M.2 mATX Anakart",
+    "brand": "AMD",
+    "category": "motherboard",
+    "shortDesc": "ASROCK A520M HVS AMD A520M Soket AM4 DDR4 4600MHz (OC) M.2 mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3349,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "4600 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3349
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 3349,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asrock-a520m-hvs-amd-a520m-soket-am4-ddr4-4600mhz-oc-m-2-matx-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-b550m-b-amd-b550-soket-a",
+    "slug": "msi-pro-b550m-b-amd-b550-soket-am4-ddr4-4400mhz-m-2-anakart",
+    "name": "MSI PRO B550M-B AMD B550 Soket AM4 DDR4 4400MHz M.2 Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "MSI PRO B550M-B AMD B550 Soket AM4 DDR4 4400MHz M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5659,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "4400 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4649
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 4649,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-pro-b550m-b-amd-b550-soket-am4-ddr4-4400mhz-m-2-anakart.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 6669,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-b550m-pro-vdh-amd-b550-soket-am4-ddr4-4400-o-c-m-2-anakart.html",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5060-8g-shadow-2",
+    "slug": "msi-geforce-rtx-5060-8g-shadow-2x-oc-gddr7-dlss-4-128-bit-ekran-karti",
+    "name": "Msı Geforce Rtx 5060 8g Shadow 2x Oc Gddr7 Dlss 4 128 Bit Ekran Kartı",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "Msı Geforce Rtx 5060 8g Shadow 2x Oc Gddr7 Dlss 4 128 Bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 33479,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 33479
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 33479,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-geforce-rtx-5060-8g-shadow-2x-oc-gddr7-dlss-4-128-bit-ekran-karti-140674570",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-palit-geforce-rtx5070-infinity-3",
+    "slug": "palit-geforce-rtx5070-infinity-3-12gb-192bit-gddr7-ekran-karti-ne",
+    "name": "Palit Geforce Rtx5070 Infinity 3 12gb 192bit Gddr7 Ekran Kartı Ne",
+    "brand": "Palit",
+    "category": "gpu",
+    "shortDesc": "Palit Geforce Rtx5070 Infinity 3 12gb 192bit Gddr7 Ekran Kartı Ne için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 62995,
+    "specs": {
+      "Marka": "Palit",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 62995
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 62995,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/palit-geforce-rtx5070-infinity-3-12gb-192bit-gddr7-ekran-karti-ne-73824427",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-xfx-swift-radeon-rx-9060-xt-gami",
+    "slug": "xfx-swift-radeon-rx-9060-xt-gaming-dual-oc-16gb-gddr6-128bit-amd-ekran-k",
+    "name": "Xfx Swıft Radeon Rx 9060 Xt Gamıng Dual Oc 16gb Gddr6 128bit Amd Ekran Kartı",
+    "brand": "XFX",
+    "category": "gpu",
+    "shortDesc": "Xfx Swıft Radeon Rx 9060 Xt Gamıng Dual Oc 16gb Gddr6 128bit Amd Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 43699,
+    "specs": {
+      "VRAM": "16GB GDDR6"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 43699
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 43699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/xfx-swift-radeon-rx-9060-xt-gaming-dual-oc-16gb-gddr6-128bit-amd-ekran-karti-131466669",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-gigabyte-geforce-rtx-5060-ti-win",
+    "slug": "gigabyte-geforce-rtx-5060-ti-windforce-oc-8gb-dlss-4-128-bit-gddr7-ekran",
+    "name": "Gigabyte Geforce Rtx 5060 Ti Windforce Oc 8gb Dlss 4 128 Bit Gddr7 Ekran Kartı",
+    "brand": "Gigabyte",
+    "category": "gpu",
+    "shortDesc": "Gigabyte Geforce Rtx 5060 Ti Windforce Oc 8gb Dlss 4 128 Bit Gddr7 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 37899,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 37899
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 37899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gigabyte-geforce-rtx-5060-ti-windforce-oc-8gb-dlss-4-128-bit-gddr7-ekran-karti-84381711",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-turbox-amd-radeon-rx560-4-gb-gdd",
+    "slug": "turbox-amd-radeon-rx560-4-gb-gddr5-128-bit-ekran-karti",
+    "name": "Turbox AMD Radeon RX560 4 GB GDDR5 128 Bit Ekran Kartı",
+    "brand": "Turbox",
+    "category": "gpu",
+    "shortDesc": "Turbox AMD Radeon RX560 4 GB GDDR5 128 Bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5579,
+    "specs": {
+      "VRAM": "4 GB GDDR5"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5579
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5579,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/turbox-amd-radeon-rx560-4-gb-gddr5-128-bit-ekran-karti-43586452",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-rtx-5050-dual-oc-edition-du",
+    "slug": "asus-rtx-5050-dual-oc-edition-dual-rtx5050-o8g-128-bit-gddr6-8-gb-ekran-",
+    "name": "Asus RTX 5050 Dual OC Edition DUAL-RTX5050-O8G 128 Bit GDDR6 8 GB Ekran Kartı",
+    "brand": "Asus",
+    "category": "gpu",
+    "shortDesc": "Asus RTX 5050 Dual OC Edition DUAL-RTX5050-O8G 128 Bit GDDR6 8 GB Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 26419,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 26419
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 26419,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-rtx-5050-dual-oc-edition-dual-rtx5050-o8g-128-bit-gddr6-8-gb-ekran-karti-96635533",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5060ti-8g-gaming",
+    "slug": "msi-geforce-rtx-5060ti-8g-gaming-oc-gddr7-128bit-dx12-dlss-4",
+    "name": "Msı Geforce Rtx 5060tı 8g Gamıng Oc Gddr7 128bit Dx12 Dlss 4",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "Msı Geforce Rtx 5060tı 8g Gamıng Oc Gddr7 128bit Dx12 Dlss 4 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 38495,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 38495
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 38495,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-geforce-rtx-5060ti-8g-gaming-oc-gddr7-128bit-dx12-dlss-4-84570610",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-zotac-rtx-5080-gaming-solid-core",
+    "slug": "zotac-rtx-5080-gaming-solid-core-oc-zt-b50800j2-10p-256-bit-gddr7-16-gb-",
+    "name": "Zotac Rtx 5080 Gaming Solid Core Oc Zt-b50800j2-10p 256 Bit Gddr7 16 Gb Ekran Kartı",
+    "brand": "Zotac",
+    "category": "gpu",
+    "shortDesc": "Zotac Rtx 5080 Gaming Solid Core Oc Zt-b50800j2-10p 256 Bit Gddr7 16 Gb Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 130999,
+    "specs": {
+      "Marka": "Zotac",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 130999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 130999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zotac-rtx-5080-gaming-solid-core-oc-zt-b50800j2-10p-256-bit-gddr7-16-gb-ekran-karti-149878522",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5060-8gb-shadow-",
+    "slug": "msi-geforce-rtx-5060-8gb-shadow-2x-oc-gddr7-128bit-dx12-gaming-aeae1msi0",
+    "name": "Msı Geforce Rtx 5060 8gb Shadow 2x Oc Gddr7 128bit Dx12 Gaming Aeae1msı0214",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "Msı Geforce Rtx 5060 8gb Shadow 2x Oc Gddr7 128bit Dx12 Gaming Aeae1msı0214 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 34409,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 34409
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 34409,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-geforce-rtx-5060-8gb-shadow-2x-oc-gddr7-128bit-dx12-gaming-aeae1msi0214-83340442",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-gainward-geforce-rtx-5070-python",
+    "slug": "gainward-geforce-rtx-5070-python-iii-oc-12gb-gddr7-192-bit-ekran-karti-n",
+    "name": "Gainward GeForce RTX 5070 Python III OC 12GB GDDR7 192 Bit Ekran Kartı (NE75070S19K9-GB2050T)",
+    "brand": "Gainward",
+    "category": "gpu",
+    "shortDesc": "Gainward GeForce RTX 5070 Python III OC 12GB GDDR7 192 Bit Ekran Kartı (NE75070S19K9-GB2050T) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 61999,
+    "specs": {
+      "VRAM": "12GB GDDR7"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 61999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 61999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gainward-geforce-rtx-5070-python-iii-oc-12gb-gddr7-192-bit-ekran-karti-ne75070s19k9-gb2050t-118804778",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-gigabyte-geforce-rtx-3050-windfo",
+    "slug": "gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-dlss-3-96-bit-gddr6-ekran-",
+    "name": "Gigabyte Geforce Rtx 3050 Windforce Oc V2 6gb Dlss 3 96 Bit Gddr6 Ekran Kartı",
+    "brand": "Gigabyte",
+    "category": "gpu",
+    "shortDesc": "Gigabyte Geforce Rtx 3050 Windforce Oc V2 6gb Dlss 3 96 Bit Gddr6 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 18864,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 18864
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 18864,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-dlss-3-96-bit-gddr6-ekran-karti-78445164",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5050-8gb-gaming-",
+    "slug": "msi-geforce-rtx-5050-8gb-gaming-oc-gddr6-128bit-dx12-gaming-ekran-kart",
+    "name": "MSI GeForce RTX 5050 8GB GAMING OC GDDR6 128Bit DX12 Gaming Ekran Kart",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "MSI GeForce RTX 5050 8GB GAMING OC GDDR6 128Bit DX12 Gaming Ekran Kart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 26969,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 26969
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 26969,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-geforce-rtx-5050-8gb-gaming-oc-gddr6-128bit-dx12-gaming-ekran-kart-111168490",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5600-3-5-ghz-am4-32-",
+    "slug": "amd-ryzen-5-5600-3-5-ghz-am4-32-mb-cache-65-w-i-slemci-tray",
+    "name": "AMD Ryzen 5 5600 3.5 GHz AM4 32 MB Cache 65 W İşlemci Tray",
+    "brand": "Amd",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen 5 5600 3.5 GHz AM4 32 MB Cache 65 W İşlemci Tray için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6611,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4749
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-5-5600-35-ghz-am4-32-mb-cache-65-w-islemci-tray-22924872",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 8800,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-7-5700x-34-ghz-am4-36-mb-cache-65-w-islemci-tray-22171531",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 6895,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-5-5600x-100-100000065-37-ghz-soket-am4-32-mb-cache-65-w-islemci-tray-1734385",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 4749,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-5-5500-36-ghz-am4-16-mb-cache-65-w-islemci-tray-20753827",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-7800x3d-4-2-ghz-am5-",
+    "slug": "amd-ryzen-7-7800x3d-4-2-ghz-am5-96-mb-cache-120-w-i-slemci-tray",
+    "name": "AMD Ryzen 7 7800X3D 4.2 GHz AM5 96 MB Cache 120 W İşlemci Tray",
+    "brand": "Amd",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen 7 7800X3D 4.2 GHz AM5 96 MB Cache 120 W İşlemci Tray için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 19389,
+    "specs": {
+      "Soket": "AM5",
+      "Güç": "120W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 15779
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 15779,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-7-7800x3d-42-ghz-am5-96-mb-cache-120-w-islemci-tray-44584446",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 22999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-7-9800x3d-520-ghz-am5-96-mb-v-cache-120-w-tray-islemci-64450368",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i5-14400f-2-50-ghz-20",
+    "slug": "intel-core-i5-14400f-2-50-ghz-20-mb-100-w-tray-i-slemci",
+    "name": "Intel Core i5-14400F 2.50 GHz 20 MB 100 W Tray İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i5-14400F 2.50 GHz 20 MB 100 W Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6998,
+    "specs": {
+      "Güç": "100W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6998
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6998,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-i5-14400f-250-ghz-20-mb-100-w-tray-islemci-57462283",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i5-14400-4-7-ghz-20-m",
+    "slug": "intel-core-i5-14400-4-7-ghz-20-mb-1700-tray-kutusuz-fansiz-i-slemci",
+    "name": "Intel Core i5-14400 4.7 Ghz 20 Mb 1700 Tray Kutusuz Fansız İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i5-14400 4.7 Ghz 20 Mb 1700 Tray Kutusuz Fansız İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 9440,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 9440
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 9440,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-i5-14400-47-ghz-20-mb-1700-tray-kutusuz-fansiz-islemci-55669008",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i5-12400-2-5-ghz-lga1",
+    "slug": "intel-core-i5-12400-2-5-ghz-lga1700-18-mb-cache-65-w-i-slemci-tray",
+    "name": "Intel Core i5-12400 2.5 GHz LGA1700 18 MB Cache 65 W İşlemci Tray",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i5-12400 2.5 GHz LGA1700 18 MB Cache 65 W İşlemci Tray için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 12183,
+    "specs": {
+      "Soket": "LGA1700"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 8370
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 8370,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-i5-12400-25-ghz-lga1700-18-mb-cache-65-w-islemci-tray-2798048",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 15995,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-i7-14700f-21-ghz-lga1700-33-mb-cache-65-w-islemci-tray-fansiz-53106206",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-msi-pro-a620am-b-evo-amd-am5-ddr",
+    "slug": "msi-pro-a620am-b-evo-amd-am5-ddr5-6800-oc-hdmi-vga-m2-matx-anakart",
+    "name": "Msı Pro A620am-b Evo Amd Am5 Ddr5 6800 Oc Hdmı Vga M2 Matx Anakart",
+    "brand": "Msi",
+    "category": "cpu",
+    "shortDesc": "Msı Pro A620am-b Evo Amd Am5 Ddr5 6800 Oc Hdmı Vga M2 Matx Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4907,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4907
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4907,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-pro-a620am-b-evo-amd-am5-ddr5-6800-oc-hdmi-vga-m2-matx-anakart-149854754",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i7-4790-3-6-ghz-lga11",
+    "slug": "intel-core-i7-4790-3-6-ghz-lga1150-8-mb-cache-84-w-i-slemci-tray",
+    "name": "Intel Core i7-4790 3.6 GHz LGA1150 8 MB Cache 84 W İşlemci Tray",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i7-4790 3.6 GHz LGA1150 8 MB Cache 84 W İşlemci Tray için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2789,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2789
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2789,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-i7-4790-36-ghz-lga1150-8-mb-cache-84-w-islemci-tray-29148207",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-9850x3d-8-core-4-70-",
+    "slug": "amd-ryzen-7-9850x3d-8-core-4-70-5-60ghz-104mb-cache-120w-am5-soket-tray-",
+    "name": "Amd Ryzen 7 9850x3d 8 Core, 4,70-5.60ghz, 104mb Cache, 120w, Am5 Soket, Tray, Dahili Grafik Var, Fan Yok",
+    "brand": "Diğer",
+    "category": "cpu",
+    "shortDesc": "Amd Ryzen 7 9850x3d 8 Core, 4,70-5.60ghz, 104mb Cache, 120w, Am5 Soket, Tray, Dahili Grafik Var, Fan Yok için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 27460,
+    "specs": {
+      "Soket": "AM5",
+      "Güç": "120W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 27460
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 27460,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/amd-ryzen-7-9850x3d-8-core-470-560ghz-104mb-cache-120w-am5-soket-tray-dahili-grafik-var-fan-yok-119170878",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-245kf-3-6-ghz",
+    "slug": "intel-core-ultra-5-245kf-3-6-ghz-lga1851-24-mb-cache-125-w-box-i-slemci",
+    "name": "Intel Core Ultra 5 245KF 3.6 GHz LGA1851 24 MB Cache 125 W Box İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core Ultra 5 245KF 3.6 GHz LGA1851 24 MB Cache 125 W Box İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8690,
+    "specs": {
+      "Soket": "LGA1851",
+      "Güç": "125W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 8690
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 8690,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-ultra-5-245kf-36-ghz-lga1851-24-mb-cache-125-w-box-islemci-63908542",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i5-14600k-3-5-ghz-lga",
+    "slug": "intel-core-i5-14600k-3-5-ghz-lga1700-24-mb-cache-125-w-i-slemci-tray",
+    "name": "Intel Core i5-14600K 3.5 GHz LGA1700 24 MB Cache 125 W İşlemci Tray",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i5-14600K 3.5 GHz LGA1700 24 MB Cache 125 W İşlemci Tray için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 12159,
+    "specs": {
+      "Soket": "LGA1700",
+      "Güç": "125W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 12159
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 12159,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-core-i5-14600k-35-ghz-lga1700-24-mb-cache-125-w-islemci-tray-44767555",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-a520m-k-argb-am4-ddr4",
+    "slug": "asus-prime-a520m-k-argb-am4-ddr4-5100-oc-mhz-matx-gaming-oyuncu-aaaa10as",
+    "name": "Asus Prime A520m-k Argb Am4 Ddr4 5100 Oc Mhz Matx Gaming Oyuncu Aaaa10asu0023",
+    "brand": "Asus",
+    "category": "motherboard",
+    "shortDesc": "Asus Prime A520m-k Argb Am4 Ddr4 5100 Oc Mhz Matx Gaming Oyuncu Aaaa10asu0023 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3245,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3245
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3245,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-prime-a520m-k-argb-am4-ddr4-5100-oc-mhz-matx-gaming-oyuncu-aaaa10asu0023-133368634",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-gigabyte-a520m-k-v2-amd-a520-510",
+    "slug": "gigabyte-a520m-k-v2-amd-a520-5100-mhz-oc-ddr4-soket-am4-matx-anakart",
+    "name": "Gigabyte A520M K V2 AMD A520 5100 MHz (OC) DDR4 Soket AM4 mATX Anakart",
+    "brand": "Gigabyte",
+    "category": "motherboard",
+    "shortDesc": "Gigabyte A520M K V2 AMD A520 5100 MHz (OC) DDR4 Soket AM4 mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2719,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "5100 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2719
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2719,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gigabyte-a520m-k-v2-amd-a520-5100-mhz-oc-ddr4-soket-am4-matx-anakart-35118825",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-turbox-h510-ddr4-m2-hdmi-vga-ses",
+    "slug": "turbox-h510-ddr4-m2-hdmi-vga-ses-ethernet-10-11-nesil-1200-pin-anakart",
+    "name": "Turbox H510 Ddr4 M2 Hdmı Vga Ses Ethernet 10.11.nesil 1200 Pin Anakart",
+    "brand": "Turbox",
+    "category": "motherboard",
+    "shortDesc": "Turbox H510 Ddr4 M2 Hdmı Vga Ses Ethernet 10.11.nesil 1200 Pin Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3218,
+    "specs": {
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3218
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3218,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/turbox-h510-ddr4-m2-hdmi-vga-ses-ethernet-1011nesil-1200-pin-anakart-96397858",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-turbox-workprof-r-h110-intel-h11",
+    "slug": "turbox-workprof-r-h110-intel-h110-2133-mhz-ddr4-soket-1151-hdmi-vga-mana",
+    "name": "Turbox WorkProf R H110 Intel H110 2133 MHz DDR4 Soket 1151 HDMI VGA mAnakart",
+    "brand": "Turbox",
+    "category": "motherboard",
+    "shortDesc": "Turbox WorkProf R H110 Intel H110 2133 MHz DDR4 Soket 1151 HDMI VGA mAnakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2837,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "2133 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2837
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2837,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/turbox-workprof-r-h110-intel-h110-2133-mhz-ddr4-soket-1151-hdmi-vga-manakart-1594109",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-dragos-b450m-dragmode-ddr4-3200m",
+    "slug": "dragos-b450m-dragmode-ddr4-3200mhz-usb-3-0-m2-hdmi-vga-ses-ethernet-am4-",
+    "name": "Dragos B450m Dragmode Ddr4 3200mhz Usb 3.0 M2 Hdmı Vga Ses Ethernet Am4 Amd Anakart",
+    "brand": "Dragos",
+    "category": "motherboard",
+    "shortDesc": "Dragos B450m Dragmode Ddr4 3200mhz Usb 3.0 M2 Hdmı Vga Ses Ethernet Am4 Amd Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3192,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3192
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3192,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/dragos-b450m-dragmode-ddr4-3200mhz-usb-30-m2-hdmi-vga-ses-ethernet-am4-amd-anakart-111249610",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-gigabyte-b850m-force-amd-am5-ddr",
+    "slug": "gigabyte-b850m-force-amd-am5-ddr5-micro-atx-anakart",
+    "name": "Gigabyte B850M Force AMD AM5 DDR5 Micro ATX Anakart",
+    "brand": "Gigabyte",
+    "category": "motherboard",
+    "shortDesc": "Gigabyte B850M Force AMD AM5 DDR5 Micro ATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7075,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7075
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7075,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gigabyte-b850m-force-amd-am5-ddr5-micro-atx-anakart-110380792",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-b550-gaming-wifi-am4-ddr4-48",
+    "slug": "msi-b550-gaming-wifi-am4-ddr4-4866-oc-hdmi-dp-2x-m-2-usb-10gbps-1g-lan-w",
+    "name": "Msı B550 Gamıng Wıfı Am4 Ddr4 4866 Oc Hdmı Dp 2x M.2 Usb 10gbps 1g Lan Wıfı 5 Atx",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "Msı B550 Gamıng Wıfı Am4 Ddr4 4866 Oc Hdmı Dp 2x M.2 Usb 10gbps 1g Lan Wıfı 5 Atx için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7612,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7612
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7612,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-b550-gaming-wifi-am4-ddr4-4866-oc-hdmi-dp-2x-m2-usb-10gbps-1g-lan-wifi-5-atx-119171475",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-colorful-battle-ax-b650m-white-w",
+    "slug": "colorful-battle-ax-b650m-white-wifi-v15-ddr5-7600mhz-matx-gaming-aaaa11c",
+    "name": "Colorful Battle Ax B650m-whıte Wıfı V15 Ddr5 7600mhz Matx Gaming Aaaa11clf0010",
+    "brand": "Diğer",
+    "category": "motherboard",
+    "shortDesc": "Colorful Battle Ax B650m-whıte Wıfı V15 Ddr5 7600mhz Matx Gaming Aaaa11clf0010 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8108,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "7600 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 8108
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 8108,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/colorful-battle-ax-b650m-white-wifi-v15-ddr5-7600mhz-matx-gaming-aaaa11clf0010-82581055",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-gigabyte-b760m-d3hp-wifi6-4xddr5",
+    "slug": "gigabyte-b760m-d3hp-wifi6-4xddr5-2xm-2-dp-hdmi-vga-wi-fi-6e-bluetooth-v5",
+    "name": "Gıgabyte B760m D3hp Wıfı6, 4xddr5, 2xm.2, Dp, Hdmı, Vga, Wi-fi 6e, Bluetooth V5.3, 12-13.14.nesil, L",
+    "brand": "Gigabyte",
+    "category": "motherboard",
+    "shortDesc": "Gıgabyte B760m D3hp Wıfı6, 4xddr5, 2xm.2, Dp, Hdmı, Vga, Wi-fi 6e, Bluetooth V5.3, 12-13.14.nesil, L için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6034,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6034
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6034,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gigabyte-b760m-d3hp-wifi6-4xddr5-2xm2-dp-hdmi-vga-wi-fi-6e-bluetooth-v53-12-1314nesil-l-131120769",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-h610m-s-ddr4-ii-soket-17",
+    "slug": "msi-pro-h610m-s-ddr4-ii-soket-1700-ddr4-3200-oc-hdmi-m-2-5gbps-1x-1g-lan",
+    "name": "Msı Pro H610m-s Ddr4 Iı Soket 1700 Ddr4 3200 Oc Hdmı M.2 5gbps 1x 1g Lan Matx",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "Msı Pro H610m-s Ddr4 Iı Soket 1700 Ddr4 3200 Oc Hdmı M.2 5gbps 1x 1g Lan Matx için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4277,
+    "specs": {
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4277
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4277,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-pro-h610m-s-ddr4-ii-soket-1700-ddr4-3200-oc-hdmi-m2-5gbps-1x-1g-lan-matx-146549089",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-b650m-r-90mb1h30-m0ea",
+    "slug": "asus-prime-b650m-r-90mb1h30-m0eay0-7200-mhz-ddr5-am5-lga1718-matx-anakar",
+    "name": "Asus Prime B650M-R 90MB1H30-M0EAY0 7200 MHz DDR5 AM5 (LGA1718) Matx Anakart",
+    "brand": "Asus",
+    "category": "motherboard",
+    "shortDesc": "Asus Prime B650M-R 90MB1H30-M0EAY0 7200 MHz DDR5 AM5 (LGA1718) Matx Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6359,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "7200 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6359
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6359,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-prime-b650m-r-90mb1h30-m0eay0-7200-mhz-ddr5-am5-lga1718-matx-anakart-49085882",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-esonic-boxd-x99f-2011ek-intel-so",
+    "slug": "esonic-boxd-x99f-2011ek-intel-socket-2011-v3-xeon-e5-ddr4-dimms-slots-ma",
+    "name": "Esonic Boxd X99f-2011ek Intel Socket 2011-v3 Xeon E5 Ddr4 Dımms Slots, Max.64gb Intel H81 X99 Chipset Anakart",
+    "brand": "Esonic",
+    "category": "motherboard",
+    "shortDesc": "Esonic Boxd X99f-2011ek Intel Socket 2011-v3 Xeon E5 Ddr4 Dımms Slots, Max.64gb Intel H81 X99 Chipset Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2902,
+    "specs": {
+      "Bellek Tipi": "DDR4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2902
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2902,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/esonic-boxd-x99f-2011ek-intel-socket-2011-v3-xeon-e5-ddr4-dimms-slots-max64gb-intel-h81-x99-chipset-anakart-118922779",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-kingston-beast-kf432c16bb-8tr-8-",
+    "slug": "kingston-beast-kf432c16bb-8tr-8-gb-ddr4-3200-mhz-cl16-ram",
+    "name": "Kingston Beast KF432C16BB/8TR 8 GB DDR4 3200 MHz CL16 Ram",
+    "brand": "Kingston",
+    "category": "ram",
+    "shortDesc": "Kingston Beast KF432C16BB/8TR 8 GB DDR4 3200 MHz CL16 Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3910,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz",
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3910
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3910,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-beast-kf432c16bb8tr-8-gb-ddr4-3200-mhz-cl16-ram-53905345",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-patriot-viper-venom-rgb-pvvr516g",
+    "slug": "patriot-viper-venom-rgb-pvvr516g60c30-16-gb-ddr5-6000-mhz-cl30-ram",
+    "name": "Patriot Viper Venom RGB PVVR516G60C30 16 GB DDR5 6000 MHz CL30 Ram",
+    "brand": "Patriot",
+    "category": "ram",
+    "shortDesc": "Patriot Viper Venom RGB PVVR516G60C30 16 GB DDR5 6000 MHz CL30 Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 18399,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6000 MHz",
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 17798
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 18999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/patriot-viper-venom-rgb-pvvr516g60c30-16-gb-ddr5-6000-mhz-cl30-ram-61785237",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 17798,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/patriot-pvv516g60c30-viper-venom-16-gb-1x16-gb-ddr5-6000-mhz-cl30-gaming-ram-65799260",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-kingston-beast-kf432c16bb-16tr-1",
+    "slug": "kingston-beast-kf432c16bb-16tr-16-gb-ddr4-3200-mhz-cl16-ram",
+    "name": "Kingston Beast KF432C16BB/16TR 16 GB DDR4 3200 MHz CL16 Ram",
+    "brand": "Kingston",
+    "category": "ram",
+    "shortDesc": "Kingston Beast KF432C16BB/16TR 16 GB DDR4 3200 MHz CL16 Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7691,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz",
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7683
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7683,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-beast-kf432c16bb16tr-16-gb-ddr4-3200-mhz-cl16-ram-53911732",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 7699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-fury-beast-kf432c16bb16-16-gb-ddr4-3200-mhz-cl16-ram-4794090",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-crucial-ntb-ct8g4sfra32a-8-gb-dd",
+    "slug": "crucial-ntb-ct8g4sfra32a-8-gb-ddr4-3200-mhz-cl22-notebook-ram",
+    "name": "Crucial NTB CT8G4SFRA32A 8 GB DDR4 3200 MHz CL22 Notebook Ram",
+    "brand": "Crucial",
+    "category": "ram",
+    "shortDesc": "Crucial NTB CT8G4SFRA32A 8 GB DDR4 3200 MHz CL22 Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3077,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz",
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3077
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3077,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/crucial-ntb-ct8g4sfra32a-8-gb-ddr4-3200-mhz-cl22-notebook-ram-1656344",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-kingston-kvr16ls11-8-8-gb-ddr3l-",
+    "slug": "kingston-kvr16ls11-8-8-gb-ddr3l-1600-mhz-cl11-notebook-ram",
+    "name": "Kingston KVR16LS11/8 8 GB DDR3L 1600 MHz CL11 Notebook Ram",
+    "brand": "Kingston",
+    "category": "ram",
+    "shortDesc": "Kingston KVR16LS11/8 8 GB DDR3L 1600 MHz CL11 Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1124,
+    "specs": {
+      "Frekans": "1600 MHz",
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1124
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1124,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-kvr16ls118-8-gb-ddr3l-1600-mhz-cl11-notebook-ram-1796799",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-crucial-ntb-ct16g4sfra32a-16-gb-",
+    "slug": "crucial-ntb-ct16g4sfra32a-16-gb-ddr4-3200-mhz-cl22-notebook-ram",
+    "name": "Crucial NTB CT16G4SFRA32A 16 GB DDR4 3200 MHz CL22 Notebook Ram",
+    "brand": "Crucial",
+    "category": "ram",
+    "shortDesc": "Crucial NTB CT16G4SFRA32A 16 GB DDR4 3200 MHz CL22 Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6100,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz",
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5440
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5440,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/crucial-ntb-ct16g4sfra32a-16-gb-ddr4-3200-mhz-cl22-notebook-ram-1580355",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 6759,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/crucial-ct16g4dfra32a-16-gb-ddr4-3200-mhz-cl22-ram-1694146",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-kingston-beast-kf432c16bbk2-16tr",
+    "slug": "kingston-beast-kf432c16bbk2-16tr-ddr4-3200-mhz-cl16-pc-ram",
+    "name": "Kingston Beast KF432C16BBK2/16TR DDR4 3200 MHz CL16 PC Ram",
+    "brand": "Kingston",
+    "category": "ram",
+    "shortDesc": "Kingston Beast KF432C16BBK2/16TR DDR4 3200 MHz CL16 PC Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7999,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-beast-kf432c16bbk216tr-ddr4-3200-mhz-cl16-pc-ram-54302626",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-samsung-m471b1g73eb0-yk0-8-gb-dd",
+    "slug": "samsung-m471b1g73eb0-yk0-8-gb-ddr3l-1600-mhz-cl11-1-35v-notebook-ram",
+    "name": "Samsung M471B1G73EB0-YK0 8 GB DDR3L 1600 MHz CL11 1.35V Notebook Ram",
+    "brand": "Samsung",
+    "category": "ram",
+    "shortDesc": "Samsung M471B1G73EB0-YK0 8 GB DDR3L 1600 MHz CL11 1.35V Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 975,
+    "specs": {
+      "Frekans": "1600 MHz",
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 975
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 975,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/samsung-m471b1g73eb0-yk0-8-gb-ddr3l-1600-mhz-cl11-135v-notebook-ram-1120847",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-kingston-kvr16n11-8-8-gb-ddr3-16",
+    "slug": "kingston-kvr16n11-8-8-gb-ddr3-1600-mhz-pc-bellek",
+    "name": "Kingston KVR16N11/8 8 GB DDR3 1600 MHz PC Bellek",
+    "brand": "Kingston",
+    "category": "ram",
+    "shortDesc": "Kingston KVR16N11/8 8 GB DDR3 1600 MHz PC Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1185,
+    "specs": {
+      "Frekans": "1600 MHz",
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1171
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1171,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-kvr16n118-8-gb-ddr3-1600-mhz-pc-bellek-1110823",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 1199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/kingston-kvr16n118g-8-gb-ddr3-1600-mhz-cl11-pc-ram-25950742",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-game-master-16gb-3200mhz-ddr4-de",
+    "slug": "game-master-16gb-3200mhz-ddr4-desktop-ram",
+    "name": "Game Master 16gb 3200mhz Ddr4 Desktop Ram",
+    "brand": "Game Master",
+    "category": "ram",
+    "shortDesc": "Game Master 16gb 3200mhz Ddr4 Desktop Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5399,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5399
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5399,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/game-master-16gb-3200mhz-ddr4-desktop-ram-128694720",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-samsung-m471a2k43bb1-crc-sodimm-",
+    "slug": "samsung-m471a2k43bb1-crc-sodimm-16gb-ddr4-2400mhz-notebook-ram",
+    "name": "Samsung M471A2K43BB1-CRC SODIMM 16GB DDR4 2400MHz Notebook Ram",
+    "brand": "Samsung",
+    "category": "ram",
+    "shortDesc": "Samsung M471A2K43BB1-CRC SODIMM 16GB DDR4 2400MHz Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4835,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "2400 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4835
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4835,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/samsung-m471a2k43bb1-crc-sodimm-16gb-ddr4-2400mhz-notebook-ram-1120846",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-msi-mag-a850gl-pcie5-850-w-80-go",
+    "slug": "msi-mag-a850gl-pcie5-850-w-80-gold-moduler-guc-kaynagi",
+    "name": "MSI MAG A850GL PCIE5 850 W 80+ Gold Modüler Güç Kaynağı",
+    "brand": "MSI",
+    "category": "psu",
+    "shortDesc": "MSI MAG A850GL PCIE5 850 W 80+ Gold Modüler Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6829,
+    "specs": {
+      "Güç": "850W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6829
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6829,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-mag-a850gl-pcie5-850-w-80-gold-moduler-guc-kaynagi-40663140",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-msi-mag-a750bn-750-w-80-bronze-1",
+    "slug": "msi-mag-a750bn-750-w-80-bronze-120-mm-fan-guc-kaynagi",
+    "name": "Msı Mag A750BN 750 W 80+ Bronze 120 MM Fan Güç Kaynağı",
+    "brand": "MSI",
+    "category": "psu",
+    "shortDesc": "Msı Mag A750BN 750 W 80+ Bronze 120 MM Fan Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4137,
+    "specs": {
+      "Güç": "750W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4137
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4137,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-mag-a750bn-750-w-80-bronze-120-mm-fan-guc-kaynagi-50404547",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-msi-a750gl-pcie5-750w-80-gold-fu",
+    "slug": "msi-a750gl-pcie5-750w-80-gold-full-moduler-guc-kaynagi",
+    "name": "MSI A750GL PCIE5 750W 80+ Gold Full Modüler Güç Kaynağı",
+    "brand": "MSI",
+    "category": "psu",
+    "shortDesc": "MSI A750GL PCIE5 750W 80+ Gold Full Modüler Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5730,
+    "specs": {
+      "Güç": "750W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5730
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5730,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-a750gl-pcie5-750w-80-gold-full-moduler-guc-kaynagi-40249401",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-green-gp500a-eco-rev3-1-500w-80-",
+    "slug": "green-gp500a-eco-rev3-1-500w-80-power-supply-pc-guc-kaynagi-3yil-garanti",
+    "name": "Green Gp500a-eco Rev3.1 500w 80+ Power Supply Pc Güç Kaynağı 3yıl Garanti",
+    "brand": "Green",
+    "category": "psu",
+    "shortDesc": "Green Gp500a-eco Rev3.1 500w 80+ Power Supply Pc Güç Kaynağı 3yıl Garanti için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1515,
+    "specs": {
+      "Güç": "500W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1515
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1515,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/green-gp500a-eco-rev31-500w-80-power-supply-pc-guc-kaynagi-3yil-garanti-64927449",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-msi-mag-a750bn-pcie5-ii-750w-80-",
+    "slug": "msi-mag-a750bn-pcie5-ii-750w-80-bronze-120mm-fan-power-supply-akak92msi0",
+    "name": "Msı Mag A750bn Pcıe5 Iı 750w 80+ Bronze 120mm Fan Power Supply Akak92msı0006",
+    "brand": "MSI",
+    "category": "psu",
+    "shortDesc": "Msı Mag A750bn Pcıe5 Iı 750w 80+ Bronze 120mm Fan Power Supply Akak92msı0006 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4389,
+    "specs": {
+      "Güç": "750W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4389
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4389,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-mag-a750bn-pcie5-ii-750w-80-bronze-120mm-fan-power-supply-akak92msi0006-124976315",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-archon-arc-700-700w-80-bronze-gu",
+    "slug": "archon-arc-700-700w-80-bronze-guc-kaynagi",
+    "name": "Archon ARC-700 700W 80+ Bronze Güç Kaynağı",
+    "brand": "Archon",
+    "category": "psu",
+    "shortDesc": "Archon ARC-700 700W 80+ Bronze Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1718,
+    "specs": {
+      "Güç": "700W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1718
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1718,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/archon-arc-700-700w-80-bronze-guc-kaynagi-39835972",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-zalman-decamax-zm600-lx3-600-w-8",
+    "slug": "zalman-decamax-zm600-lx3-600-w-80-plus-guc-kaynagi",
+    "name": "Zalman Decamax ZM600-LX3 600 W 80 Plus Güç Kaynağı",
+    "brand": "Zalman",
+    "category": "psu",
+    "shortDesc": "Zalman Decamax ZM600-LX3 600 W 80 Plus Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2232,
+    "specs": {
+      "Güç": "600W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2232
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2232,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zalman-decamax-zm600-lx3-600-w-80-plus-guc-kaynagi-59797257",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-archon-arc-750-750w-80-bronze-gu",
+    "slug": "archon-arc-750-750w-80-bronze-guc-kaynagi",
+    "name": "Archon ARC-750 750W 80+ Bronze Güç Kaynağı",
+    "brand": "Archon",
+    "category": "psu",
+    "shortDesc": "Archon ARC-750 750W 80+ Bronze Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1953,
+    "specs": {
+      "Güç": "750W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1953
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1953,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/archon-arc-750-750w-80-bronze-guc-kaynagi-39835899",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-archon-arc-650-650w-80-plus-bron",
+    "slug": "archon-arc-650-650w-80-plus-bronze-power-supply-bilgisayar-guc-kaynagi",
+    "name": "Archon ARC-650 650W 80+ Plus Bronze Power Supply Bilgisayar Güç Kaynağı",
+    "brand": "Archon",
+    "category": "psu",
+    "shortDesc": "Archon ARC-650 650W 80+ Plus Bronze Power Supply Bilgisayar Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1673,
+    "specs": {
+      "Güç": "650W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1673
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1673,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/archon-arc-650-650w-80-plus-bronze-power-supply-bilgisayar-guc-kaynagi-39836113",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-up-1000w-dc12v-tan-ac220v-a-donu",
+    "slug": "up-1000w-dc12v-tan-ac220v-a-donusturucu-1000w-inverter",
+    "name": "UP-1000W DC12V'tan AC220V'a Dönüştürücü - 1000W inverter",
+    "brand": "Diğer",
+    "category": "psu",
+    "shortDesc": "UP-1000W DC12V'tan AC220V'a Dönüştürücü - 1000W inverter için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1843,
+    "specs": {
+      "Güç": "1000W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1843
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1843,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/up-1000w-dc12vtan-ac220va-donusturucu-1000w-inverter-36921620",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-asus-tuf-gaming-850g-850w-80-gol",
+    "slug": "asus-tuf-gaming-850g-850w-80-gold-tam-moduler-atx-3-1-guc-kaynagi",
+    "name": "Asus TUF Gaming-850G 850W 80+ Gold Tam Modüler ATX 3.1 Güç Kaynağı",
+    "brand": "Asus",
+    "category": "psu",
+    "shortDesc": "Asus TUF Gaming-850G 850W 80+ Gold Tam Modüler ATX 3.1 Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7399,
+    "specs": {
+      "Güç": "850W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7399
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7399,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-tuf-gaming-850g-850w-80-gold-tam-moduler-atx-31-guc-kaynagi-34511034",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-high-power-performance-atx-3-1-1",
+    "slug": "high-power-performance-atx-3-1-1000w-80-gold-pcie-5-1-atx-guc-kaynagi-hp",
+    "name": "High Power Performance ATX 3.1 1000W 80+ GOLD PCIe 5.1 ATX Güç Kaynağı (HP1-S21000GD-F12S)",
+    "brand": "High Power",
+    "category": "psu",
+    "shortDesc": "High Power Performance ATX 3.1 1000W 80+ GOLD PCIe 5.1 ATX Güç Kaynağı (HP1-S21000GD-F12S) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5579,
+    "specs": {
+      "Güç": "1000W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5579
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5579,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/high-power-performance-atx-31-1000w-80-gold-pcie-51-atx-guc-kaynagi-hp1-s21000gd-f12s-75410540",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-game-i-n-game-dream-beyaz-7x12cm",
+    "slug": "game-i-n-game-dream-beyaz-7x12cm-argb-fanli-akvaryum-kasa",
+    "name": "Game İn Game Dream Beyaz 7x12cm Argb Fanlı Akvaryum Kasa",
+    "brand": "Game in Game",
+    "category": "case",
+    "shortDesc": "Game İn Game Dream Beyaz 7x12cm Argb Fanlı Akvaryum Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3906,
+    "specs": {
+      "Marka": "Game",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3906
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3906,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/game-in-game-dream-beyaz-7x12cm-argb-fanli-akvaryum-kasa-96893380",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zoko-amiral-dk431-4x12-cm-argb-f",
+    "slug": "zoko-amiral-dk431-4x12-cm-argb-fanli-mesh-panel-temperli-cam-e-atx-bilgi",
+    "name": "Zoko Amiral DK431 4x12 Cm ARGB Fanlı Mesh Panel Temperli Cam E-ATX Bilgisayar Kasası",
+    "brand": "Zoko",
+    "category": "case",
+    "shortDesc": "Zoko Amiral DK431 4x12 Cm ARGB Fanlı Mesh Panel Temperli Cam E-ATX Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2688,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2688
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2688,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-amiral-dk431-4x12-cm-argb-fanli-mesh-panel-temperli-cam-e-atx-bilgisayar-kasasi-37765271",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-alpha-elite-7x-argb-fan-kumanda-",
+    "slug": "alpha-elite-7x-argb-fan-kumanda-ve-kontrolcu-atx-bos-bilgisayar-kasasi-s",
+    "name": "Alpha Elite 7x Argb Fan Kumanda Ve Kontrolcü Atx Boş Bilgisayar Kasası Siyah",
+    "brand": "Next Gaming",
+    "category": "case",
+    "shortDesc": "Alpha Elite 7x Argb Fan Kumanda Ve Kontrolcü Atx Boş Bilgisayar Kasası Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3715,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3715
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3715,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/alpha-elite-7x-argb-fan-kumanda-ve-kontrolcu-atx-bos-bilgisayar-kasasi-siyah-92185840",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zoko-alpha-siyah-7x12cm-kumandal",
+    "slug": "zoko-alpha-siyah-7x12cm-kumandali-argb-fanli-gaming-akvaryum-kasa",
+    "name": "Zoko Alpha Siyah 7x12cm Kumandalı Argb Fanlı Gaming Akvaryum Kasa",
+    "brand": "Zoko",
+    "category": "case",
+    "shortDesc": "Zoko Alpha Siyah 7x12cm Kumandalı Argb Fanlı Gaming Akvaryum Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3116,
+    "specs": {
+      "Marka": "Zoko",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3116
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3116,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-alpha-siyah-7x12cm-kumandali-argb-fanli-gaming-akvaryum-kasa-129650197",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zoko-emperor-siyah-7x12cm-argb-f",
+    "slug": "zoko-emperor-siyah-7x12cm-argb-fanli-atx-gaming-akvaryum-kasa",
+    "name": "Zoko Emperor Siyah 7x12cm Argb Fanlı Atx Gaming Akvaryum Kasa",
+    "brand": "Zoko",
+    "category": "case",
+    "shortDesc": "Zoko Emperor Siyah 7x12cm Argb Fanlı Atx Gaming Akvaryum Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3348,
+    "specs": {
+      "Marka": "Zoko",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3348
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3348,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-emperor-siyah-7x12cm-argb-fanli-atx-gaming-akvaryum-kasa-127336704",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zoko-smile-beyaz-5x12cm-argb-fan",
+    "slug": "zoko-smile-beyaz-5x12cm-argb-fanli-temper-camli-atx-akvaryum-kas",
+    "name": "Zoko Smıle Beyaz 5x12cm Argb Fanlı Temper Camlı Atx Akvaryum Kas",
+    "brand": "Zoko",
+    "category": "case",
+    "shortDesc": "Zoko Smıle Beyaz 5x12cm Argb Fanlı Temper Camlı Atx Akvaryum Kas için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2325,
+    "specs": {
+      "Marka": "Zoko",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2325
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2325,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-smile-beyaz-5x12cm-argb-fanli-temper-camli-atx-akvaryum-kas-81889269",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-fazeon-f1-650w-80plus-bronze-mes",
+    "slug": "fazeon-f1-650w-80plus-bronze-mesh-4x120mm-rainbow-fanli-matx",
+    "name": "Fazeon F1 650w 80plus Bronze Mesh 4x120mm Rainbow Fanlı Matx",
+    "brand": "Fazeon",
+    "category": "case",
+    "shortDesc": "Fazeon F1 650w 80plus Bronze Mesh 4x120mm Rainbow Fanlı Matx için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5641,
+    "specs": {
+      "Güç": "650W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5641
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5641,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/fazeon-f1-650w-80plus-bronze-mesh-4x120mm-rainbow-fanli-matx-75924038",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-orion-cube-3x-tustan-degisen-rgb",
+    "slug": "orion-cube-3x-tustan-degisen-rgb-fanli-m-atx-bos-bilgisayar-kasasi-siyah",
+    "name": "Orion Cube 3x Tuştan Değişen Rgb Fanlı M-atx Boş Bilgisayar Kasası Siyah",
+    "brand": "Next Gaming",
+    "category": "case",
+    "shortDesc": "Orion Cube 3x Tuştan Değişen Rgb Fanlı M-atx Boş Bilgisayar Kasası Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1669,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1669
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1669,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/orion-cube-3x-tustan-degisen-rgb-fanli-m-atx-bos-bilgisayar-kasasi-siyah-121463935",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zeiron-montreal-4x12cm-rgb-fanli",
+    "slug": "zeiron-montreal-4x12cm-rgb-fanli-mesh-panel-oyuncu-bilgisayar-kasasi",
+    "name": "Zeiron Montreal 4x12CM RGB Fanlı Mesh Panel Oyuncu Bilgisayar Kasası",
+    "brand": "Zeiron",
+    "category": "case",
+    "shortDesc": "Zeiron Montreal 4x12CM RGB Fanlı Mesh Panel Oyuncu Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1702,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1702
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1702,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zeiron-montreal-4x12cm-rgb-fanli-mesh-panel-oyuncu-bilgisayar-kasasi-40146977",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-alpha-elite-7x-argb-fan-kumanda-",
+    "slug": "alpha-elite-7x-argb-fan-kumanda-ve-kontrolcu-atx-bos-bilgisayar-kasasi-b",
+    "name": "Alpha Elite 7x Argb Fan Kumanda Ve Kontrolcü Atx Boş Bilgisayar Kasası Beyaz",
+    "brand": "Next Gaming",
+    "category": "case",
+    "shortDesc": "Alpha Elite 7x Argb Fan Kumanda Ve Kontrolcü Atx Boş Bilgisayar Kasası Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3529,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3529
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3529,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/alpha-elite-7x-argb-fan-kumanda-ve-kontrolcu-atx-bos-bilgisayar-kasasi-beyaz-92182768",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zoko-smile-siyah-5x12cm-argb-fan",
+    "slug": "zoko-smile-siyah-5x12cm-argb-fanli-temper-camli-atx-gaming-kasa",
+    "name": "Zoko Smıle Siyah 5x12cm Argb Fanlı Temper Camlı Atx Gaming Kasa",
+    "brand": "Zoko",
+    "category": "case",
+    "shortDesc": "Zoko Smıle Siyah 5x12cm Argb Fanlı Temper Camlı Atx Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1758,
+    "specs": {
+      "Marka": "Zoko",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1758
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1758,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-smile-siyah-5x12cm-argb-fanli-temper-camli-atx-gaming-kasa-81889130",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-orion-neon-6x-argb-fan-kumanda-v",
+    "slug": "orion-neon-6x-argb-fan-kumanda-ve-kontrolcu-micro-atx-bos-bilgisayar-kas",
+    "name": "Orion Neon 6x Argb Fan Kumanda Ve Kontrolcü Micro Atx Boş Bilgisayar Kasası Siyah",
+    "brand": "Next Gaming",
+    "category": "case",
+    "shortDesc": "Orion Neon 6x Argb Fan Kumanda Ve Kontrolcü Micro Atx Boş Bilgisayar Kasası Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2878,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2878
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2878,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/orion-neon-6x-argb-fan-kumanda-ve-kontrolcu-micro-atx-bos-bilgisayar-kasasi-siyah-119770157",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-aigo-darkflash-db330m-usb3-0-3x1",
+    "slug": "aigo-darkflash-db330m-usb3-0-3x12cm-fan-temperli-cam-siyah-matx-oyuncu-k",
+    "name": "Aıgo Darkflash Db330m Usb3.0 3x12cm Fan Temperlı Cam Sıyah Matx Oyuncu Kasası",
+    "brand": "Aigo",
+    "category": "case",
+    "shortDesc": "Aıgo Darkflash Db330m Usb3.0 3x12cm Fan Temperlı Cam Sıyah Matx Oyuncu Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1870,
+    "specs": {
+      "Marka": "Aıgo",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1870
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1870,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/aigo-darkflash-db330m-usb30-3x12cm-fan-temperli-cam-siyah-matx-oyuncu-kasasi-116361322",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-zoko-venus-siyah-6x12cm-argb-fan",
+    "slug": "zoko-venus-siyah-6x12cm-argb-fan-temper-cam-m-atx-oyuncu-bilgisayar-kasa",
+    "name": "Zoko Venüs Siyah 6x12cm Argb Fan Temper Cam M.atx Oyuncu Bilgisayar Kasası",
+    "brand": "Zoko",
+    "category": "case",
+    "shortDesc": "Zoko Venüs Siyah 6x12cm Argb Fan Temper Cam M.atx Oyuncu Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3292,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3292
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3292,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-venus-siyah-6x12cm-argb-fan-temper-cam-matx-oyuncu-bilgisayar-kasasi-134733137",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-intel-laminar-rm1-1700p-1851p-i-",
+    "slug": "intel-laminar-rm1-1700p-1851p-i-slemci-sogutucusu-m23901-001",
+    "name": "Intel Laminar RM1 1700P/1851P İşlemci Soğutucusu (M23901-001)",
+    "brand": "Intel",
+    "category": "cooling",
+    "shortDesc": "Intel Laminar RM1 1700P/1851P İşlemci Soğutucusu (M23901-001) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 707,
+    "specs": {
+      "Soket": "1700P"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 707
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 707,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/intel-laminar-rm1-1700p1851p-islemci-sogutucusu-m23901-001-59219135",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-arctic-acfre00188a-liquid-freeze",
+    "slug": "arctic-acfre00188a-liquid-freezer-iii-pro-360-argb-white-intel-a",
+    "name": "Arctic Acfre00188a Liquid Freezer Iıı Pro 360 Argb White Intel/a",
+    "brand": "Arctic",
+    "category": "cooling",
+    "shortDesc": "Arctic Acfre00188a Liquid Freezer Iıı Pro 360 Argb White Intel/a için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7067,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7067
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7067,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/arctic-acfre00188a-liquid-freezer-iii-pro-360-argb-white-intela-86380889",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-arctic-mx-7-ustun-performansli-t",
+    "slug": "arctic-mx-7-ustun-performansli-termal-macun-8gr-actcp00091a",
+    "name": "Arctic MX-7 Üstün Performanslı Termal Macun - 8gr (ACTCP00091A)",
+    "brand": "Arctic",
+    "category": "cooling",
+    "shortDesc": "Arctic MX-7 Üstün Performanslı Termal Macun - 8gr (ACTCP00091A) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 836,
+    "specs": {
+      "Marka": "Arctic",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 836
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 836,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/arctic-mx-7-ustun-performansli-termal-macun-8gr-actcp00091a-119862770",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-thermal-grizzly-faz-degisimli-te",
+    "slug": "thermal-grizzly-faz-degisimli-termal-ped-50x40mm",
+    "name": "Thermal Grizzly Faz Değişimli Termal Ped 50x40mm",
+    "brand": "Thermal Grizzly",
+    "category": "cooling",
+    "shortDesc": "Thermal Grizzly Faz Değişimli Termal Ped 50x40mm için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1121,
+    "specs": {
+      "Marka": "Thermal",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1121
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1121,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/thermal-grizzly-faz-degisimli-termal-ped-50x40mm-64110607",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-zoko-ice-pro-bp6-siyah-auto-rain",
+    "slug": "zoko-ice-pro-bp6-siyah-auto-rainbow-fanli-kule-i-slemci-fani",
+    "name": "Zoko Ice Pro Bp6 Siyah Auto Rainbow Fanlı Kule İşlemci Fanı",
+    "brand": "Zoko",
+    "category": "cooling",
+    "shortDesc": "Zoko Ice Pro Bp6 Siyah Auto Rainbow Fanlı Kule İşlemci Fanı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1047,
+    "specs": {
+      "Marka": "Zoko",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 977
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1116,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-ice-pro-bp6-siyah-auto-rainbow-fanli-kule-islemci-fani-59997999",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 977,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/zoko-ice-pro-bp4-siyah-auto-rainbow-fanli-kule-islemci-fani-59998185",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-ng-240-nitro-cool-240mm-argb-fan",
+    "slug": "ng-240-nitro-cool-240mm-argb-fanli-sivi-cpu-sogutucu-beyaz",
+    "name": "Ng-240 Nitro Cool 240mm Argb Fanlı Sıvı Cpu Soğutucu Beyaz",
+    "brand": "Next Gaming",
+    "category": "cooling",
+    "shortDesc": "Ng-240 Nitro Cool 240mm Argb Fanlı Sıvı Cpu Soğutucu Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1999,
+    "specs": {
+      "Marka": "Ng-240",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/ng-240-nitro-cool-240mm-argb-fanli-sivi-cpu-sogutucu-beyaz-118095303",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-thermal-grizzly-putty-pro-30-gra",
+    "slug": "thermal-grizzly-putty-pro-30-gram-tg-p-p-030-r-azaz4thg0029",
+    "name": "Thermal Grizzly Putty Pro 30 Gram Tg-p-p-030-r Azaz4thg0029",
+    "brand": "Thermal Grizzly",
+    "category": "cooling",
+    "shortDesc": "Thermal Grizzly Putty Pro 30 Gram Tg-p-p-030-r Azaz4thg0029 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2361,
+    "specs": {
+      "Marka": "Thermal",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2361
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2361,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/thermal-grizzly-putty-pro-30-gram-tg-p-p-030-r-azaz4thg0029-116368561",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-thermal-grizzly-kryonaut-extreme",
+    "slug": "thermal-grizzly-kryonaut-extreme-2gr-14-2w-multilingual-vpe-50-yuksek-pe",
+    "name": "Thermal Grizzly Kryonaut Extreme 2gr 14.2w Multilingual Vpe 50 Yüksek Performanslı Termal Macun",
+    "brand": "Thermal Grizzly",
+    "category": "cooling",
+    "shortDesc": "Thermal Grizzly Kryonaut Extreme 2gr 14.2w Multilingual Vpe 50 Yüksek Performanslı Termal Macun için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 945,
+    "specs": {
+      "Marka": "Thermal",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 945
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 945,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/thermal-grizzly-kryonaut-extreme-2gr-142w-multilingual-vpe-50-yuksek-performansli-termal-macun-61133222",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-thermal-grizzly-tg-c-001-r-condu",
+    "slug": "thermal-grizzly-tg-c-001-r-conductonaut-likit-metal-1gr-73w-yuksek-perfo",
+    "name": "Thermal Grizzly TG-C-001-R Conductonaut Likit Metal 1gr 73W Yüksek Performanslı Termal Macun",
+    "brand": "Thermal Grizzly",
+    "category": "cooling",
+    "shortDesc": "Thermal Grizzly TG-C-001-R Conductonaut Likit Metal 1gr 73W Yüksek Performanslı Termal Macun için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1164,
+    "specs": {
+      "Marka": "Thermal",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1164
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1164,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/thermal-grizzly-tg-c-001-r-conductonaut-likit-metal-1gr-73w-yuksek-performansli-termal-macun-3362279",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-thermal-grizzly-tg-c-005-r-condu",
+    "slug": "thermal-grizzly-tg-c-005-r-conductonaut-likit-metal-5gr-73w-yuksek-perfo",
+    "name": "Thermal Grizzly TG-C-005-R Conductonaut Likit Metal 5Gr 73W Yüksek Performans Termal Macun",
+    "brand": "Thermal Grizzly",
+    "category": "cooling",
+    "shortDesc": "Thermal Grizzly TG-C-005-R Conductonaut Likit Metal 5Gr 73W Yüksek Performans Termal Macun için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3088,
+    "specs": {
+      "Marka": "Thermal",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3088
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3088,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/thermal-grizzly-tg-c-005-r-conductonaut-likit-metal-5gr-73w-yuksek-performans-termal-macun-3362337",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cooling-arctic-freezer-36-duo-intel-amd-",
+    "slug": "arctic-freezer-36-duo-intel-amd-uyumlu-4x-isi-borulu-2xp12-pwm",
+    "name": "Arctic Freezer 36 Duo - Intel/amd Uyumlu, 4x Isı Borulu 2xp12 Pwm",
+    "brand": "Arctic",
+    "category": "cooling",
+    "shortDesc": "Arctic Freezer 36 Duo - Intel/amd Uyumlu, 4x Isı Borulu 2xp12 Pwm için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2092,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2092
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2092,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/arctic-freezer-36-duo-intelamd-uyumlu-4x-isi-borulu-2xp12-pwm-60631388",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-lenovo-l24-4c-67ddkac6tk-23-8-1-",
+    "slug": "lenovo-l24-4c-67ddkac6tk-23-8-1-ms-full-hd-ips-144-hz-monitor",
+    "name": "Lenovo L24-4C 67DDKAC6TK 23.8\" 1 ms Full HD IPS 144 Hz Monitör",
+    "brand": "Lenovo",
+    "category": "monitor",
+    "shortDesc": "Lenovo L24-4C 67DDKAC6TK 23.8\" 1 ms Full HD IPS 144 Hz Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4684,
+    "specs": {
+      "Yenileme Hızı": "144 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4684
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4684,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-l24-4c-67ddkac6tk-238-1-ms-full-hd-ips-144-hz-monitor-126891932",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-lenovo-legion-24-10-23-8-0-5-ms-",
+    "slug": "lenovo-legion-24-10-23-8-0-5-ms-full-hd-pivot-ips-240-hz-oyuncu-monitoru",
+    "name": "Lenovo Legion 24-10 23.8\" 0.5 ms Full HD Pivot IPS 240 Hz Oyuncu Monitörü 68C4GAC4TK",
+    "brand": "Lenovo",
+    "category": "monitor",
+    "shortDesc": "Lenovo Legion 24-10 23.8\" 0.5 ms Full HD Pivot IPS 240 Hz Oyuncu Monitörü 68C4GAC4TK için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5399,
+    "specs": {
+      "Yenileme Hızı": "240 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5399
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5399,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-legion-24-10-238-05-ms-full-hd-pivot-ips-240-hz-oyuncu-monitoru-68c4gac4tk-126892123",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-samsung-essential-s3-s31d-ls24d3",
+    "slug": "samsung-essential-s3-s31d-ls24d310eauxuf-24-5-ms-full-hd-75-hz-monitor",
+    "name": "Samsung Essential S3 S31D LS24D310EAUXUF 24\" 5 MS Full HD 75 Hz Monitör",
+    "brand": "Diğer",
+    "category": "monitor",
+    "shortDesc": "Samsung Essential S3 S31D LS24D310EAUXUF 24\" 5 MS Full HD 75 Hz Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3899,
+    "specs": {
+      "Yenileme Hızı": "75 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3899
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/samsung-essential-s3-s31d-ls24d310eauxuf-24-5-ms-full-hd-75-hz-monitor-72715740",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-dexim-27n12a-27-1-ms-full-hd-ips",
+    "slug": "dexim-27n12a-27-1-ms-full-hd-ips-100-hz-oyuncu-monitoru",
+    "name": "Dexim 27N12A 27\" 1 ms Full HD IPS 100 Hz Oyuncu Monitörü",
+    "brand": "Dexim",
+    "category": "monitor",
+    "shortDesc": "Dexim 27N12A 27\" 1 ms Full HD IPS 100 Hz Oyuncu Monitörü için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3869,
+    "specs": {
+      "Yenileme Hızı": "100 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3869
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3869,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/dexim-27n12a-27-1-ms-full-hd-ips-100-hz-oyuncu-monitoru-116366957",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-samsung-essential-s3-s31d-ls24d3",
+    "slug": "samsung-essential-s3-s31d-ls24d314eauxuf-24-5-ms-full-hd-75-hz-monitor",
+    "name": "Samsung Essential S3 S31D LS24D314EAUXUF 24\" 5 ms Full HD 75 Hz Monitör",
+    "brand": "Samsung",
+    "category": "monitor",
+    "shortDesc": "Samsung Essential S3 S31D LS24D314EAUXUF 24\" 5 ms Full HD 75 Hz Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4185,
+    "specs": {
+      "Yenileme Hızı": "75 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4185
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4185,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/samsung-essential-s3-s31d-ls24d314eauxuf-24-5-ms-full-hd-75-hz-monitor-112060013",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-tcl-27p3a-pro-gaming-monitoru-27",
+    "slug": "tcl-27p3a-pro-gaming-monitoru-27-1ms-320hz-qhd-2k-qd-mini-led-fps-oyuncu",
+    "name": "TCL 27P3A Pro Gaming Monitörü 27\" 1ms 320hz Qhd 2k Qd-mini Led Fps Oyuncu Monitörü 1196 Bölge",
+    "brand": "TCL",
+    "category": "monitor",
+    "shortDesc": "TCL 27P3A Pro Gaming Monitörü 27\" 1ms 320hz Qhd 2k Qd-mini Led Fps Oyuncu Monitörü 1196 Bölge için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 20399,
+    "specs": {
+      "Yenileme Hızı": "320 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 20399
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 20399,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/tcl-27p3a-pro-gaming-monitoru-27-1ms-320hz-qhd-2k-qd-mini-led-fps-oyuncu-monitoru-1196-bolge-132719419",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-gamebooster-gb-25f180ff-24-5-rgb",
+    "slug": "gamebooster-gb-25f180ff-24-5-rgb-180hz-fast-ips-0-5ms-fhd-flat-gaming-mo",
+    "name": "Gamebooster Gb-25f180ff 24.5\" Rgb 180hz Fast Ips 0.5ms Fhd Flat Gaming Monitör",
+    "brand": "Game Booster",
+    "category": "monitor",
+    "shortDesc": "Gamebooster Gb-25f180ff 24.5\" Rgb 180hz Fast Ips 0.5ms Fhd Flat Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5486,
+    "specs": {
+      "Yenileme Hızı": "180 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5486
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5486,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gamebooster-gb-25f180ff-245-rgb-180hz-fast-ips-05ms-fhd-flat-gaming-monitor-120600939",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-lenovo-legion-68ccgac1tk-r27s-27",
+    "slug": "lenovo-legion-68ccgac1tk-r27s-27-1-ms-mprt-144-hz-gaming-monitor",
+    "name": "Lenovo Legion 68CCGAC1TK R27s 27\" 1 ms (MPRT) 144 Hz Gaming Monitör",
+    "brand": "Lenovo",
+    "category": "monitor",
+    "shortDesc": "Lenovo Legion 68CCGAC1TK R27s 27\" 1 ms (MPRT) 144 Hz Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6509,
+    "specs": {
+      "Yenileme Hızı": "144 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6509
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6509,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-legion-68ccgac1tk-r27s-27-1-ms-mprt-144-hz-gaming-monitor-104648579",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-samsung-odyssey-g3-ls24ag320nuxu",
+    "slug": "samsung-odyssey-g3-ls24ag320nuxuf-24-1-ms-165-hz-freesync-premium-full-h",
+    "name": "Samsung Odyssey G3 LS24AG320NUXUF 24\" 1 MS 165 Hz FreeSync Premium Full HD VA LED Monitör",
+    "brand": "Samsung",
+    "category": "monitor",
+    "shortDesc": "Samsung Odyssey G3 LS24AG320NUXUF 24\" 1 MS 165 Hz FreeSync Premium Full HD VA LED Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5099,
+    "specs": {
+      "Yenileme Hızı": "165 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5099
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 5099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/samsung-odyssey-g3-ls24ag320nuxuf-24-1-ms-165-hz-freesync-premium-full-hd-va-led-monitor-14985999",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-gamebooster-gb-27c300ff-27-300hz",
+    "slug": "gamebooster-gb-27c300ff-27-300hz-0-5ms-curved-freesync-adaptive-sync-fhd",
+    "name": "Gamebooster Gb-27c300ff 27'' 300hz 0.5ms Curved Freesync Adaptive Sync Fhd Fast Va Gaming Monitör",
+    "brand": "Game Booster",
+    "category": "monitor",
+    "shortDesc": "Gamebooster Gb-27c300ff 27'' 300hz 0.5ms Curved Freesync Adaptive Sync Fhd Fast Va Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6671,
+    "specs": {
+      "Yenileme Hızı": "300 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6671
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6671,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gamebooster-gb-27c300ff-27-300hz-05ms-curved-freesync-adaptive-sync-fhd-fast-va-gaming-monitor-115685961",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-asus-23-8-tuf-gaming-vg249qml5a-",
+    "slug": "asus-23-8-tuf-gaming-vg249qml5a-0-3ms-240hz-full-hd-ips-gaming-monitor",
+    "name": "Asus 23,8\" Tuf Gamıng Vg249qml5a 0.3ms 240hz Full Hd Ips Gamıng Monıtor",
+    "brand": "Asus",
+    "category": "monitor",
+    "shortDesc": "Asus 23,8\" Tuf Gamıng Vg249qml5a 0.3ms 240hz Full Hd Ips Gamıng Monıtor için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6622,
+    "specs": {
+      "Yenileme Hızı": "240 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6622
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 6622,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-238-tuf-gaming-vg249qml5a-03ms-240hz-full-hd-ips-gaming-monitor-131488744",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-aoc-q27g4zr-27-0-3-ms-2k-pivot-i",
+    "slug": "aoc-q27g4zr-27-0-3-ms-2k-pivot-ips-260-hz-oyuncu-monitoru",
+    "name": "AOC Q27G4ZR 27\" 0.3 ms 2K Pivot IPS 260 Hz Oyuncu Monitörü",
+    "brand": "AOC",
+    "category": "monitor",
+    "shortDesc": "AOC Q27G4ZR 27\" 0.3 ms 2K Pivot IPS 260 Hz Oyuncu Monitörü için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 10063,
+    "specs": {
+      "Yenileme Hızı": "260 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 10063
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 10063,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/aoc-q27g4zr-27-03-ms-2k-pivot-ips-260-hz-oyuncu-monitoru-113022273",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-msi-pro-mp251w-e2-24-5-fhd-flat-",
+    "slug": "msi-pro-mp251w-e2-24-5-fhd-flat-ips-120hz-1ms-adaptive-sync-bey",
+    "name": "Msı Pro Mp251w E2 24.5'' Fhd Flat Ips 120hz 1ms Adaptıve-sync Bey",
+    "brand": "MSI",
+    "category": "monitor",
+    "shortDesc": "Msı Pro Mp251w E2 24.5'' Fhd Flat Ips 120hz 1ms Adaptıve-sync Bey için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4599,
+    "specs": {
+      "Yenileme Hızı": "120 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4599
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-pro-mp251w-e2-245-fhd-flat-ips-120hz-1ms-adaptive-sync-bey-73754197",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-gameon-goes22fhd120ips-22-0-5-ms",
+    "slug": "gameon-goes22fhd120ips-22-0-5-ms-120-hz-fhd-ps5-destekli-ips-led-monitor",
+    "name": "Gameon GOES22FHD120IPS 22\" 0.5 MS 120 Hz FHD Ps5 Destekli IPS LED Monitör",
+    "brand": "Gameon",
+    "category": "monitor",
+    "shortDesc": "Gameon GOES22FHD120IPS 22\" 0.5 MS 120 Hz FHD Ps5 Destekli IPS LED Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3626,
+    "specs": {
+      "Yenileme Hızı": "120 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3626
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3626,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gameon-goes22fhd120ips-22-05-ms-120-hz-fhd-ps5-destekli-ips-led-monitor-67277548",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-aula-f87-pro-mekanik-rgb-tkl-gra",
+    "slug": "aula-f87-pro-mekanik-rgb-tkl-graywood-v4-switch-kablosuz-makrolu-hot-swa",
+    "name": "Aula F87 Pro Mekanik Rgb Tkl Graywood V4 Switch Kablosuz Makrolu Hot Swap Türkçe Q Klavye Mavi",
+    "brand": "Aula",
+    "category": "keyboard",
+    "shortDesc": "Aula F87 Pro Mekanik Rgb Tkl Graywood V4 Switch Kablosuz Makrolu Hot Swap Türkçe Q Klavye Mavi için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2746,
+    "specs": {
+      "Marka": "Aula",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2746
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2746,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/aula-f87-pro-mekanik-rgb-tkl-graywood-v4-switch-kablosuz-makrolu-hot-swap-turkce-q-klavye-mavi-104654796",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-havit-gamenote-kb884l-rgb-red-sw",
+    "slug": "havit-gamenote-kb884l-rgb-red-switch-mekanik-gaming-oyuncu-ckckhvt0002",
+    "name": "Havit Gamenote Kb884l Rgb Red Switch Mekanik Gaming Oyuncu Ckckhvt0002",
+    "brand": "Havit",
+    "category": "keyboard",
+    "shortDesc": "Havit Gamenote Kb884l Rgb Red Switch Mekanik Gaming Oyuncu Ckckhvt0002 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1849,
+    "specs": {
+      "Marka": "Havit",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1799
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1799,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/havit-gamenote-kb884l-rgb-red-switch-mekanik-gaming-oyuncu-ckckhvt0002-84319029",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 1899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/havit-gamenote-kb884l-rgb-mekanik-brown-switch-turkce-klavye-68263681",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-corsair-k70-core-rgb-mekanik-rgb",
+    "slug": "corsair-k70-core-rgb-mekanik-rgb-mlx-red-kablolu-full-size-gaming-klavye",
+    "name": "Corsaır K70 Core Rgb Mekanik Rgb Mlx Red Kablolu Full-size Gaming Klavye-ch-910981e-tr",
+    "brand": "Corsair",
+    "category": "keyboard",
+    "shortDesc": "Corsaır K70 Core Rgb Mekanik Rgb Mlx Red Kablolu Full-size Gaming Klavye-ch-910981e-tr için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4275,
+    "specs": {
+      "Marka": "Corsair",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4275
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4275,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/corsair-k70-core-rgb-mekanik-rgb-mlx-red-kablolu-full-size-gaming-klavye-ch-910981e-tr-95585369",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-aula-f87-pro-v2-mekanik-rgb-tkl-",
+    "slug": "aula-f87-pro-v2-mekanik-rgb-tkl-star-vector-switch-kablosuz-makrolu-hot-",
+    "name": "Aula F87 Pro V2 Mekanik Rgb Tkl Star Vector Switch Kablosuz Makrolu Hot Swap Klavye Desenli Beyaz",
+    "brand": "Aula",
+    "category": "keyboard",
+    "shortDesc": "Aula F87 Pro V2 Mekanik Rgb Tkl Star Vector Switch Kablosuz Makrolu Hot Swap Klavye Desenli Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3172,
+    "specs": {
+      "Marka": "Aula",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 3172
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3172,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/aula-f87-pro-v2-mekanik-rgb-tkl-star-vector-switch-kablosuz-makrolu-hot-swap-klavye-desenli-beyaz-121762129",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-hawk-gaming-hk255-membrane-lcd-r",
+    "slug": "hawk-gaming-hk255-membrane-lcd-rgb-kablosuz-bluetooth-gri-yesil-75-turkc",
+    "name": "Hawk Gaming Hk255 Membrane Lcd Rgb Kablosuz/bluetooth Gri Yeşil %75 Türkçe Gaming Klavye",
+    "brand": "Hawk Gaming",
+    "category": "keyboard",
+    "shortDesc": "Hawk Gaming Hk255 Membrane Lcd Rgb Kablosuz/bluetooth Gri Yeşil %75 Türkçe Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1059,
+    "specs": {
+      "Marka": "Hawk",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1059
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1059,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/hawk-gaming-hk255-membrane-lcd-rgb-kablosuzbluetooth-gri-yesil-75-turkce-gaming-klavye-101568823",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-logitech-k270-kablosuz-turkce-q-",
+    "slug": "logitech-k270-kablosuz-turkce-q-klavye",
+    "name": "Logitech K270 Kablosuz Türkçe Q Klavye",
+    "brand": "Logitech",
+    "category": "keyboard",
+    "shortDesc": "Logitech K270 Kablosuz Türkçe Q Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 941,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 941
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 941,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-k270-kablosuz-turkce-q-klavye-1054826",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-gamepower-suki-kirmizi-switch-ka",
+    "slug": "gamepower-suki-kirmizi-switch-kablolu-turkce-q-104-rgb-mekanik-gaming-kl",
+    "name": "Gamepower Suki Kırmızı Switch Kablolu Türkçe Q 104 RGB Mekanik Gaming Klavye",
+    "brand": "Gamepower",
+    "category": "keyboard",
+    "shortDesc": "Gamepower Suki Kırmızı Switch Kablolu Türkçe Q 104 RGB Mekanik Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1859,
+    "specs": {
+      "Marka": "Gamepower",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1859
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1859,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gamepower-suki-kirmizi-switch-kablolu-turkce-q-104-rgb-mekanik-gaming-klavye-44338527",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-logitech-k120-920-004163-kablolu",
+    "slug": "logitech-k120-920-004163-kablolu-standart-f-tr-klavye",
+    "name": "Logitech K120 920-004163 Kablolu Standart F TR Klavye",
+    "brand": "Logitech",
+    "category": "keyboard",
+    "shortDesc": "Logitech K120 920-004163 Kablolu Standart F TR Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 746,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 746
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 746,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-k120-920-004163-kablolu-standart-f-tr-klavye-61110",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-logitech-k400-plus-920-007149-to",
+    "slug": "logitech-k400-plus-920-007149-touchpadli-kablosuz-q-klavye",
+    "name": "Logitech K400 PLUS 920-007149 Touchpadli Kablosuz Q Klavye",
+    "brand": "Logitech",
+    "category": "keyboard",
+    "shortDesc": "Logitech K400 PLUS 920-007149 Touchpadli Kablosuz Q Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1375,
+    "specs": {
+      "Marka": "HP",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1375
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1375,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-k400-plus-920-007149-touchpadli-kablosuz-q-klavye-61121",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-asus-rog-strix-scope-ii-96-wirel",
+    "slug": "asus-rog-strix-scope-ii-96-wireless-rog-nx-snow-wl-nx-snow-abs-tr-mekani",
+    "name": "ASUS ROG STRIX SCOPE II 96 Wireless ROG NX SNOW WL/NX SNOW/ABS/TR Mekanik ABS Switch AURA SYNC RGB Q TR Oyuncu Klavyesi",
+    "brand": "Asus",
+    "category": "keyboard",
+    "shortDesc": "ASUS ROG STRIX SCOPE II 96 Wireless ROG NX SNOW WL/NX SNOW/ABS/TR Mekanik ABS Switch AURA SYNC RGB Q TR Oyuncu Klavyesi için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7999,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 7999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-rog-strix-scope-ii-96-wireless-rog-nx-snow-wlnx-snowabstr-mekanik-abs-switch-aura-sync-rgb-q-tr-oyuncu-klavyesi-43947732",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-philips-spk6368-kablosuz-turkce-",
+    "slug": "philips-spk6368-kablosuz-turkce-q-klavye",
+    "name": "Philips SPK6368 Kablosuz Türkçe Q Klavye",
+    "brand": "Philips",
+    "category": "keyboard",
+    "shortDesc": "Philips SPK6368 Kablosuz Türkçe Q Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 689,
+    "specs": {
+      "Marka": "Philips",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 689
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 689,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/philips-spk6368-kablosuz-turkce-q-klavye-112331629",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "keyboard-gamepower-tirus-he80-8k-rgb-many",
+    "slug": "gamepower-tirus-he80-8k-rgb-manyetik-switch-kablolu-gaming-klavye",
+    "name": "Gamepower Tirus He80 8k Rgb Manyetik Switch Kablolu Gaming Klavye",
+    "brand": "Gamepower",
+    "category": "keyboard",
+    "shortDesc": "Gamepower Tirus He80 8k Rgb Manyetik Switch Kablolu Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2417,
+    "specs": {
+      "Marka": "Gamepower",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2417
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2417,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gamepower-tirus-he80-8k-rgb-manyetik-switch-kablolu-gaming-klavye-113621017",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-lift-sessiz-kablosuz-er",
+    "slug": "logitech-lift-sessiz-kablosuz-ergonomik-dikey-mouse",
+    "name": "Logitech Lift Sessiz Kablosuz Ergonomik Dikey Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "Logitech Lift Sessiz Kablosuz Ergonomik Dikey Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2359,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 2359
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 2359,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-lift-sessiz-kablosuz-ergonomik-dikey-mouse-17764424",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-m220-sessiz-kompakt-kab",
+    "slug": "logitech-m220-sessiz-kompakt-kablosuz-optik-mouse",
+    "name": "Logitech M220 Sessiz Kompakt Kablosuz Optik Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "Logitech M220 Sessiz Kompakt Kablosuz Optik Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 678,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 678
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 678,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-m220-sessiz-kompakt-kablosuz-optik-mouse-54181",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-asus-p507-rog-gladius-ii-core-au",
+    "slug": "asus-p507-rog-gladius-ii-core-aura-sync-oyuncu-mouse",
+    "name": "Asus P507 Rog Gladius II Core Aura Sync Oyuncu Mouse",
+    "brand": "Asus",
+    "category": "mouse",
+    "shortDesc": "Asus P507 Rog Gladius II Core Aura Sync Oyuncu Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 930,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 930
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 930,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-p507-rog-gladius-ii-core-aura-sync-oyuncu-mouse-1050308",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-mx-vertical-advanced-er",
+    "slug": "logitech-mx-vertical-advanced-ergonomic-mouse",
+    "name": "Logitech MX Vertical Advanced Ergonomic Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "Logitech MX Vertical Advanced Ergonomic Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4742,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4742
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4742,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-mx-vertical-advanced-ergonomic-mouse-1573823",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-gamepower-flow-paw3315-16-000dpi",
+    "slug": "gamepower-flow-paw3315-16-000dpi-mekanik-switch-kablosuz-beyaz-gaming-mo",
+    "name": "Gamepower Flow Paw3315 16.000dpı Mekanik Switch Kablosuz Beyaz Gaming Mouse Grip Tape Ve Skatez li -",
+    "brand": "Gamepower",
+    "category": "mouse",
+    "shortDesc": "Gamepower Flow Paw3315 16.000dpı Mekanik Switch Kablosuz Beyaz Gaming Mouse Grip Tape Ve Skatez li - için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1022,
+    "specs": {
+      "Marka": "Gamepower",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1022
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1022,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/gamepower-flow-paw3315-16000dpi-mekanik-switch-kablosuz-beyaz-gaming-mouse-grip-tape-ve-skatez-li-141586090",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-apple-ios-uyumlu-mxk53ze-a-magic",
+    "slug": "apple-ios-uyumlu-mxk53ze-a-magic-mouse-wh-zee-diger",
+    "name": "Apple iOS Uyumlu Mxk53ze/a Magic Mouse Wh-zee Diğer",
+    "brand": "Diğer",
+    "category": "mouse",
+    "shortDesc": "Apple iOS Uyumlu Mxk53ze/a Magic Mouse Wh-zee Diğer için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4431,
+    "specs": {
+      "Marka": "Apple",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4431
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4431,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/apple-ios-uyumlu-mxk53zea-magic-mouse-wh-zee-diger-77039133",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-philips-spk7858-bluetooth-kablos",
+    "slug": "philips-spk7858-bluetooth-kablosuz-cift-modlu-4000dpi-7-tuslu-optik-mous",
+    "name": "Philips SPK7858 Bluetooth Kablosuz Çift Modlu 4000DPI 7 Tuşlu Optik Mouse",
+    "brand": "Philips",
+    "category": "mouse",
+    "shortDesc": "Philips SPK7858 Bluetooth Kablosuz Çift Modlu 4000DPI 7 Tuşlu Optik Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1140,
+    "specs": {
+      "Sensör": "4000 DPI"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 748
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1531,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/philips-spk7858-bluetooth-kablosuz-cift-modlu-4000dpi-7-tuslu-optik-mouse-112546017",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 748,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/philips-spk7547-bluetooth-kablosuz-cift-modlu-4000dpi-7-tuslu-optik-mouse-112348420",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-havit-ms48gt-kablosuz-sessiz-mou",
+    "slug": "havit-ms48gt-kablosuz-sessiz-mouse-1600-dpi-pembe",
+    "name": "Havit MS48GT Kablosuz Sessiz Mouse - 1600 DPI Pembe",
+    "brand": "Havit",
+    "category": "mouse",
+    "shortDesc": "Havit MS48GT Kablosuz Sessiz Mouse - 1600 DPI Pembe için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 929,
+    "specs": {
+      "Sensör": "1600 DPI"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 929
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 929,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/havit-ms48gt-kablosuz-sessiz-mouse-1600-dpi-pembe-99669822",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-m705-marathon-kablosuz-",
+    "slug": "logitech-m705-marathon-kablosuz-optik-mouse",
+    "name": "Logitech M705 Marathon Kablosuz Optik Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "Logitech M705 Marathon Kablosuz Optik Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1902,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1902
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1902,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-m705-marathon-kablosuz-optik-mouse-53236",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-m171-kablosuz-usb-alici",
+    "slug": "logitech-m171-kablosuz-usb-alicili-optik-mouse",
+    "name": "Logitech M171 Kablosuz USB Alıcılı Optik Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "Logitech M171 Kablosuz USB Alıcılı Optik Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 548,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 548
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 548,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-m171-kablosuz-usb-alicili-optik-mouse-53237",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-signature-m650-l-910-00",
+    "slug": "logitech-signature-m650-l-910-006236-buyuk-boy-el-i-cin-sessiz-kablosuz-",
+    "name": "Logitech Signature M650 L 910-006236 Büyük Boy El İçin Sessiz Kablosuz Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "shortDesc": "Logitech Signature M650 L 910-006236 Büyük Boy El İçin Sessiz Kablosuz Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1939,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 1939
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 1939,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/logitech-signature-m650-l-910-006236-buyuk-boy-el-icin-sessiz-kablosuz-mouse-3060719",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-magic-mouse-mxk63ze-a-multi-touc",
+    "slug": "magic-mouse-mxk63ze-a-multi-touch-mouse",
+    "name": "Magic Mouse MXK63ZE/A Multi Touch Mouse",
+    "brand": "Diğer",
+    "category": "mouse",
+    "shortDesc": "Magic Mouse MXK63ZE/A Multi Touch Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4556,
+    "specs": {
+      "Marka": "Magic",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4556
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 4556,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/magic-mouse-mxk63zea-multi-touch-mouse-77039113",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-ideapad-slim-3-15amn8-82x",
+    "slug": "lenovo-ideapad-slim-3-15amn8-82xq00jktx-r5-7520u-8-gb-512-gb-ssd-w11h-15",
+    "name": "Lenovo Ideapad Slim 3 15AMN8 82XQ00JKTX R5-7520U 8 GB 512 GB SSD W11H 15,6\" Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo Ideapad Slim 3 15AMN8 82XQ00JKTX R5-7520U 8 GB 512 GB SSD W11H 15,6\" Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 24799,
+    "specs": {
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 24799
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 24799,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-ideapad-slim-3-15amn8-82xq00jktx-r5-7520u-8-gb-512-gb-ssd-w11h-156-dizustu-bilgisayar-87245634",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-loq-83dx00fwtr-r7-7445hs-",
+    "slug": "lenovo-loq-83dx00fwtr-r7-7445hs-16-gb-512-gb-ssd-rtx3050-15-6-w11h-dizus",
+    "name": "Lenovo LOQ 83DX00FWTR R7-7445HS 16 GB 512 GB SSD RTX3050 15.6\" W11H Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo LOQ 83DX00FWTR R7-7445HS 16 GB 512 GB SSD RTX3050 15.6\" W11H Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 49999,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 49999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 49999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-loq-83dx00fwtr-r7-7445hs-16-gb-512-gb-ssd-rtx3050-156-w11h-dizustu-bilgisayar-138539181",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-dell-pro-15-essential-pv15250-rp",
+    "slug": "dell-pro-15-essential-pv15250-rplu-005-u-i5-1334u-16-gb-512-gb-ssd-15-6-",
+    "name": "Dell Pro 15 Essential PV15250-RPLU-005-U i5-1334U 16 GB 512 GB SSD 15.6\" Ubuntu Dizüstü Bilgisayar",
+    "brand": "Dell",
+    "category": "laptop",
+    "shortDesc": "Dell Pro 15 Essential PV15250-RPLU-005-U i5-1334U 16 GB 512 GB SSD 15.6\" Ubuntu Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 37905,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 37905
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 37905,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/dell-pro-15-essential-pv15250-rplu-005-u-i5-1334u-16-gb-512-gb-ssd-156-ubuntu-dizustu-bilgisayar-115898755",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-loq-15ahp10-83jg006ftr-ry",
+    "slug": "lenovo-loq-15ahp10-83jg006ftr-ryzen7-250-24-gb-512-gb-ssd-rtx5060-15-6-f",
+    "name": "Lenovo LOQ 15AHP10 83JG006FTR Ryzen7 250 24 GB 512 GB SSD RTX5060 15.6\" Free Dos Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo LOQ 15AHP10 83JG006FTR Ryzen7 250 24 GB 512 GB SSD RTX5060 15.6\" Free Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 78999,
+    "specs": {
+      "Kapasite": "24 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 78999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 78999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-loq-15ahp10-83jg006ftr-ryzen7-250-24-gb-512-gb-ssd-rtx5060-156-free-dos-dizustu-bilgisayar-137192902",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-acer-aspire-go-nx-jt2ey-002-i5-1",
+    "slug": "acer-aspire-go-nx-jt2ey-002-i5-120u-16-gb-512-gb-ssd-16-dos-dizustu-bilg",
+    "name": "Acer Aspire Go NX.JT2EY.002 i5-120U 16 GB 512 GB SSD 16\" Dos Dizüstü Bilgisayar",
+    "brand": "Acer",
+    "category": "laptop",
+    "shortDesc": "Acer Aspire Go NX.JT2EY.002 i5-120U 16 GB 512 GB SSD 16\" Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 33725,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 33725
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 33725,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/acer-aspire-go-nxjt2ey002-i5-120u-16-gb-512-gb-ssd-16-dos-dizustu-bilgisayar-138797035",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-casper-nirvana-x600-7430-bf00x-g",
+    "slug": "casper-nirvana-x600-7430-bf00x-g-f-r5-7430u-16-gb-1-tb-nvme-ssd-15-6-dos",
+    "name": "Casper Nirvana X600.7430-BF00X-G-F R5-7430U 16 GB 1 TB NVMe SSD 15.6\" Dos Dizüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "laptop",
+    "shortDesc": "Casper Nirvana X600.7430-BF00X-G-F R5-7430U 16 GB 1 TB NVMe SSD 15.6\" Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 38938,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 36100
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 36100,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-x6007430-bf00x-g-f-r5-7430u-16-gb-1-tb-nvme-ssd-156-dos-dizustu-bilgisayar-66007224",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 41775,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-x6007430-bv00x-g-f-r5-7430u-16-gb-500-gb-nvme-ssd-156-dos-dizustu-bilgisayar-66007227",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-loq-15ahp10-83jg00bjtr-r7",
+    "slug": "lenovo-loq-15ahp10-83jg00bjtr-r7-250-32-gb-1-tb-ssd-rtx5060-15-6-free-do",
+    "name": "Lenovo LOQ 15AHP10 83JG00BJTR R7 250 32 GB 1 TB SSD RTX5060 15.6\" Free Dos Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo LOQ 15AHP10 83JG00BJTR R7 250 32 GB 1 TB SSD RTX5060 15.6\" Free Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 91750,
+    "specs": {
+      "Kapasite": "32 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 91750
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 91750,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-loq-15ahp10-83jg00bjtr-r7-250-32-gb-1-tb-ssd-rtx5060-156-free-dos-dizustu-bilgisayar-127138764",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-ideapad-5-2-in-1-14irh9-8",
+    "slug": "lenovo-ideapad-5-2-in-1-14irh9-83kx005ctr-i5-13420h-8-gb-512-gb-ssd-14-w",
+    "name": "Lenovo Ideapad 5 2-in-1 14IRH9 83KX005CTR i5-13420H 8 GB 512 GB SSD 14\" W11H Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo Ideapad 5 2-in-1 14IRH9 83KX005CTR i5-13420H 8 GB 512 GB SSD 14\" W11H Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 45979,
+    "specs": {
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 45979
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 45979,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-ideapad-5-2-in-1-14irh9-83kx005ctr-i5-13420h-8-gb-512-gb-ssd-14-w11h-dizustu-bilgisayar-100460814",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-ideapad-slim-3-15irh10-83",
+    "slug": "lenovo-ideapad-slim-3-15irh10-83k10016tr-i5-13420h-8-gb-512-gb-ssd-15-3-",
+    "name": "Lenovo IdeaPad Slim 3 15IRH10 83K10016TR i5-13420H 8 GB 512 GB SSD 15.3\" W11H Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo IdeaPad Slim 3 15IRH10 83K10016TR i5-13420H 8 GB 512 GB SSD 15.3\" W11H Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 31959,
+    "specs": {
+      "Kapasite": "8 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 31959
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 31959,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-ideapad-slim-3-15irh10-83k10016tr-i5-13420h-8-gb-512-gb-ssd-153-w11h-dizustu-bilgisayar-80556762",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-casper-excalibur-gaming-g870-136",
+    "slug": "casper-excalibur-gaming-g870-1362-df50x-c-i7-13620h-32-gb-1-tb-ssd-8-gb-",
+    "name": "Casper Excalibur Gaming G870.1362-DF50X-C i7-13620H 32 GB 1 TB SSD 8 GB RTX5050 15.6\" Dos Dizüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "laptop",
+    "shortDesc": "Casper Excalibur Gaming G870.1362-DF50X-C i7-13620H 32 GB 1 TB SSD 8 GB RTX5050 15.6\" Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 78499,
+    "specs": {
+      "Kapasite": "32 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 78499
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 78499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-excalibur-gaming-g8701362-df50x-c-i7-13620h-32-gb-1-tb-ssd-8-gb-rtx5050-156-dos-dizustu-bilgisayar-92006552",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-loq-15arp10e-83s000datr-r",
+    "slug": "lenovo-loq-15arp10e-83s000datr-r7-170-16-gb-512-gb-ssd-rtx4050-15-6-free",
+    "name": "Lenovo LOQ 15ARP10E 83S000DATR R7-170 16 GB 512 GB SSD RTX4050 15.6\" Free Dos FHD Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo LOQ 15ARP10E 83S000DATR R7-170 16 GB 512 GB SSD RTX4050 15.6\" Free Dos FHD Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 59850,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 59850
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 59850,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-loq-15arp10e-83s000datr-r7-170-16-gb-512-gb-ssd-rtx4050-156-free-dos-fhd-dizustu-bilgisayar-145658269",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-acer-nitro-v-15-nh-qzaey-001-i7-",
+    "slug": "acer-nitro-v-15-nh-qzaey-001-i7-13620h-rtx5060-16-gb-512-gb-ssd-rtx5060-",
+    "name": "Acer Nitro V 15 NH.QZAEY.001 i7-13620H RTX5060 16 GB 512 GB SSD RTX5060 15.6\" W11H Dizüstü Bilgisayar",
+    "brand": "Acer",
+    "category": "laptop",
+    "shortDesc": "Acer Nitro V 15 NH.QZAEY.001 i7-13620H RTX5060 16 GB 512 GB SSD RTX5060 15.6\" W11H Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 71249,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 71249
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 71249,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/acer-nitro-v-15-nhqzaey001-i7-13620h-rtx5060-16-gb-512-gb-ssd-rtx5060-156-w11h-dizustu-bilgisayar-119366883",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-lenovo-ideapad-slim-3-15-amn8-82",
+    "slug": "lenovo-ideapad-slim-3-15-amn8-82xq01d3tx-ryzen-5-40-16-gb-512-gb-ssd-15-",
+    "name": "Lenovo IdeaPad Slim 3 15 AMN8 82XQ01D3TX Ryzen 5 40 16 GB 512 GB SSD 15.6\" Free Dos Dizüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "shortDesc": "Lenovo IdeaPad Slim 3 15 AMN8 82XQ01D3TX Ryzen 5 40 16 GB 512 GB SSD 15.6\" Free Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 31859,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 31859
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 31859,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-ideapad-slim-3-15-amn8-82xq01d3tx-ryzen-5-40-16-gb-512-gb-ssd-156-free-dos-dizustu-bilgisayar-140310316",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-casper-nirvana-s100-1362-bf00a-g",
+    "slug": "casper-nirvana-s100-1362-bf00a-g-f-i7-13620h-16-gb-1-tb-nvme-ssd-16-w11h",
+    "name": "Casper Nirvana S100.1362-BF00A-G-F i7-13620H 16 GB 1 TB NVMe SSD 16\" W11H Dizüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "laptop",
+    "shortDesc": "Casper Nirvana S100.1362-BF00A-G-F i7-13620H 16 GB 1 TB NVMe SSD 16\" W11H Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 43999,
+    "specs": {
+      "Kapasite": "16 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 43999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 43999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-s1001362-bf00a-g-f-i7-13620h-16-gb-1-tb-nvme-ssd-16-w11h-dizustu-bilgisayar-67414140",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-gigabyte-radeon-ai-pro-r9700-ai-",
+    "slug": "gigabyte-radeon-ai-pro-r9700-ai-top-32g-gddr6-256-bit-yapay-zeka-destekl",
+    "name": "GIGABYTE RADEON AI PRO R9700 AI TOP 32G GDDR6 256 Bit Yapay Zeka Destekli İş İstasyonu Ekran Kartı",
+    "brand": "Gigabyte",
+    "category": "gpu",
+    "shortDesc": "GIGABYTE RADEON AI PRO R9700 AI TOP 32G GDDR6 256 Bit Yapay Zeka Destekli İş İstasyonu Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 175760,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 175760
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 175760,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/gigabyte-radeon-ai-pro-r9700-ai-top-32g-gddr6-256-bit-yapay-zeka-destekli-is-istasyonu-ekran-karti_u36052",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T14:20:13+03:00"
       }
     ]
   }

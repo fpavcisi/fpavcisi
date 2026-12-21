@@ -365,7 +365,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               value={storeFilter}
               onChange={(e) => setStoreFilter(e.target.value)}
               aria-label="Mağaza filtresi"
-              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
+              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-base sm:text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
             >
               <option value="all">Tüm Mağazalar</option>
               {stores.map((s) => (
@@ -395,7 +395,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as SortKey)}
               aria-label="Sıralama"
-              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
+              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-base sm:text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
             >
               <option value="fp">En Yüksek F/P Skoru</option>
               <option value="discount">En Yüksek İndirim (%)</option>

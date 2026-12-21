@@ -116,9 +116,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
               <span className="text-3xl font-extrabold text-white tabular-nums">
                 {formatTRY(best.price)}
               </span>
-              <span className="text-xs text-slate-400 line-through tabular-nums">
-                {formatTRY(product.marketAvgPrice)}
-              </span>
+              {product.marketAvgPrice > best.price && (
+                <span className="text-xs text-slate-400 line-through tabular-nums">
+                  {formatTRY(product.marketAvgPrice)}
+                </span>
+              )}
             </div>
             <a
               href={best.url}

@@ -81,18 +81,27 @@ export default function PcBuilderPage() {
   }, [selectedProducts]);
 
   const totals = useMemo(() => {
+    const picked = Object.values(selectedProducts).filter((p): p is Product => Boolean(p));
+    if (picked.length === 0) {
+      return { bestTotal: 0, marketTotal: 0, savings: 0, estWatt: 0, count: 0 };
+    }
     let bestTotal = 0;
     let marketTotal = 0;
     let estWatt = 80; // base system
-    for (const p of Object.values(selectedProducts)) {
-      if (!p) continue;
+    for (const p of picked) {
       bestTotal += getBestOffer(p).price;
       marketTotal += p.marketAvgPrice;
       if (p.category !== 'psu' && p.compatibility?.wattage) {
         estWatt += p.compatibility.wattage;
       }
     }
-    return { bestTotal, marketTotal, savings: Math.max(0, marketTotal - bestTotal), estWatt };
+    return {
+      bestTotal,
+      marketTotal,
+      savings: Math.max(0, marketTotal - bestTotal),
+      estWatt,
+      count: picked.length,
+    };
   }, [selectedProducts]);
 
   return (
@@ -123,7 +132,12 @@ export default function PcBuilderPage() {
 
       {/* Compatibility Banner */}
       <div className="mt-6">
-        {compatibilityIssues.length === 0 ? (
+        {totals.count === 0 ? (
+          <div className="flex items-center gap-2.5 rounded-2xl border border-slate-800 bg-slate-900/70 px-4 py-3 text-sm text-slate-300">
+            <Wrench className="h-5 w-5 text-slate-400 shrink-0" />
+            <span>Başlamak için aşağıdan parçalarınızı seçin.</span>
+          </div>
+        ) : compatibilityIssues.length === 0 ? (
           <div className="flex items-center gap-2.5 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-200">
             <CheckCircle2 className="h-5 w-5 text-emerald-400 shrink-0" />
             <span>Seçtiğiniz tüm parçalar birbiriyle uyumlu görünüyor.</span>
@@ -179,7 +193,7 @@ export default function PcBuilderPage() {
                       [slot.key]: e.target.value || undefined,
                     }))
                   }
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-slate-100 focus:border-emerald-500 focus:outline-none"
+                  className="w-full max-w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-slate-100 focus:border-emerald-500 focus:outline-none"
                 >
                   <option value="">— Parça Seçin —</option>
                   {options.map((opt) => {
@@ -196,8 +210,8 @@ export default function PcBuilderPage() {
           })}
         </div>
 
-        {/* Summary Card */}
-        <div className="h-fit sticky top-24 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
+        {/* Summary Card (sticky only on desktop lg+ to prevent mobile scroll jitter) */}
+        <div className="h-fit lg:sticky lg:top-24 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
           <div className="flex items-center gap-2 text-base font-bold text-white">
             <Cpu className="h-5 w-5 text-emerald-400" />
             Sistem Özeti

@@ -38,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
-        <header className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+        <header className="sticky top-0 z-40 w-full transform-gpu border-b border-slate-800/80 bg-slate-950/95 backdrop-blur-md">
           <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 sm:gap-6 lg:gap-10 px-3 py-3 sm:px-6 sm:py-4 lg:px-8">
             <Link href="/" className="flex min-w-0 shrink-0 items-center gap-2 sm:gap-3.5 group">
               <div className="flex h-8 w-8 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-slate-950 shadow-lg shadow-emerald-500/20 transition-transform group-hover:scale-105">
@@ -76,18 +76,18 @@ export default function RootLayout({
                 <Wrench className="h-3 w-3 text-emerald-400" />
                 PC Topla
               </Link>
-              <a
-                href="#telegram-bot"
+              <Link
+                href="/#telegram-bot"
                 className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg bg-emerald-500 px-2.5 py-1.5 sm:px-3 text-[11px] sm:text-xs font-bold text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400 transition-colors"
               >
                 <Send className="h-3 w-3" />
                 <span>Fırsat Alarmı</span>
-              </a>
+              </Link>
             </div>
           </div>
         </header>
 
-        <main className="flex-1 w-full overflow-x-clip">{children}</main>
+        <main className="flex-1 w-full">{children}</main>
 
         <footer className="mt-20 border-t border-slate-800/80 bg-slate-900/40">
           <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">

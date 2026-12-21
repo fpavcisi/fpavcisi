@@ -246,26 +246,71 @@ function getCheapestOffer(offers) {
   return [...pool].sort((a, b) => a.price - b.price)[0];
 }
 
-async function sendTelegramMessage(text) {
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+async function sendTelegramProductPost({ product, best, header, extraLine }) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
-  if (!token || !chatId) return;
+  if (!token || !chatId || !product || !best) return;
+
+  const productUrl = `https://fpavcisi.com/urun/${product.slug}/`;
+  const caption = [
+    header,
+    ``,
+    `📦 <b>${escapeHtml(product.name)}</b>`,
+    `💰 En Ucuz Fiyat: <b>${best.price.toLocaleString('tr-TR')} TL</b>`,
+    `🏪 Mağaza: <b>${escapeHtml(best.store)}</b> (${product.offers.filter((o) => o.inStock && o.verified).length} satıcı kıyaslandı)`,
+    ...(extraLine ? [extraLine] : []),
+    ``,
+    `👉 ${productUrl}`,
+  ].join('\n');
+
+  const replyMarkup = {
+    inline_keyboard: [[{ text: '🛒 Fırsatı İncele & Mağazaları Gör', url: productUrl }]],
+  };
+
+  // Önce gerçek ürün fotoğrafıyla görselli gönderi dene
+  if (product.image && product.image.startsWith('http')) {
+    const photoRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: chatId,
+        photo: product.image,
+        caption,
+        parse_mode: 'HTML',
+        reply_markup: replyMarkup,
+      }),
+    });
+
+    if (photoRes.ok) {
+      console.log(`[Telegram] Görselli ürün gönderisi paylaşıldı: ${product.name}`);
+      return;
+    }
+    console.warn('[Telegram] sendPhoto başarısız, metin gönderisine düşülüyor:', await photoRes.text());
+  }
 
   const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       chat_id: chatId,
-      text,
+      text: caption,
       parse_mode: 'HTML',
       disable_web_page_preview: false,
+      reply_markup: replyMarkup,
     }),
   });
 
   if (!res.ok) {
     console.error('[Telegram] Mesaj gönderilemedi:', await res.text());
   } else {
-    console.log('[Telegram] Fırsat bildirimi gönderildi.');
+    console.log(`[Telegram] Ürün bildirimi gönderildi: ${product.name}`);
   }
 }
 
@@ -390,42 +435,41 @@ async function main() {
     `Özet => Taranan: ${scanned} | Güncellenen: ${updated} | Aynı: ${unchanged} | WAF/403: ${blocked} | Arama/Kategori Atlanan: ${skipped}`
   );
 
-  // Gerçek fiyat düşüşü veya %10+ piyasa altı fırsat varsa Telegram'a bildir
+  // Her 6 saatlik taramada görselli fırsat gönderisi paylaş
   if (process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID) {
     const topDrop = priceDrops.sort((a, b) => b.dropPct - a.dropPct)[0];
     if (topDrop && topDrop.dropPct >= 3) {
-      const msg = [
-        `📉 <b>F/P Avcısı Fiyat Düşüşü (-%${topDrop.dropPct})</b>`,
-        ``,
-        `📦 <b>${topDrop.product.name}</b>`,
-        `💰 Yeni En Ucuz: <b>${topDrop.best.price.toLocaleString('tr-TR')} TL</b> (${topDrop.best.store})`,
-        `📊 Önceki Fiyat: <s>${topDrop.oldPrice.toLocaleString('tr-TR')} TL</s>`,
-        ``,
-        `🔗 Ürüne git: https://fpavcisi.com/urun/${topDrop.product.slug}/`,
-      ].join('\n');
-      await sendTelegramMessage(msg);
+      await sendTelegramProductPost({
+        product: topDrop.product,
+        best: topDrop.best,
+        header: `📉 <b>F/P Avcısı Fiyat Düşüşü (-%${topDrop.dropPct})</b>`,
+        extraLine: `📊 Önceki Fiyat: <s>${topDrop.oldPrice.toLocaleString('tr-TR')} TL</s>`,
+      });
     } else {
-      const hotDeals = products
-        .map((product) => {
-          const best = getCheapestOffer(product.offers);
-          const discountPct = Math.round(((product.marketAvgPrice - best.price) / product.marketAvgPrice) * 100);
-          return { product, best, discountPct };
-        })
-        .filter((d) => d.discountPct >= DEAL_THRESHOLD_PERCENT)
-        .sort((a, b) => b.discountPct - a.discountPct);
+      // Fiyat düşüşü yoksa çoklu mağazada kıyaslanan en iyi F/P ürünlerinden saat dilimine göre 1 tane görselli paylaş
+      const pool = products
+        .filter((p) => p.image && p.offers.filter((o) => o.inStock && o.verified && o.price > 0).length >= 2)
+        .sort((a, b) => b.fpScore - a.fpScore || a.slug.localeCompare(b.slug));
 
-      if (hotDeals.length > 0 && updated > 0) {
-        const top = hotDeals[0];
-        const msg = [
-          `🔥 <b>F/P Avcısı Süper Fırsat (-%${top.discountPct})</b>`,
-          ``,
-          `📦 <b>${top.product.name}</b>`,
-          `💰 En Ucuz: <b>${top.best.price.toLocaleString('tr-TR')} TL</b> (${top.best.store})`,
-          `📊 Piyasa Ortalaması: <s>${top.product.marketAvgPrice.toLocaleString('tr-TR')} TL</s>`,
-          ``,
-          `🔗 Tüm mağazaları kıyasla: https://fpavcisi.com/urun/${top.product.slug}/`,
-        ].join('\n');
-        await sendTelegramMessage(msg);
+      if (pool.length > 0) {
+        const slotIndex = Math.floor(Date.now() / (6 * 60 * 60 * 1000)) % pool.length;
+        const picked = pool[slotIndex];
+        const validOffers = picked.offers
+          .filter((o) => o.inStock && o.verified && o.price > 0)
+          .sort((a, b) => a.price - b.price);
+        const best = validOffers[0];
+        const highest = validOffers[validOffers.length - 1];
+        const diff = highest ? highest.price - best.price : 0;
+
+        await sendTelegramProductPost({
+          product: picked,
+          best,
+          header: `🔥 <b>F/P Avcısı — Günün Öne Çıkan Fırsatı</b>`,
+          extraLine:
+            diff > 0
+              ? `💸 Mağazalar arası fiyat farkı: <b>${diff.toLocaleString('tr-TR')} TL tasarruf</b>`
+              : undefined,
+        });
       }
     }
   }

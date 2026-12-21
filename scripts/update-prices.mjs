@@ -253,6 +253,34 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
+async function verifyBeforeTelegram(product, best, freshlyVerifiedUrls) {
+  if (!product || !best || !best.url || !best.inStock || !best.verified) return false;
+
+  // 1. Mağaza ürün sayfasında ANLIK son fiyat + stok kontrolü
+  const live = await fetchLivePrice(best.url, best.price);
+  if (live.status !== 'ok' || !live.inStock) {
+    console.warn(`[Telegram Koruması] Atlandı (canlı doğrulanamadı/stok dışı): ${product.name} (${best.store})`);
+    return false;
+  }
+
+  // 2. Sitemizdeki fiyatla birebir eşleşme kontrolü (en fazla 1 TL yuvarlama farkı)
+  if (Math.abs(live.price - best.price) > 1) {
+    console.warn(
+      `[Telegram Koruması] Fiyat uyuşmazlığı! Site: ${best.price} TL, Mağaza: ${live.price} TL -> ${product.name} atlandı.`
+    );
+    return false;
+  }
+
+  // 3. Bu taramada da doğrulandığından emin ol
+  if (freshlyVerifiedUrls.size > 0 && !freshlyVerifiedUrls.has(best.url)) {
+    console.warn(`[Telegram Koruması] Taze doğrulanmayan teklif atlandı: ${product.name}`);
+    return false;
+  }
+
+  console.log(`[Telegram Koruması] Fiyat %100 doğrulandı: ${product.name} -> ${best.price} TL (${best.store})`);
+  return true;
+}
+
 async function sendTelegramProductPost({ product, best, header, extraLine }) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
@@ -329,6 +357,7 @@ async function main() {
   let anyFileChange = false;
 
   const priceDrops = [];
+  const freshlyVerifiedUrls = new Set();
 
   for (const product of products) {
     const prevBest = getCheapestOffer(product.offers)?.price ?? 0;
@@ -346,6 +375,9 @@ async function main() {
         const oldPrice = offer.price;
         offer.verified = true;
         offer.updatedAt = nowIso;
+        if (result.inStock) {
+          freshlyVerifiedUrls.add(offer.url);
+        }
         if (result.price !== oldPrice || result.inStock !== offer.inStock) {
           offer.price = result.price;
           offer.inStock = result.inStock;
@@ -435,42 +467,64 @@ async function main() {
     `Özet => Taranan: ${scanned} | Güncellenen: ${updated} | Aynı: ${unchanged} | WAF/403: ${blocked} | Arama/Kategori Atlanan: ${skipped}`
   );
 
-  // Her 6 saatlik taramada görselli fırsat gönderisi paylaş
+  // Her 6 saatlik taramada YALNIZCA anlık mağaza & site fiyatı %100 doğrulanan görselli fırsat gönderisi paylaş
   if (process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID) {
-    const topDrop = priceDrops.sort((a, b) => b.dropPct - a.dropPct)[0];
-    if (topDrop && topDrop.dropPct >= 3) {
+    let sent = false;
+
+    const sortedDrops = priceDrops.filter((d) => d.dropPct >= 3).sort((a, b) => b.dropPct - a.dropPct);
+    for (const drop of sortedDrops.slice(0, 5)) {
+      const ok = await verifyBeforeTelegram(drop.product, drop.best, freshlyVerifiedUrls);
+      if (!ok) continue;
       await sendTelegramProductPost({
-        product: topDrop.product,
-        best: topDrop.best,
-        header: `📉 <b>F/P Avcısı Fiyat Düşüşü (-%${topDrop.dropPct})</b>`,
-        extraLine: `📊 Önceki Fiyat: <s>${topDrop.oldPrice.toLocaleString('tr-TR')} TL</s>`,
+        product: drop.product,
+        best: drop.best,
+        header: `📉 <b>F/P Avcısı Fiyat Düşüşü (-%${drop.dropPct})</b>`,
+        extraLine: `📊 Önceki Fiyat: <s>${drop.oldPrice.toLocaleString('tr-TR')} TL</s>`,
       });
-    } else {
-      // Fiyat düşüşü yoksa çoklu mağazada kıyaslanan en iyi F/P ürünlerinden saat dilimine göre 1 tane görselli paylaş
+      sent = true;
+      break;
+    }
+
+    if (!sent) {
+      // Fiyat düşüşü yoksa çoklu mağazada kıyaslanan ve taze doğrulanmış F/P ürünlerinden 1 tane görselli paylaş
       const pool = products
-        .filter((p) => p.image && p.offers.filter((o) => o.inStock && o.verified && o.price > 0).length >= 2)
+        .filter((p) => {
+          const valid = p.offers.filter((o) => o.inStock && o.verified && o.price > 0);
+          return p.image && valid.length >= 2 && valid.some((o) => freshlyVerifiedUrls.has(o.url));
+        })
         .sort((a, b) => b.fpScore - a.fpScore || a.slug.localeCompare(b.slug));
 
       if (pool.length > 0) {
-        const slotIndex = Math.floor(Date.now() / (6 * 60 * 60 * 1000)) % pool.length;
-        const picked = pool[slotIndex];
-        const validOffers = picked.offers
-          .filter((o) => o.inStock && o.verified && o.price > 0)
-          .sort((a, b) => a.price - b.price);
-        const best = validOffers[0];
-        const highest = validOffers[validOffers.length - 1];
-        const diff = highest ? highest.price - best.price : 0;
+        const startIdx = Math.floor(Date.now() / (6 * 60 * 60 * 1000)) % pool.length;
+        for (let offset = 0; offset < Math.min(10, pool.length); offset++) {
+          const picked = pool[(startIdx + offset) % pool.length];
+          const validOffers = picked.offers
+            .filter((o) => o.inStock && o.verified && o.price > 0)
+            .sort((a, b) => a.price - b.price);
+          const best = validOffers[0];
+          const highest = validOffers[validOffers.length - 1];
+          const diff = highest ? highest.price - best.price : 0;
 
-        await sendTelegramProductPost({
-          product: picked,
-          best,
-          header: `🔥 <b>F/P Avcısı — Günün Öne Çıkan Fırsatı</b>`,
-          extraLine:
-            diff > 0
-              ? `💸 Mağazalar arası fiyat farkı: <b>${diff.toLocaleString('tr-TR')} TL tasarruf</b>`
-              : undefined,
-        });
+          const ok = await verifyBeforeTelegram(picked, best, freshlyVerifiedUrls);
+          if (!ok) continue;
+
+          await sendTelegramProductPost({
+            product: picked,
+            best,
+            header: `🔥 <b>F/P Avcısı — Günün Öne Çıkan Fırsatı</b>`,
+            extraLine:
+              diff > 0
+                ? `💸 Mağazalar arası fiyat farkı: <b>${diff.toLocaleString('tr-TR')} TL tasarruf</b>`
+                : undefined,
+          });
+          sent = true;
+          break;
+        }
       }
+    }
+
+    if (!sent) {
+      console.log('[Telegram Koruması] Canlı fiyat %100 doğrulanabilen aday bulunamadı; hatalı paylaşım engellendi.');
     }
   }
 }

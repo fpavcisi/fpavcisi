@@ -19,7 +19,7 @@ export function PriceChart({ history, marketAvgPrice }: PriceChartProps) {
 
   const width = 560;
   const height = 180;
-  const padX = 24;
+  const padX = 28;
   const padY = 20;
   const innerW = width - padX * 2;
   const innerH = height - padY * 2;
@@ -45,7 +45,7 @@ export function PriceChart({ history, marketAvgPrice }: PriceChartProps) {
         </span>
       </div>
 
-      <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-44 overflow-visible">
+      <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-44 overflow-hidden">
         <defs>
           <linearGradient id="fpAreaGrad" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#10b981" stopOpacity="0.35" />

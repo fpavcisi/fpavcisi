@@ -13,7 +13,7 @@ export function ProductCard({ product }: ProductCardProps) {
   const specEntries = Object.entries(product.specs).slice(0, 3);
 
   return (
-    <article className="group flex flex-col justify-between rounded-2xl border border-slate-800/90 bg-slate-900/60 p-5 transition-all hover:border-emerald-500/50 hover:bg-slate-900/95 hover:shadow-xl hover:shadow-emerald-950/30">
+    <article className="group flex min-w-0 flex-col justify-between overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/60 p-4 sm:p-5 transition-all hover:border-emerald-500/50 hover:bg-slate-900/95 hover:shadow-xl hover:shadow-emerald-950/30">
       <div>
         {/* Top Badges */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">

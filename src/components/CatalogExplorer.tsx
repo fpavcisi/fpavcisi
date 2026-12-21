@@ -184,7 +184,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
       {/* Main Catalog */}
       <section id="katalog" className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
         {/* Category Pills */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-3 scrollbar-thin">
+        <div className="flex max-w-full items-center gap-2 overflow-x-auto pb-3">
           <button
             type="button"
             onClick={() => setCategory('all')}

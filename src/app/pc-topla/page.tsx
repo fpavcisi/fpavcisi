@@ -142,7 +142,7 @@ export default function PcBuilderPage() {
 
       <div className="mt-8 grid gap-8 lg:grid-cols-3">
         {/* Part Selectors */}
-        <div className="lg:col-span-2 space-y-4">
+        <div className="min-w-0 lg:col-span-2 space-y-4">
           {SLOTS.map((slot) => {
             const options = ALL_PRODUCTS.filter((p) => p.category === slot.key);
             const chosen = selectedProducts[slot.key];

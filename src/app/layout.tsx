@@ -38,47 +38,47 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
-        <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
-          <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 lg:gap-10 px-4 py-4 sm:px-6 lg:px-8">
-            <Link href="/" className="flex shrink-0 items-center gap-3.5 group">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-slate-950 shadow-lg shadow-emerald-500/20 transition-transform group-hover:scale-105">
-                <Cpu className="h-5 w-5 stroke-[2.4]" />
+        <header className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+          <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 sm:gap-6 lg:gap-10 px-3 py-3 sm:px-6 sm:py-4 lg:px-8">
+            <Link href="/" className="flex min-w-0 shrink-0 items-center gap-2 sm:gap-3.5 group">
+              <div className="flex h-8 w-8 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-slate-950 shadow-lg shadow-emerald-500/20 transition-transform group-hover:scale-105">
+                <Cpu className="h-4 w-4 sm:h-5 sm:w-5 stroke-[2.4]" />
               </div>
               <div className="space-y-0.5 leading-tight">
-                <span className="block text-lg font-extrabold tracking-tight text-white">
+                <span className="block whitespace-nowrap text-base sm:text-lg font-extrabold tracking-tight text-white">
                   F/P <span className="text-emerald-400">Avcısı</span>
                 </span>
-                <span className="block text-[11px] font-medium text-slate-400">
+                <span className="block whitespace-nowrap text-[10px] sm:text-[11px] font-medium text-slate-400">
                   fpavcisi.com
                 </span>
               </div>
             </Link>
 
             <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-              <Link href="/#firsatlar" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
+              <Link href="/#firsatlar" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Flame className="h-4 w-4 text-amber-400" />
                 Günün Fırsatları
               </Link>
-              <Link href="/#katalog" className="hover:text-emerald-400 transition-colors">
+              <Link href="/#katalog" className="whitespace-nowrap hover:text-emerald-400 transition-colors">
                 Tüm Parçalar
               </Link>
-              <Link href="/pc-topla/" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
+              <Link href="/pc-topla/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Wrench className="h-4 w-4 text-emerald-400" />
                 PC Topla
               </Link>
             </nav>
 
-            <div className="flex shrink-0 items-center gap-2">
+            <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
               <Link
                 href="/pc-topla/"
-                className="md:hidden inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-200 hover:border-emerald-500/60"
+                className="md:hidden inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-[11px] font-semibold text-slate-200 hover:border-emerald-500/60"
               >
                 <Wrench className="h-3 w-3 text-emerald-400" />
                 PC Topla
               </Link>
               <a
                 href="#telegram-bot"
-                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-3 py-1.5 text-xs font-bold text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400 transition-colors"
+                className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg bg-emerald-500 px-2.5 py-1.5 sm:px-3 text-[11px] sm:text-xs font-bold text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400 transition-colors"
               >
                 <Send className="h-3 w-3" />
                 <span>Fırsat Alarmı</span>
@@ -87,7 +87,7 @@ export default function RootLayout({
           </div>
         </header>
 
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 w-full overflow-x-clip">{children}</main>
 
         <footer className="mt-20 border-t border-slate-800/80 bg-slate-900/40">
           <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">

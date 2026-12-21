@@ -136,7 +136,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {/* Main Content Grid */}
       <div className="mt-8 grid gap-8 lg:grid-cols-3">
         {/* Store Comparison Table */}
-        <div className="lg:col-span-2 space-y-6">
+        <div className="min-w-0 lg:col-span-2 space-y-6">
           <div className="rounded-2xl border border-slate-800 bg-slate-900/60 overflow-hidden">
             <div className="border-b border-slate-800 px-5 py-4 flex items-center justify-between">
               <h2 className="text-base font-bold text-white flex items-center gap-2">

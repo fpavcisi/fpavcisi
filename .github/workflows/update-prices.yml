@@ -1,17 +1,21 @@
-name: Update Prices & Detect F/P Deals
+name: Update Prices & Auto-Deploy (Every 6 Hours)
 
 on:
   schedule:
-    # Her 6 saatte bir otomatik fiyat & fırsat kontrolü
+    # Her 6 saatte bir (00:00, 06:00, 12:00, 18:00 UTC) otomatik tarama
     - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
-  update-prices:
+  scan-prices:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -21,20 +25,32 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Run price & deal updater
+      - name: Run 6-hour price scanner bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/update-prices.mjs
 
       - name: Commit updated prices if changed
+        id: commit
         run: |
           git config user.name "fpavcisi-bot"
           git config user.email "bot@fpavcisi.com"
           if [ -n "$(git status --porcelain src/data/products.json)" ]; then
             git add src/data/products.json
-            git commit -m "chore(prices): update hardware prices and deals"
+            git commit -m "chore(prices): automated 6-hour price update"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "Fiyatlarda değişiklik yok."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
+
+  deploy-updated-site:
+    needs: scan-prices
+    if: needs.scan-prices.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

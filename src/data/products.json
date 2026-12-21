@@ -52,8 +52,8 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/669701/msi-geforce-rtx-4060-ventus-2x-black-8g-8gb-gddr6-128-bit-dlss-3-ekran-karti/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
+        "updatedAt": "2026-12-21T18:35:11+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -98,7 +98,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/837978/msi-geforce-rtx-5050-8g-ventus-2x-oc-8gb-gddr6-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/34/91/60/IMG-6005143091656635750.jpg"
@@ -366,8 +366,8 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/203920/fsp-hyper-pro-h3-650-650w-80-bronze-bulk-guc-kaynagi/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": false
+        "updatedAt": "2026-12-21T18:35:11+03:00",
+        "verified": true
       },
       {
         "store": "Sinerji",
@@ -549,7 +549,7 @@
         "inStock": true,
         "url": "https://www.gaming.gen.tr/urun/383783/thermalright-frozen-notte-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "updatedAt": "2026-12-21T18:35:11+03:00",
         "verified": true
       }
     ],
@@ -636,7 +636,7 @@
     "category": "mouse",
     "shortDesc": "1ms Lightspeed kablosuz bağlantı, HERO sensör ve 250 saat pil ömrüyle F/P kablosuz mouse efsanesi.",
     "fpScore": 96,
-    "marketAvgPrice": 1468,
+    "marketAvgPrice": 1501,
     "specs": {
       "Bağlantı": "Kablosuz (1ms Lightspeed)",
       "Sensör": "HERO 12.000 DPI",
@@ -919,7 +919,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 5 5600 3.5GHz (4.4GHz Boost) 32MB AM4 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3899,
+    "marketAvgPrice": 5234,
     "specs": {
       "Soket": "AM4",
       "Çekirdek / İzlek": "6 / 12",
@@ -1004,7 +1004,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/242493/amd-ryzen-5-5600-tray-3-5ghz-32mb-onbellek-6-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/154429-1_small.jpg"
@@ -1399,7 +1399,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/991128/amd-ryzen-5-5500f-tray-4-4ghz-6-cekirdek-16mb-onbellek-soket-am4-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-3555f5.png"
@@ -1440,7 +1440,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/958604/amd-ryzen-7-7700x3d-tray-4-5ghz-8-cekirdek-96mb-onbellek-am5-5nm-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-137f20.png"
@@ -1826,7 +1826,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/678004/asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -1835,7 +1835,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/949023/asus-dual-geforce-rtx-5060-evo-oc-8gb-gddr7-128-bit-dlss-4-bulk-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -1844,7 +1844,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1008640/asus-dual-geforce-rtx-5060-oc-edition-advanced-8gb-gddr7-128-bit-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/151636-1_small.jpg"
@@ -1885,7 +1885,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/426201/asus-dual-geforce-rtx-3050-oc-6gb-gddr6-96-bit-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144316-1_small.jpg"
@@ -2204,7 +2204,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/200404/amd-ryzen-7-5800x3d-10th-anniversary-edition-4-5ghz-96mb-onbellek-8-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/2-568f9f.png"
@@ -2501,7 +2501,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/388938/amd-ryzen-7-5700x-tray-3-4ghz-32mb-onbellek-8-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/155704-1_small.jpg"
@@ -3736,7 +3736,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/997452/lexar-play-2280-1tb-nvme-pcie-gen4-x4-okuma-7400mb-yazma-6500mb-ps5-uyumlu-sogutuculu-m-2-ssd-lnmply8001t-rnnng/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/lnmply8001t-rnnng-1-8695e9.png"
@@ -4137,7 +4137,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/599588/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-256-bit-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/150866-1_small.jpg"
@@ -4187,7 +4187,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/748260/asus-dual-geforce-rtx-5050-oc-8gb-gddr6-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152385-1_small.jpg"
@@ -4259,7 +4259,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/569411/msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/149971-1_small.jpg"
@@ -5293,7 +5293,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1002733/kioxia-exceria-basic-2tb-nvme-pcie-4-0-okuma-7300mb-s-yazma-6800mb-s-m-2-ssd-lsf10z002tg8/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/kioxia/thumb/155216-1_small.jpg"
@@ -5334,7 +5334,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/973163/msi-spatium-m452-1tb-nvme-pcie-gen4-x4-okuma-3600mb-yazma-3100mb-m-2-ssd/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/159547-1_small.jpg"
@@ -5553,7 +5553,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/34136/asus-tuf-gaming-650b-650w-80-bronze-psu-guc-kaynagi/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/117831_small.jpg"
@@ -5594,7 +5594,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/754554/asus-prime-750w-bronze-80-guc-kaynagi/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152864-1_small.jpg"
@@ -6646,7 +6646,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810661/asus-max-gaming-lc-360-argb-lcd-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -6655,7 +6655,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983142/asus-lc-360-argb-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/149528-1-1_small.jpg"
@@ -6869,7 +6869,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/963708/asus-tuf-gaming-vg249qm5f-23-8-inc-260hz-0-3ms-full-hd-adaptive-sync-fast-ips-gaming-monitor/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/160471-1_small.jpg"
@@ -8785,7 +8785,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/332468/asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -8794,7 +8794,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144066-1_small.jpg"
@@ -8837,7 +8837,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/330060/asus-prime-a620m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -8846,7 +8846,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/327810/asus-prime-a620m-e-csm-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-vga-matx-anakart/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/140832-1_small.jpg"
@@ -14911,7 +14911,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478072/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -16701,7 +16701,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/950131/asus-rog-strix-1200w-platinum-rog-equalizer-1200w-80platinum-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -19950,7 +19950,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -19959,7 +19959,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478058/asus-prime-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -19991,7 +19991,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478504/asus-tuf-gaming-geforce-rtx-5080-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20023,7 +20023,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/356621/amd-ryzen-5-7600x-tray-5-3ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20032,7 +20032,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/237762/amd-ryzen-5-7600-3-80ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20064,7 +20064,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20073,7 +20073,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/822006/amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-soket-am5-5nm-islemci/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20105,7 +20105,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/555347/amd-ryzen-5-7500f-tray-5-0ghz-6-cekirdek-32mb-onbellek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20137,7 +20137,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/500845/amd-ryzen-5-9600x-3-9ghz-32mb-onbellek-6-cekirdek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20171,7 +20171,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/857353/asus-rog-strix-b850-f-gaming-wifi7-neo-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20205,7 +20205,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/338898/asus-prime-a520m-e-csm-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20214,7 +20214,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/481293/asus-prime-a520m-r-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20248,7 +20248,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933613/asus-b850-max-gaming-wifi-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20257,7 +20257,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/709980/asus-b850-max-gaming-wifi-w-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20291,7 +20291,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/735814/asus-b850m-max-gaming-wifi-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20325,7 +20325,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20359,7 +20359,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/807501/asus-prime-a620am-k-7600mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20393,7 +20393,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945294/gameraider-stark-8gb-1x8gb-3200mhz-cl22-sogutuculu-ddr4-ram-gr83200u22-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20427,7 +20427,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1009535/corsair-vengeance-rgb-128gb-2x64gb-6000mhz-cl40-intel-xmp-ddr5-ram-cmh128gx5m2d6000c40/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20457,11 +20457,11 @@
         "store": "Gaming.Gen.TR",
         "price": 13938,
         "shipping": "Ücretsiz Kargo",
-        "inStock": true,
+        "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855307/crucial-basics-16gb-4800mhz-cl40-ddr5-notebook-ram-cb16gs4800e/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20495,7 +20495,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880669/crucial-pro-overclocking-16gb-1x16gb-6400mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cp16g64c38u5b/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20529,7 +20529,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/872079/gameraider-32gb1x32gb-5600mhz-cl46-ddr5-bulk-notebook-ram-gr325600s46-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20563,7 +20563,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945298/gameraider-rift-16gb-1x16gb-5600mhz-cl46-rgb-sogutuculu-ddr5-ram-gr165600u46rgb-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20597,7 +20597,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/834667/goodram-irdm-16gb-1x16gb-5600mhz-cl36-intel-xmp-3-0-amd-expo-ddr5-ram-ir-5600d564l36s-16g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20631,7 +20631,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/868895/kingston-impact-32gb1x32gb-5600mhz-cl40-ddr5-notebook-ram-kf556s40ib-32tr/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20665,7 +20665,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1010516/kingston-server-premier-64gb-6400mhz-cl52-ecc-registered-ddr5-sunucu-ram-ksm64r52bd4-64mh/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20699,7 +20699,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/647365/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-60a300j-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20708,7 +20708,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618364/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-64a320j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20740,7 +20740,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20772,7 +20772,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/729793/corsair-mp600-core-xt-1tb-nvme-1-4-pcie-gen4-x4-okuma-5000mb-yazma-4400mb-m-2-ssd-cssd-f1000gbmp600cxtr2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20804,7 +20804,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/508757/kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2-ssd-snv3s-1000g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20836,7 +20836,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/916568/klevv-cras-910g-4tb-nvme-pcie-gen4-x4-okuma-5200mb-yazma-4800mb-m-2-ssd-k04tbm2sp0-10g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20868,7 +20868,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/650812/lexar-lnm1090-1tb-nvme-pcie-gen5-x4-okuma-12000mb-yazma-11000mb-sogutuculu-m-2-ssd-lnm1090001t-rnang/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20900,7 +20900,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/523359/lexar-nm610pro-500gb-pcie-gen3-x4-okuma-3300mb-yazma-1700mb-m-2-ssd-lnm610p500g-rnnng/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20932,7 +20932,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/638118/msi-spatium-m450-v1-1tb-nvme-pcie-gen4-x4-okuma-3400mb-yazma-2400mb-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20964,7 +20964,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/311254/msi-spatium-m461-1tb-nvme-okuma-5000-yazma-3200-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -20996,7 +20996,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/749044/msi-spatium-m560-1tb-nvme-pcie-gen5-x4-okuma-10200mb-8400mb-yazma-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21028,7 +21028,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/533622/bitfenix-bfg-gold-1200w-80-gold-full-moduler-fanli-guc-kaynagi-bp-bga1200umag-9r/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21060,7 +21060,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/867589/enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-erv850g-ahg-mac-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21092,7 +21092,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810167/asus-prime-750b-white-edition-750w-bronze-80-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21124,7 +21124,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880709/asus-prime-650b-650w-80-bronze-atx-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21156,7 +21156,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757717/asus-pro-ws-1600w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21165,7 +21165,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757667/asus-pro-ws-3000w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21197,7 +21197,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/442891/asus-rog-loki-1200t-sfx-l-1200w-80-titanium-full-moduler-120mm-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21229,7 +21229,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574708/asus-rog-strix-850p-850w-80-platinum-full-moduler-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21261,7 +21261,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/231435/asus-rog-strix-loki-sfx-l-1000w-80-platinum-argb-full-moduler-psu-90ye00n1-b0na00/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21294,7 +21294,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/915714/hyte-y70-touch-gundam-wing-temperli-cam-usb-3-2-e-atx-dual-chamber-mid-tower-dokunmatik-ekranli-gaming-kasa-cs-hyte-y70tti-gwing-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21327,7 +21327,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/299082/asus-tuf-gaming-gt301-gaminggentr-edition-rgb-temperli-cam-usb-3-1-mid-tower-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21360,7 +21360,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/501358/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-beyaz-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21369,7 +21369,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574755/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-beyaz-gaming-kasa/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21402,7 +21402,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/449859/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-siyah-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21411,7 +21411,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574749/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-siyah-gaming-kasa/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21444,7 +21444,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810805/asus-prime-ap303-tg-white-1x120mm-fan-mesh-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21477,7 +21477,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001578/asus-prime-ap304-tg-argb-kavisli-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21510,7 +21510,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/864198/asus-proart-pa401-wood-edition-beige-mesh-panel-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21519,7 +21519,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574777/asus-proart-pa401-wood-edition-metal-panel-siyah-usb-3-2-mid-tower-atx-gaming-kasa/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21528,7 +21528,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593559/asus-proart-pa602-wood-edition-metal-panel-usb-3-2-mid-tower-e-atx-siyah-kasa/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21561,7 +21561,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855342/thermalright-peerless-vision-240-argb-white-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21574,7 +21574,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/11/thermalright-phantom-spirit-120-evo-tl-k12-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili-1-300x300.jpg",
     "shortDesc": "Thermalright Phantom Spirit 120 EVO TL-K12 120mm 7 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2849,
+    "marketAvgPrice": 2966,
     "specs": {
       "Marka": "AMD",
       "Durum": "Stokta (Canlı)"
@@ -21594,7 +21594,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568937/thermalright-phantom-spirit-120-evo-tl-k12-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21603,7 +21603,16 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/407574/thermalright-assassin-spirit-120-plus-v2-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
+      },
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 3199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gaming.gen.tr/urun/568921/thermalright-phantom-spirit-120-tl-c12b-v2-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21636,7 +21645,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/560777/thermalright-peerless-assassin-140-white-tl-d14cw-140mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21669,7 +21678,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/384690/thermalright-assassin-king-120-se-tl-c12c-120mm-5-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21702,7 +21711,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/383707/thermalright-aqua-elite-240-argb-v3-240mm-intel-amd-uyumlu-siyah-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21735,7 +21744,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1021013/asus-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21744,7 +21753,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/554453/asus-prime-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21776,7 +21785,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808342/arzopa-z3fc-16-1-inc-180hz-2k-qhd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21808,7 +21817,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593870/asus-rog-strix-oled-xg27aqdpg-26-5-inc-500hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21840,7 +21849,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933378/asus-rog-swift-oled-pg27aqwp-g-edition-20-yil-26-5-inc-720-hd-540hz-2k-qhd-dual-mode-0-02ms-adaptive-sync-tandem-woled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21872,7 +21881,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/769765/dell-alienware-aw2525hm-24-5-inc-320hz-0-5ms-full-hd-adaptive-sync-fast-ips-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21904,7 +21913,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882459/gameraider-osiris-gr34uc18v-34-inc-180hz-0-5ms-uwqhd-adaptive-sync-va-kavisli-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21936,7 +21945,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882437/gameraider-sobek-gr27q24i-27-inc-240hz-0-5ms-2k-qhd-adaptive-sync-ips-pivot-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -21968,7 +21977,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/701367/msi-mpg-271qr-qd-oled-x50-26-5-inc-500hz-0-03ms-2k-wqhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22000,7 +22009,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593112/msi-mpg-272urx-qd-oled-26-5-inc-240hz-0-03ms-4k-uhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22032,7 +22041,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808275/arzopa-a1-gamut-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22041,7 +22050,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1006093/arzopa-a1-pro-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22050,7 +22059,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808335/arzopa-a1m-17-3-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22083,7 +22092,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/959397/asus-rog-azoth-extreme-edition-20-yil-nx-mekanik-switch-8k-hz-hotswap-rgb-kablosuz-turkce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22116,7 +22125,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005619/logitech-g316-x-75-gx-tactile-switch-8k-hz-hotswap-rgb-kablolu-turkce-siyah-mekanik-gaming-klavye-920-014280/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22149,7 +22158,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/583941/akko-5087s-sp-qmk-mint-tkl-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22182,7 +22191,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582051/akko-jin01-santorini-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22215,7 +22224,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585042/akko-the-kings-avatar-5108b-plus-ye-xiu-rgb-hotswap-mekanik-kablosuz-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22248,7 +22257,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585019/akko-sakura-miku-5108b-plus-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22281,7 +22290,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582630/akko-mod-007-he-pc-stellar-journey-hall-effect-manyetik-switch-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22314,7 +22323,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/724347/ajazz-ak680-max-gri-front-printed-magnetic-rice-manyetik-switch-8k-hz-rgb-hotswap-mekanik-gaming-klavye-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22347,7 +22356,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584364/akko-3098b-plus-black-gold-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22380,7 +22389,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/934560/akko-3108rf-black-gold-frost-pink-switch-kablosuz-ingilizce-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22413,7 +22422,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984691/akko-5075-v5-he-black-z-caps-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22422,7 +22431,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984679/akko-5075-v5-he-comic-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22454,7 +22463,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3964/logitech-g102-lightsync-black-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22487,7 +22496,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977080/asus-rog-gladius-iv-ace-black-8k-hz-aimpoint-pro-65k-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22520,7 +22529,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984145/akko-echo-ultra-silver-8k-hz-pixart-3950-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22553,7 +22562,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618574/pulsar-x2a-demon-slayer-himejima-gyomei-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2tg/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22562,7 +22571,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618545/pulsar-x2a-demon-slayer-sanemi-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2sn/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22594,7 +22603,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/169166/logitech-g-pro-x-superlight-ultra-hafif-hero-25-600-dpi-400-ips-lightspeed-kablosuz-oyuncu-mouse-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22627,7 +22636,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3828/logitech-g305-lightspeed-siyah-kablosuz-gaming-mouse-910-005283/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22660,7 +22669,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618617/pulsar-x2h-demon-slayer-giyu-kablosuz-size-2-medium-simetrik-gaming-mouse-px2h2gy/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22693,7 +22702,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602497/akko-ag-one-8k-hz-joy-of-life-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22726,7 +22735,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/657856/akko-ag-one-8k-hz-lord-of-mysteries-pixart-3395-sensor-kablosuz-simetrik-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22759,7 +22768,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602459/akko-ag-one-8k-hz-the-kings-avatar-ye-xiu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22792,7 +22801,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984602/akko-ag-one-light-dudu-and-bubu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22825,7 +22834,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005347/logitech-g325-lightspeed-beyaz-kablosuz-gaming-kulaklik-981-001531/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22858,7 +22867,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/944284/razer-kraken-v4-rgb-ps5-uyumlu-kablosuz-gaming-kulaklik-rz04-05170100-r3m1/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22891,7 +22900,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001892/mchose-v9-turbo-white-gold-7-1-surround-kablosuz-gaming-kulaklik-hw-v9-13-2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22924,7 +22933,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/116607/logitech-g-g335-kablolu-gaming-kulaklik-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -22957,7 +22966,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890960/akko-gh300-black-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22966,7 +22975,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983508/akko-verge-s9-master-black-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22975,7 +22984,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983537/akko-verge-s9-master-crimson-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22984,7 +22993,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983550/akko-verge-s9-the-legend-of-hei-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -23017,7 +23026,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890824/akko-gh300-white-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -23050,7 +23059,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/695282/akko-ma02w-wasteland-survival-rgb-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -23083,7 +23092,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933127/akko-verge-s9-ultra-black-ps5-uyumlu-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23092,7 +23101,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933151/akko-verge-s9-ultra-black-red-ps5-uyumlu-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-21T16:29:45+03:00"
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   },
@@ -24367,6 +24376,40 @@
         "url": "https://www.teknobiyotik.com/donanim/islemci-sogutucu/silverstone-xe360pdd-360mm-cift-islemci-destekli-str5-sp6-swrx9-swrx8-strx4-tr4-sp3-sp5-lga4677-lga4710-lga4189-soket-uyumlu-sivi-islemci-sogutucu-sst-xe360pdd.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T16:29:45+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-klevv-cras-v-rgb-32gb-2x16gb-640",
+    "slug": "klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-he",
+    "name": "KLEVV Cras V RGB 32GB (2x16GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Obsidian Black Ram (KD5AGUA80-64A320G) – 2 Yıl Birebir Değişim Garantili",
+    "brand": "AMD",
+    "category": "ram",
+    "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-60a300g-2-yil-birebir-degisim-garantili-y-300x300.jpg",
+    "shortDesc": "KLEVV Cras V RGB 32GB (2x16GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Obsidian Black Ram (KD5AGUA80-64A320G) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 45999,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6400 MHz",
+      "Kapasite": "32GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 45999
+      }
+    ],
+    "offers": [
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 45999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gaming.gen.tr/urun/584662/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-64a320g-2-yil-birebir-degisim-garantili/",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T18:35:11+03:00"
       }
     ]
   }

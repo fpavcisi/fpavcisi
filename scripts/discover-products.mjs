@@ -34,6 +34,7 @@ const VATAN_CATEGORIES = [
   { category: 'keyboard', url: 'https://www.vatanbilgisayar.com/klavyeler/', minPrice: 600 },
   { category: 'mouse', url: 'https://www.vatanbilgisayar.com/mouse/', minPrice: 500 },
   { category: 'laptop', url: 'https://www.vatanbilgisayar.com/notebook/', minPrice: 15000 },
+  { category: 'prebuilt', url: 'https://www.vatanbilgisayar.com/oem-hazir-sistemler/', minPrice: 15000 },
 ];
 
 const N11_CATEGORIES = [
@@ -50,6 +51,7 @@ const N11_CATEGORIES = [
   { category: 'mouse', url: 'https://www.n11.com/bilgisayar/cevre-birimleri/mouse', minPrice: 500 },
   { category: 'headset', url: 'https://www.n11.com/bilgisayar/cevre-birimleri/oyuncu-kulakligi', minPrice: 600 },
   { category: 'laptop', url: 'https://www.n11.com/bilgisayar/dizustu-bilgisayar', minPrice: 15000 },
+  { category: 'prebuilt', url: 'https://www.n11.com/bilgisayar/masaustu-bilgisayar', minPrice: 12000 },
 ];
 
 const ITOPYA_CATEGORIES = [
@@ -65,6 +67,7 @@ const ITOPYA_CATEGORIES = [
   { category: 'keyboard', url: 'https://www.itopya.com/klavye_k29', minPrice: 600 },
   { category: 'mouse', url: 'https://www.itopya.com/mouse_k30', minPrice: 500 },
   { category: 'headset', url: 'https://www.itopya.com/kulaklik_k31', minPrice: 600 },
+  { category: 'prebuilt', url: 'https://www.itopya.com/hazir-sistemler_s1', minPrice: 15000 },
 ];
 
 const KNOWN_BRANDS = [

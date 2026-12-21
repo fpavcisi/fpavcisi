@@ -3008,7 +3008,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 33654,
+    "marketAvgPrice": 31749,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -3016,7 +3016,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 32899
+        "minPrice": 30598
       }
     ],
     "offers": [
@@ -3031,12 +3031,12 @@
       },
       {
         "store": "N11",
-        "price": 34409,
+        "price": 30598,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/asus-dual-rtx5060-o8g-nvidia-geforce-rtx-5060-8gb-gddr7-128bit-o-81357108",
-        "updatedAt": "2026-12-21T14:20:13+03:00"
+        "updatedAt": "2026-12-21T15:05:44+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/151636-1_small.jpg"
@@ -9258,7 +9258,7 @@
     "category": "laptop",
     "shortDesc": "Asus Vivobook Go 15 Ryzen 5 40-8Gb-256Gb Ssd-15.6inc-W11 için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 32419,
+    "marketAvgPrice": 30954,
     "specs": {
       "Kapasite": "8GB"
     },
@@ -9281,12 +9281,12 @@
       },
       {
         "store": "Vatan Bilgisayar",
-        "price": 34929,
+        "price": 31999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/asus-vivobook-go-15-7-nesil-ryzen-5-7520u-8gb-512gb-ssd-15-6inc-w11-156451.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
+        "updatedAt": "2026-12-21T15:05:44+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/159285-1_small.jpg"
@@ -14774,5 +14774,958 @@
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/gv-r9700ai-top-32gd-1-931539.png"
+  },
+  {
+    "id": "prebuilt-amd-r5-7500f-rtx-5060-a620m-500g",
+    "slug": "amd-r5-7500f-rtx-5060-a620m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 7500F - RTX 5060 - A620M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-pw1_small.jpg",
+    "shortDesc": "AMD R5 7500F - RTX 5060 - A620M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 77691,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 77691
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 77691,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-7500f-rtx-5060-a620m-500gb-ssd-16gb-ram1.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-7500f-rtx-5060-ti-a620am-",
+    "slug": "amd-r5-7500f-rtx-5060-ti-a620am-500gb-ssd-16gb-ram",
+    "name": "AMD R5 7500F - RTX 5060 TI - A620AM - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-q53-2_small.jpg",
+    "shortDesc": "AMD R5 7500F - RTX 5060 TI - A620AM - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 80865,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 80865
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 80865,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-7500f-rtx-5060-ti-oc-8gb-a620am-512gb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-5500f-rtx-5060-a520m-500g",
+    "slug": "amd-r5-5500f-rtx-5060-a520m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 5500F - RTX 5060 - A520M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-q34-5_small.jpg",
+    "shortDesc": "AMD R5 5500F - RTX 5060 - A520M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 61596,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 51416
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 63836,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5500-rtx-5060-a520m-512gb-ssd-16gb-ramw.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 51416,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5500-rtx-5050-a520m-512gb-ssd-16gb-ram1.html",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 66425,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5600x-rtx-5060-a520m-500gb-ssd-16gb-ram.html",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 64706,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5600-rtx-5060-a520m-512gb-ssd-16gb-ram.html",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r7-7800x3d-rtx-5060-ti-a620a",
+    "slug": "amd-r7-7800x3d-rtx-5060-ti-a620am-1tb-ssd-16gb-ram",
+    "name": "AMD R7 7800X3D - RTX 5060 TI - A620AM - 1TB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-q66-1_small.jpg",
+    "shortDesc": "AMD R7 7800X3D - RTX 5060 TI - A620AM - 1TB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 93880,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 93880
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 93880,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r7-7800x3d-rtx-5060-ti-16gb-a620am-1tb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-intel-i5-14400-h610m-512gb-ssd-1",
+    "slug": "intel-i5-14400-h610m-512gb-ssd-16gb-ram",
+    "name": "INTEL I5 14400 - H610M - 512GB SSD - 16GB RAM",
+    "brand": "Intel",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/159542-1_small.jpg",
+    "shortDesc": "INTEL I5 14400 - H610M - 512GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 34460,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 34460
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 34460,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/intel-i5-14400-h610m-512gb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r7-7800x3d-rtx-5070-b650m-1t",
+    "slug": "amd-r7-7800x3d-rtx-5070-b650m-1tb-ssd-16gb-ram",
+    "name": "AMD R7 7800X3D - RTX 5070 - B650M - 1TB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/161716-1_small.jpg",
+    "shortDesc": "AMD R7 7800X3D - RTX 5070 - B650M - 1TB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 124840,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 124840
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 124840,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r7-7800x3d-rtx-5070-b650m-1tb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-5500f-rx-7600-a520m-500gb",
+    "slug": "amd-r5-5500f-rx-7600-a520m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 5500F - RX 7600 - A520M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/161518-1_small.jpg",
+    "shortDesc": "AMD R5 5500F - RX 7600 - A520M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 47037,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 46806
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 46806,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5500f-rx-7600-a520m-500gb-ssd-16gb-rams.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 47268,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5500-rx-7600-a520m-512gb-m-2-ssd-16gb-ram.html",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-7500f-rtx-5060-ti-8gb-a62",
+    "slug": "amd-r5-7500f-rtx-5060-ti-8gb-a620m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 7500F - RTX 5060 TI 8GB - A620M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/161461-1_small.jpg",
+    "shortDesc": "AMD R5 7500F - RTX 5060 TI 8GB - A620M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 75470,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 75470
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 75470,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-7500f-rtx-5060-ti-8gb-a620m-500gb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-7500f-rx-7600-a620m-500gb",
+    "slug": "amd-r5-7500f-rx-7600-a620m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 7500F - RX 7600 - A620M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-f7600-3_small.jpg",
+    "shortDesc": "AMD R5 7500F - RX 7600 - A620M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 60828,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 60828
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 60828,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-7500f-rx-7600-a620m-512gb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-intel-i5-14400-h610m-256gb-ssd-8",
+    "slug": "intel-i5-14400-h610m-256gb-ssd-8gb-ram",
+    "name": "INTEL I5 14400 - H610M - 256GB SSD - 8GB RAM",
+    "brand": "Intel",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-ng19_small.jpg",
+    "shortDesc": "INTEL I5 14400 - H610M - 256GB SSD - 8GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 27940,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 27940
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 27940,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/intel-i5-14400-h610m-256gb-ssd-8gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-7500f-rtx-5060-a620am-1tb",
+    "slug": "amd-r5-7500f-rtx-5060-a620am-1tb-ssd-16gb-ram",
+    "name": "AMD R5 7500F - RTX 5060 - A620AM - 1TB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-q35-5_small.jpg",
+    "shortDesc": "AMD R5 7500F - RTX 5060 - A620AM - 1TB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 82204,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 82204
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 82204,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-7500-rtx-5060-a620am-1tb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-5500f-rtx-5060-ti-a520m-5",
+    "slug": "amd-r5-5500f-rtx-5060-ti-a520m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 5500F - RTX 5060 TI - A520M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-q15-5_small.jpg",
+    "shortDesc": "AMD R5 5500F - RTX 5060 TI - A520M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 61717,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 61717
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 61717,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5500-rtx-5060-ti-a520m-512gb-ssd-16gb-ram1.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-5500f-rtx-3050-oc-6gb-a52",
+    "slug": "amd-r5-5500f-rtx-3050-oc-6gb-a520m-500gb-ssd-16gb-ram",
+    "name": "AMD R5 5500F - RTX 3050 OC 6GB - A520M - 500GB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-q31_small.jpg",
+    "shortDesc": "AMD R5 5500F - RTX 3050 OC 6GB - A520M - 500GB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 46463,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 46463
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 46463,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-5500-rtx-3050-oc-6gb-a520m-512gb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-amd-r5-7500f-rtx-5060-ti-a620m-1",
+    "slug": "amd-r5-7500f-rtx-5060-ti-a620m-1tb-ssd-16gb-ram",
+    "name": "AMD R5 7500F - RTX 5060 TI - A620M - 1TB SSD - 16GB RAM",
+    "brand": "AMD",
+    "category": "prebuilt",
+    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/oem/thumb/vtn-pkt-r22-9_small.jpg",
+    "shortDesc": "AMD R5 7500F - RTX 5060 TI - A620M - 1TB SSD - 16GB RAM için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 79590,
+    "specs": {
+      "Marka": "AMD",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 79590
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 79590,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-r5-7500f-rtx-5060-ti-a620m-1tb-ssd-16gb-ram.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "laptop-apple-macbook-pro-mhwu4tu-a-m6-2",
+    "slug": "apple-macbook-pro-mhwu4tu-a-m6-24-gb-1-tb-ssd-14-macos-dizustu-bilgisaya",
+    "name": "Apple MacBook Pro MHWU4TU/A M6 24 GB 1 TB SSD 14\" MacOS Dizüstü Bilgisayar",
+    "brand": "Apple",
+    "category": "laptop",
+    "image": "https://n11scdn.akamaized.net/a1/640/12/91/18/91/IMG-5273687319004258653.jpg",
+    "shortDesc": "Apple MacBook Pro MHWU4TU/A M6 24 GB 1 TB SSD 14\" MacOS Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 151999,
+    "specs": {
+      "Kapasite": "24 GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 151999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 151999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/apple-macbook-pro-mhwu4tua-m6-24-gb-1-tb-ssd-14-macos-dizustu-bilgisayar-151418692",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-casper-nirvana-a80-1342-av00x-v-",
+    "slug": "casper-nirvana-a80-1342-av00x-v-b-i5-13420h-12-gb-500-gb-nvme-ssd-free-d",
+    "name": "Casper Nirvana A80.1342-AV00X-V-B i5-13420H 12 GB 500 GB NVME SSD Free Dos AIO Masaüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/16/58/10/67/IMG-1460611125398313077.jpg",
+    "shortDesc": "Casper Nirvana A80.1342-AV00X-V-B i5-13420H 12 GB 500 GB NVME SSD Free Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 43999,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 43999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 43999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-a801342-av00x-v-b-i5-13420h-12-gb-500-gb-nvme-ssd-free-dos-aio-masaustu-bilgisayar-118830270",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-casper-nirvana-a87-1362-bf00x-v-",
+    "slug": "casper-nirvana-a87-1362-bf00x-v-g-i7-13620h-16-gb-1-tb-nvme-ssd-27-free-",
+    "name": "Casper Nirvana A87.1362-BF00X-V-G i7-13620H 16 GB 1 TB Nvme SSD 27\" Free Dos AIO Masaüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/05/24/19/58/IMG-4984445342176970529.jpg",
+    "shortDesc": "Casper Nirvana A87.1362-BF00X-V-G i7-13620H 16 GB 1 TB Nvme SSD 27\" Free Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 64917,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 52599
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 52599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-a871362-bf00x-v-g-i7-13620h-16-gb-1-tb-nvme-ssd-27-free-dos-aio-masaustu-bilgisayar-99001526",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 77234,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-a871362-bv00x-v-g-i7-13620h-16-gb-500-gb-nvme-ssd-27-free-dos-aio-masaustu-bilgisayar-99001558",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-casper-nirvana-a80-1342-bv00x-v-",
+    "slug": "casper-nirvana-a80-1342-bv00x-v-b-i5-13420h-16-gb-500-gb-nvme-ssd-23-8-d",
+    "name": "Casper Nirvana A80.1342-BV00X-V-B i5-13420H 16 GB 500 GB NVMe SSD 23.8\" Dos AIO Masaüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/16/58/10/67/IMG-1460611125398313077.jpg",
+    "shortDesc": "Casper Nirvana A80.1342-BV00X-V-B i5-13420H 16 GB 500 GB NVMe SSD 23.8\" Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 48449,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 47999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 47999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-a801342-bv00x-v-b-i5-13420h-16-gb-500-gb-nvme-ssd-238-dos-aio-masaustu-bilgisayar-62355309",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 48899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-a801342-bf00x-v-s-i5-13420h-16-gb-1-tb-nvme-ssd-238-dos-aio-masaustu-bilgisayar-62355337",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-casper-nirvana-a87-210h-av00x-v-",
+    "slug": "casper-nirvana-a87-210h-av00x-v-g-intel-core-5-210h-12-gb-500-gb-nvme-ss",
+    "name": "Casper Nirvana A87.210H-AV00X-V-G Intel Core 5-210H 12 GB 500 GB NVME SSD Free Dos AIO Masaüstü Bilgisayar",
+    "brand": "Casper",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/05/24/19/58/IMG-4984445342176970529.jpg",
+    "shortDesc": "Casper Nirvana A87.210H-AV00X-V-G Intel Core 5-210H 12 GB 500 GB NVME SSD Free Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 45999,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 45999
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 45999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/casper-nirvana-a87210h-av00x-v-g-intel-core-5-210h-12-gb-500-gb-nvme-ssd-free-dos-aio-masaustu-bilgisayar-118830224",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-lenovo-ideacentre-f0jw0010tr-ult",
+    "slug": "lenovo-ideacentre-f0jw0010tr-ultra-7-256v-16-gb-512-gb-27-free-dos-aio-m",
+    "name": "Lenovo IdeaCentre F0JW0010TR Ultra 7 256V 16 GB 512 GB 27\" Free Dos AIO Masaüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/02/80/70/85/IMG-8622616923085654653.jpg",
+    "shortDesc": "Lenovo IdeaCentre F0JW0010TR Ultra 7 256V 16 GB 512 GB 27\" Free Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 60039,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 56428
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 63650,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-ideacentre-f0jw0010tr-ultra-7-256v-16-gb-512-gb-27-free-dos-aio-masaustu-bilgisayar-131869347",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 56428,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-ideacentre-f0jy001atr-ultra-7-256v-16-gb-512-gb-ssd-24-free-dos-aio-masaustu-bilgisayar-131866785",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-asus-expertcenter-p600-aio-pm640",
+    "slug": "asus-expertcenter-p600-aio-pm640ka-ai516512w0d-ryzen-ai-5-16-gb-512-gb-s",
+    "name": "Asus Expertcenter P600 Aio PM640KA-AI516512W0D Ryzen Aı 5 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayar",
+    "brand": "Asus",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/14/12/38/30/IMG-9034046125711003830.webp",
+    "shortDesc": "Asus Expertcenter P600 Aio PM640KA-AI516512W0D Ryzen Aı 5 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 47499,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 47499
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 47499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-expertcenter-p600-aio-pm640ka-ai516512w0d-ryzen-ai-5-16-gb-512-gb-ssd-238-dos-aio-masaustu-bilgisayar-137393768",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-game-garaj-elite-r20-r7-7800x3d-",
+    "slug": "game-garaj-elite-r20-r7-7800x3d-16-gb-1-tb-ssd-rtx5070-free-dos-oem-pake",
+    "name": "Game Garaj Elite R20 R7-7800X3D 16 GB 1 TB SSD RTX5070 Free Dos Oem Paket Masaüstü Oyuncu Bilgisayarı",
+    "brand": "Game Garaj",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/10/34/62/70/IMG-6336098343996904334.jpg",
+    "shortDesc": "Game Garaj Elite R20 R7-7800X3D 16 GB 1 TB SSD RTX5070 Free Dos Oem Paket Masaüstü Oyuncu Bilgisayarı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 125199,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 125199
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 125199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/game-garaj-elite-r20-r7-7800x3d-16-gb-1-tb-ssd-rtx5070-free-dos-oem-paket-masaustu-oyuncu-bilgisayari-154501910",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-hp-proone-240-g10-d36tket-u5-125",
+    "slug": "hp-proone-240-g10-d36tket-u5-125u-16-gb-512-gb-ssd-23-8-dos-aio-masaustu",
+    "name": "HP Proone 240 G10 D36TKET U5-125U 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayarı",
+    "brand": "HP",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/03/17/96/17/IMG-7421060169889178384.jpg",
+    "shortDesc": "HP Proone 240 G10 D36TKET U5-125U 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayarı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 51188,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 51188
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 51188,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/hp-proone-240-g10-d36tket-u5-125u-16-gb-512-gb-ssd-238-dos-aio-masaustu-bilgisayari-124208895",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-asus-expertcenter-p600-pm670ka-a",
+    "slug": "asus-expertcenter-p600-pm670ka-ai7321tbw0d-ai7-350-32-gb-1-tb-dos-masaus",
+    "name": "Asus Expertcenter P600 PM670KA-AI7321TBW0D Aı7-350 32 GB 1 TB Dos Masaüstü Bilgisayar",
+    "brand": "Asus",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/11/23/26/79/IMG-3747911196645349817.jpg",
+    "shortDesc": "Asus Expertcenter P600 PM670KA-AI7321TBW0D Aı7-350 32 GB 1 TB Dos Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 74099,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 74099
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 74099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/asus-expertcenter-p600-pm670ka-ai7321tbw0d-ai7-350-32-gb-1-tb-dos-masaustu-bilgisayar-138475525",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-lenovo-thinkcentre-neo-50a-g5-12",
+    "slug": "lenovo-thinkcentre-neo-50a-g5-12sc000qtr-i5-13420h-16-gb-512-gb-ssd-23-8",
+    "name": "Lenovo ThinkCentre Neo 50A G5 12SC000QTR i5-13420H 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayar",
+    "brand": "Lenovo",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/04/41/38/53/IMG-5560111702195162566.jpg",
+    "shortDesc": "Lenovo ThinkCentre Neo 50A G5 12SC000QTR i5-13420H 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 57949,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 57949
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 57949,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/lenovo-thinkcentre-neo-50a-g5-12sc000qtri5-13420h-16-gb-512-gb-ssd-238-dos-aio-masaustu-bilgisayar-65353863",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-hp-proone-245-g10-d4vb9et-ryzen-",
+    "slug": "hp-proone-245-g10-d4vb9et-ryzen-5-7520u-16gb-512gb-ssd-23-8-freedos",
+    "name": "Hp Proone 245 G10 D4vb9et Ryzen 5 7520u 16gb 512gb Ssd 23.8 Freedos",
+    "brand": "HP",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/01/17/18/77/IMG-7641075381813370999.jpg",
+    "shortDesc": "Hp Proone 245 G10 D4vb9et Ryzen 5 7520u 16gb 512gb Ssd 23.8 Freedos için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 48699,
+    "specs": {
+      "Marka": "HP",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 48699
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 48699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/hp-proone-245-g10-d4vb9et-ryzen-5-7520u-16gb-512gb-ssd-238-freedos-133081994",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
+  },
+  {
+    "id": "prebuilt-dell-tower-essential-qvt1260-i5-",
+    "slug": "dell-tower-essential-qvt1260-i5-14500-16-gb-512-gb-ssd-ubuntu-masaustu-b",
+    "name": "Dell Tower Essential QVT1260 i5-14500 16 GB 512 GB SSD Ubuntu Masaüstü Bilgisayar",
+    "brand": "Dell",
+    "category": "prebuilt",
+    "image": "https://n11scdn.akamaized.net/a1/640/13/63/80/84/IMG-5681922401914359569.jpg",
+    "shortDesc": "Dell Tower Essential QVT1260 i5-14500 16 GB 512 GB SSD Ubuntu Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 52016,
+    "specs": {
+      "Marka": "LG",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 52016
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 52016,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/dell-tower-essential-qvt1260-i5-14500-16-gb-512-gb-ssd-ubuntu-masaustu-bilgisayar-133830210",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T15:05:44+03:00"
+      }
+    ]
   }
 ]

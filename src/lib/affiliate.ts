@@ -1,16 +1,61 @@
 /**
  * Merkezi Affiliate & UTM Bağlantı Yöneticisi
  *
- * GitHub Repository Variables (opsiyonel):
- * - NEXT_PUBLIC_AMAZON_TAG        (ör: fpavcisi-21)
- * - NEXT_PUBLIC_AFFILIATE_UTM     (varsayılan: fpavcisi)
+ * - Admin panelinden src/data/affiliate-links.json içine eklenen mağaza bazlı affiliate linklerini
+ *   (tam yönlendirme URL'si veya ref/tag parametresi) tüm "Mağazaya Git" butonlarına otomatik uygular.
+ * - Her tıklamayı GA4 (store_click) ve canlı tıklama sayacına bildirir.
  */
+
+import affiliateRulesData from '@/data/affiliate-links.json';
+import { AffiliateRule } from '@/data/types';
 
 const AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_TAG || '';
 const UTM_SOURCE = process.env.NEXT_PUBLIC_AFFILIATE_UTM || 'fpavcisi';
+const AFFILIATE_RULES: AffiliateRule[] = (affiliateRulesData as unknown as AffiliateRule[]) || [];
+
+function applyAffiliateRule(rawUrl: string, affiliateValue: string): string {
+  const val = affiliateValue.trim();
+  if (!val) return rawUrl;
+
+  // 1) Tam yönlendirme / affiliate ağı URL'si (Gelir Ortakları, Admitad, ReklamAction vb.)
+  if (/^https?:\/\//i.test(val)) {
+    if (val.includes('{url}')) {
+      return val.replace(/\{url\}/g, encodeURIComponent(rawUrl));
+    }
+    if (val.endsWith('=') || val.endsWith('?') || val.endsWith('&')) {
+      return `${val}${encodeURIComponent(rawUrl)}`;
+    }
+    const sep = val.includes('?') ? '&' : '?';
+    return `${val}${sep}url=${encodeURIComponent(rawUrl)}`;
+  }
+
+  // 2) Sorgu parametresi (ör: tag=fpavcisi-21 veya ref=fpavcisi&utm_source=fpavcisi)
+  try {
+    const parsed = new URL(rawUrl);
+    const cleaned = val.replace(/^[?&]+/, '');
+    for (const pair of cleaned.split('&')) {
+      const [k, v = ''] = pair.split('=');
+      if (k) {
+        parsed.searchParams.set(k, decodeURIComponent(v));
+      }
+    }
+    return parsed.toString();
+  } catch {
+    return rawUrl;
+  }
+}
 
 export function buildOutboundUrl(rawUrl: string, store: string): string {
   try {
+    const storeLower = store.trim().toLowerCase();
+    const matchedRule = AFFILIATE_RULES.find(
+      (r) => r.active && r.storeName.trim().toLowerCase() === storeLower
+    );
+
+    if (matchedRule) {
+      return applyAffiliateRule(rawUrl, matchedRule.affiliateValue);
+    }
+
     const parsed = new URL(rawUrl);
 
     if (store === 'Amazon TR' && AMAZON_TAG && !parsed.searchParams.has('tag')) {

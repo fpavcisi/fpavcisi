@@ -40,6 +40,14 @@ export interface XmlFeedConfig {
   lastImportedAt?: string;
 }
 
+export interface AffiliateRule {
+  id: string;
+  storeName: string;
+  affiliateValue: string;
+  active: boolean;
+  addedAt: string;
+}
+
 export interface PricePoint {
   date: string;
   minPrice: number;

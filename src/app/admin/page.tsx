@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { AdminDashboard, AdminStats } from '@/components/AdminDashboard';
 import xmlFeedsData from '@/data/xml-feeds.json';
-import { XmlFeedConfig } from '@/data/types';
+import affiliateRulesData from '@/data/affiliate-links.json';
+import { AffiliateRule, XmlFeedConfig } from '@/data/types';
 import { ALL_PRODUCTS, CATEGORIES, getBestOffer, isSponsoredProduct } from '@/lib/catalog';
 
 export const metadata: Metadata = {
@@ -95,6 +96,7 @@ export default function AdminPage() {
     storeStats,
     priceBuckets: buckets.map((b) => ({ label: b.label, count: b.count })),
     xmlFeeds: (xmlFeedsData as unknown as XmlFeedConfig[]) || [],
+    affiliateRules: (affiliateRulesData as unknown as AffiliateRule[]) || [],
     gaConfigured: Boolean(gaId),
     gaId,
     gscConfigured: Boolean(gscCode),

@@ -6,27 +6,23 @@ import {
   Activity,
   BarChart3,
   CheckCircle2,
-  Clock,
+  ChevronDown,
   Copy,
   ExternalLink,
   FileCode2,
-  Globe,
   KeyRound,
+  Link2,
   Lock,
   LogOut,
-  MousePointerClick,
   Package,
   PieChart,
-  Play,
   Plus,
   Radio,
-  Search,
   Star,
-  Store,
   Trash2,
   TrendingUp,
 } from 'lucide-react';
-import { XmlFeedConfig } from '@/data/types';
+import { AffiliateRule, XmlFeedConfig } from '@/data/types';
 import { formatTRY } from '@/lib/catalog';
 import { fetchAbacusValue, getVisitorBucketKeys } from '@/components/VisitorTracker';
 
@@ -64,17 +60,10 @@ export interface AdminStats {
   storeStats: StoreStatRow[];
   priceBuckets: PriceBucketRow[];
   xmlFeeds: XmlFeedConfig[];
+  affiliateRules: AffiliateRule[];
   gaConfigured: boolean;
   gaId: string;
   gscConfigured: boolean;
-}
-
-interface ClickLogEntry {
-  store: string;
-  productName: string;
-  category: string;
-  price: number;
-  at: string;
 }
 
 interface AdminDashboardProps {
@@ -84,16 +73,67 @@ interface AdminDashboardProps {
 const EXPECTED_PIN = process.env.NEXT_PUBLIC_ADMIN_PIN || '2026';
 const DONUT_COLORS = ['#10b981', '#38bdf8', '#f59e0b', '#a855f7', '#f43f5e', '#14b8a6'];
 
-type AdminTab = 'overview' | 'xml' | 'google';
+type AdminTab = 'overview' | 'xml' | 'affiliate';
+
+async function pushFileToGitHub(params: {
+  token: string;
+  filePath: string;
+  contentObj: unknown;
+  commitMessage: string;
+  triggerWorkflow?: boolean;
+}) {
+  const apiBase = 'https://api.github.com/repos/fpavcisi/fpavcisi';
+  const headers = {
+    Authorization: `Bearer ${params.token}`,
+    Accept: 'application/vnd.github+json',
+    'Content-Type': 'application/json',
+  };
+
+  const getRes = await fetch(`${apiBase}/contents/${params.filePath}`, { headers });
+  let sha: string | undefined;
+  if (getRes.ok) {
+    const meta = await getRes.json();
+    sha = meta.sha;
+  }
+
+  const jsonText = JSON.stringify(params.contentObj, null, 2) + '\n';
+  const bytes = new TextEncoder().encode(jsonText);
+  let binary = '';
+  bytes.forEach((b) => {
+    binary += String.fromCharCode(b);
+  });
+
+  const putRes = await fetch(`${apiBase}/contents/${params.filePath}`, {
+    method: 'PUT',
+    headers,
+    body: JSON.stringify({
+      message: params.commitMessage,
+      content: btoa(binary),
+      ...(sha ? { sha } : {}),
+    }),
+  });
+
+  if (!putRes.ok) {
+    const errBody = await putRes.json().catch(() => ({}));
+    throw new Error(errBody.message || `GitHub HTTP ${putRes.status}`);
+  }
+
+  if (params.triggerWorkflow) {
+    await fetch(`${apiBase}/actions/workflows/update-prices.yml/dispatches`, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({ ref: 'main' }),
+    }).catch(() => {});
+  }
+}
 
 export function AdminDashboard({ stats }: AdminDashboardProps) {
   const [unlocked, setUnlocked] = useState(false);
   const [pin, setPin] = useState('');
   const [error, setError] = useState('');
   const [activeTab, setActiveTab] = useState<AdminTab>('overview');
-  const [copiedSitemap, setCopiedSitemap] = useState(false);
 
-  // Canlı ziyaretçi sayıları (15 sn'de bir otomatik güncellenir)
+  // Canlı ziyaretçi sayıları
   const [liveStats, setLiveStats] = useState({
     online: 0,
     today: 0,
@@ -101,42 +141,49 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     clicks: 0,
     loading: true,
   });
-  const [clickLog, setClickLog] = useState<ClickLogEntry[]>([]);
-  const [liveTime, setLiveTime] = useState('');
 
-  // XML Feed Manager state
+  // XML Mağaza state (sadece Mağaza Adı + XML Linki)
   const [feeds, setFeeds] = useState<XmlFeedConfig[]>(stats.xmlFeeds);
-  const [storeName, setStoreName] = useState('');
+  const [xmlStoreName, setXmlStoreName] = useState('');
   const [xmlUrl, setXmlUrl] = useState('');
-  const [affiliateParam, setAffiliateParam] = useState('utm_source=fpavcisi&utm_medium=affiliate');
-  const [sponsored, setSponsored] = useState(true);
-  const [copiedJson, setCopiedJson] = useState(false);
-
-  // GitHub direct publish state (optional PAT stored only in localStorage)
-  const [ghToken, setGhToken] = useState('');
-  const [syncStatus, setSyncStatus] = useState<{ type: 'idle' | 'loading' | 'ok' | 'err'; msg: string }>({
+  const [xmlMsg, setXmlMsg] = useState<{ type: 'idle' | 'loading' | 'ok' | 'err'; text: string }>({
     type: 'idle',
-    msg: '',
+    text: '',
   });
+
+  // Affiliate Linkleri state (sadece Mağaza Adı + Affiliate Linki/Kodu)
+  const [affiliateRules, setAffiliateRules] = useState<AffiliateRule[]>(stats.affiliateRules);
+  const [affStore, setAffStore] = useState('');
+  const [affValue, setAffValue] = useState('');
+  const [affMsg, setAffMsg] = useState<{ type: 'idle' | 'loading' | 'ok' | 'err'; text: string }>({
+    type: 'idle',
+    text: '',
+  });
+
+  // Tek seferlik otomatik kayıt anahtarı (GitHub PAT)
+  const [ghToken, setGhToken] = useState('');
+  const [showTokenBox, setShowTokenBox] = useState(false);
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   useEffect(() => {
     try {
-      if (sessionStorage.getItem('fpavcisi_admin_auth') === 'ok') {
-        setUnlocked(true);
-      }
+      if (sessionStorage.getItem('fpavcisi_admin_auth') === 'ok') setUnlocked(true);
       const savedToken = localStorage.getItem('fpavcisi_gh_pat') || '';
       if (savedToken) setGhToken(savedToken);
 
       const savedFeeds = localStorage.getItem('fpavcisi_xml_feeds_draft');
       if (savedFeeds) {
         const parsed = JSON.parse(savedFeeds);
-        if (Array.isArray(parsed) && parsed.length > stats.xmlFeeds.length) {
-          setFeeds(parsed);
-        }
+        if (Array.isArray(parsed) && parsed.length > stats.xmlFeeds.length) setFeeds(parsed);
       }
 
-      const rawClicks = JSON.parse(localStorage.getItem('fpavcisi_click_log') || '[]');
-      if (Array.isArray(rawClicks)) setClickLog(rawClicks);
+      const savedAff = localStorage.getItem('fpavcisi_aff_rules_draft');
+      if (savedAff) {
+        const parsed = JSON.parse(savedAff);
+        if (Array.isArray(parsed) && parsed.length > stats.affiliateRules.length) {
+          setAffiliateRules(parsed);
+        }
+      }
     } catch {
       // ignore
     }
@@ -153,24 +200,9 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     };
 
     loadLiveCounts();
-    const livePoll = setInterval(loadLiveCounts, 15000);
-
-    const tick = () => {
-      setLiveTime(
-        new Date().toLocaleTimeString('tr-TR', {
-          hour: '2-digit',
-          minute: '2-digit',
-          second: '2-digit',
-        })
-      );
-    };
-    tick();
-    const id = setInterval(tick, 1000);
-    return () => {
-      clearInterval(id);
-      clearInterval(livePoll);
-    };
-  }, [stats.xmlFeeds.length]);
+    const poll = setInterval(loadLiveCounts, 15000);
+    return () => clearInterval(poll);
+  }, [stats.xmlFeeds.length, stats.affiliateRules.length]);
 
   const handleLogin = (e: FormEvent) => {
     e.preventDefault();
@@ -197,157 +229,151 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     }
   };
 
-  const copySitemap = async () => {
+  const saveToken = (val: string) => {
+    setGhToken(val);
     try {
-      await navigator.clipboard.writeText('https://fpavcisi.com/sitemap.xml');
-      setCopiedSitemap(true);
-      setTimeout(() => setCopiedSitemap(false), 2000);
+      if (val.trim()) localStorage.setItem('fpavcisi_gh_pat', val.trim());
+      else localStorage.removeItem('fpavcisi_gh_pat');
     } catch {
       // ignore
     }
   };
 
-  const persistDraftFeeds = (next: XmlFeedConfig[]) => {
+  const saveXmlFeeds = async (next: XmlFeedConfig[]) => {
     setFeeds(next);
     try {
       localStorage.setItem('fpavcisi_xml_feeds_draft', JSON.stringify(next));
     } catch {
       // ignore
     }
-  };
 
-  const handleAddFeed = (e: FormEvent) => {
-    e.preventDefault();
-    const cleanStore = storeName.trim();
-    const cleanUrl = xmlUrl.trim();
-    if (!cleanStore || !cleanUrl.startsWith('http')) return;
-
-    const newFeed: XmlFeedConfig = {
-      id: `feed-${Date.now().toString(36)}`,
-      storeName: cleanStore,
-      xmlUrl: cleanUrl,
-      affiliateParam: affiliateParam.trim() || undefined,
-      sponsored,
-      active: true,
-      addedAt: new Date().toISOString(),
-    };
-
-    persistDraftFeeds([newFeed, ...feeds]);
-    setStoreName('');
-    setXmlUrl('');
-    setSyncStatus({
-      type: 'idle',
-      msg: 'Liste güncellendi. Canlıya almak için "GitHub\'a Kaydet & Botu Çalıştır" butonunu kullanın.',
-    });
-  };
-
-  const handleToggleFeed = (id: string) => {
-    persistDraftFeeds(feeds.map((f) => (f.id === id ? { ...f, active: !f.active } : f)));
-  };
-
-  const handleToggleSponsored = (id: string) => {
-    persistDraftFeeds(feeds.map((f) => (f.id === id ? { ...f, sponsored: !f.sponsored } : f)));
-  };
-
-  const handleDeleteFeed = (id: string) => {
-    persistDraftFeeds(feeds.filter((f) => f.id !== id));
-  };
-
-  const copyFeedsJson = async () => {
-    try {
-      await navigator.clipboard.writeText(JSON.stringify(feeds, null, 2));
-      setCopiedJson(true);
-      setTimeout(() => setCopiedJson(false), 2000);
-    } catch {
-      // ignore
-    }
-  };
-
-  const handleSyncToGitHub = async () => {
     const token = ghToken.trim();
     if (!token) {
-      setSyncStatus({
+      setShowTokenBox(true);
+      setXmlMsg({
         type: 'err',
-        msg: 'Önce GitHub Personal Access Token (PAT) girin veya aşağıdaki "JSON Kopyala" butonunu kullanın.',
+        text: 'Eklendi! Otomatik çekilmesi için aşağıdan 1 kez GitHub anahtarınızı girin veya JSON kopyalayın.',
       });
       return;
     }
 
+    setXmlMsg({ type: 'loading', text: 'Kaydediliyor ve XML çekme botu başlatılıyor...' });
     try {
-      localStorage.setItem('fpavcisi_gh_pat', token);
-    } catch {
-      // ignore
-    }
-
-    setSyncStatus({ type: 'loading', msg: 'src/data/xml-feeds.json GitHub deposuna kaydediliyor...' });
-
-    try {
-      const apiBase = 'https://api.github.com/repos/fpavcisi/fpavcisi';
-      const headers = {
-        Authorization: `Bearer ${token}`,
-        Accept: 'application/vnd.github+json',
-        'Content-Type': 'application/json',
-      };
-
-      // 1. Mevcut dosyanın SHA değerini al
-      const getRes = await fetch(`${apiBase}/contents/src/data/xml-feeds.json`, { headers });
-      let sha: string | undefined;
-      if (getRes.ok) {
-        const meta = await getRes.json();
-        sha = meta.sha;
-      }
-
-      // 2. UTF-8 güvenli Base64 kodlama ile güncelle
-      const jsonText = JSON.stringify(feeds, null, 2) + '\n';
-      const bytes = new TextEncoder().encode(jsonText);
-      let binary = '';
-      bytes.forEach((b) => {
-        binary += String.fromCharCode(b);
+      await pushFileToGitHub({
+        token,
+        filePath: 'src/data/xml-feeds.json',
+        contentObj: next,
+        commitMessage: 'chore(xml): update XML stores from admin panel',
+        triggerWorkflow: true,
       });
-      const contentBase64 = btoa(binary);
-
-      const putRes = await fetch(`${apiBase}/contents/src/data/xml-feeds.json`, {
-        method: 'PUT',
-        headers,
-        body: JSON.stringify({
-          message: 'chore(xml): update affiliate & sponsored XML feeds from admin panel',
-          content: contentBase64,
-          ...(sha ? { sha } : {}),
-        }),
+      setXmlMsg({
+        type: 'ok',
+        text: 'Kaydedildi ve bot başlatıldı! Ürünler ~2 dk içinde Sponsorlu Mağaza olarak yayında olacak.',
       });
-
-      if (!putRes.ok) {
-        const errBody = await putRes.json().catch(() => ({}));
-        throw new Error(errBody.message || `GitHub HTTP ${putRes.status}`);
-      }
-
-      // 3. 6 saatlik tarama + XML botunu hemen tetikle
-      const wfRes = await fetch(`${apiBase}/actions/workflows/update-prices.yml/dispatches`, {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({ ref: 'main' }),
-      });
-
-      if (wfRes.ok) {
-        setSyncStatus({
-          type: 'ok',
-          msg: 'XML listesi GitHub\'a kaydedildi ve tarama botu başlatıldı! Ürünler ~2 dakika içinde Sponsorlu Mağaza etiketiyle yayında olacak.',
-        });
-      } else {
-        setSyncStatus({
-          type: 'ok',
-          msg: 'XML listesi GitHub\'a kaydedildi. Yeni ürünler sıradaki otomatik taramada (veya Actions sekmesinden manuel çalıştırdığınızda) eklenecek.',
-        });
-      }
     } catch (err) {
-      setSyncStatus({
+      setXmlMsg({
         type: 'err',
-        msg: `Kaydetme hatası: ${err instanceof Error ? err.message : 'Bilinmeyen hata'}`,
+        text: `Kayıt hatası: ${err instanceof Error ? err.message : 'Bilinmeyen hata'}`,
       });
     }
   };
 
-  // Chart calculations
+  const handleAddXml = async (e: FormEvent) => {
+    e.preventDefault();
+    const s = xmlStoreName.trim();
+    const u = xmlUrl.trim();
+    if (!s || !u.startsWith('http')) return;
+
+    const next: XmlFeedConfig[] = [
+      {
+        id: `feed-${Date.now().toString(36)}`,
+        storeName: s,
+        xmlUrl: u,
+        sponsored: true,
+        active: true,
+        addedAt: new Date().toISOString(),
+      },
+      ...feeds,
+    ];
+    setXmlStoreName('');
+    setXmlUrl('');
+    await saveXmlFeeds(next);
+  };
+
+  const saveAffiliateRules = async (next: AffiliateRule[]) => {
+    setAffiliateRules(next);
+    try {
+      localStorage.setItem('fpavcisi_aff_rules_draft', JSON.stringify(next));
+    } catch {
+      // ignore
+    }
+
+    const token = ghToken.trim();
+    if (!token) {
+      setShowTokenBox(true);
+      setAffMsg({
+        type: 'err',
+        text: 'Eklendi! Canlıya alınması için aşağıdan 1 kez GitHub anahtarınızı girin veya JSON kopyalayın.',
+      });
+      return;
+    }
+
+    setAffMsg({ type: 'loading', text: 'Affiliate linki kaydediliyor ve site güncelleniyor...' });
+    try {
+      await pushFileToGitHub({
+        token,
+        filePath: 'src/data/affiliate-links.json',
+        contentObj: next,
+        commitMessage: 'chore(affiliate): update store affiliate links from admin panel',
+        triggerWorkflow: false,
+      });
+      setAffMsg({
+        type: 'ok',
+        text: 'Kaydedildi! 1-2 dakika içinde bu mağazanın tüm "Mağazaya Git" butonları affiliate linkinizle çalışacak.',
+      });
+    } catch (err) {
+      setAffMsg({
+        type: 'err',
+        text: `Kayıt hatası: ${err instanceof Error ? err.message : 'Bilinmeyen hata'}`,
+      });
+    }
+  };
+
+  const handleAddAffiliate = async (e: FormEvent) => {
+    e.preventDefault();
+    const s = affStore.trim();
+    const v = affValue.trim();
+    if (!s || !v) return;
+
+    // Aynı mağaza zaten varsa güncelle, yoksa ekle
+    const filtered = affiliateRules.filter(
+      (r) => r.storeName.trim().toLowerCase() !== s.toLowerCase()
+    );
+    const next: AffiliateRule[] = [
+      {
+        id: `aff-${Date.now().toString(36)}`,
+        storeName: s,
+        affiliateValue: v,
+        active: true,
+        addedAt: new Date().toISOString(),
+      },
+      ...filtered,
+    ];
+    setAffStore('');
+    setAffValue('');
+    await saveAffiliateRules(next);
+  };
+
+  const copyJson = async (key: string, data: unknown) => {
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(data, null, 2));
+      setCopiedKey(key);
+      setTimeout(() => setCopiedKey(null), 2000);
+    } catch {
+      // ignore
+    }
+  };
+
   const maxCategoryProducts = useMemo(
     () => Math.max(1, ...stats.categoryStats.map((c) => c.productCount)),
     [stats.categoryStats]
@@ -377,6 +403,12 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     });
   }, [stats.storeStats]);
 
+  const suggestedStores = useMemo(() => {
+    const base = ['Vatan Bilgisayar', 'N11', 'İtopya', 'Hepsiburada', 'Trendyol', 'Amazon TR', 'İncehesap', 'Sinerji', 'Gaming.Gen.TR'];
+    const all = new Set([...stats.storeStats.map((s) => s.store), ...feeds.map((f) => f.storeName), ...base]);
+    return Array.from(all);
+  }, [stats.storeStats, feeds]);
+
   if (!unlocked) {
     return (
       <div className="mx-auto flex min-h-[70vh] max-w-md items-center justify-center px-4 py-12">
@@ -384,31 +416,20 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
             <Lock className="h-6 w-6" />
           </div>
-          <h1 className="mt-4 text-center text-xl font-extrabold text-white">
-            F/P Avcısı Yönetim Paneli
-          </h1>
-          <p className="mt-1 text-center text-xs text-slate-400">
-            Canlı ziyaretçi, grafikler ve XML mağaza yönetimi için erişim kodunu girin.
-          </p>
+          <h1 className="mt-4 text-center text-xl font-extrabold text-white">Yönetim Paneli</h1>
+          <p className="mt-1 text-center text-xs text-slate-400">Devam etmek için şifrenizi girin.</p>
 
           <form onSubmit={handleLogin} className="mt-6 space-y-4">
-            <div>
-              <label htmlFor="admin-pin" className="block text-xs font-semibold text-slate-300 mb-1.5">
-                Erişim Kodu (PIN)
-              </label>
-              <input
-                id="admin-pin"
-                type="password"
-                autoComplete="current-password"
-                value={pin}
-                onChange={(e) => setPin(e.target.value)}
-                placeholder="••••••••"
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-base text-white tracking-widest focus:border-emerald-500 focus:outline-none"
-              />
-            </div>
-
+            <input
+              id="admin-pin"
+              type="password"
+              autoComplete="current-password"
+              value={pin}
+              onChange={(e) => setPin(e.target.value)}
+              placeholder="••••••••"
+              className="w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-base text-white tracking-widest focus:border-emerald-500 focus:outline-none"
+            />
             {error && <p className="text-xs font-semibold text-rose-400">{error}</p>}
-
             <button
               type="submit"
               className="w-full rounded-xl bg-emerald-500 py-3 text-sm font-extrabold text-slate-950 hover:bg-emerald-400 transition-colors"
@@ -416,175 +437,121 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
               Giriş Yap
             </button>
           </form>
-
-          <p className="mt-5 text-center text-[11px] text-slate-500">
-            Erişim kodu GitHub Variables (<code className="text-slate-300">NEXT_PUBLIC_ADMIN_PIN</code>) üzerinden yönetilir.
-          </p>
         </div>
       </div>
     );
   }
 
-  const photoCoveragePct = Math.round((stats.productsWithPhoto / Math.max(1, stats.totalProducts)) * 100);
-
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 space-y-7">
-      {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-5">
+    <div className="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8 space-y-6">
+      {/* Compact Header + Quick Links */}
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300">
-            <Activity className="h-3.5 w-3.5" />
-            fpavcisi.com Yönetim & Affiliate Merkezi
-          </span>
-          <h1 className="mt-2.5 text-2xl sm:text-3xl font-extrabold text-white">Admin Paneli</h1>
-          <p className="mt-1 text-xs sm:text-sm text-slate-400">
-            Son katalog taraması: <strong className="text-slate-200">{stats.lastUpdatedAt}</strong> (TSİ) •
-            Canlı saat: <strong className="text-emerald-400 tabular-nums">{liveTime}</strong>
+          <h1 className="text-xl sm:text-2xl font-extrabold text-white flex items-center gap-2">
+            <Activity className="h-5 w-5 text-emerald-400" />
+            F/P Avcısı Admin
+          </h1>
+          <p className="text-xs text-slate-400 mt-0.5">
+            Son tarama: {stats.lastUpdatedAt} • {stats.totalProducts} ürün / {stats.totalOffers} teklif
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <Link
-            href="/"
-            className="rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-500/50"
+        <div className="flex flex-wrap items-center gap-1.5">
+          <a
+            href="https://analytics.google.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-800 bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 hover:border-emerald-500/50 hover:text-white"
           >
-            Siteyi Gör
-          </Link>
+            Analytics <ExternalLink className="h-3 w-3" />
+          </a>
+          <a
+            href="https://search.google.com/search-console"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-800 bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 hover:border-sky-500/50 hover:text-white"
+          >
+            Console <ExternalLink className="h-3 w-3" />
+          </a>
+          <a
+            href="https://github.com/fpavcisi/fpavcisi/actions"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-800 bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 hover:border-emerald-500/50 hover:text-white"
+          >
+            Bot <ExternalLink className="h-3 w-3" />
+          </a>
+          <a
+            href="https://t.me/fpavcisi"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-800 bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 hover:border-emerald-500/50 hover:text-white"
+          >
+            Telegram <ExternalLink className="h-3 w-3" />
+          </a>
           <button
             type="button"
             onClick={handleLogout}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3.5 py-2 text-xs font-semibold text-rose-300 hover:bg-rose-500/20"
+            className="inline-flex items-center gap-1 rounded-lg border border-rose-500/30 bg-rose-500/10 px-2.5 py-1.5 text-[11px] font-semibold text-rose-300 hover:bg-rose-500/20"
           >
-            <LogOut className="h-3.5 w-3.5" />
+            <LogOut className="h-3 w-3" />
             Çıkış
           </button>
         </div>
       </div>
 
-      {/* Navigation Tabs */}
+      {/* 3 Simple Tabs */}
       <div className="flex flex-wrap gap-2">
         <button
           type="button"
           onClick={() => setActiveTab('overview')}
           className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold transition-all ${
             activeTab === 'overview'
-              ? 'bg-emerald-500 text-slate-950 shadow-lg shadow-emerald-500/20'
-              : 'border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:text-white'
+              ? 'bg-emerald-500 text-slate-950'
+              : 'border border-slate-800 bg-slate-900/70 text-slate-300 hover:text-white'
           }`}
         >
           <BarChart3 className="h-4 w-4" />
-          Canlı Ziyaretçi & Grafikler
+          Genel Bakış & Grafikler
         </button>
         <button
           type="button"
           onClick={() => setActiveTab('xml')}
           className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold transition-all ${
             activeTab === 'xml'
-              ? 'bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20'
-              : 'border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:text-white'
+              ? 'bg-amber-500 text-slate-950'
+              : 'border border-slate-800 bg-slate-900/70 text-slate-300 hover:text-white'
           }`}
         >
           <FileCode2 className="h-4 w-4" />
-          XML & Sponsorlu Mağazalar ({feeds.length})
+          XML Mağaza Ekle ({feeds.length})
         </button>
         <button
           type="button"
-          onClick={() => setActiveTab('google')}
+          onClick={() => setActiveTab('affiliate')}
           className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold transition-all ${
-            activeTab === 'google'
-              ? 'bg-sky-500 text-slate-950 shadow-lg shadow-sky-500/20'
-              : 'border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:text-white'
+            activeTab === 'affiliate'
+              ? 'bg-sky-500 text-slate-950'
+              : 'border border-slate-800 bg-slate-900/70 text-slate-300 hover:text-white'
           }`}
         >
-          <Globe className="h-4 w-4" />
-          Google & Bot Ayarları
+          <Link2 className="h-4 w-4" />
+          Affiliate Linkleri ({affiliateRules.length})
         </button>
       </div>
 
-      {/* TAB 1: OVERVIEW, LIVE VISITORS & CHARTS */}
+      {/* TAB 1: OVERVIEW & CHARTS */}
       {activeTab === 'overview' && (
-        <div className="space-y-7">
-          {/* Top KPI Cards */}
-          <div className="grid gap-4 grid-cols-2 lg:grid-cols-5">
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:p-5">
-              <div className="flex items-center justify-between text-xs text-slate-400">
-                <span>Canlı Ürün</span>
-                <Package className="h-4 w-4 text-emerald-400" />
-              </div>
-              <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                {stats.totalProducts}
-              </div>
-              <div className="mt-1 text-[11px] text-emerald-400">%{photoCoveragePct} gerçek fotoğraflı</div>
-            </div>
-
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:p-5">
-              <div className="flex items-center justify-between text-xs text-slate-400">
-                <span>Doğrulanmış Teklif</span>
-                <TrendingUp className="h-4 w-4 text-sky-400" />
-              </div>
-              <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                {stats.totalOffers}
-              </div>
-              <div className="mt-1 text-[11px] text-slate-400">{stats.totalStores} aktif mağaza</div>
-            </div>
-
-            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-4 sm:p-5">
-              <div className="flex items-center justify-between text-xs text-amber-300">
-                <span>Sponsorlu XML Ürün</span>
-                <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-              </div>
-              <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                {stats.sponsoredProducts}
-              </div>
-              <div className="mt-1 text-[11px] text-amber-300/90">Aramalarda en üstte</div>
-            </div>
-
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:p-5">
-              <div className="flex items-center justify-between text-xs text-slate-400">
-                <span>Aktif Kategori</span>
-                <BarChart3 className="h-4 w-4 text-purple-400" />
-              </div>
-              <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                {stats.totalCategories}
-              </div>
-              <div className="mt-1 text-[11px] text-slate-400">{stats.multiStoreProducts} çoklu satıcı</div>
-            </div>
-
-            <div className="col-span-2 lg:col-span-1 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-4 sm:p-5">
-              <div className="flex items-center justify-between text-xs text-emerald-300">
-                <span>Mağaza Tıklaması</span>
-                <MousePointerClick className="h-4 w-4 text-emerald-400" />
-              </div>
-              <div className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                {liveStats.loading ? '...' : liveStats.clicks}
-              </div>
-              <div className="mt-1 text-[11px] text-emerald-300/90">Tüm ziyaretçiler (canlı)</div>
-            </div>
-          </div>
-
-          {/* Simple Direct Live Visitor Counter */}
-          <div className="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-emerald-950/35 via-slate-900/90 to-slate-900 p-5 sm:p-6">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span className="relative flex h-3 w-3">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                  <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500" />
-                </span>
-                <h2 className="text-base font-extrabold text-white flex items-center gap-2">
-                  <Radio className="h-4 w-4 text-emerald-400" />
-                  Canlı Ziyaretçi
-                </h2>
-              </div>
-
-              <a
-                href="https://analytics.google.com/analytics/web/#/realtime"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-400 hover:text-emerald-400 transition-colors"
-              >
-                GA4 Detaylı Rapor
-                <ExternalLink className="h-3 w-3" />
-              </a>
+        <div className="space-y-6">
+          {/* Direct Live Visitor Numbers */}
+          <div className="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-emerald-950/35 via-slate-900/90 to-slate-900 p-5">
+            <div className="flex items-center gap-2 text-sm font-extrabold text-white">
+              <span className="relative flex h-2.5 w-2.5">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
+              </span>
+              <Radio className="h-4 w-4 text-emerald-400" />
+              Canlı Ziyaretçi
             </div>
 
             <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -593,77 +560,72 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
                   {liveStats.loading ? '...' : liveStats.online}
                 </div>
-                <div className="mt-0.5 text-[10px] text-slate-400">Son 5 dk aktif kişi</div>
               </div>
-
               <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
                 <div className="text-[11px] font-semibold text-slate-400">Bugünkü Ziyaretçi</div>
                 <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
                   {liveStats.loading ? '...' : liveStats.today}
                 </div>
-                <div className="mt-0.5 text-[10px] text-slate-500">Günlük tekil giriş</div>
               </div>
-
               <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
                 <div className="text-[11px] font-semibold text-slate-400">Toplam Ziyaret</div>
                 <div className="mt-1 text-3xl font-extrabold text-white tabular-nums">
                   {liveStats.loading ? '...' : liveStats.total}
                 </div>
-                <div className="mt-0.5 text-[10px] text-slate-500">Tüm zamanlar</div>
               </div>
-
               <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
                 <div className="text-[11px] font-semibold text-slate-400">Mağazaya Giden</div>
                 <div className="mt-1 text-3xl font-extrabold text-emerald-400 tabular-nums">
                   {liveStats.loading ? '...' : liveStats.clicks}
                 </div>
-                <div className="mt-0.5 text-[10px] text-slate-500">Toplam tıklama</div>
               </div>
             </div>
-
-            {/* Recent Outbound Store Clicks */}
-            {clickLog.length > 0 && (
-              <div className="mt-4 rounded-xl border border-slate-800 bg-slate-950/70 p-3.5">
-                <div className="text-xs font-bold text-slate-300 mb-2">
-                  Son Mağaza Yönlendirmeleri
-                </div>
-                <div className="space-y-1.5 max-h-36 overflow-y-auto text-xs">
-                  {clickLog.slice(0, 8).map((c, i) => (
-                    <div key={`${c.at}-${i}`} className="flex items-center justify-between gap-2 text-slate-400">
-                      <span className="truncate text-slate-200">
-                        <strong className="text-emerald-400">{c.store}</strong> — {c.productName}
-                      </span>
-                      <span className="shrink-0 tabular-nums text-slate-300">{formatTRY(c.price)}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
 
-          {/* Visual Charts Grid (Donut + Price Segment Histogram) */}
-          <div className="grid gap-6 lg:grid-cols-2">
-            {/* Store Share Donut Chart */}
+          {/* Compact Catalog Summary */}
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+              <div className="flex items-center justify-between text-xs text-slate-400">
+                <span>Canlı Ürün</span>
+                <Package className="h-4 w-4 text-emerald-400" />
+              </div>
+              <div className="mt-1.5 text-2xl font-extrabold text-white tabular-nums">{stats.totalProducts}</div>
+            </div>
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+              <div className="flex items-center justify-between text-xs text-slate-400">
+                <span>Toplam Teklif</span>
+                <TrendingUp className="h-4 w-4 text-sky-400" />
+              </div>
+              <div className="mt-1.5 text-2xl font-extrabold text-white tabular-nums">{stats.totalOffers}</div>
+            </div>
+            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-4">
+              <div className="flex items-center justify-between text-xs text-amber-300">
+                <span>Sponsorlu Ürün</span>
+                <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
+              </div>
+              <div className="mt-1.5 text-2xl font-extrabold text-white tabular-nums">{stats.sponsoredProducts}</div>
+            </div>
+            <div className="rounded-2xl border border-sky-500/30 bg-sky-500/5 p-4">
+              <div className="flex items-center justify-between text-xs text-sky-300">
+                <span>Affiliate Mağaza</span>
+                <Link2 className="h-4 w-4 text-sky-400" />
+              </div>
+              <div className="mt-1.5 text-2xl font-extrabold text-white tabular-nums">{affiliateRules.length}</div>
+            </div>
+          </div>
+
+          {/* Charts */}
+          <div className="grid gap-5 lg:grid-cols-2">
+            {/* Store Share Donut */}
             <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
               <div className="flex items-center gap-2 text-sm font-extrabold text-white">
                 <PieChart className="h-4 w-4 text-emerald-400" />
-                Mağaza Teklif Payı Grafiği
+                Mağaza Payı Grafiği
               </div>
-              <p className="mt-0.5 text-xs text-slate-400">
-                Aktif tekliflerin ve en ucuz kazanımların mağazalara göre dağılımı
-              </p>
-
-              <div className="mt-5 flex flex-col sm:flex-row items-center gap-6">
-                <div className="relative h-40 w-40 shrink-0">
+              <div className="mt-4 flex flex-col sm:flex-row items-center gap-5">
+                <div className="relative h-36 w-36 shrink-0">
                   <svg viewBox="0 0 140 140" className="h-full w-full -rotate-90">
-                    <circle
-                      cx="70"
-                      cy="70"
-                      r="52"
-                      fill="none"
-                      stroke="#1e293b"
-                      strokeWidth="18"
-                    />
+                    <circle cx="70" cy="70" r="52" fill="none" stroke="#1e293b" strokeWidth="18" />
                     {donutSegments.map((seg) => (
                       <circle
                         key={seg.store}
@@ -678,64 +640,44 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                       />
                     ))}
                   </svg>
-                  <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-                    <span className="text-2xl font-extrabold text-white tabular-nums">
-                      {stats.totalOffers}
-                    </span>
-                    <span className="text-[10px] font-semibold text-slate-400">TOPLAM TEKLİF</span>
+                  <div className="absolute inset-0 flex flex-col items-center justify-center">
+                    <span className="text-xl font-extrabold text-white tabular-nums">{stats.totalOffers}</span>
+                    <span className="text-[10px] text-slate-400">TEKLİF</span>
                   </div>
                 </div>
-
-                <div className="w-full space-y-2.5">
+                <div className="w-full space-y-2">
                   {donutSegments.map((seg) => (
-                    <div key={seg.store} className="flex items-center justify-between gap-2 text-xs">
+                    <div key={seg.store} className="flex items-center justify-between text-xs">
                       <div className="flex items-center gap-2 min-w-0">
-                        <span
-                          className="h-3 w-3 rounded-sm shrink-0"
-                          style={{ backgroundColor: seg.color }}
-                        />
+                        <span className="h-2.5 w-2.5 rounded-sm shrink-0" style={{ backgroundColor: seg.color }} />
                         <span className="truncate font-semibold text-slate-200">{seg.store}</span>
-                        {seg.sponsored && (
-                          <span className="rounded bg-amber-500/20 px-1.5 py-0.5 text-[9px] font-bold text-amber-300">
-                            SPONSORLU
-                          </span>
-                        )}
                       </div>
-                      <div className="shrink-0 tabular-nums text-slate-300">
-                        <strong>%{seg.percent}</strong>{' '}
-                        <span className="text-slate-500">({seg.offerCount})</span>
-                      </div>
+                      <span className="tabular-nums text-slate-300 font-semibold">%{seg.percent}</span>
                     </div>
                   ))}
                 </div>
               </div>
             </div>
 
-            {/* Price Segment Vertical Bar Chart */}
+            {/* Price Segment Bar Chart */}
             <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
               <div className="flex items-center gap-2 text-sm font-extrabold text-white">
                 <BarChart3 className="h-4 w-4 text-sky-400" />
-                Fiyat Segment Dağılım Grafiği
+                Fiyat Dağılım Grafiği
               </div>
-              <p className="mt-0.5 text-xs text-slate-400">
-                Katalogdaki ürünlerin en ucuz fiyat aralıklarına göre sayısı
-              </p>
-
-              <div className="mt-6 flex h-44 items-end justify-between gap-3 px-2">
+              <div className="mt-5 flex h-40 items-end justify-between gap-2.5 px-1">
                 {stats.priceBuckets.map((b) => {
                   const pct = Math.max(8, Math.round((b.count / maxBucketCount) * 100));
                   return (
-                    <div key={b.label} className="flex flex-1 flex-col items-center gap-2 h-full justify-end">
-                      <span className="text-xs font-extrabold text-white tabular-nums">{b.count}</span>
-                      <div className="w-full max-w-[54px] flex-1 flex items-end">
+                    <div key={b.label} className="flex flex-1 flex-col items-center gap-1.5 h-full justify-end">
+                      <span className="text-xs font-bold text-white tabular-nums">{b.count}</span>
+                      <div className="w-full max-w-[48px] flex-1 flex items-end">
                         <div
-                          className="w-full rounded-t-xl bg-gradient-to-t from-emerald-600 to-sky-400 transition-all"
+                          className="w-full rounded-t-lg bg-gradient-to-t from-emerald-600 to-sky-400"
                           style={{ height: `${pct}%` }}
                         />
                       </div>
-                      <span className="text-[10px] sm:text-[11px] font-semibold text-slate-400 text-center">
-                        {b.label}
-                      </span>
+                      <span className="text-[10px] font-semibold text-slate-400 text-center">{b.label}</span>
                     </div>
                   );
                 })}
@@ -743,39 +685,23 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
             </div>
           </div>
 
-          {/* Category Horizontal Bar Chart + Table */}
+          {/* Category Horizontal Bar Chart */}
           <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <div>
-                <h2 className="text-sm font-extrabold text-white">Kategori Bazlı Ürün & Fiyat Grafiği</h2>
-                <p className="text-xs text-slate-400">
-                  Her kategorideki canlı ürün sayısı ve en düşük başlangıç fiyatı
-                </p>
-              </div>
-            </div>
-
-            <div className="space-y-3">
+            <h2 className="text-sm font-extrabold text-white mb-4">Kategori Ürün Grafiği</h2>
+            <div className="space-y-2.5">
               {stats.categoryStats.map((row) => {
                 const widthPct = Math.max(6, Math.round((row.productCount / maxCategoryProducts) * 100));
                 return (
                   <div key={row.id} className="space-y-1">
-                    <div className="flex items-center justify-between gap-2 text-xs">
-                      <Link
-                        href={`/kategori/${row.id}/`}
-                        className="font-bold text-slate-200 hover:text-emerald-400"
-                      >
+                    <div className="flex items-center justify-between text-xs">
+                      <Link href={`/kategori/${row.id}/`} className="font-bold text-slate-200 hover:text-emerald-400">
                         {row.label}
                       </Link>
-                      <div className="flex items-center gap-3 tabular-nums">
-                        <span className="text-slate-400">
-                          <strong className="text-white">{row.productCount}</strong> ürün ({row.offerCount} teklif)
-                        </span>
-                        <span className="text-emerald-400 font-semibold hidden sm:inline">
-                          Min: {formatTRY(row.minPrice)}
-                        </span>
-                      </div>
+                      <span className="tabular-nums text-slate-400">
+                        <strong className="text-white">{row.productCount}</strong> ürün • Min {formatTRY(row.minPrice)}
+                      </span>
                     </div>
-                    <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-800">
+                    <div className="h-2 w-full overflow-hidden rounded-full bg-slate-800">
                       <div
                         className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400"
                         style={{ width: `${widthPct}%` }}
@@ -789,390 +715,236 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
         </div>
       )}
 
-      {/* TAB 2: XML & SPONSORED AFFILIATE MANAGER */}
+      {/* TAB 2: SIMPLE XML STORE ADDER */}
       {activeTab === 'xml' && (
-        <div className="space-y-6">
-          {/* Add New XML Feed Form */}
-          <div className="rounded-2xl border border-amber-500/30 bg-gradient-to-br from-amber-500/10 via-slate-900/90 to-slate-900 p-5 sm:p-6">
-            <div className="flex items-center gap-2 text-base font-extrabold text-white">
+        <div className="space-y-5">
+          <div className="rounded-2xl border border-amber-500/30 bg-slate-900/80 p-5 sm:p-6">
+            <h2 className="text-base font-extrabold text-white flex items-center gap-2">
               <FileCode2 className="h-5 w-5 text-amber-400" />
-              Yeni Affiliate / Sponsorlu Mağaza XML Linki Ekle
-            </div>
-            <p className="mt-1 text-xs text-slate-300 leading-relaxed">
-              Affiliate anlaşması yaptığınız firmaların XML linkini (Google Merchant, Cimri, Akakçe, Ticimax, IdeaSoft, T-Soft formatları) buraya ekleyin. Eklenen firmaların ürünleri tüm aramalarda <strong>en üstte</strong> ve üzerinde{' '}
-              <span className="rounded bg-amber-500 px-1.5 py-0.5 text-[10px] font-extrabold text-slate-950">
-                SPONSORLU MAĞAZA
-              </span>{' '}
-              etiketiyle otomatik listelenir.
+              XML Mağaza Ekle
+            </h2>
+            <p className="mt-1 text-xs text-slate-400">
+              Mağaza adını ve XML linkini yazın; sistem ürünleri otomatik çeker ve aramalarda en üstte{' '}
+              <strong className="text-amber-300">★ SPONSORLU MAĞAZA</strong> olarak gösterir.
             </p>
 
-            <form onSubmit={handleAddFeed} className="mt-5 grid gap-4 sm:grid-cols-2">
-              <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                  Mağaza / Firma Adı *
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={storeName}
-                  onChange={(e) => setStoreName(e.target.value)}
-                  placeholder="Örn: İncehesap, Sinerji, Gaming.Gen.TR"
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                  XML Feed Linki (URL) *
-                </label>
-                <input
-                  type="url"
-                  required
-                  value={xmlUrl}
-                  onChange={(e) => setXmlUrl(e.target.value)}
-                  placeholder="https://ornekfirma.com/feeds/urunler.xml"
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                  Affiliate / Ref Parametresi (Opsiyonel)
-                </label>
-                <input
-                  type="text"
-                  value={affiliateParam}
-                  onChange={(e) => setAffiliateParam(e.target.value)}
-                  placeholder="utm_source=fpavcisi&ref=12345"
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
-                />
-              </div>
-
-              <div className="flex items-end">
-                <label className="flex w-full cursor-pointer items-center gap-3 rounded-xl border border-slate-700 bg-slate-950/80 px-3.5 py-2.5 text-xs font-semibold text-slate-200">
-                  <input
-                    type="checkbox"
-                    checked={sponsored}
-                    onChange={(e) => setSponsored(e.target.checked)}
-                    className="h-4 w-4 accent-amber-500"
-                  />
-                  <span>Aramalarda üstte &ldquo;Sponsorlu Mağaza&rdquo; olarak öne çıkar</span>
-                </label>
-              </div>
-
-              <div className="sm:col-span-2 flex flex-wrap items-center gap-3">
-                <button
-                  type="submit"
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-amber-500 px-5 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-amber-400 transition-colors"
-                >
-                  <Plus className="h-4 w-4" />
-                  XML Mağazasını Listeye Ekle
-                </button>
-              </div>
-            </form>
-          </div>
-
-          {/* Configured XML Feeds List */}
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
-            <div className="border-b border-slate-800 px-5 py-4 flex flex-wrap items-center justify-between gap-2">
-              <h2 className="text-sm font-extrabold text-white">
-                Kayıtlı XML Mağazaları ({feeds.length})
-              </h2>
-              <span className="text-xs text-slate-400">
-                Her 6 saatte bir otomatik taranır
-              </span>
-            </div>
-
-            {feeds.length === 0 ? (
-              <div className="p-8 text-center text-sm text-slate-400">
-                Henüz kayıtlı XML linki yok. Yukarıdaki formdan ilk affiliate mağazanızı ekleyin.
-              </div>
-            ) : (
-              <div className="divide-y divide-slate-800/80">
-                {feeds.map((feed) => (
-                  <div key={feed.id} className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-5 py-4">
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="text-sm font-bold text-white">{feed.storeName}</span>
-                        {feed.sponsored && (
-                          <span className="inline-flex items-center gap-1 rounded bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
-                            <Star className="h-3 w-3 fill-slate-950 stroke-[2]" />
-                            SPONSORLU MAĞAZA
-                          </span>
-                        )}
-                        <span
-                          className={`rounded px-2 py-0.5 text-[10px] font-bold ${
-                            feed.active
-                              ? 'bg-emerald-500/15 text-emerald-400'
-                              : 'bg-slate-800 text-slate-400'
-                          }`}
-                        >
-                          {feed.active ? 'Aktif' : 'Pasif'}
-                        </span>
-                        {typeof feed.lastImportedCount === 'number' && (
-                          <span className="text-[11px] text-slate-400">
-                            {feed.lastImportedCount} ürün çekildi
-                          </span>
-                        )}
-                      </div>
-                      <p className="mt-1 truncate text-xs text-sky-400">{feed.xmlUrl}</p>
-                      {feed.affiliateParam && (
-                        <p className="mt-0.5 text-[11px] text-slate-500">
-                          Affiliate Param: <code className="text-slate-300">{feed.affiliateParam}</code>
-                        </p>
-                      )}
-                    </div>
-
-                    <div className="flex flex-wrap items-center gap-2 shrink-0">
-                      <button
-                        type="button"
-                        onClick={() => handleToggleSponsored(feed.id)}
-                        className="rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-[11px] font-semibold text-amber-300 hover:border-amber-500/60"
-                      >
-                        {feed.sponsored ? 'Sponsorluğu Kaldır' : 'Sponsorlu Yap'}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleToggleFeed(feed.id)}
-                        className="rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 hover:border-emerald-500/60"
-                      >
-                        {feed.active ? 'Durdur' : 'Aktifleştir'}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleDeleteFeed(feed.id)}
-                        aria-label="Sil"
-                        className="rounded-lg border border-rose-500/30 bg-rose-500/10 p-1.5 text-rose-300 hover:bg-rose-500/20"
-                      >
-                        <Trash2 className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-
-          {/* Publish / Sync to GitHub Box */}
-          <div className="rounded-2xl border border-emerald-500/30 bg-slate-900/80 p-5 sm:p-6 space-y-4">
-            <div className="flex items-center gap-2 text-sm font-extrabold text-white">
-              <Play className="h-4 w-4 text-emerald-400" />
-              XML Değişikliklerini Canlıya Al (GitHub Senkronizasyonu)
-            </div>
-            <p className="text-xs text-slate-400 leading-relaxed">
-              Statik GitHub Pages altyapısında eklediğiniz XML linklerinin 6 saatlik bot tarafından çekilmesi için{' '}
-              <code className="text-slate-200">src/data/xml-feeds.json</code> dosyasına kaydedilmesi gerekir. İsterseniz GitHub Token ile tek tıkla buradan kaydedip botu hemen çalıştırabilir, isterseniz JSON&apos;u kopyalayıp GitHub&apos;da yapıştırabilirsiniz.
-            </p>
-
-            <div className="grid gap-3 sm:grid-cols-3">
-              <div className="sm:col-span-2 relative">
-                <KeyRound className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
-                <input
-                  type="password"
-                  value={ghToken}
-                  onChange={(e) => setGhToken(e.target.value)}
-                  placeholder="GitHub Personal Access Token (sadece tarayıcınızda saklanır)"
-                  className="w-full rounded-xl border border-slate-700 bg-slate-950 pl-10 pr-3.5 py-2.5 text-base sm:text-xs text-white placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
-                />
-              </div>
+            <form onSubmit={handleAddXml} className="mt-4 grid gap-3 sm:grid-cols-12">
+              <input
+                type="text"
+                required
+                value={xmlStoreName}
+                onChange={(e) => setXmlStoreName(e.target.value)}
+                placeholder="Mağaza Adı (ör: İncehesap)"
+                className="sm:col-span-4 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
+              />
+              <input
+                type="url"
+                required
+                value={xmlUrl}
+                onChange={(e) => setXmlUrl(e.target.value)}
+                placeholder="XML Linki (https://...xml)"
+                className="sm:col-span-5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-amber-500 focus:outline-none"
+              />
               <button
-                type="button"
-                disabled={syncStatus.type === 'loading'}
-                onClick={handleSyncToGitHub}
-                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2.5 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 disabled:opacity-50"
+                type="submit"
+                disabled={xmlMsg.type === 'loading'}
+                className="sm:col-span-3 inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-amber-400 disabled:opacity-50"
               >
-                <Play className="h-3.5 w-3.5" />
-                {syncStatus.type === 'loading' ? 'Kaydediliyor...' : 'GitHub\'a Kaydet & Botu Çalıştır'}
+                <Plus className="h-4 w-4" />
+                {xmlMsg.type === 'loading' ? 'Çekiliyor...' : 'Ekle & Çek'}
               </button>
-            </div>
+            </form>
 
-            {syncStatus.msg && (
-              <div
-                className={`rounded-xl border px-3.5 py-2.5 text-xs font-medium ${
-                  syncStatus.type === 'err'
-                    ? 'border-rose-500/40 bg-rose-500/10 text-rose-200'
-                    : syncStatus.type === 'ok'
-                      ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-200'
-                      : 'border-slate-700 bg-slate-950 text-slate-300'
+            {xmlMsg.text && (
+              <p
+                className={`mt-3 text-xs font-semibold ${
+                  xmlMsg.type === 'err' ? 'text-rose-300' : 'text-emerald-400'
                 }`}
               >
-                {syncStatus.msg}
-              </div>
+                {xmlMsg.text}
+              </p>
             )}
+          </div>
 
-            <div className="flex flex-wrap items-center gap-2 pt-1">
-              <button
-                type="button"
-                onClick={copyFeedsJson}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-500/50"
-              >
-                <Copy className="h-3.5 w-3.5" />
-                {copiedJson ? 'JSON Kopyalandı!' : 'xml-feeds.json Kopyala'}
-              </button>
-              <a
-                href="https://github.com/fpavcisi/fpavcisi/edit/main/src/data/xml-feeds.json"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2 text-xs font-semibold text-sky-400 hover:border-sky-500/50"
-              >
-                GitHub&apos;da xml-feeds.json Düzenle
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            </div>
+          {/* XML List */}
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 divide-y divide-slate-800">
+            {feeds.length === 0 ? (
+              <div className="p-6 text-center text-xs text-slate-400">Henüz XML mağazası eklenmedi.</div>
+            ) : (
+              feeds.map((feed) => (
+                <div key={feed.id} className="flex items-center justify-between gap-3 px-5 py-3.5">
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="text-sm font-bold text-white">{feed.storeName}</span>
+                      <span className="inline-flex items-center gap-1 rounded bg-amber-500 px-1.5 py-0.5 text-[10px] font-extrabold text-slate-950">
+                        <Star className="h-2.5 w-2.5 fill-slate-950" />
+                        SPONSORLU MAĞAZA
+                      </span>
+                      {typeof feed.lastImportedCount === 'number' && (
+                        <span className="text-[11px] text-emerald-400">{feed.lastImportedCount} ürün</span>
+                      )}
+                    </div>
+                    <div className="mt-0.5 truncate text-xs text-slate-400">{feed.xmlUrl}</div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => saveXmlFeeds(feeds.filter((f) => f.id !== feed.id))}
+                    aria-label="Sil"
+                    className="rounded-lg border border-rose-500/30 bg-rose-500/10 p-2 text-rose-300 hover:bg-rose-500/20 shrink-0"
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </button>
+                </div>
+              ))
+            )}
           </div>
         </div>
       )}
 
-      {/* TAB 3: GOOGLE & BOT SETTINGS */}
-      {activeTab === 'google' && (
-        <div className="grid gap-4 md:grid-cols-2">
-          {/* Google Analytics */}
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2 font-bold text-white">
-                <Globe className="h-5 w-5 text-emerald-400" />
-                Google Analytics (GA4)
-              </div>
-              {stats.gaConfigured ? (
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-400">
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  Aktif ({stats.gaId})
-                </span>
-              ) : (
-                <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
-                  Kurulum Bekliyor
-                </span>
-              )}
-            </div>
-            <p className="mt-2 text-xs text-slate-400 leading-relaxed">
-              Anlık ziyaretçi, trafik kaynakları ve <code className="text-slate-200">store_click</code> affiliate tıklamaları Google Analytics 4 üzerinden canlı takip edilir.
+      {/* TAB 3: DEDICATED AFFILIATE LINK MANAGER */}
+      {activeTab === 'affiliate' && (
+        <div className="space-y-5">
+          <div className="rounded-2xl border border-sky-500/30 bg-slate-900/80 p-5 sm:p-6">
+            <h2 className="text-base font-extrabold text-white flex items-center gap-2">
+              <Link2 className="h-5 w-5 text-sky-400" />
+              Affiliate Linki Ekle (Satıştan Kazanç)
+            </h2>
+            <p className="mt-1 text-xs text-slate-400">
+              Firmadan veya affiliate ağından aldığınız linki/kodu ekleyin. O mağazadaki tüm{' '}
+              <strong className="text-slate-200">Mağazaya Git</strong> butonları otomatik olarak sizin affiliate linkinize yönlenir.
             </p>
-            <a
-              href="https://analytics.google.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400"
-            >
-              Google Analytics Aç
-              <ExternalLink className="h-3.5 w-3.5" />
-            </a>
-          </div>
 
-          {/* Google Search Console */}
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2 font-bold text-white">
-                <Search className="h-5 w-5 text-sky-400" />
-                Google Search Console & Sitemap
-              </div>
-              {stats.gscConfigured ? (
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-400">
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  Doğrulandı
-                </span>
-              ) : (
-                <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
-                  Doğrulama Bekliyor
-                </span>
-              )}
-            </div>
-            <p className="mt-2 text-xs text-slate-400 leading-relaxed">
-              Google arama performansı, tıklama oranı ve dizine eklenen sayfaları takip edin.
-            </p>
-            <div className="mt-4 flex flex-wrap items-center gap-2">
-              <a
-                href="https://search.google.com/search-console"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-sky-500 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-sky-400"
-              >
-                Search Console Aç
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-              <button
-                type="button"
-                onClick={copySitemap}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-500/50"
-              >
-                <Copy className="h-3.5 w-3.5" />
-                {copiedSitemap ? 'Kopyalandı!' : 'Sitemap Kopyala'}
-              </button>
-            </div>
-          </div>
-
-          {/* 6-Hour Automation Status */}
-          <div className="md:col-span-2 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
-                <Clock className="h-5 w-5" />
-              </div>
-              <div>
-                <div className="text-sm font-bold text-white">
-                  Otomatik 6 Saatlik Fiyat, XML & Telegram Botu
-                </div>
-                <div className="text-xs text-slate-400">
-                  Türkiye saatiyle her gün 00:00, 06:00, 12:00 ve 18:00&apos;da çalışır.
-                </div>
-              </div>
-            </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <a
-                href="https://github.com/fpavcisi/fpavcisi/actions"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-500/50"
-              >
-                GitHub Actions Geçmişi
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href="https://t.me/fpavcisi"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20"
-              >
-                Telegram (@fpavcisi)
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            </div>
-          </div>
-
-          {/* Store Performance Summary */}
-          <div className="md:col-span-2 rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
-            <div className="border-b border-slate-800 px-5 py-3.5 flex items-center gap-2 text-sm font-bold text-white">
-              <Store className="h-4 w-4 text-emerald-400" />
-              Mağaza Performans Tablosu
-            </div>
-            <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs">
-                <thead className="bg-slate-950/60 text-slate-400">
-                  <tr>
-                    <th className="px-4 py-2.5 font-semibold">Mağaza</th>
-                    <th className="px-4 py-2.5 font-semibold text-right">Aktif Teklif</th>
-                    <th className="px-4 py-2.5 font-semibold text-right">En Ucuz Kazanım</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-800/70">
-                  {stats.storeStats.map((row) => (
-                    <tr key={row.store} className="hover:bg-slate-800/30">
-                      <td className="px-4 py-2.5 font-semibold text-white">
-                        {row.store}{' '}
-                        {row.sponsored && (
-                          <span className="ml-1.5 rounded bg-amber-500 px-1.5 py-0.5 text-[9px] font-extrabold text-slate-950">
-                            SPONSORLU
-                          </span>
-                        )}
-                      </td>
-                      <td className="px-4 py-2.5 text-right tabular-nums text-slate-300">{row.offerCount}</td>
-                      <td className="px-4 py-2.5 text-right tabular-nums text-emerald-400 font-semibold">
-                        {row.cheapestWins}
-                      </td>
-                    </tr>
+            <form onSubmit={handleAddAffiliate} className="mt-4 grid gap-3 sm:grid-cols-12">
+              <div className="sm:col-span-4">
+                <input
+                  type="text"
+                  list="store-suggestions"
+                  required
+                  value={affStore}
+                  onChange={(e) => setAffStore(e.target.value)}
+                  placeholder="Mağaza Adı (ör: Vatan Bilgisayar)"
+                  className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-sky-500 focus:outline-none"
+                />
+                <datalist id="store-suggestions">
+                  {suggestedStores.map((s) => (
+                    <option key={s} value={s} />
                   ))}
-                </tbody>
-              </table>
-            </div>
+                </datalist>
+              </div>
+              <input
+                type="text"
+                required
+                value={affValue}
+                onChange={(e) => setAffValue(e.target.value)}
+                placeholder="Affiliate linki (https://...) veya kodu (ref=fpavcisi / tag=...)"
+                className="sm:col-span-5 rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-sky-500 focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={affMsg.type === 'loading'}
+                className="sm:col-span-3 inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-sky-400 disabled:opacity-50"
+              >
+                <Plus className="h-4 w-4" />
+                {affMsg.type === 'loading' ? 'Kaydediliyor...' : 'Affiliate Kaydet'}
+              </button>
+            </form>
+
+            {affMsg.text && (
+              <p
+                className={`mt-3 text-xs font-semibold ${
+                  affMsg.type === 'err' ? 'text-rose-300' : 'text-emerald-400'
+                }`}
+              >
+                {affMsg.text}
+              </p>
+            )}
           </div>
+
+          {/* Affiliate Rules List */}
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 divide-y divide-slate-800">
+            {affiliateRules.length === 0 ? (
+              <div className="p-6 text-center text-xs text-slate-400">
+                Henüz affiliate linki eklenmedi. Yukarıdan mağaza seçip linkinizi yapıştırın.
+              </div>
+            ) : (
+              affiliateRules.map((rule) => (
+                <div key={rule.id} className="flex items-center justify-between gap-3 px-5 py-3.5">
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-2">
+                      <span className="text-sm font-bold text-white">{rule.storeName}</span>
+                      <span className="inline-flex items-center gap-1 rounded bg-emerald-500/15 px-1.5 py-0.5 text-[10px] font-bold text-emerald-400">
+                        <CheckCircle2 className="h-3 w-3" />
+                        Aktif
+                      </span>
+                    </div>
+                    <div className="mt-0.5 truncate text-xs text-sky-400">{rule.affiliateValue}</div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => saveAffiliateRules(affiliateRules.filter((r) => r.id !== rule.id))}
+                    aria-label="Sil"
+                    className="rounded-lg border border-rose-500/30 bg-rose-500/10 p-2 text-rose-300 hover:bg-rose-500/20 shrink-0"
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </button>
+                </div>
+              ))
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Collapsible 1-Time Auto-Save Connection Drawer (only shown on XML / Affiliate tabs) */}
+      {(activeTab === 'xml' || activeTab === 'affiliate') && (
+        <div className="rounded-2xl border border-slate-800 bg-slate-900/50">
+          <button
+            type="button"
+            onClick={() => setShowTokenBox((v) => !v)}
+            className="flex w-full items-center justify-between px-4 py-3 text-xs font-semibold text-slate-400 hover:text-slate-200"
+          >
+            <span className="inline-flex items-center gap-2">
+              <KeyRound className="h-3.5 w-3.5 text-emerald-400" />
+              Otomatik Kayıt Bağlantısı ({ghToken ? 'Bağlı ✓' : 'Tek Seferlik Ayar'})
+            </span>
+            <ChevronDown className={`h-4 w-4 transition-transform ${showTokenBox ? 'rotate-180' : ''}`} />
+          </button>
+
+          {showTokenBox && (
+            <div className="border-t border-slate-800 px-4 py-4 space-y-3">
+              <input
+                type="password"
+                value={ghToken}
+                onChange={(e) => saveToken(e.target.value)}
+                placeholder="GitHub Token (1 kez girin, her eklemede otomatik kaydeder ve botu çalıştırır)"
+                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-xs text-white placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
+              />
+              <div className="flex flex-wrap items-center gap-2 text-[11px]">
+                <button
+                  type="button"
+                  onClick={() =>
+                    copyJson(
+                      activeTab,
+                      activeTab === 'xml' ? feeds : affiliateRules
+                    )
+                  }
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-slate-300 hover:border-emerald-500/50"
+                >
+                  <Copy className="h-3 w-3" />
+                  {copiedKey === activeTab ? 'Kopyalandı!' : 'JSON Kopyala'}
+                </button>
+                <a
+                  href={`https://github.com/fpavcisi/fpavcisi/edit/main/src/data/${
+                    activeTab === 'xml' ? 'xml-feeds.json' : 'affiliate-links.json'
+                  }`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-sky-400 hover:underline"
+                >
+                  GitHub&apos;da Aç <ExternalLink className="h-3 w-3" />
+                </a>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>

@@ -382,61 +382,6 @@
     "image": "https://n11scdn.akamaized.net/a1/640/08/82/27/03/IMG-3992791727537726069.jpg"
   },
   {
-    "id": "mon-asus-tuf-24-180hz",
-    "slug": "asus-tuf-gaming-vg249q3a-24-180hz-ips",
-    "name": "ASUS TUF Gaming VG249Q3A 23.8\" 180Hz 1ms Fast IPS",
-    "brand": "ASUS",
-    "category": "monitor",
-    "shortDesc": "180Hz yenileme hızı, Fast IPS panel ve %99 sRGB renk gamıyla rekabetçi F/P monitör.",
-    "fpScore": 94,
-    "marketAvgPrice": 3289,
-    "specs": {
-      "Boyut / Çözünürlük": "23.8\" 1920x1080 (FHD)",
-      "Panel": "Fast IPS",
-      "Yenileme Hızı": "180 Hz",
-      "Tepki Süresi": "1 ms (GTG)"
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 5499
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 5399
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 5199
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4999
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4799
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 3289
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 3289,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/asus-tuf-gaming-vg249q3a_u24982",
-        "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00",
-        "verified": true
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/prime-h610m-d-2a851b.png"
-  },
-  {
     "id": "mon-msi-27-2k-180hz",
     "slug": "msi-g274qpf-e2-27-qhd-180hz-rapid-ips",
     "name": "MSI G274QPF E2 27\" 2K QHD 180Hz 1ms Rapid IPS",
@@ -1596,7 +1541,7 @@
     "slug": "msi-spatium-m580-pcie-5-0-m-2-2280-2tb-ssd-14600mb-okuma-12700mb-yazma",
     "name": "MSI SPATIUM M580 PCIe 5.0 M.2 2280 2TB SSD 14600MB Okuma / 12700MB Yazma",
     "brand": "MSI",
-    "category": "monitor",
+    "category": "ssd",
     "shortDesc": "MSI MSI SPATIUM M580 PCIe 5.0 M.2 2280 2TB SSD 14600MB Okuma / 12700MB Yazma için canlı mağaza fiyatı ve stok takibi.",
     "fpScore": 90,
     "marketAvgPrice": 33454,
@@ -1629,7 +1574,7 @@
     "slug": "gigabyte-2500e-1tb-gen3-nvme-m-2-2280-ssd-2400mb-okuma-1800mb-yazma",
     "name": "GIGABYTE 2500E 1TB Gen3 NVMe M.2 2280 SSD 2400MB Okuma / 1800MB Yazma",
     "brand": "Gigabyte",
-    "category": "monitor",
+    "category": "ssd",
     "shortDesc": "Gigabyte GIGABYTE 2500E 1TB Gen3 NVMe M.2 2280 SSD 2400MB Okuma / 1800MB Yazma için canlı mağaza fiyatı ve stok takibi.",
     "fpScore": 90,
     "marketAvgPrice": 14591,
@@ -3157,7 +3102,7 @@
     "slug": "asus-rog-spatha-x-65k-65000-dpi-1000hz-kablosuz-siyah-gaming-mouse",
     "name": "ASUS ROG SPATHA X 65K 65000 DPI 1000Hz Kablosuz Siyah Gaming Mouse",
     "brand": "ASUS",
-    "category": "psu",
+    "category": "mouse",
     "shortDesc": "ASUS ROG SPATHA X 65K 65000 DPI 1000Hz Kablosuz Siyah Gaming Mouse için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 12260,
@@ -3189,7 +3134,7 @@
     "slug": "msi-versa-pro-wireless-siyah-kablosuz-gaming-mouse",
     "name": "MSI VERSA PRO WIRELESS Siyah Kablosuz Gaming Mouse",
     "brand": "MSI",
-    "category": "psu",
+    "category": "mouse",
     "shortDesc": "MSI VERSA PRO WIRELESS Siyah Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 4923,
@@ -3220,7 +3165,7 @@
     "slug": "corsair-sabre-v3-pro-purevector-ultralight-42-000dpi-wireless-siyah-kabl",
     "name": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Siyah Kablosuz Gaming Mouse",
     "brand": "Corsair",
-    "category": "psu",
+    "category": "mouse",
     "shortDesc": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Siyah Kablosuz Gaming Mouse için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 8899,
@@ -3279,7 +3224,7 @@
     "slug": "logitech-g502-x-plus-44000-dpi-1000hz-rgb-kablosuz-siyah-mor-gaming-mous",
     "name": "LOGITECH G502 X PLUS 44000 DPI 1000Hz RGB Kablosuz Siyah/Mor Gaming Mouse",
     "brand": "Logitech",
-    "category": "psu",
+    "category": "mouse",
     "shortDesc": "LOGITECH G502 X PLUS 44000 DPI 1000Hz RGB Kablosuz Siyah/Mor Gaming Mouse için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 7359,
@@ -3311,7 +3256,7 @@
     "slug": "logitech-pro-x-superlight-2-dex-se-44000-dpi-1000hz-kablosuz-siyah-gamin",
     "name": "LOGITECH PRO X SUPERLIGHT 2 DEX SE 44000 DPI 1000Hz Kablosuz Siyah Gaming Mouse",
     "brand": "Logitech",
-    "category": "psu",
+    "category": "mouse",
     "shortDesc": "LOGITECH PRO X SUPERLIGHT 2 DEX SE 44000 DPI 1000Hz Kablosuz Siyah Gaming Mouse için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 5399,
@@ -3343,7 +3288,7 @@
     "slug": "msi-prestige-14-flip-ai-the-starry-night-291try-core-ultra-x9-378h-32gb-",
     "name": "MSI PRESTIGE 14 FLIP AI+ THE STARRY NIGHT-291TRY Core Ultra X9 378H 32GB LPDDR5X Intel ARC GPU B390 1TB SSD 14\" OLED W11H Notebook",
     "brand": "MSI",
-    "category": "case",
+    "category": "laptop",
     "shortDesc": "MSI PRESTIGE 14 FLIP AI+ THE STARRY NIGHT-291TRY Core Ultra X9 378H 32GB LPDDR5X Intel ARC GPU B390 1TB SSD 14\" OLED W11H Notebook için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 167196,
@@ -3385,7 +3330,7 @@
     "slug": "msi-cyborg-17-b13wfkg-484xtry-i7-13620h-16gb-ddr5-rtx5060-gddr7-8gb-1tb-",
     "name": "MSI CYBORG 17 B13WFKG-484XTRY i7-13620H 16GB DDR5 RTX5060 GDDR7 8GB 1TB SSD 17.3 FHD 144Hz FreeDOS Notebook",
     "brand": "MSI",
-    "category": "case",
+    "category": "laptop",
     "shortDesc": "MSI CYBORG 17 B13WFKG-484XTRY i7-13620H 16GB DDR5 RTX5060 GDDR7 8GB 1TB SSD 17.3 FHD 144Hz FreeDOS Notebook için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 109028,
@@ -3427,7 +3372,7 @@
     "slug": "msi-crosshair-18-hx-ai-a2xwfkg-209xtry-core-ultra-7-255hx-16gb-ddr5-rtx5",
     "name": "MSI CROSSHAIR 18 HX AI A2XWFKG-209XTRY Core Ultra 7 255HX 16GB DDR5 RTX5060 GDDR7 8GB 512GB SSD 18\" QHD+ 240Hz Notebook",
     "brand": "MSI",
-    "category": "case",
+    "category": "laptop",
     "shortDesc": "MSI CROSSHAIR 18 HX AI A2XWFKG-209XTRY Core Ultra 7 255HX 16GB DDR5 RTX5060 GDDR7 8GB 512GB SSD 18\" QHD+ 240Hz Notebook için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 144247,
@@ -3456,43 +3401,11 @@
     "image": "https://img.yenieera22.com/cdn/1000/c-18-hx-ai-a2xwfk-209xtry-1-8b7931.png"
   },
   {
-    "id": "case-msi-claw-8-ex-ai-cg3m-099try",
-    "slug": "msi-claw-8-ex-ai-cg3m-099try-arc-g3-processor-32gb-lpddr5x-512gb-ssd-arc",
-    "name": "MSI CLAW 8 EX AI+ CG3M-099TRY Arc G3 Processor 32GB LPDDR5x 512GB SSD ARC B370 GPU 8\" FHD+ 120Hz W11H El Konsolu",
-    "brand": "MSI",
-    "category": "case",
-    "shortDesc": "MSI CLAW 8 EX AI+ CG3M-099TRY Arc G3 Processor 32GB LPDDR5x 512GB SSD ARC B370 GPU 8\" FHD+ 120Hz W11H El Konsolu için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
-    "fpScore": 90,
-    "marketAvgPrice": 139658,
-    "specs": {
-      "Yenileme Hızı": "120 Hz"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 139658
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 139658,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/msi-claw-8-ex-ai-cg3m-099try-arc-g3-processor-32gb-lpddr5x-512gb-ssd-arc-b370-gpu-8-fhd-120hz-w11_u36081",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/claw-8-ex-ai-cg3m-099try-1-d948e5.png"
-  },
-  {
     "id": "case-msi-crosshair-16-max-hx-e2wg",
     "slug": "msi-crosshair-16-max-hx-e2wgxk-064xtry-core-ultra-7-255hx-16gb-ddr5-rtx5",
     "name": "MSI CROSSHAIR 16 MAX HX E2WGXK-064XTRY Core Ultra 7 255HX 16GB DDR5 RTX5070 GDDR7 12GB 1TB SSD 16\" QHD+ 165Hz Notebook",
     "brand": "MSI",
-    "category": "case",
+    "category": "laptop",
     "shortDesc": "MSI CROSSHAIR 16 MAX HX E2WGXK-064XTRY Core Ultra 7 255HX 16GB DDR5 RTX5070 GDDR7 12GB 1TB SSD 16\" QHD+ 165Hz Notebook için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 127299,
@@ -3525,7 +3438,7 @@
     "slug": "lenovo-loq-15ahp9-ryzen-7-7445hs-16gb-ddr5-rtx3050-gddr6-6gb-512gb-ssd-1",
     "name": "Lenovo LOQ 15AHP9 Ryzen 7 7445HS 16GB DDR5 RTX3050 GDDR6 6GB 512GB SSD 15.6\" IPS 144Hz W11H Notebook",
     "brand": "HP",
-    "category": "case",
+    "category": "laptop",
     "shortDesc": "Lenovo LOQ 15AHP9 Ryzen 7 7445HS 16GB DDR5 RTX3050 GDDR6 6GB 512GB SSD 15.6\" IPS 144Hz W11H Notebook için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 59999,
@@ -3745,7 +3658,7 @@
     "slug": "msi-500gb-spatium-m470-pro-gen4-m-2-2280-ssd-5500mb-okuma-3600mb-yazma",
     "name": "MSI 500GB SPATIUM M470 PRO Gen4 M.2 2280 SSD 5500MB Okuma / 3600MB Yazma",
     "brand": "MSI",
-    "category": "monitor",
+    "category": "ssd",
     "shortDesc": "MSI 500GB SPATIUM M470 PRO Gen4 M.2 2280 SSD 5500MB Okuma / 3600MB Yazma için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 7004,
@@ -3787,7 +3700,7 @@
     "slug": "lexar-1tb-play-2280-gen4-m-2-ps5-uyumlu-sogutuculu-ssd-7400mb-okuma-6500",
     "name": "Lexar 1TB Play 2280 Gen4 M.2 PS5 Uyumlu Soğutuculu SSD 7400MB Okuma / 6500MB Yazma",
     "brand": "Lexar",
-    "category": "monitor",
+    "category": "ssd",
     "shortDesc": "Lexar 1TB Play 2280 Gen4 M.2 PS5 Uyumlu Soğutuculu SSD 7400MB Okuma / 6500MB Yazma için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 11168,
@@ -3820,7 +3733,7 @@
     "slug": "gigabyte-4000e-1tb-gen4-nvme-m-2-2280-ssd-4000mb-okuma-3900mb-yazma",
     "name": "GIGABYTE 4000E 1TB Gen4 NVMe M.2 2280 SSD 4000MB Okuma / 3900MB Yazma",
     "brand": "Gigabyte",
-    "category": "monitor",
+    "category": "ssd",
     "shortDesc": "GIGABYTE 4000E 1TB Gen4 NVMe M.2 2280 SSD 4000MB Okuma / 3900MB Yazma için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 13393,
@@ -3853,7 +3766,7 @@
     "slug": "msi-spatium-m571-dlp-2tb-gen5-m-2-2280-ssd-14500mb-okuma-11000mb-yazma",
     "name": "MSI SPATIUM M571 DLP 2TB Gen5 M.2 2280 SSD 14500MB Okuma / 11000MB Yazma",
     "brand": "MSI",
-    "category": "monitor",
+    "category": "ssd",
     "shortDesc": "MSI SPATIUM M571 DLP 2TB Gen5 M.2 2280 SSD 14500MB Okuma / 11000MB Yazma için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 45506,
@@ -9746,7 +9659,7 @@
     "slug": "msi-pro-a620am-b-evo-amd-am5-ddr5-6800-oc-hdmi-vga-m2-matx-anakart",
     "name": "Msı Pro A620am-b Evo Amd Am5 Ddr5 6800 Oc Hdmı Vga M2 Matx Anakart",
     "brand": "Msi",
-    "category": "cpu",
+    "category": "motherboard",
     "shortDesc": "Msı Pro A620am-b Evo Amd Am5 Ddr5 6800 Oc Hdmı Vga M2 Matx Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 4907,

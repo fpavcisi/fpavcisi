@@ -59,15 +59,11 @@ const ITOPYA_CATEGORIES = [
   { category: 'cpu', url: 'https://www.itopya.com/islemci_k8', minPrice: 2500 },
   { category: 'motherboard', url: 'https://www.itopya.com/anakart_k9', minPrice: 2000 },
   { category: 'ram', url: 'https://www.itopya.com/ram_k10', minPrice: 800 },
-  { category: 'ssd', url: 'https://www.itopya.com/ssd_k23', minPrice: 1200 },
-  { category: 'psu', url: 'https://www.itopya.com/power-supply_k15', minPrice: 1500 },
-  { category: 'case', url: 'https://www.itopya.com/bilgisayar-kasasi_k14', minPrice: 1500 },
+  { category: 'ssd', url: 'https://www.itopya.com/monitor_k20', minPrice: 1200 },
   { category: 'cooling', url: 'https://www.itopya.com/islemci-sogutucular_k17', minPrice: 700 },
-  { category: 'monitor', url: 'https://www.itopya.com/monitor_k20', minPrice: 2500 },
   { category: 'keyboard', url: 'https://www.itopya.com/klavye_k29', minPrice: 600 },
   { category: 'mouse', url: 'https://www.itopya.com/mouse_k30', minPrice: 500 },
   { category: 'headset', url: 'https://www.itopya.com/kulaklik_k31', minPrice: 600 },
-  { category: 'prebuilt', url: 'https://www.itopya.com/hazir-sistemler_s1', minPrice: 15000 },
 ];
 
 const KNOWN_BRANDS = [

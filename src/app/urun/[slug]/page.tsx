@@ -5,7 +5,9 @@ import {
   ArrowLeft,
   ArrowUpRight,
   CheckCircle2,
+  Cpu,
   Flame,
+  Info,
   Store,
   TrendingDown,
   Truck,
@@ -19,6 +21,7 @@ import {
   getCategoryLabel,
   getProductBySlug,
 } from '@/lib/catalog';
+import { getDetailedSpecs } from '@/lib/specs';
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
@@ -49,6 +52,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const best = getBestOffer(product);
   const highest = sortedOffers[sortedOffers.length - 1];
   const storeSpread = highest ? highest.price - best.price : 0;
+  const specGroups = getDetailedSpecs(product);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -197,18 +201,37 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <PriceChart history={product.priceHistory} marketAvgPrice={product.marketAvgPrice} />
         </div>
 
-        {/* Sidebar Specs + Alert */}
+        {/* Sidebar Detailed Specs + Alert */}
         <div className="space-y-6">
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
-            <h2 className="text-sm font-bold text-white mb-3">Teknik Özellikler</h2>
-            <dl className="divide-y divide-slate-800/80 text-xs">
-              {Object.entries(product.specs).map(([k, v]) => (
-                <div key={k} className="flex items-center justify-between gap-3 py-2.5">
-                  <dt className="text-slate-400">{k}</dt>
-                  <dd className="font-semibold text-slate-100 text-right">{v}</dd>
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 overflow-hidden">
+            <div className="border-b border-slate-800 bg-slate-900/90 px-5 py-4 flex items-center gap-2">
+              <Cpu className="h-4 w-4 text-emerald-400" />
+              <h2 className="text-sm font-extrabold text-white">Detaylı Teknik Özellikler</h2>
+            </div>
+
+            <div className="divide-y divide-slate-800/80">
+              {specGroups.map((group) => (
+                <div key={group.title} className="p-5">
+                  <h3 className="mb-3 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-400">
+                    <Info className="h-3.5 w-3.5" />
+                    {group.title}
+                  </h3>
+                  <dl className="space-y-2 text-xs">
+                    {group.items.map((item) => (
+                      <div
+                        key={item.label}
+                        className="flex items-start justify-between gap-3 rounded-lg bg-slate-950/60 px-3 py-2 border border-slate-800/60"
+                      >
+                        <dt className="text-slate-400 shrink-0">{item.label}</dt>
+                        <dd className="font-semibold text-slate-100 text-right break-words">
+                          {item.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
                 </div>
               ))}
-            </dl>
+            </div>
           </div>
 
           <PriceAlertBox productId={product.id} currentBestPrice={best.price} />

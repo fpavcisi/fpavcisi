@@ -2,8 +2,8 @@ name: Update Prices & Auto-Deploy (Every 6 Hours)
 
 on:
   schedule:
-    # Her 6 saatte bir (00:00, 06:00, 12:00, 18:00 UTC) otomatik tarama
-    - cron: '0 */6 * * *'
+    # Türkiye saatiyle (UTC+3) her gün 00:00, 06:00, 12:00 ve 18:00'da otomatik tarama
+    - cron: '0 3,9,15,21 * * *'
   workflow_dispatch:
 
 permissions:

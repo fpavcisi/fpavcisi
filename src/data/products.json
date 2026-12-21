@@ -1624,5 +1624,553 @@
         "updatedAt": "2026-12-21T12:25:00+03:00"
       }
     ]
+  },
+  {
+    "id": "cpu-ryzen-5-5600",
+    "slug": "amd-ryzen-5-5600-am4-islemci",
+    "name": "AMD Ryzen 5 5600 3.5GHz (4.4GHz Boost) 32MB AM4 İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AM4 / DDR4 bütçe dostu oyun sistemlerinin yıllardır tahtını koruyan 6 çekirdek / 12 izlek F/P işlemcisi.",
+    "fpScore": 97,
+    "marketAvgPrice": 4490,
+    "specs": {
+      "Soket": "AM4",
+      "Çekirdek / İzlek": "6 / 12",
+      "Boost Frekans": "4.4 GHz",
+      "Önbellek": "32 MB L3",
+      "TDP": "65W"
+    },
+    "compatibility": { "socket": "AM4", "ramType": "DDR4", "wattage": 65 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4599 },
+      { "date": "01 Ara", "minPrice": 4499 },
+      { "date": "06 Ara", "minPrice": 4399 },
+      { "date": "11 Ara", "minPrice": 4249 },
+      { "date": "16 Ara", "minPrice": 4099 },
+      { "date": "21 Ara", "minPrice": 3899 }
+    ],
+    "offers": [
+      {
+        "store": "Sinerji",
+        "price": 3899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.sinerji.gen.tr/amd-ryzen-5-5600-440-ghz-6-cekirdek-35mb-am4-7nm-islemci-tray-p-42876",
+        "badge": "F/P Kralı",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İtopya",
+        "price": 3999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/amd-ryzen-5-5600-35ghz-32mb-onbellek-6-cekirdek-am4-7nm-tray-islemci_u25653",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 4149,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/amd-ryzen-5-5600-3-50ghz-soket-am4-islemci-fiyati-55288/",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mb-msi-b550m-pro-vdh",
+    "slug": "msi-b550m-pro-vdh-wifi-am4-ddr4-anakart",
+    "name": "MSI B550M PRO-VDH WIFI AM4 DDR4 4400MHz mATX Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "shortDesc": "Dahili Wi-Fi, 4 RAM slotu ve PCIe 4.0 M.2 desteğiyle Ryzen 5 5600 için en dengeli B550 anakart.",
+    "fpScore": 94,
+    "marketAvgPrice": 4690,
+    "specs": {
+      "Soket": "AM4",
+      "RAM Desteği": "4x DDR4 (4400MHz OC)",
+      "Kablosuz": "Dahili Wi-Fi + Bluetooth",
+      "Form Faktörü": "Micro-ATX"
+    },
+    "compatibility": { "socket": "AM4", "ramType": "DDR4" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4799 },
+      { "date": "01 Ara", "minPrice": 4699 },
+      { "date": "06 Ara", "minPrice": 4599 },
+      { "date": "11 Ara", "minPrice": 4449 },
+      { "date": "16 Ara", "minPrice": 4299 },
+      { "date": "21 Ara", "minPrice": 4149 }
+    ],
+    "offers": [
+      {
+        "store": "Sinerji",
+        "price": 4149,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.sinerji.gen.tr/msi-b550m-pro-vdh-wifi-4400mhzoc-m2-am4-matx-anakart-p-37466",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 4299,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/msi-b550m-pro-vdh-wifi-amd-b550-soket-am4-ddr4-4400-oc-mh-fiyati-47209/",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      },
+      {
+        "store": "İtopya",
+        "price": 4399,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/msi-b550m-pro-vdh-wifi-4400mhztoc-ddr4-soket-am4-m2-hdmi-dp-vga-matx-anakart_11430",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mb-asus-b650m-k",
+    "slug": "asus-prime-b650m-k-am5-ddr5-anakart",
+    "name": "ASUS PRIME B650M-K AM5 DDR5 6400MHz+ PCIe 5.0 M.2 Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "shortDesc": "PCIe 5.0 M.2 yuvası, 2.5Gb Ethernet ve BIOS FlashBack ile bütçe dostu AM5 DDR5 anakart.",
+    "fpScore": 93,
+    "marketAvgPrice": 5390,
+    "specs": {
+      "Soket": "AM5",
+      "RAM Desteği": "2x DDR5 (6400+ MHz)",
+      "M.2 Slotu": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "Ağ": "Realtek 2.5Gb Ethernet"
+    },
+    "compatibility": { "socket": "AM5", "ramType": "DDR5" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 5499 },
+      { "date": "01 Ara", "minPrice": 5399 },
+      { "date": "06 Ara", "minPrice": 5249 },
+      { "date": "11 Ara", "minPrice": 5099 },
+      { "date": "16 Ara", "minPrice": 4899 },
+      { "date": "21 Ara", "minPrice": 4749 }
+    ],
+    "offers": [
+      {
+        "store": "Sinerji",
+        "price": 4749,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.sinerji.gen.tr/asus-prime-b650m-k-6400mhz-oc-rgb-m2-am5-matx-ddr5-anakart-p-47802",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 4899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/asus-prime-b650m-k-soket-am5-ddr5-6400mhz-micro-atx-anakart-fiyati-65637/",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-corsair-32gb-ddr5",
+    "slug": "corsair-vengeance-32gb-2x16-ddr5-6000-cl36",
+    "name": "Corsair Vengeance 32GB (2x16GB) DDR5 6000MHz CL36 EXPO/XMP",
+    "brand": "Corsair",
+    "category": "ram",
+    "shortDesc": "Hem AMD EXPO hem Intel XMP 3.0 destekli, düşük profilli alüminyum soğutuculu 32GB DDR5 kit.",
+    "fpScore": 93,
+    "marketAvgPrice": 4690,
+    "specs": {
+      "Kapasite": "32 GB (2x16 GB)",
+      "Tip": "DDR5",
+      "Hız": "6000 MHz",
+      "Gecikme": "CL36"
+    },
+    "compatibility": { "ramType": "DDR5" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4799 },
+      { "date": "01 Ara", "minPrice": 4699 },
+      { "date": "06 Ara", "minPrice": 4549 },
+      { "date": "11 Ara", "minPrice": 4399 },
+      { "date": "16 Ara", "minPrice": 4249 },
+      { "date": "21 Ara", "minPrice": 4099 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 4099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/corsair-32gb2x16gb-vengeance-6000mhz-cl36-ddr5-siyah-expoxmp-dual-kit-ram_u25448",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 4349,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=Corsair+Vengeance+32GB+DDR5+6000",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-gskill-16gb-ddr4",
+    "slug": "gskill-ripjaws-v-16gb-ddr4-3200-cl16",
+    "name": "G.Skill Ripjaws V 16GB DDR4 3200MHz CL16 Siyah RAM",
+    "brand": "G.Skill",
+    "category": "ram",
+    "shortDesc": "AM4 / DDR4 sistemler için güvenilir CL16 gecikme ve 3200MHz hızıyla en uygun fiyatlı bellek.",
+    "fpScore": 95,
+    "marketAvgPrice": 1590,
+    "specs": {
+      "Kapasite": "16 GB",
+      "Tip": "DDR4",
+      "Hız": "3200 MHz",
+      "Gecikme": "CL16"
+    },
+    "compatibility": { "ramType": "DDR4" },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 1649 },
+      { "date": "01 Ara", "minPrice": 1599 },
+      { "date": "06 Ara", "minPrice": 1549 },
+      { "date": "11 Ara", "minPrice": 1499 },
+      { "date": "16 Ara", "minPrice": 1429 },
+      { "date": "21 Ara", "minPrice": 1349 }
+    ],
+    "offers": [
+      {
+        "store": "Sinerji",
+        "price": 1349,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.sinerji.gen.tr/gskill-16gb-ripjawsv-siyah-3200mhz-cl16-ddr4-ram-f4-3200c16s-16gvk-p-17662",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İtopya",
+        "price": 1429,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/gskill-16gb-ripjaws-v-siyah-3200mhz-cl16-ddr4-single-kit-ram_u85",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-kioxia-g3-1tb",
+    "slug": "kioxia-exceria-plus-g3-1tb-nvme-m2-ssd",
+    "name": "Kioxia Exceria Plus G3 1TB PCIe 4.0 NVMe M.2 SSD (5000/3900 MB/s)",
+    "brand": "Kioxia",
+    "category": "ssd",
+    "shortDesc": "Japon BiCS FLASH bellek yongalarıyla uzun ömürlü ve en uygun fiyatlı 1TB PCIe 4.0 NVMe SSD.",
+    "fpScore": 96,
+    "marketAvgPrice": 2590,
+    "specs": {
+      "Kapasite": "1 TB",
+      "Arayüz": "PCIe 4.0 x4 NVMe",
+      "Okuma / Yazma": "5000 / 3900 MB/s",
+      "Form": "M.2 2280"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2699 },
+      { "date": "01 Ara", "minPrice": 2599 },
+      { "date": "06 Ara", "minPrice": 2499 },
+      { "date": "11 Ara", "minPrice": 2399 },
+      { "date": "16 Ara", "minPrice": 2299 },
+      { "date": "21 Ara", "minPrice": 2199 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 2199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/kioxia-1tb-exceria-plus-g3-nvme-m2-2280-ssd-5000mb-okuma-3900mb-yazma_u24713",
+        "badge": "Süper Fırsat",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 2349,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=Kioxia+Exceria+Plus+G3+1TB",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-msi-a650bn",
+    "slug": "msi-mag-a650bn-650w-80-bronze-psu",
+    "name": "MSI MAG A650BN 650W 80+ Bronze Güç Kaynağı",
+    "brand": "MSI",
+    "category": "psu",
+    "shortDesc": "DC-DC devre tasarımı, sessiz 120mm fan ve 5 yıl garantiyle orta segment sistemlerin vazgeçilmez PSU'su.",
+    "fpScore": 95,
+    "marketAvgPrice": 2690,
+    "specs": {
+      "Güç": "650W",
+      "Sertifika": "80+ Bronze",
+      "Devre": "DC-DC Tasarım",
+      "Koruma": "OCP, OVP, OPP, OTP, SCP"
+    },
+    "compatibility": { "wattage": 650 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2799 },
+      { "date": "01 Ara", "minPrice": 2699 },
+      { "date": "06 Ara", "minPrice": 2599 },
+      { "date": "11 Ara", "minPrice": 2499 },
+      { "date": "16 Ara", "minPrice": 2399 },
+      { "date": "21 Ara", "minPrice": 2299 }
+    ],
+    "offers": [
+      {
+        "store": "Hepsiburada",
+        "price": 2299,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/msi-mag-a650bn-650w-80-bronze-sertifikali-atx-guc-kaynagi-yuksek-verimlilik-ve-guvenilir-performans-pm-HBC0000113GIP",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 2449,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/msi-mag-a650bn-650w-power-supply-fiyati-52666/",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-corsair-rm750e",
+    "slug": "corsair-rm750e-750w-80-gold-full-moduler-psu",
+    "name": "Corsair RM750e 750W 80+ Gold PCIe 5.0 Full Modüler PSU",
+    "brand": "Corsair",
+    "category": "psu",
+    "shortDesc": "ATX 3.0 / PCIe 5.0 12VHPWR kablosu, Zero RPM sessiz modu ve tam modüler yapıyla RTX 4070+ sistemler için ideal.",
+    "fpScore": 93,
+    "marketAvgPrice": 5290,
+    "specs": {
+      "Güç": "750W",
+      "Sertifika": "80+ Gold",
+      "Modülerlik": "Full Modüler (PCIe 5.0)",
+      "Fan Modu": "Zero RPM Sessiz"
+    },
+    "compatibility": { "wattage": 750 },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 5499 },
+      { "date": "01 Ara", "minPrice": 5299 },
+      { "date": "06 Ara", "minPrice": 5149 },
+      { "date": "11 Ara", "minPrice": 4999 },
+      { "date": "16 Ara", "minPrice": 4849 },
+      { "date": "21 Ara", "minPrice": 4699 }
+    ],
+    "offers": [
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 4699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.gaming.gen.tr/urun/600245/corsair-rm750e-750w-80-gold-pcie-5-0-full-moduler-atx-guc-kaynagi-cp-9020262-eu/",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 4899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/corsair-rm750-cp-9020195-eu-750w-full-moduler-power-supply-fiyati-46688/",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-nzxt-h5-flow",
+    "slug": "nzxt-h5-flow-atx-mid-tower-kasa",
+    "name": "NZXT H5 Flow Mesh ATX Mid-Tower Oyuncu Kasası",
+    "brand": "NZXT",
+    "category": "case",
+    "shortDesc": "Minimalist tasarım, ekran kartına doğrudan üfleyen açılı alt fan ve üstün kablo yönetimiyle premium hava akışlı kasa.",
+    "fpScore": 92,
+    "marketAvgPrice": 4290,
+    "specs": {
+      "Form": "ATX / mATX / Mini-ITX",
+      "Ön Panel": "Delikli Mesh + Temperli Cam",
+      "Bağlantı": "USB-C + USB 3.2",
+      "GPU Desteği": "365 mm'ye kadar"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 4399 },
+      { "date": "01 Ara", "minPrice": 4299 },
+      { "date": "06 Ara", "minPrice": 4199 },
+      { "date": "11 Ara", "minPrice": 4099 },
+      { "date": "16 Ara", "minPrice": 3949 },
+      { "date": "21 Ara", "minPrice": 3799 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 3799,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/nzxt-h5-flow-edition-atx-usb-32-usb-c-beyaz-e-atx-kasa_u27183",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 3999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/nzxt-h-series-h5-flow-cc-h52fw-01-beyaz-atx-mid-tower-gaming-oyuncu-kasa-fiyati-76278/",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "kb-logitech-g213",
+    "slug": "logitech-g213-prodigy-rgb-turkce-klavye",
+    "name": "Logitech G213 Prodigy Lightsync RGB Türkçe Q Oyuncu Klavyesi",
+    "brand": "Logitech",
+    "category": "keyboard",
+    "shortDesc": "Entegre bilek desteği, özel medya tuşları ve sıvı dökülmesine dayanıklı tam boyutlu klasik F/P klavye.",
+    "fpScore": 93,
+    "marketAvgPrice": 1890,
+    "specs": {
+      "Düzen": "Türkçe Q (Tam Boyut)",
+      "Aydınlatma": "5 Bölgeli Lightsync RGB",
+      "Ekstra": "Bilek Desteği + Medya Tuşları",
+      "Dayanıklılık": "Sıvı Dökülmesine Dayanıklı"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 1999 },
+      { "date": "01 Ara", "minPrice": 1899 },
+      { "date": "06 Ara", "minPrice": 1849 },
+      { "date": "11 Ara", "minPrice": 1799 },
+      { "date": "16 Ara", "minPrice": 1699 },
+      { "date": "21 Ara", "minPrice": 1599 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 1599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/logitech-g213-prodigy-rgb-turkce-siyah-gaming-klavye_u3638",
+        "badge": "Süper Fırsat",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "Hepsiburada",
+        "price": 1699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/logitech-g213-prodigy-rgb-turkce-gaming-klavye-920-008094-p-HBV000000W4G5",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 1799,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.vatanbilgisayar.com/logitech-g213-prodigy-gaming-tr-klavye.html",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "hs-steelseries-nova-1",
+    "slug": "steelseries-arctis-nova-1-hi-fi-oyuncu-kulakligi",
+    "name": "SteelSeries Arctis Nova 1 Hi-Fi 360° Uzamsal Oyuncu Kulaklığı",
+    "brand": "SteelSeries",
+    "category": "headset",
+    "shortDesc": "236g hafif ComfortMAX tasarımı, 360° uzamsal ses ve tamamen gizlenebilir ClearCast Gen 2 mikrofon.",
+    "fpScore": 93,
+    "marketAvgPrice": 2490,
+    "specs": {
+      "Ses": "Hi-Fi 360° Uzamsal Ses",
+      "Ağırlık": "236g (ComfortMAX)",
+      "Bağlantı": "3.5mm Çoklu Platform",
+      "Mikrofon": "Gizlenebilir ClearCast Gen 2"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2599 },
+      { "date": "01 Ara", "minPrice": 2499 },
+      { "date": "06 Ara", "minPrice": 2399 },
+      { "date": "11 Ara", "minPrice": 2299 },
+      { "date": "16 Ara", "minPrice": 2199 },
+      { "date": "21 Ara", "minPrice": 2099 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 2099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/steelseries-arctis-nova-1-hi-fi-kablolu-siyah-oyuncu-kulakligi_u19777",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 2249,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/steelseries-arctis-nova-1-black-mikrofonlu-siyah-kablolu-gaming-oyuncu-kulaklik-fiyati-58474/",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "lap-asus-tuf-a15-4060",
+    "slug": "asus-tuf-gaming-a15-ryzen-7-7435hs-rtx-4060-140w",
+    "name": "ASUS TUF Gaming A15 Ryzen 7 7435HS 16GB 512GB RTX 4060 140W",
+    "brand": "ASUS",
+    "category": "laptop",
+    "shortDesc": "140W tam güç RTX 4060, MUX Switch ve askeri standart dayanıklı TUF kasasıyla yüksek FPS oyuncu laptopu.",
+    "fpScore": 94,
+    "marketAvgPrice": 42490,
+    "specs": {
+      "İşlemci": "Ryzen 7 7435HS",
+      "Ekran Kartı": "RTX 4060 8GB (140W MUX)",
+      "RAM / SSD": "16GB DDR5 / 512GB NVMe",
+      "Ekran": "15.6\" FHD 144Hz IPS"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 43499 },
+      { "date": "01 Ara", "minPrice": 42499 },
+      { "date": "06 Ara", "minPrice": 41999 },
+      { "date": "11 Ara", "minPrice": 40999 },
+      { "date": "16 Ara", "minPrice": 39499 },
+      { "date": "21 Ara", "minPrice": 38499 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 38499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/asus-tuf-gaming-a15-fa507nvr-lp029-r7-7435hs-16gb-ddr5-512-gb-ssd-rtx4060-gddr6-8gb-156-full-hd-fr_u27086",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:40:00+03:00"
+      },
+      {
+        "store": "Amazon TR",
+        "price": 39999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.amazon.com.tr/s?k=ASUS+TUF+Gaming+A15+RTX+4060",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      }
+    ]
   }
 ]

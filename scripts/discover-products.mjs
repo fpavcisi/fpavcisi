@@ -1,9 +1,8 @@
 /**
- * fpavcisi.com — 6 Saatlik Geniş Kapsamlı Ürün Keşif & Çoklu Satıcı Eşleştirme Botu
+ * fpavcisi.com — 6 Saatlik Geniş Kapsamlı Ürün Keşif & Birebir Model Eşleştirme Botu
  *
- * - Vatan Bilgisayar ve İtopya'daki TÜM donanım kategorilerini tarar (her kategoride 15-25+ ürün)
- * - Aynı chipset/model ürünlerini (örn. RTX 5060, RTX 4060, Ryzen 5 7500F, B650M vb.) akıllı şekilde gruplar,
- *   böylece bir ürüne tıklandığında tüm satıcılar en ucuzdan pahalıya alt alta listelenir!
+ * - Vatan Bilgisayar ve İtopya'daki TÜM donanım kategorilerini tarar
+ * - Yalnızca AYNI MARKA ve AYNI TAM MODEL ürünlerini eşleştirir (farklı markalar asla aynı ürün altında karıştırılmaz)
  * - Yalnızca canlı doğrulanmış (verified: true), stokta olan (inStock: true) ve doğrudan ürün sayfasına giden
  *   teklifleri ekler/günceller.
  */
@@ -126,55 +125,69 @@ function parsePriceNumber(raw) {
   return Number.isFinite(num) && num > 0 ? Math.round(num) : null;
 }
 
-/**
- * Ekran kartı ve işlemcilerde aynı chipset/modeli tespit ederek
- * farklı mağaza & marka tekliflerini tek model başlığı altında toplar.
- * Örn: "MSI GeForce RTX 5060 ..." ve "Gigabyte RTX 5060 ..." -> "NVIDIA GeForce RTX 5060"
- */
-function extractCanonicalGroup(name, category) {
-  if (category === 'gpu') {
-    const rtx = name.match(/\b(RTX\s*\d{4}(?:\s*Ti)?(?:\s*SUPER)?)\b/i);
-    if (rtx) {
-      const model = rtx[1].replace(/\s+/g, ' ').toUpperCase().replace('TI', 'Ti');
-      return {
-        key: `gpu-${slugify(model)}`,
-        title: `NVIDIA GeForce ${model} Ekran Kartı`,
-        brand: 'NVIDIA',
-      };
-    }
-    const rx = name.match(/\b(RX\s*\d{4}(?:\s*XT|\s*XTX|\s*GRE)?)\b/i);
-    if (rx) {
-      const model = rx[1].replace(/\s+/g, ' ').toUpperCase();
-      return {
-        key: `gpu-${slugify(model)}`,
-        title: `AMD Radeon ${model} Ekran Kartı`,
-        brand: 'AMD',
-      };
-    }
-  }
+const STOP_WORDS = new Set([
+  'ekran', 'karti', 'kartı', 'islemci', 'işlemci', 'anakart', 'bellek', 'ram', 'ssd', 'nvme',
+  'guc', 'güç', 'kaynagi', 'kaynağı', 'kasa', 'kasasi', 'kasası', 'oyuncu', 'gaming', 'monitor',
+  'monitör', 'klavye', 'klavyesi', 'mouse', 'kulaklik', 'kulaklık', 'kulakligi', 'kulaklığı',
+  'sogutucu', 'soğutucu', 'sivi', 'sıvı', 'hava', 'notebook', 'laptop', 'bilgisayar', 'bit',
+  'edition', 'series', 'turkce', 'türkçe', 'siyah', 'black', 'tray', 'fansiz', 'fansız', 'kablolu',
+]);
 
-  if (category === 'cpu') {
-    const ryzen = name.match(/\b(Ryzen\s*[3579]\s*\d{4}[A-Z0-9]*)\b/i);
-    if (ryzen) {
-      const model = ryzen[1].replace(/\s+/g, ' ');
-      return {
-        key: `cpu-${slugify(model)}`,
-        title: `AMD ${model} İşlemci`,
-        brand: 'AMD',
-      };
-    }
-    const intel = name.match(/\b(Core\s*(?:Ultra\s*[579]|i[3579])[-\s]*\d{3,5}[A-Z]*)\b/i);
-    if (intel) {
-      const model = intel[1].replace(/\s+/g, ' ');
-      return {
-        key: `cpu-${slugify(model)}`,
-        title: `Intel ${model} İşlemci`,
-        brand: 'Intel',
-      };
-    }
-  }
+function extractModelTokens(str) {
+  return new Set(
+    str
+      .toLowerCase()
+      .replace(/ğ/g, 'g')
+      .replace(/ü/g, 'u')
+      .replace(/ş/g, 's')
+      .replace(/ı/g, 'i')
+      .replace(/ö/g, 'o')
+      .replace(/ç/g, 'c')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .split(/\s+/)
+      .filter((t) => t.length >= 2 && !STOP_WORDS.has(t))
+  );
+}
 
-  return null;
+function extractKeyModifiers(str) {
+  const s = str.toLowerCase();
+  return {
+    gb: s.match(/\b(\d+)\s*gb\b/)?.[1] ?? '',
+    tb: s.match(/\b(\d+)\s*tb\b/)?.[1] ?? '',
+    ti: /\bti\b/.test(s),
+    super: /\bsuper\b/.test(s),
+    xt: /\bxt\b/.test(s),
+    xtx: /\bxtx\b/.test(s),
+    gre: /\bgre\b/.test(s),
+    x3d: /x3d/.test(s),
+    white: /\b(white|beyaz)\b/.test(s),
+    wifi: /\bwifi\b/.test(s),
+  };
+}
+
+function isSameExactProduct(existing, candidate) {
+  if (existing.category !== candidate.category) return false;
+  // Marka birebir aynı olmalı (ASUS ile MSI asla eşleşmez)
+  if (existing.brand.toLowerCase() !== candidate.brand.toLowerCase()) return false;
+
+  // Kritik model/kapasite/renk farkları varsa (8GB vs 16GB, Ti vs düz, White vs Black) eşleştirme
+  const m1 = extractKeyModifiers(existing.name);
+  const m2 = extractKeyModifiers(candidate.name);
+  if (m1.gb && m2.gb && m1.gb !== m2.gb) return false;
+  if (m1.tb && m2.tb && m1.tb !== m2.tb) return false;
+  if (m1.ti !== m2.ti || m1.super !== m2.super || m1.xt !== m2.xt || m1.xtx !== m2.xtx) return false;
+  if (m1.gre !== m2.gre || m1.x3d !== m2.x3d || m1.white !== m2.white || m1.wifi !== m2.wifi) return false;
+
+  const t1 = extractModelTokens(existing.name);
+  const t2 = extractModelTokens(candidate.name);
+  if (t1.size === 0 || t2.size === 0) return false;
+
+  let overlap = 0;
+  for (const t of t1) {
+    if (t2.has(t)) overlap++;
+  }
+  const ratio = overlap / Math.max(Math.min(t1.size, t2.size), 1);
+  return ratio >= 0.8;
 }
 
 function extractSpecsFromTitle(name, category) {
@@ -328,48 +341,18 @@ async function discoverItopyaCategory(catConfig) {
   return items;
 }
 
-function normalizeTokens(str) {
-  return new Set(
-    str
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, ' ')
-      .split(/\s+/)
-      .filter((t) => t.length >= 2)
-  );
-}
-
-function findMatchingProduct(products, candidate, group) {
+function findMatchingProduct(products, candidate) {
   // 1. Aynı URL zaten varsa doğrudan eşleştir
   for (const p of products) {
     if (p.offers.some((o) => o.url === candidate.url)) return p;
   }
 
-  // 2. GPU / CPU gibi aynı chipset/model grubuna (örn. RTX 5060, Ryzen 5 7500F) eşleştir
-  if (group) {
-    const byGroup = products.find((p) => p.id === group.key || p.slug === group.key);
-    if (byGroup) return byGroup;
-  }
-
-  // 3. Aynı kategoride yüksek token benzerliği
-  const candTokens = normalizeTokens(candidate.name);
-  let bestMatch = null;
-  let bestScore = 0;
-
+  // 2. Yalnızca birebir aynı marka + aynı tam model eşleşmesi
   for (const p of products) {
-    if (p.category !== candidate.category) continue;
-    const pTokens = normalizeTokens(p.name);
-    let overlap = 0;
-    for (const t of candTokens) {
-      if (pTokens.has(t)) overlap++;
-    }
-    const score = overlap / Math.max(Math.min(candTokens.size, pTokens.size), 1);
-    if (score >= 0.72 && score > bestScore) {
-      bestScore = score;
-      bestMatch = p;
-    }
+    if (isSameExactProduct(p, candidate)) return p;
   }
 
-  return bestMatch;
+  return null;
 }
 
 async function main() {
@@ -400,8 +383,7 @@ async function main() {
   let updatedOffers = 0;
 
   for (const item of discovered) {
-    const group = extractCanonicalGroup(item.name, item.category);
-    const existing = findMatchingProduct(products, item, group);
+    const existing = findMatchingProduct(products, item);
 
     if (existing) {
       const sameUrl = existing.offers.find((o) => o.url === item.url);
@@ -410,7 +392,6 @@ async function main() {
           sameUrl.price = item.price;
           sameUrl.inStock = true;
           sameUrl.verified = true;
-          sameUrl.variantTitle = item.name;
           sameUrl.updatedAt = nowIso;
           updatedOffers++;
         }
@@ -421,7 +402,6 @@ async function main() {
           shipping: 'Ücretsiz Kargo',
           inStock: true,
           verified: true,
-          variantTitle: item.name,
           url: item.url,
           updatedAt: nowIso,
         });
@@ -447,18 +427,16 @@ async function main() {
     ).length;
     if (activeInCat >= MAX_PRODUCTS_PER_CATEGORY) continue;
 
-    const title = group ? group.title : item.name;
-    const brand = group ? group.brand : item.brand;
-    const slug = group ? group.key : slugify(item.name);
+    const slug = slugify(item.name);
     if (!slug || products.some((p) => p.slug === slug)) continue;
 
     products.push({
-      id: group ? group.key : `${item.category}-${slug.slice(0, 28)}`,
+      id: `${item.category}-${slug.slice(0, 32)}`,
       slug,
-      name: title,
-      brand,
+      name: item.name,
+      brand: item.brand,
       category: item.category,
-      shortDesc: `${title} için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.`,
+      shortDesc: `${item.name} için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.`,
       fpScore: 90,
       marketAvgPrice: item.price,
       specs: extractSpecsFromTitle(item.name, item.category),
@@ -470,7 +448,6 @@ async function main() {
           shipping: 'Ücretsiz Kargo',
           inStock: true,
           verified: true,
-          variantTitle: item.name,
           url: item.url,
           badge: 'Canlı Fiyat',
           updatedAt: nowIso,

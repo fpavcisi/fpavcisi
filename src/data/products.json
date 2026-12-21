@@ -324,60 +324,10 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "AMD Ryzen™7 7800X3D Soket AM5 4.2GHz 96MB 120W 5nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-7800x-3d-soket-am5-4-2ghz-96mb-120w-5nm-kutusuz-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
     ]
-  },
-  {
-    "id": "cpu-i5-14400f",
-    "slug": "intel-core-i5-14400f-lga1700",
-    "name": "Intel Core i5-14400F 10 Çekirdek LGA1700",
-    "brand": "Intel",
-    "category": "cpu",
-    "shortDesc": "10 çekirdekli hibrit mimari ile hem oyun hem çoklu görevde dengeli orta segment işlemci.",
-    "fpScore": 89,
-    "marketAvgPrice": 7490,
-    "specs": {
-      "Soket": "LGA1700",
-      "Çekirdek / İzlek": "10 (6P+4E) / 16",
-      "Boost Frekans": "4.7 GHz",
-      "Önbellek": "20 MB L3",
-      "TDP": "65W"
-    },
-    "compatibility": {
-      "socket": "LGA1700",
-      "ramType": "DDR5",
-      "wattage": 65
-    },
-    "priceHistory": [
-      {
-        "date": "25 Kas",
-        "minPrice": 7799
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 7599
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 7450
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 7299
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 7099
-      },
-      {
-        "date": "21 Ara",
-        "minPrice": 6849
-      }
-    ],
-    "offers": []
   },
   {
     "id": "mb-msi-b650m-p",
@@ -1591,14 +1541,14 @@
     ]
   },
   {
-    "id": "cpu-ryzen-5-5600",
-    "slug": "amd-ryzen-5-5600-am4-islemci",
+    "id": "cpu-amd-ryzen-5-5600-3-5ghz-4-4ghz-b",
+    "slug": "amd-ryzen-5-5600-3-5ghz-4-4ghz-boost-32mb-am4-i-slemci",
     "name": "AMD Ryzen 5 5600 3.5GHz (4.4GHz Boost) 32MB AM4 İşlemci",
     "brand": "AMD",
     "category": "cpu",
-    "shortDesc": "AM4 / DDR4 bütçe dostu oyun sistemlerinin yıllardır tahtını koruyan 6 çekirdek / 12 izlek F/P işlemcisi.",
-    "fpScore": 97,
-    "marketAvgPrice": 7217,
+    "shortDesc": "AMD Ryzen 5 5600 3.5GHz (4.4GHz Boost) 32MB AM4 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3899,
     "specs": {
       "Soket": "AM4",
       "Çekirdek / İzlek": "6 / 12",
@@ -1606,35 +1556,10 @@
       "Önbellek": "32 MB L3",
       "TDP": "65W"
     },
-    "compatibility": {
-      "socket": "AM4",
-      "ramType": "DDR4",
-      "wattage": 65
-    },
     "priceHistory": [
       {
-        "date": "25 Kas",
-        "minPrice": 4599
-      },
-      {
-        "date": "01 Ara",
-        "minPrice": 4499
-      },
-      {
-        "date": "06 Ara",
-        "minPrice": 4399
-      },
-      {
-        "date": "11 Ara",
-        "minPrice": 4249
-      },
-      {
-        "date": "16 Ara",
-        "minPrice": 4099
-      },
-      {
         "date": "21 Ara",
-        "minPrice": 6779
+        "minPrice": 3899
       }
     ],
     "offers": [
@@ -1665,14 +1590,38 @@
         "url": "https://www.incehesap.com/amd-ryzen-5-5600-3-50ghz-soket-am4-islemci-fiyati-55288/",
         "updatedAt": "2026-12-21T12:30:00+03:00",
         "verified": false
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5600-soket-am4-3-5gh",
+    "slug": "amd-ryzen-5-5600-soket-am4-3-5ghz-32mb-65w-7nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 5600 Soket AM4 3.5GHz 32MB 65W 7nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 5600 Soket AM4 3.5GHz 32MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6779,
+    "specs": {
+      "Soket": "AM4",
+      "Çekirdek / İzlek": "6 / 12",
+      "Boost Frekans": "4.4 GHz",
+      "Önbellek": "32 MB L3",
+      "TDP": "65W"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6779
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 6779,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "AMD Ryzen™5 5600 Soket AM4 3.5GHz 32MB 65W 7nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-5600-soket-am4-3-5ghz-32mb-65w-7nm-tray-kutusuz-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -2059,7 +2008,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A650BN 650W 80 PLUS BRONZE GÜÇ KAYNAGI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a650bn-650w-80-plus-bronze-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -2069,7 +2017,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A650BN PCIE5 II 650W 80 PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a650bn-pcie5-ii-650w-80-plus-bronze-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -2470,12 +2417,12 @@
     ]
   },
   {
-    "id": "cpu-amd-ryzen-5-5500f-3ghz-16mb-",
+    "id": "cpu-amd-ryzen-5-5500f-3ghz-16mb-onbe",
     "slug": "amd-ryzen-5-5500f-3ghz-16mb-onbellek-6-cekirdek-am4-7nm-tray-i-slemci",
     "name": "AMD Ryzen 5 5500F 3GHz 16MB Önbellek 6 Çekirdek AM4 7nm Tray İşlemci",
     "brand": "AMD",
     "category": "cpu",
-    "shortDesc": "AMD AMD Ryzen 5 5500F 3GHz 16MB Önbellek 6 Çekirdek AM4 7nm Tray İşlemci için canlı mağaza fiyatı ve stok takibi.",
+    "shortDesc": "AMD Ryzen 5 5500F 3GHz 16MB Önbellek 6 Çekirdek AM4 7nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 5499,
     "specs": {
@@ -2501,12 +2448,12 @@
     ]
   },
   {
-    "id": "cpu-amd-ryzen-7-7700x3d-4-ghz-10",
+    "id": "cpu-amd-ryzen-7-7700x3d-4-ghz-104mb-",
     "slug": "amd-ryzen-7-7700x3d-4-ghz-104mb-onbellek-8-cekirdek-am5-5nm-tray-i-slemc",
     "name": "AMD Ryzen 7 7700X3D 4 GHz 104MB Önbellek 8 Çekirdek AM5 5nm Tray İşlemci",
     "brand": "AMD",
     "category": "cpu",
-    "shortDesc": "AMD AMD Ryzen 7 7700X3D 4 GHz 104MB Önbellek 8 Çekirdek AM5 5nm Tray İşlemci için canlı mağaza fiyatı ve stok takibi.",
+    "shortDesc": "AMD Ryzen 7 7700X3D 4 GHz 104MB Önbellek 8 Çekirdek AM5 5nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 19199,
     "specs": {
@@ -2601,7 +2548,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE A520M DS3H V2 4733MHz(OC) DDR4 Soket AM4 M.2 HDMI DP mATX Anakart",
         "url": "https://www.itopya.com/gigabyte-a520m-ds3h-v2-4733mhzoc-ddr4-soket-am4-m2-hdmi-dp-matx-anakart_u36026",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -2677,7 +2623,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 96GB (2x48GB) Trident Z5 Neo RGB DDR5 6000Mhz CL26 EXPO Dual Kit Ram",
         "url": "https://www.itopya.com/gskill-96gb-2x48gb-trident-z5-neo-rgb-ddr5-6000mhz-cl26-expo-dual-kit-ram_u35358",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -2783,7 +2728,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "SanDisk 128 GB SDXC UHS-II FIFA World Cup 2026 Sürüm Hafıza Kartı",
         "url": "https://www.itopya.com/sandisk-128-gb-sdxc-uhs-ii-fifa-world-cup-2026-surum-hafiza-karti_u33283",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -2920,21 +2864,114 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH YETI 2 Siyah Gaming Mikrofon",
         "url": "https://www.itopya.com/logitech-yeti-2-siyah-gaming-mikrofon_u36041",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
     ]
   },
   {
-    "id": "gpu-rtx-5060",
-    "slug": "gpu-rtx-5060",
-    "name": "NVIDIA GeForce RTX 5060 Ekran Kartı",
-    "brand": "NVIDIA",
+    "id": "gpu-gigabyte-aorus-geforce-rtx-5060-",
+    "slug": "gigabyte-aorus-geforce-rtx-5060-ari-8g-gddr7-128-bit-ekran-karti",
+    "name": "GIGABYTE AORUS GeForce RTX 5060 ARI 8G GDDR7 128 Bit Ekran Kartı",
+    "brand": "Gigabyte",
     "category": "gpu",
-    "shortDesc": "NVIDIA GeForce RTX 5060 Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "GIGABYTE AORUS GeForce RTX 5060 ARI 8G GDDR7 128 Bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 39391,
+    "marketAvgPrice": 44520,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 44520
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 44520,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/gigabyte-aorus-geforce-rtx-5060-ari-8g-gddr7-128-bit-ekran-karti_u36043",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-zotac-geforce-rtx-5060-ti-gaming",
+    "slug": "zotac-geforce-rtx-5060-ti-gaming-twin-edge-8gb-gddr7-128bit-dlss-4-ekran",
+    "name": "ZOTAC GeForce RTX 5060 TI GAMING TWIN EDGE 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
+    "brand": "Zotac",
+    "category": "gpu",
+    "shortDesc": "ZOTAC GeForce RTX 5060 TI GAMING TWIN EDGE 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 43349,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 43349
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 43349,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/zotac-geforce-rtx-5060-ti-gaming-amp-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-dual-geforce-rtx-5060-oc-8g",
+    "slug": "asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128bit-dlss-4-ekran-karti",
+    "name": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 32899,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 32899
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 32899,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-dual-geforce-rtx-3050-oc-6g",
+    "slug": "asus-dual-geforce-rtx-3050-oc-6gb-gddr6-96bit-nvidia-ekran-karti",
+    "name": "ASUS DUAL GeForce RTX 3050 OC 6GB GDDR6 96Bit Nvidia Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS DUAL GeForce RTX 3050 OC 6GB GDDR6 96Bit Nvidia Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 29729,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -2947,63 +2984,73 @@
     ],
     "offers": [
       {
-        "store": "İtopya",
-        "price": 44520,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "GIGABYTE AORUS GeForce RTX 5060 ARI 8G GDDR7 128 Bit Ekran Kartı",
-        "url": "https://www.itopya.com/gigabyte-aorus-geforce-rtx-5060-ari-8g-gddr7-128-bit-ekran-karti_u36043",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 43349,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "ZOTAC GeForce RTX 5060 TI GAMING TWIN EDGE 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
-        "url": "https://www.vatanbilgisayar.com/zotac-geforce-rtx-5060-ti-gaming-amp-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 32899,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
-        "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
         "store": "Vatan Bilgisayar",
         "price": 29729,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS DUAL GeForce RTX 3050 OC 6GB GDDR6 96Bit Nvidia Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-3050-oc-6gb-gddr6-96bit-nvidia-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-dual-geforce-rtx-5060-oc-wh",
+    "slug": "asus-dual-geforce-rtx-5060-oc-white-8gb-gddr7-128bit-dlss-4-ekran-karti",
+    "name": "ASUS DUAL GeForce RTX 5060 OC WHITE 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS DUAL GeForce RTX 5060 OC WHITE 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 34449,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 34449
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 34449,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS DUAL GeForce RTX 5060 OC WHITE 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-5060-oc-white-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "gpu-zotac-geforce-rtx-5060-ti-gaming",
+    "slug": "zotac-geforce-rtx-5060-ti-gaming-twin-edge-oc-8gb-gddr7-128bit-dlss-4-ek",
+    "name": "ZOTAC GeForce RTX 5060 TI GAMING TWIN EDGE OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
+    "brand": "Zotac",
+    "category": "gpu",
+    "shortDesc": "ZOTAC GeForce RTX 5060 TI GAMING TWIN EDGE OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 51399,
+    "specs": {
+      "Marka": "Gigabyte",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 51399
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 51399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ZOTAC GeForce RTX 5060 TI GAMING TWIN EDGE OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/zotac-geforce-rtx-5060-ti-gaming-twin-edge-oc-8gb-gddr7-128bit-dlss-4-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -3034,7 +3081,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI GeForce GT 1030 AERO ITX 4GD4 OC DDR4 64 Bit Ekran Kartı",
         "url": "https://www.itopya.com/msi-geforce-gt-1030-aero-itx-4gd4-oc-ddr4-64-bit-ekran-karti_u36042",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3045,21 +3091,52 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI GEFORCE GT 1030 AERO ITX 4GD4 OC 4GB DDR4 64bit NVIDIA Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/msi-geforce-gt-1030-aero-itx-4gd4-oc-4gb-ddr4-64bit-nvidia-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
     ]
   },
   {
-    "id": "gpu-rtx-5080",
-    "slug": "gpu-rtx-5080",
-    "name": "NVIDIA GeForce RTX 5080 Ekran Kartı",
-    "brand": "NVIDIA",
+    "id": "gpu-msi-geforce-rtx-5080-16g-suprim-",
+    "slug": "msi-geforce-rtx-5080-16g-suprim-draco-epic-edition-gddr7-256-bit-ekran-k",
+    "name": "MSI GEFORCE RTX 5080 16G SUPRIM DRACO EPIC EDITION GDDR7 256 Bit Ekran Kartı",
+    "brand": "MSI",
     "category": "gpu",
-    "shortDesc": "NVIDIA GeForce RTX 5080 Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "MSI GEFORCE RTX 5080 16G SUPRIM DRACO EPIC EDITION GDDR7 256 Bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 189784,
+    "marketAvgPrice": 199999,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 199999
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 199999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/msi-geforce-rtx-5080-16g-suprim-draco-epic-edition-gddr7-256-bit-ekran-karti_u36016",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-zotac-geforce-rtx-5080-gaming-so",
+    "slug": "zotac-geforce-rtx-5080-gaming-solid-core-oc-16gb-gddr7-256bit-dlss-4-ekr",
+    "name": "ZOTAC GeForce RTX 5080 GAMING SOLID CORE OC 16GB GDDR7 256Bit DLSS 4 Ekran Kartı",
+    "brand": "Zotac",
+    "category": "gpu",
+    "shortDesc": "ZOTAC GeForce RTX 5080 GAMING SOLID CORE OC 16GB GDDR7 256Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 179569,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -3072,35 +3149,23 @@
     ],
     "offers": [
       {
-        "store": "İtopya",
-        "price": 199999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "MSI GEFORCE RTX 5080 16G SUPRIM DRACO EPIC EDITION GDDR7 256 Bit Ekran Kartı",
-        "url": "https://www.itopya.com/msi-geforce-rtx-5080-16g-suprim-draco-epic-edition-gddr7-256-bit-ekran-karti_u36016",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
         "store": "Vatan Bilgisayar",
         "price": 179569,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ZOTAC GeForce RTX 5080 GAMING SOLID CORE OC 16GB GDDR7 256Bit DLSS 4 Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/zotac-geforce-rtx-5080-gaming-solid-core-oc-16gb-gddr7-256bit-dlss-4-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
     ]
   },
   {
-    "id": "gpu-rtx-5060ti",
-    "slug": "gpu-rtx-5060ti",
-    "name": "NVIDIA GeForce RTX 5060Ti Ekran Kartı",
-    "brand": "NVIDIA",
+    "id": "gpu-gigabyte-geforce-rtx-5060ti-wind",
+    "slug": "gigabyte-geforce-rtx-5060ti-windforce-max-oc-8g-gddr7-128-bit-ekran-kart",
+    "name": "GIGABYTE GeForce RTX 5060TI WINDFORCE MAX OC 8G GDDR7 128 Bit Ekran Kartı",
+    "brand": "Gigabyte",
     "category": "gpu",
-    "shortDesc": "NVIDIA GeForce RTX 5060Ti Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "GIGABYTE GeForce RTX 5060TI WINDFORCE MAX OC 8G GDDR7 128 Bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 37499,
     "specs": {
@@ -3120,7 +3185,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE GeForce RTX 5060TI WINDFORCE MAX OC 8G GDDR7 128 Bit Ekran Kartı",
         "url": "https://www.itopya.com/gigabyte-geforce-rtx-5060ti-windforce-max-oc-8g-gddr7-128-bit-ekran-karti_u36014",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3128,12 +3192,12 @@
     ]
   },
   {
-    "id": "gpu-rtx-4500",
-    "slug": "gpu-rtx-4500",
-    "name": "NVIDIA GeForce RTX 4500 Ekran Kartı",
-    "brand": "NVIDIA",
+    "id": "gpu-pny-rtx-4500-ada-24g-gddr6-192-b",
+    "slug": "pny-rtx-4500-ada-24g-gddr6-192-bit-i-s-i-stasyonu-ekran-karti",
+    "name": "PNY RTX 4500 ADA 24G GDDR6 192 Bit İş İstasyonu Ekran Kartı",
+    "brand": "PNY",
     "category": "gpu",
-    "shortDesc": "NVIDIA GeForce RTX 4500 Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "PNY RTX 4500 ADA 24G GDDR6 192 Bit İş İstasyonu Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 222680,
     "specs": {
@@ -3153,7 +3217,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "PNY RTX 4500 ADA 24G GDDR6 192 Bit İş İstasyonu Ekran Kartı",
         "url": "https://www.itopya.com/pny-rtx-4500-ada-24g-gddr6-192-bit-is-istasyonu-ekran-karti_u35980",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3186,7 +3249,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "PNY RTX A400 4G GDDR6 64 Bit İş İstasyonu Ekran Kartı",
         "url": "https://www.itopya.com/pny-rtx-a400-4g-gddr6-64-bit-is-istasyonu-ekran-karti_u35977",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3194,14 +3256,345 @@
     ]
   },
   {
-    "id": "cpu-ryzen-7-5800x3d",
-    "slug": "cpu-ryzen-7-5800x3d",
-    "name": "AMD Ryzen 7 5800X3D İşlemci",
+    "id": "cpu-amd-ryzen-7-5800x3d-10th-anniver",
+    "slug": "amd-ryzen-7-5800x3d-10th-anniversary-edition-3-4ghz-96mb-onbellek-8-ceki",
+    "name": "AMD Ryzen 7 5800X3D 10th Anniversary Edition 3.4GHz 96MB Önbellek 8 Çekirdek AM4 7nm İşlemci",
     "brand": "AMD",
     "category": "cpu",
-    "shortDesc": "AMD Ryzen 7 5800X3D İşlemci için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "AMD Ryzen 7 5800X3D 10th Anniversary Edition 3.4GHz 96MB Önbellek 8 Çekirdek AM4 7nm İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 17333,
+    "marketAvgPrice": 22999,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 22999
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 22999,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/amd-ryzen-7-5800x3d-10th-anniversary-edition-34ghz-96mb-onbellek-8-cekirdek-am4-7nm-islemci_u33771",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-9-9950x3d2-4-3-ghz-208",
+    "slug": "amd-ryzen-9-9950x3d2-4-3-ghz-208mb-onbellek-16-cekirdek-am5-4nm-tray-i-s",
+    "name": "AMD Ryzen 9 9950X3D2 4.3 GHz 208MB Önbellek 16 Çekirdek AM5 4nm Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen 9 9950X3D2 4.3 GHz 208MB Önbellek 16 Çekirdek AM5 4nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 62890,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 62890
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 62890,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/amd-ryzen-9-9950x3d2-43-ghz-208mb-onbellek-16-cekirdek-am5-4nm-tray-islemci_u33166",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-8700g-4-2ghz-16mb-on",
+    "slug": "amd-ryzen-7-8700g-4-2ghz-16mb-onbellek-8-cekirdek-am5-4nm-tray-i-slemci",
+    "name": "AMD RYZEN 7 8700G 4.2GHz 16MB Önbellek 8 Çekirdek AM5 4nm Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD RYZEN 7 8700G 4.2GHz 16MB Önbellek 8 Çekirdek AM5 4nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 15699,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 15699
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 15699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/amd-ryzen-7-8700g-42ghz-16mb-onbellek-8-cekirdek-am5-4nm-tray-islemci_u31902",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-9850x3d-4-7-ghz-96mb",
+    "slug": "amd-ryzen-7-9850x3d-4-7-ghz-96mb-onbellek-8-cekirdek-am5-4nm-tray-i-slem",
+    "name": "AMD Ryzen 7 9850X3D 4.7 GHz 96MB Önbellek 8 Çekirdek AM5 4nm Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen 7 9850X3D 4.7 GHz 96MB Önbellek 8 Çekirdek AM5 4nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 27499,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 27499
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 27499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/amd-ryzen-7-9850x3d-47-ghz-96mb-onbellek-8-cekirdek-am5-4nm-tray-islemci_u31845",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7500f-soket-am5-5-0g",
+    "slug": "amd-ryzen-5-7500f-soket-am5-5-0ghz-32mb-65w-5nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™ 5 7500F Soket AM5 5.0GHZ 32MB 65W 5nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™ 5 7500F Soket AM5 5.0GHZ 32MB 65W 5nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7799,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 7799
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 7799,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7500f-soket-am5-5-0ghz-32mb-tray-kutusuz-fanli-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5500f-soket-am4-4-4-",
+    "slug": "amd-ryzen-5-5500f-soket-am4-4-4-ghz-16mb-65w-7nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 5500F Soket AM4 4.4 GHz 16MB 65W 7nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 5500F Soket AM4 4.4 GHz 16MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5499,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 5499
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 5499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-5500f-soket-am4-4-4-ghz-16mb-65w-7nm-tray-kutusuz-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-5700-soket-am4-4-6-g",
+    "slug": "amd-ryzen-7-5700-soket-am4-4-6-ghz-20mb-65w-7nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™7 5700 Soket AM4 4.6 GHz 20MB 65W 7nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™7 5700 Soket AM4 4.6 GHz 20MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6466,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 6466
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 6466,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-5700-soket-am4-4-6-ghz-20mb-65w-7nm-tray-kutusuz-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7600x-soket-am5-4-7g",
+    "slug": "amd-ryzen-5-7600x-soket-am5-4-7ghz-32mb-105w-5nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 7600X Soket AM5 4.7GHz 32MB 105W 5nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 7600X Soket AM5 4.7GHz 32MB 105W 5nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 9206,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 9206
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 9206,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7600x-soket-am5-4-7ghz-32mb-105w-5nm-tray-kutusuz-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-9800x3d-soket-am5-5-",
+    "slug": "amd-ryzen-7-9800x3d-soket-am5-5-2ghz-96mb-120w-4nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™ 7 9800X3D Soket AM5 5.2GHz 96MB 120W 4nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™ 7 9800X3D Soket AM5 5.2GHz 96MB 120W 4nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 24659,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 24659
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 24659,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-9800x3d-soket-am5-5-2ghz-96mb-120w-4nm-tray-kutusuz-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-5700x-soket-am4-3-4g",
+    "slug": "amd-ryzen-7-5700x-soket-am4-3-4ghz-32mb-65w-7nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™7 5700X Soket AM4 3.4GHz 32MB 65W 7nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™7 5700X Soket AM4 3.4GHz 32MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 11769,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 11769
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 11769,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-5700x-soket-am4-3-4ghz-32mb-65w-7nm-tray-kutusuz-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7500x3d-soket-am5-4-",
+    "slug": "amd-ryzen-5-7500x3d-soket-am5-4-0ghz-102mb-65w-5nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 7500X3D Soket AM5 4.0GHz 102MB 65W 5nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 7500X3D Soket AM5 4.0GHz 102MB 65W 5nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 13559,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 13559
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 13559,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7500x3d-soket-am5-4-0ghz-102mb-65w-5nm-tray-kutusuz-islemci.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-3400g-soket-am4-3-7g",
+    "slug": "amd-ryzen-5-3400g-soket-am4-3-7ghz-65w-12nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 3400G Soket AM4 3.7GHz 65W 12nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 3400G Soket AM4 3.7GHz 65W 12nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3719,
     "specs": {
       "Soket": "AM4"
     },
@@ -3213,167 +3606,115 @@
     ],
     "offers": [
       {
-        "store": "İtopya",
-        "price": 22999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen 7 5800X3D 10th Anniversary Edition 3.4GHz 96MB Önbellek 8 Çekirdek AM4 7nm İşlemci",
-        "url": "https://www.itopya.com/amd-ryzen-7-5800x3d-10th-anniversary-edition-34ghz-96mb-onbellek-8-cekirdek-am4-7nm-islemci_u33771",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 62890,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen 9 9950X3D2 4.3 GHz 208MB Önbellek 16 Çekirdek AM5 4nm Tray İşlemci",
-        "url": "https://www.itopya.com/amd-ryzen-9-9950x3d2-43-ghz-208mb-onbellek-16-cekirdek-am5-4nm-tray-islemci_u33166",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 15699,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD RYZEN 7 8700G 4.2GHz 16MB Önbellek 8 Çekirdek AM5 4nm Tray İşlemci",
-        "url": "https://www.itopya.com/amd-ryzen-7-8700g-42ghz-16mb-onbellek-8-cekirdek-am5-4nm-tray-islemci_u31902",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 27499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen 7 9850X3D 4.7 GHz 96MB Önbellek 8 Çekirdek AM5 4nm Tray İşlemci",
-        "url": "https://www.itopya.com/amd-ryzen-7-9850x3d-47-ghz-96mb-onbellek-8-cekirdek-am5-4nm-tray-islemci_u31845",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 7799,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™ 5 7500F Soket AM5 5.0GHZ 32MB 65W 5nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7500f-soket-am5-5-0ghz-32mb-tray-kutusuz-fanli-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 5499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™5 5500F Soket AM4 4.4 GHz 16MB 65W 7nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-5500f-soket-am4-4-4-ghz-16mb-65w-7nm-tray-kutusuz-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 6466,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™7 5700 Soket AM4 4.6 GHz 20MB 65W 7nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-5700-soket-am4-4-6-ghz-20mb-65w-7nm-tray-kutusuz-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 9206,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™5 7600X Soket AM5 4.7GHz 32MB 105W 5nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7600x-soket-am5-4-7ghz-32mb-105w-5nm-tray-kutusuz-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 24659,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™ 7 9800X3D Soket AM5 5.2GHz 96MB 120W 4nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-9800x3d-soket-am5-5-2ghz-96mb-120w-4nm-tray-kutusuz-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 11769,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™7 5700X Soket AM4 3.4GHz 32MB 65W 7nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-5700x-soket-am4-3-4ghz-32mb-65w-7nm-tray-kutusuz-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 13559,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "AMD Ryzen™5 7500X3D Soket AM5 4.0GHz 102MB 65W 5nm Tray Kutusuz İşlemci",
-        "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7500x3d-soket-am5-4-0ghz-102mb-65w-5nm-tray-kutusuz-islemci.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
         "store": "Vatan Bilgisayar",
         "price": 3719,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "AMD Ryzen™5 3400G Soket AM4 3.7GHz 65W 12nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-3400g-soket-am4-3-7ghz-4-2ghz-6mb-65w-12nm-tray-kutusuz-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5600x-soket-am4-3-7g",
+    "slug": "amd-ryzen-5-5600x-soket-am4-3-7ghz-32mb-65w-7nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 5600X Soket AM4 3.7GHz 32MB 65W 7nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 5600X Soket AM4 3.7GHz 32MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 9419,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 9419
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 9419,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "AMD Ryzen™5 5600X Soket AM4 3.7GHz 32MB 65W 7nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-5600x-soket-am4-3-7ghz-32mb-65w-7nm-tray-kutusuz-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7600-soket-am5-3-8gh",
+    "slug": "amd-ryzen-5-7600-soket-am5-3-8ghz-32mb-65w-5nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™5 7600 Soket AM5 3.8GHz 32MB 65W 5nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™5 7600 Soket AM5 3.8GHz 32MB 65W 5nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 11089,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 11089
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 11089,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "AMD Ryzen™5 7600 Soket AM5 3.8GHz 32MB 65W 5nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/amd-ryzen-5-7600-soket-am5-3-8ghz-32mb-65w-5nm-tray-kutusuz-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-7-9850x3d-soket-am5-5-",
+    "slug": "amd-ryzen-7-9850x3d-soket-am5-5-6ghz-96mb-120w-4nm-tray-kutusuz-i-slemci",
+    "name": "AMD Ryzen™ 7 9850X3D Soket AM5 5.6GHz 96MB 120W 4nm Tray Kutusuz İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "shortDesc": "AMD Ryzen™ 7 9850X3D Soket AM5 5.6GHz 96MB 120W 4nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 27729,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 27729
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 27729,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "AMD Ryzen™ 7 9850X3D Soket AM5 5.6GHz 96MB 120W 4nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/amd-ryzen-7-9850x3d-soket-am5-5-6ghz-96mb-120w-4nm-tray-kutusuz-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
     ]
   },
   {
-    "id": "cpu-core-ultra-5-250kf",
-    "slug": "cpu-core-ultra-5-250kf",
-    "name": "Intel Core Ultra 5 250KF İşlemci",
+    "id": "cpu-intel-core-ultra-5-250kf-plus-4-",
+    "slug": "intel-core-ultra-5-250kf-plus-4-2ghz-30mb-onbellek-18-cekirdek-1851-3nm-",
+    "name": "INTEL Core Ultra 5 250KF Plus 4.2GHz 30MB Önbellek 18 Çekirdek 1851 3nm Tray İşlemci",
     "brand": "Intel",
     "category": "cpu",
-    "shortDesc": "Intel Core Ultra 5 250KF İşlemci için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "INTEL Core Ultra 5 250KF Plus 4.2GHz 30MB Önbellek 18 Çekirdek 1851 3nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 17412,
+    "marketAvgPrice": 11299,
     "specs": {
       "Marka": "Intel",
       "Durum": "Stokta (Canlı)"
@@ -3391,38 +3732,100 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INTEL Core Ultra 5 250KF Plus 4.2GHz 30MB Önbellek 18 Çekirdek 1851 3nm Tray İşlemci",
         "url": "https://www.itopya.com/intel-core-ultra-5-250kf-plus-42ghz-30mb-onbellek-18-cekirdek-1851-3nm-tray-islemci_u32960",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-270k-plus-3-7",
+    "slug": "intel-core-ultra-7-270k-plus-3-7ghz-40mb-onbellek-24-cekirdek-1851-3nm-t",
+    "name": "INTEL Core Ultra 7 270K Plus 3.7GHz 40MB Önbellek 24 Çekirdek 1851 3nm Tray İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "INTEL Core Ultra 7 270K Plus 3.7GHz 40MB Önbellek 24 Çekirdek 1851 3nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 19699,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 19699
+      }
+    ],
+    "offers": [
       {
         "store": "İtopya",
         "price": 19699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INTEL Core Ultra 7 270K Plus 3.7GHz 40MB Önbellek 24 Çekirdek 1851 3nm Tray İşlemci",
         "url": "https://www.itopya.com/intel-core-ultra-7-270k-plus-37ghz-40mb-onbellek-24-cekirdek-1851-3nm-tray-islemci_u32813",
         "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-270k-plus-sok",
+    "slug": "intel-core-ultra-7-270k-plus-soket-1851-5-50ghz-36mb-onbellek-3nm-i-slem",
+    "name": "Intel Core Ultra 7 270K Plus Soket 1851 5.50GHz 36MB Önbellek 3nm İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core Ultra 7 270K Plus Soket 1851 5.50GHz 36MB Önbellek 3nm İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 24149,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 24149
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 24149,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Intel Core Ultra 7 270K Plus Soket 1851 5.50GHz 36MB Önbellek 3nm İşlemci",
         "url": "https://www.vatanbilgisayar.com/intel-core-ultra-7-270k-plus-soket-1851-5-50ghz-36mb-onbellek-3nm-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-250kf-plus-so",
+    "slug": "intel-core-ultra-5-250kf-plus-soket-1851-5-30ghz-30mb-onbellek-3nm-i-sle",
+    "name": "Intel Core Ultra 5 250KF Plus Soket 1851 5.30GHz 30MB Önbellek 3nm İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core Ultra 5 250KF Plus Soket 1851 5.30GHz 30MB Önbellek 3nm İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 14499,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 14499
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 14499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Intel Core Ultra 5 250KF Plus Soket 1851 5.30GHz 30MB Önbellek 3nm İşlemci",
         "url": "https://www.vatanbilgisayar.com/intel-core-ultra-5-250kf-plus-soket-1851-5-30ghz-30mb-onbellek-3nm-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -3455,7 +3858,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE B650E AORUS STEALTH ICE 8000MHz(OC) DDR5 Soket AM5 M.2 HDMI ATX Anakart",
         "url": "https://www.itopya.com/gigabyte-b650e-aorus-stealth-ice-8000mhzoc-ddr5-soket-am5-m2-hdmi-atx-anakart_u36025",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3466,7 +3868,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE X870 AORUS TACHYON ICE 9600MHz(OC) DDR5 Soket AM5 M.2 HDMI E-ATX Anakart",
         "url": "https://www.itopya.com/gigabyte-x870-aorus-tachyon-ice-9600mhzoc-ddr5-soket-am5-m2-hdmi-e-atx-anakart_u36022",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -3499,7 +3900,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE B850M EAGLE WIFI7 8200MHz(OC) DDR5 Soket AM5 M.2 HDMI DP mATX Anakart",
         "url": "https://www.itopya.com/gigabyte-b850m-eagle-wifi7-8200mhzoc-ddr5-soket-am5-m2-hdmi-dp-matx-anakart_u36023",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3533,7 +3933,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS PRIME B550M-K WIFI 5100MHz OC DDR4 Soket AM4 M.2 HDMI DP mATX Anakart",
         "url": "https://www.itopya.com/asus-prime-b550m-k-wifi-5100mhz-oc-ddr4-soket-am4-m2-hdmi-dp-matx-anakart_u35948",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3567,9 +3966,136 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI PRO B550-S WIFI6E 4866MHz(OC) DDR4 Soket AM4 M.2 HDMI ATX Anakart",
         "url": "https://www.itopya.com/msi-pro-b550-s-wifi6e-4866mhzoc-ddr4-soket-am4-m2-hdmi-atx-anakart_u35937",
         "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-lexar-16gb-2x8gb-thor-2-0-6000mh",
+    "slug": "lexar-16gb-2x8gb-thor-2-0-6000mhz-cl38-xmp-expo-ddr5-sogutuculu-siyah-du",
+    "name": "Lexar 16GB (2x8GB) THOR 2.0 6000MHz CL38 XMP/EXPO DDR5 Soğutuculu Siyah Dual Kit Ram",
+    "brand": "Lexar",
+    "category": "ram",
+    "shortDesc": "Lexar 16GB (2x8GB) THOR 2.0 6000MHz CL38 XMP/EXPO DDR5 Soğutuculu Siyah Dual Kit Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 17958,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6000 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 17958
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 17958,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/lexar-16gb-2x8gb-thor-20-6000mhz-cl38-xmpexpo-ddr5-sogutuculu-siyah-dual-kit-ram_u35433",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-lexar-16gb-thor-6000mhz-cl38-xmp",
+    "slug": "lexar-16gb-thor-6000mhz-cl38-xmp-expo-ddr5-single-kit-ram",
+    "name": "Lexar 16GB THOR 6000MHz CL38 XMP/ EXPO DDR5 Single Kit Ram",
+    "brand": "Lexar",
+    "category": "ram",
+    "shortDesc": "Lexar 16GB THOR 6000MHz CL38 XMP/ EXPO DDR5 Single Kit Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 20576,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6000 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 20576
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 20576,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/lexar-16gb-thor-6000mhz-cl38-xmp-expo-ddr5-single-kit-ram_u33768",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-lexar-16gb-thor-rgb-6000mhz-cl36",
+    "slug": "lexar-16gb-thor-rgb-6000mhz-cl36-xmp-expo-ddr5-single-kit-ram",
+    "name": "Lexar 16GB THOR RGB 6000MHz CL36 XMP/ EXPO DDR5 Single Kit Ram",
+    "brand": "Lexar",
+    "category": "ram",
+    "shortDesc": "Lexar 16GB THOR RGB 6000MHz CL36 XMP/ EXPO DDR5 Single Kit Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 20352,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6000 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 20352
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 20352,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/lexar-16gb-thor-rgb-6000mhz-cl36-xmp-expo-ddr5-single-kit-ram_u33440",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-twinmos-16gb-6000mhz-cl36-rgb-dd",
+    "slug": "twinmos-16gb-6000mhz-cl36-rgb-ddr5-xmp-expo-single-kit-ram",
+    "name": "TwinMOS 16GB 6000MHz CL36 RGB DDR5 XMP/EXPO Single Kit Ram",
+    "brand": "TwinMOS",
+    "category": "ram",
+    "shortDesc": "TwinMOS 16GB 6000MHz CL36 RGB DDR5 XMP/EXPO Single Kit Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 16499,
+    "specs": {
+      "Bellek Tipi": "DDR5",
+      "Frekans": "6000 MHz",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 16499
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 16499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/twinmos-16gb-6000mhz-cl36-rgb-ddr5-xmpexpo-single-kit-ram_u32129",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
     ]
@@ -3601,49 +4127,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR Vengeance 16GB 6000MHz CL38 DDR5 EXPO/XMP Single Kit Ram",
         "url": "https://www.itopya.com/corsair-vengeance-16gb-6000mhz-cl38-ddr5-expoxmp-single-kit-ram_u35531",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 17958,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "Lexar 16GB (2x8GB) THOR 2.0 6000MHz CL38 XMP/EXPO DDR5 Soğutuculu Siyah Dual Kit Ram",
-        "url": "https://www.itopya.com/lexar-16gb-2x8gb-thor-20-6000mhz-cl38-xmpexpo-ddr5-sogutuculu-siyah-dual-kit-ram_u35433",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 20576,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "Lexar 16GB THOR 6000MHz CL38 XMP/ EXPO DDR5 Single Kit Ram",
-        "url": "https://www.itopya.com/lexar-16gb-thor-6000mhz-cl38-xmp-expo-ddr5-single-kit-ram_u33768",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 20352,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "Lexar 16GB THOR RGB 6000MHz CL36 XMP/ EXPO DDR5 Single Kit Ram",
-        "url": "https://www.itopya.com/lexar-16gb-thor-rgb-6000mhz-cl36-xmp-expo-ddr5-single-kit-ram_u33440",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 16499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "TwinMOS 16GB 6000MHz CL36 RGB DDR5 XMP/EXPO Single Kit Ram",
-        "url": "https://www.itopya.com/twinmos-16gb-6000mhz-cl36-rgb-ddr5-xmpexpo-single-kit-ram_u32129",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
     ]
@@ -3673,9 +4158,38 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS ROG SPATHA X 65K 65000 DPI 1000Hz Kablosuz Siyah Gaming Mouse",
         "url": "https://www.itopya.com/asus-rog-spatha-x-65k-65000-dpi-1000hz-kablosuz-siyah-gaming-mouse_u36175",
         "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:13:06+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-msi-versa-pro-wireless-siyah-kab",
+    "slug": "msi-versa-pro-wireless-siyah-kablosuz-gaming-mouse",
+    "name": "MSI VERSA PRO WIRELESS Siyah Kablosuz Gaming Mouse",
+    "brand": "MSI",
+    "category": "psu",
+    "shortDesc": "MSI VERSA PRO WIRELESS Siyah Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4923,
+    "specs": {
+      "Sensör": "42.000 DPI"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 4923
+      }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 4923,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.itopya.com/msi-versa-pro-wireless-siyah-kablosuz-gaming-mouse_u35968",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
     ]
@@ -3705,7 +4219,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Siyah Kablosuz Gaming Mouse",
         "url": "https://www.itopya.com/corsair-sabre-v3-pro-purevector-ultralight-42000dpi-wireless-siyah-kablosuz-gaming-mouse_u36127",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3716,7 +4229,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Beyaz Ergo Kablosuz Gaming Mouse",
         "url": "https://www.itopya.com/corsair-sabre-v3-pro-purevector-ultralight-42000dpi-wireless-beyaz-ergo-kablosuz-gaming-mouse_u36126",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       },
@@ -3726,7 +4238,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Siyah Ergo Kablosuz Gaming Mouse",
         "url": "https://www.itopya.com/corsair-sabre-v3-pro-purevector-ultralight-42000dpi-wireless-siyah-ergo-kablosuz-gaming-mouse_u36125",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       },
@@ -3736,18 +4247,7 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Corsair SABRE V3 PRO PUREVECTOR ULTRALIGHT 42.000DPI Wireless Beyaz Kablosuz Gaming Mouse",
         "url": "https://www.itopya.com/corsair-sabre-v3-pro-purevector-ultralight-42000dpi-wireless-beyaz-kablosuz-gaming-mouse_u36124",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 4923,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "MSI VERSA PRO WIRELESS Siyah Kablosuz Gaming Mouse",
-        "url": "https://www.itopya.com/msi-versa-pro-wireless-siyah-kablosuz-gaming-mouse_u35968",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
     ]
@@ -3777,7 +4277,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH G502 X PLUS 44000 DPI 1000Hz RGB Kablosuz Siyah/Mor Gaming Mouse",
         "url": "https://www.itopya.com/logitech-g502-x-plus-44000-dpi-1000hz-rgb-kablosuz-siyahmor-gaming-mouse_u36098",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3809,7 +4308,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH PRO X SUPERLIGHT 2 DEX SE 44000 DPI 1000Hz Kablosuz Siyah Gaming Mouse",
         "url": "https://www.itopya.com/logitech-pro-x-superlight-2-dex-se-44000-dpi-1000hz-kablosuz-siyah-gaming-mouse_u36097",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3842,7 +4340,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI PRESTIGE 14 FLIP AI+ THE STARRY NIGHT-291TRY Core Ultra X9 378H 32GB LPDDR5X Intel ARC GPU B390 1TB SSD 14\" OLED W11H Notebook",
         "url": "https://www.itopya.com/msi-prestige-14-flip-ai-the-starry-night-291try-core-ultra-x9-378h-32gb-lpddr5x-intel-arc-gpu-b390-_u36155",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3853,7 +4350,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI PRESTIGE 14 FLIP AI+ THE STARRY NIGHT OVER THE RHONE-290TRY Core Ultra X9 378H 32GB LPDDR5X Intel ARC GPU B390 1TB SSD 14\" OLED W11H Notebook",
         "url": "https://www.itopya.com/msi-prestige-14-flip-ai-the-starry-night-over-the-rhone-290try-core-ultra-x9-378h-32gb-lpddr5x-inte_u36154",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -3885,7 +4381,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI CYBORG 17 B13WFKG-484XTRY i7-13620H 16GB DDR5 RTX5060 GDDR7 8GB 1TB SSD 17.3 FHD 144Hz FreeDOS Notebook",
         "url": "https://www.itopya.com/msi-cyborg-17-b13wfkg-484xtry-i7-13620h-16gb-ddr5-rtx5060-gddr7-8gb-1tb-ssd-173-fhd-144hz-freedos-n_u36150",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3896,7 +4391,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI CYBORG 15 MAX C13WF-469XTRY I7-13620H 16GB DDR5 RTX5060 GDDR7 8GB 1TB SSD 15.6 FHD 144Hz DOS Notebook",
         "url": "https://www.itopya.com/msi-cyborg-15-max-c13wf-469xtry-i7-13620h-16gb-ddr5-rtx5060-gddr7-8gb-1tb-ssd-156-fhd-144hz-dos-not_u35970",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -3928,7 +4422,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI CROSSHAIR 18 HX AI A2XWFKG-209XTRY Core Ultra 7 255HX 16GB DDR5 RTX5060 GDDR7 8GB 512GB SSD 18\" QHD+ 240Hz Notebook",
         "url": "https://www.itopya.com/msi-crosshair-18-hx-ai-a2xwfkg-209xtry-core-ultra-7-255hx-16gb-ddr5-rtx5060-gddr7-8gb-512gb-ssd-18-_u36082",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3960,7 +4453,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI CLAW 8 EX AI+ CG3M-099TRY Arc G3 Processor 32GB LPDDR5x 512GB SSD ARC B370 GPU 8\" FHD+ 120Hz W11H El Konsolu",
         "url": "https://www.itopya.com/msi-claw-8-ex-ai-cg3m-099try-arc-g3-processor-32gb-lpddr5x-512gb-ssd-arc-b370-gpu-8-fhd-120hz-w11_u36081",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -3993,7 +4485,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI CROSSHAIR 16 MAX HX E2WGXK-064XTRY Core Ultra 7 255HX 16GB DDR5 RTX5070 GDDR7 12GB 1TB SSD 16\" QHD+ 165Hz Notebook",
         "url": "https://www.itopya.com/msi-crosshair-16-max-hx-e2wgxk-064xtry-core-ultra-7-255hx-16gb-ddr5-rtx5070-gddr7-12gb-1tb-ssd-16-q_u35971",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4026,7 +4517,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lenovo LOQ 15AHP9 Ryzen 7 7445HS 16GB DDR5 RTX3050 GDDR6 6GB 512GB SSD 15.6\" IPS 144Hz W11H Notebook",
         "url": "https://www.itopya.com/lenovo-loq-15ahp9-ryzen-7-7445hs-16gb-ddr5-rtx3050-gddr6-6gb-512gb-ssd-156-ips-144hz-w11h-notebook_u35839",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4058,7 +4548,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A500DN II 500W 80+ Standard PSU",
         "url": "https://www.itopya.com/msi-mag-a500dn-ii-500w-80-standard-psu_u36107",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4069,7 +4558,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A600DN II 600W 80+ Standard PSU",
         "url": "https://www.itopya.com/msi-mag-a600dn-ii-600w-80-standard-psu_u36106",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4100,7 +4588,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE P650G 650W 80+ Gold Gen 5.1 ATX 3.1 PSU",
         "url": "https://www.itopya.com/gigabyte-p650g-650w-80-gold-gen-51-atx-31-psu_u36054",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4132,7 +4619,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR RM850e 850W 80+ Platinum 140mm Gen 5.1 ATX 3.1 Full Modüler Fanlı PSU",
         "url": "https://www.itopya.com/corsair-rm850e-850w-80-platinum-140mm-gen-51-atx-31-full-moduler-fanli-psu_u35751",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4143,7 +4629,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR RM1000e 1000W 80+ Platinum 140mm Gen 5.1 ATX 3.1 Full Modüler Fanlı PSU",
         "url": "https://www.itopya.com/corsair-rm1000e-1000w-80-platinum-140mm-gen-51-atx-31-full-moduler-fanli-psu_u35750",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4174,7 +4659,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS ROG THOR 3000WT3 20.Yıl Özel Sürüm ROG Equalizer 3000W 80+ Titanium ATX 3.1 Gen 5.1 Full Modüler PSU",
         "url": "https://www.itopya.com/asus-rog-thor-3000wt3-20yil-ozel-surum-rog-equalizer-3000w-80-titanium-atx-31-gen-51-full-module_u34251",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4185,7 +4669,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS ROG THOR 1000P3 ROG Equalizer 1000W 80+ Platinum ATX 3.1 Gen 5.1 Full Modüler PSU",
         "url": "https://www.itopya.com/asus-rog-thor-1000p3-rog-equalizer-1000w-80-platinum-atx-31-gen-51-full-moduler-psu_u34120",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4216,7 +4699,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MPG AI1300TS PCIE5 1300W 80+ Titanium ATX 3.1 GEN 5.1 Full Modüler PSU",
         "url": "https://www.itopya.com/msi-mpg-ai1300ts-pcie5-1300w-80-titanium-atx-31-gen-51-full-moduler-psu_u34099",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4249,7 +4731,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 500GB SPATIUM M470 PRO Gen4 M.2 2280 SSD 5500MB Okuma / 3600MB Yazma",
         "url": "https://www.itopya.com/msi-500gb-spatium-m470-pro-gen4-m2-2280-ssd-5500mb-okuma-3600mb-yazma_u35941",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4260,7 +4741,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI SPATIUM M452 Gen4 M.2 2280 500GB SSD 3600MB Okuma / 3100MB Yazma",
         "url": "https://www.itopya.com/msi-spatium-m452-gen4-m2-2280-500gb-ssd-3600mb-okuma-3100mb-yazma_u35560",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4292,7 +4772,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lexar 1TB Play 2280 Gen4 M.2 PS5 Uyumlu Soğutuculu SSD 7400MB Okuma / 6500MB Yazma",
         "url": "https://www.itopya.com/lexar-1tb-play-2280-gen4-m2-ps5-uyumlu-sogutuculu-ssd-7400mb-okuma-6500mb-yazma_u35938",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4325,7 +4804,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GIGABYTE 4000E 1TB Gen4 NVMe M.2 2280 SSD 4000MB Okuma / 3900MB Yazma",
         "url": "https://www.itopya.com/gigabyte-4000e-1tb-gen4-nvme-m2-2280-ssd-4000mb-okuma-3900mb-yazma_u35881",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4358,7 +4836,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI SPATIUM M571 DLP 2TB Gen5 M.2 2280 SSD 14500MB Okuma / 11000MB Yazma",
         "url": "https://www.itopya.com/msi-spatium-m571-dlp-2tb-gen5-m2-2280-ssd-14500mb-okuma-11000mb-yazma_u35636",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4369,7 +4846,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI SPATIUM M571 DLP 4TB Gen5 M.2 2280 SSD 14500MB Okuma / 11000MB Yazma",
         "url": "https://www.itopya.com/msi-spatium-m571-dlp-4tb-gen5-m2-2280-ssd-14500mb-okuma-11000mb-yazma_u35635",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4401,7 +4877,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GravaStar Supernova 25W 3350mAh Led Işıklı Mat Siyah Bluetooth Hoparlör",
         "url": "https://www.itopya.com/gravastar-supernova-25w-3350mah-led-isikli-mat-siyah-bluetooth-hoparlor_u32942",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4434,7 +4909,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Bitty Boomers Wolverine Mini 3W Taşınabilir Bluetooth Hoparlör",
         "url": "https://www.itopya.com/bitty-boomers-wolverine-mini-3w-tasinabilir-bluetooth-hoparlor_u32706",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4445,7 +4919,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Bitty Boomers Chewbacca Mini 3W Taşınabilir Bluetooth Hoparlör",
         "url": "https://www.itopya.com/bitty-boomers-chewbacca-mini-3w-tasinabilir-bluetooth-hoparlor_u32705",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       },
@@ -4455,7 +4928,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Bitty Boomers Star Wars Mini 3W Taşınabilir Bluetooth Hoparlör",
         "url": "https://www.itopya.com/bitty-boomers-star-wars-mini-3w-tasinabilir-bluetooth-hoparlor_u32704",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       },
@@ -4465,7 +4937,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Bitty Boomers Groot Mini 3W Taşınabilir Bluetooth Hoparlör",
         "url": "https://www.itopya.com/bitty-boomers-groot-mini-3w-tasinabilir-bluetooth-hoparlor_u32703",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       },
@@ -4475,7 +4946,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Bitty Boomers Venomized Captain America Mini 3W Taşınabilir Bluetooth Hoparlör",
         "url": "https://www.itopya.com/bitty-boomers-venomized-captain-america-mini-3w-tasinabilir-bluetooth-hoparlor_u32702",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4507,7 +4977,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ELGATO Wave 3 MK2 USB-C Siyah Mikrofon",
         "url": "https://www.itopya.com/elgato-wave-3-mk2-usb-c-siyah-mikrofon_u35864",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4540,7 +5009,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Thonet & Vander VX500 Bundle Mikrofon Seti",
         "url": "https://www.itopya.com/thonet-vander-vx500-bundle-mikrofon-seti_u35633",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4573,7 +5041,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Razer Seiren V3 Chroma Siyah 32-Bit DSP Gaming Mikrofon",
         "url": "https://www.itopya.com/razer-seiren-v3-chroma-siyah-32-bit-dsp-gaming-mikrofon_u35595",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4606,7 +5073,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Rampage ARPEJ RBG Standlı Ses Göstergeli Siyah Gaming Mikrofon",
         "url": "https://www.itopya.com/rampage-arpej-rbg-standli-ses-gostergeli-siyah-gaming-mikrofon_u34209",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4617,7 +5083,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Rampage ARPEJ RBG Standlı Ses Göstergeli Beyaz Gaming Mikrofon",
         "url": "https://www.itopya.com/rampage-arpej-rbg-standli-ses-gostergeli-beyaz-gaming-mikrofon_u34208",
         "updatedAt": "2026-12-21T13:13:06+03:00"
       }
@@ -4649,7 +5114,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Razer SEIREN V3 Pro RGB Gaming Mikrofon",
         "url": "https://www.itopya.com/razer-seiren-v3-pro-rgb-gaming-mikrofon_u33781",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:13:06+03:00"
@@ -4657,14 +5121,14 @@
     ]
   },
   {
-    "id": "gpu-rx-7600",
-    "slug": "gpu-rx-7600",
-    "name": "AMD Radeon RX 7600 Ekran Kartı",
-    "brand": "AMD",
+    "id": "gpu-sapphire-radeon-rx-7600-pulse-ga",
+    "slug": "sapphire-radeon-rx-7600-pulse-gaming-8gb-gddr6-128bit-amd-ekran-karti",
+    "name": "SAPPHIRE RADEON RX 7600 PULSE GAMING 8GB GDDR6 128Bit AMD Ekran Kartı",
+    "brand": "Sapphire",
     "category": "gpu",
-    "shortDesc": "AMD Radeon RX 7600 Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "SAPPHIRE RADEON RX 7600 PULSE GAMING 8GB GDDR6 128Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 38627,
+    "marketAvgPrice": 22139,
     "specs": {
       "VRAM": "8GB GDDR6"
     },
@@ -4681,50 +5145,109 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "SAPPHIRE RADEON RX 7600 PULSE GAMING 8GB GDDR6 128Bit AMD Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/sapphire-radeon-rx-7600-pulse-gaming-8gb-gddr6.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "gpu-xfx-speedster-swift-210-radeon-r",
+    "slug": "xfx-speedster-swift-210-radeon-rx-7600-8gb-gddr6-128bit-amd-ekran-karti",
+    "name": "XFX SPEEDSTER SWIFT 210 RADEON RX 7600 8GB GDDR6 128Bit AMD Ekran Kartı",
+    "brand": "XFX",
+    "category": "gpu",
+    "shortDesc": "XFX SPEEDSTER SWIFT 210 RADEON RX 7600 8GB GDDR6 128Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 27869,
+    "specs": {
+      "VRAM": "8GB GDDR6"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 27869
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 27869,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "XFX SPEEDSTER SWIFT 210 RADEON RX 7600 8GB GDDR6 128Bit AMD Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/xfx-speedster-swift-210-radeon-rx-7600-8gb-gddr6-128bit-amd-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-prime-radeon-rx-9060-xt-oc-",
+    "slug": "asus-prime-radeon-rx-9060-xt-oc-8gb-gddr6-128bit-amd-ekran-karti",
+    "name": "ASUS PRIME RADEON RX 9060 XT OC 8GB GDDR6 128Bit AMD Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS PRIME RADEON RX 9060 XT OC 8GB GDDR6 128Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 33289,
+    "specs": {
+      "VRAM": "8GB GDDR6"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 33289
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 33289,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS PRIME RADEON RX 9060 XT OC 8GB GDDR6 128Bit AMD Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/asus-prime-radeon-rx-9060-xt-oc-8gb-gddr6-128bit-amd-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-prime-radeon-rx-9070-xt-oc-",
+    "slug": "asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-256bit-amd-ekran-karti",
+    "name": "ASUS PRIME RADEON RX 9070 XT OC 16GB GDDR6 256Bit AMD Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS PRIME RADEON RX 9070 XT OC 16GB GDDR6 256Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 71209,
+    "specs": {
+      "VRAM": "8GB GDDR6"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 71209
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 71209,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS PRIME RADEON RX 9070 XT OC 16GB GDDR6 256Bit AMD Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-256bit-amd-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
     ]
   },
   {
-    "id": "gpu-rtx-5050",
-    "slug": "gpu-rtx-5050",
-    "name": "NVIDIA GeForce RTX 5050 Ekran Kartı",
-    "brand": "NVIDIA",
+    "id": "gpu-asus-dual-geforce-rtx-5050-oc-8g",
+    "slug": "asus-dual-geforce-rtx-5050-oc-8gb-gddr6-128bit-dlss-4-ekran-karti",
+    "name": "ASUS DUAL GeForce RTX 5050 OC 8GB GDDR6 128Bit DLSS 4 Ekran Kartı",
+    "brand": "ASUS",
     "category": "gpu",
-    "shortDesc": "NVIDIA GeForce RTX 5050 Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "ASUS DUAL GeForce RTX 5050 OC 8GB GDDR6 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
     "marketAvgPrice": 32729,
     "specs": {
@@ -4743,7 +5266,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS DUAL GeForce RTX 5050 OC 8GB GDDR6 128Bit DLSS 4 Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-5050-oc-8gb-gddr6-128bit-dlss-4-ekran-karti.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -4751,14 +5273,75 @@
     ]
   },
   {
-    "id": "gpu-rtx-5070",
-    "slug": "gpu-rtx-5070",
-    "name": "NVIDIA GeForce RTX 5070 Ekran Kartı",
-    "brand": "NVIDIA",
+    "id": "gpu-zotac-geforce-rtx-5070-gaming-so",
+    "slug": "zotac-geforce-rtx-5070-gaming-solid-oc-12gb-gddr7-192bit-dlss-4-ekran-ka",
+    "name": "ZOTAC GeForce RTX 5070 GAMING SOLID OC 12GB GDDR7 192Bit DLSS 4 Ekran Kartı",
+    "brand": "Zotac",
     "category": "gpu",
-    "shortDesc": "NVIDIA GeForce RTX 5070 Ekran Kartı için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "ZOTAC GeForce RTX 5070 GAMING SOLID OC 12GB GDDR7 192Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 93379,
+    "marketAvgPrice": 80499,
+    "specs": {
+      "VRAM": "12GB GDDR7"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 80499
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 80499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/zotac-geforce-rtx-5070-gaming-solid-oc-12gb-gddr7-192bit-dlss-4-ekran-karti.html",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5070-shadow-2x-o",
+    "slug": "msi-geforce-rtx-5070-shadow-2x-oc-12g-gddr7-192bit-dlss-4-ekran-karti",
+    "name": "MSI GeForce RTX 5070 SHADOW 2X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "MSI GeForce RTX 5070 SHADOW 2X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 88919,
+    "specs": {
+      "VRAM": "12GB GDDR7"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 88919
+      }
+    ],
+    "offers": [
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 88919,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/msi-geforce-rtx-5070-shadow-2x-oc-12g-gddr7-192bit-dlss-4-ekran-karti.html",
+        "updatedAt": "2026-12-21T13:15:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5070-ventus-3x-o",
+    "slug": "msi-geforce-rtx-5070-ventus-3x-oc-12g-gddr7-192bit-dlss-4-ekran-karti",
+    "name": "MSI GeForce RTX 5070 VENTUS 3X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "MSI GeForce RTX 5070 VENTUS 3X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 76229,
     "specs": {
       "VRAM": "12GB GDDR7"
     },
@@ -4771,42 +5354,40 @@
     "offers": [
       {
         "store": "Vatan Bilgisayar",
-        "price": 80499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "ZOTAC GeForce RTX 5070 GAMING SOLID OC 12GB GDDR7 192Bit DLSS 4 Ekran Kartı",
-        "url": "https://www.vatanbilgisayar.com/zotac-geforce-rtx-5070-gaming-solid-oc-12gb-gddr7-192bit-dlss-4-ekran-karti.html",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
-        "price": 88919,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "variantTitle": "MSI GeForce RTX 5070 SHADOW 2X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı",
-        "url": "https://www.vatanbilgisayar.com/msi-geforce-rtx-5070-shadow-2x-oc-12g-gddr7-192bit-dlss-4-ekran-karti.html",
-        "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
-      {
-        "store": "Vatan Bilgisayar",
         "price": 76229,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI GeForce RTX 5070 VENTUS 3X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/msi-geforce-rtx-5070-ventus-3x-oc-12g-gddr7-192bit-dlss-4-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5070-ti-ventus-3",
+    "slug": "msi-geforce-rtx-5070-ti-ventus-3x-oc-16g-gddr7-256bit-dlss-4-ekran-karti",
+    "name": "MSI GeForce RTX 5070 TI VENTUS 3X OC 16G GDDR7 256Bit DLSS 4 Ekran Kartı",
+    "brand": "MSI",
+    "category": "gpu",
+    "shortDesc": "MSI GeForce RTX 5070 TI VENTUS 3X OC 16G GDDR7 256Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 127869,
+    "specs": {
+      "VRAM": "12GB GDDR7"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 127869
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 127869,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI GeForce RTX 5070 TI VENTUS 3X OC 16G GDDR7 256Bit DLSS 4 Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16g-gddr7-256bit-dlss-4-ekran-karti.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -4838,7 +5419,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI GeForce GT 710 2GB DDR3 64Bit NVIDIA Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/msi-gt710-gddr3-2gb-64bit-nvidia-geforce-dx12-ekran-karti.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -4870,7 +5450,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS GeForce GT 710 2GB GDDR5 Evo 64 Bit Nvidia Ekran Kartı",
         "url": "https://www.vatanbilgisayar.com/asus-geforce-gt-710-2gb-gddr5-evo-64-bit-nvidia-ekran-karti.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -4878,14 +5457,14 @@
     ]
   },
   {
-    "id": "cpu-core-i5-14400f",
-    "slug": "cpu-core-i5-14400f",
-    "name": "Intel Core i5 14400F İşlemci",
+    "id": "cpu-intel-core-i5-14400f-soket-1700-",
+    "slug": "intel-core-i5-14400f-soket-1700-2-5ghz-14-nesil-20mb-onbellek-10nm-tray-",
+    "name": "Intel Core i5 14400F Soket 1700 2.5GHz 14. Nesil 20MB Önbellek 10nm Tray Kutusuz İşlemci",
     "brand": "Intel",
     "category": "cpu",
-    "shortDesc": "Intel Core i5 14400F İşlemci için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
+    "shortDesc": "Intel Core i5 14400F Soket 1700 2.5GHz 14. Nesil 20MB Önbellek 10nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 11058,
+    "marketAvgPrice": 8706,
     "specs": {
       "Marka": "Intel",
       "Durum": "Stokta (Canlı)"
@@ -4903,28 +5482,69 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Intel Core i5 14400F Soket 1700 2.5GHz 14. Nesil 20MB Önbellek 10nm Tray Kutusuz İşlemci",
         "url": "https://www.vatanbilgisayar.com/intel-core-i5-14400f-soket-1700-2-5ghz-14-nesil-20mb-onbellek-10nm-tray-kutusuz-islemci.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i5-12400f-soket-1700-",
+    "slug": "intel-core-i5-12400f-soket-1700-12-nesil-2-50ghz-18mb-onbellek-10nm-i-sl",
+    "name": "Intel Core i5 12400F Soket 1700 12. Nesil 2.50GHz 18MB Önbellek 10nm İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i5 12400F Soket 1700 12. Nesil 2.50GHz 18MB Önbellek 10nm İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 10219,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 10219
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 10219,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Intel Core i5 12400F Soket 1700 12. Nesil 2.50GHz 18MB Önbellek 10nm İşlemci",
         "url": "https://www.vatanbilgisayar.com/intel-core-i5-12400f-soket-1700-12-nesil-2-50ghz-18mb-onbellek-10nm-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
-      },
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-i5-14400-soket-1700-1",
+    "slug": "intel-core-i5-14400-soket-1700-14-nesil-4-7ghz-20mb-onbellek-10nm-i-slem",
+    "name": "Intel Core i5 14400 Soket 1700 14.Nesil 4.7GHz 20MB Önbellek 10nm İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "shortDesc": "Intel Core i5 14400 Soket 1700 14.Nesil 4.7GHz 20MB Önbellek 10nm İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 14249,
+    "specs": {
+      "Marka": "Intel",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "21 Ara",
+        "minPrice": 14249
+      }
+    ],
+    "offers": [
       {
         "store": "Vatan Bilgisayar",
         "price": 14249,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Intel Core i5 14400 Soket 1700 14.Nesil 4.7GHz 20MB Önbellek 10nm İşlemci",
         "url": "https://www.vatanbilgisayar.com/intel-core-i5-14400-soket-1700-14-nesil-3-5ghz-20mb-onbellek-10nm-islemci.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -4957,7 +5577,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 16GB (1x16GB) Ripjaws S5 Siyah DDR5 6000MHz CL36 1.35V PC Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-16gb-1x16gb-ripjaws-s5-siyah-ddr5-6000mhz-cl36-1-35v-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -4991,7 +5610,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 8GB (1x8GB) RipjawsV Siyah DDR4 3200Mhz CL16 1.35V Tek Modül Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-8gb-1x8gb-ripjawsv-siyah-ddr4-3200mhz-cl16-1-35v-tek-modul-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5002,7 +5620,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 8GB (1x8GB) RipjawsV Siyah DDR4 3600MHz CL18 1.35V Tek Modül Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-8gb-1x8gb-ripjawsv-siyah-ddr4-3600mhz-cl18-1-35v-tek-modul-ram.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -5012,7 +5629,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 16GB (1x16GB) RipjawsV Siyah DDR4 3200Mhz CL16 1.35V Tek Modül Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-16gb-1x16-ripjawsv-siyah-ddr4-3200mhz-cl16-1-35v-tek-modul-ram.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5045,7 +5661,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR 16GB (1x16GB) Vengeance Gri DDR5 6000MHz CL38 1.35V PC RAM",
         "url": "https://www.vatanbilgisayar.com/corsair-16gb-1x16gb-vengeance-gri-rgb-ddr5-6000mhz-cl38-1-35v-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5079,7 +5694,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "XPG 8GB (1x8GB) Gammix D35 Siyah DDR4 3200MHz CL16 1.35V PC Ram",
         "url": "https://www.vatanbilgisayar.com/xpg-8gb-1x8gb-gammix-d35-siyah-ddr4-3200mhz-cl16-1-35v-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5090,7 +5704,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "XPG 16GB (1x16GB) Gammix D35 Siyah DDR4 3200MHz CL16 1.35V PC Ram",
         "url": "https://www.vatanbilgisayar.com/xpg-16gb-1x16gb-gammix-d35-siyah-ddr4-3200mhz-cl16-1-35v-pc-ram.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5123,7 +5736,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LEXAR THOR OC 32GB (2x16GB) DDR5 6000MHz CL38 1.3V Siyah Dual Pc Ram",
         "url": "https://www.vatanbilgisayar.com/lexar-thor-oc-32gb-2x16gb-ddr5-6000mhz-cl38-1-3v-siyah-dual-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5157,7 +5769,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "XPG 8GB (1x8GB) Gammix D30 Kırmızı DDR4 3600MHz CL18 1.35V PC Ram",
         "url": "https://www.vatanbilgisayar.com/xpg-8gb-1x8gb-gammix-d30-kirmizi-ddr4-3600mhz-cl18-1-35v-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5191,7 +5802,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 16GB (1x16GB) RipjawsV Siyah DDR4 3600MHz CL18 1.35V Tek Modül Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-16gb-1x16gb-ripjawsv-siyah-ddr4-3600mhz-cl18-1-35v-tek-modul-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5225,7 +5835,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "XPG Lancer Blade Siyah DDR5-5600Mhz CL46 16GB (1x16GB) Single Ram",
         "url": "https://www.vatanbilgisayar.com/xpg-lancer-blade-siyah-ddr5-5600mhz-cl46-16gb-1x16gb-single-46-45-45-1-1v.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5236,7 +5845,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "XPG Lancer Blade Siyah DDR5-6000Mhz CL30 16GB (1x16GB) Single Ram",
         "url": "https://www.vatanbilgisayar.com/xpg-lancer-blade-siyah-ddr5-6000mhz-cl30-16gb-1x16gb-single-ram.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5269,7 +5877,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR 16GB (1x16GB) Vengeance LPX DDR5 5600MHz CL40 1.25V KUTUSUZ PC RAM",
         "url": "https://www.vatanbilgisayar.com/corsair-16gb-1x16gb-vengeance-lpx-ddr5-5600mhz-cl40-1-25v-kutusuz-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5280,7 +5887,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR 16GB (1x16GB) Vengeance LPX DDR5 5200Mhz CL40 1.25V PC RAM",
         "url": "https://www.vatanbilgisayar.com/corsair-vengeance-lpx-16gb-1x16gb-5200mhz-ddr5-c40-1-25v-ram-cmk16gx5m1b5200c40.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5313,7 +5919,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 32GB (2x16) Ripjaws S5 DDR5 6000MHz CL36 1.35V Dual Kit Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-32gb-2x16-ripjaws-s5-ddr5-6000mhz-cl36-1-35v-dual-kit-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5346,7 +5951,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Crucial Pro 16GB DDR4-3200 UDIMM CL22 (8Gbit/16Gbit) Soğutuculu PC Ram",
         "url": "https://www.vatanbilgisayar.com/crucial-pro-16gb-ddr4-3200-udimm-cl22-8gbit-16gbit-sogutuculu-pc-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5380,7 +5984,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 32GB (2x16GB) RipjawsV Siyah DDR4 3200MHz CL16 1.35V Dual Kit Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-32gb-2x16gb-ripjawsv-siyah-ddr4-3200mhz-cl16-1-35v-dual-kit-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5414,7 +6017,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GSKILL 8GB (1x8GB) Ripjaws DDR4 3200MHz CL22 1.2V Notebook Ram",
         "url": "https://www.vatanbilgisayar.com/gskill-8gb-1x8gb-ripjaws-ddr4-3200mhz-cl22-1-2v-notebook-ram.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5446,7 +6048,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ADATA 500GB Legend 860 NVMe GEN4 M.2 SSD (Okuma 5000MB / Yazma 3000MB)",
         "url": "https://www.vatanbilgisayar.com/adata-500gb-legend-860-nvme-gen4-m-2-ssd-okuma-5000mb-yazma-3000mb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5478,7 +6079,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "KIOXIA Exceria Basic 1TB Gen4 NVMe M.2 KUTUSUZ SSD (R:7200MB/s W:6600MB/s)",
         "url": "https://www.vatanbilgisayar.com/kioxia-exceria-basic-1-tb-nvme-gen4-m2-ssd-r-7200mb-s-w-6600mb-s.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5510,7 +6110,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GOODRAM 512GB CX400 SATA 3.0 SSD (550MB Okuma / 490MB Yazma)",
         "url": "https://www.vatanbilgisayar.com/goodram-512gb-cx400-sata-3-0-ssd-550mb-okuma-490mb-yazma.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5521,7 +6120,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GOODRAM 256GB CX400 SATA 3.0 SSD (550MB Okuma / 480MB Yazma)",
         "url": "https://www.vatanbilgisayar.com/goodram-256gb-cx400-sata-3-0-ssd-550mb-okuma-480mb-yazma.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5552,7 +6150,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GOODRAM 1TB PX500 GEN3 NVMe M.2 SSD (Okuma Hızı 3300MB / Yazma Hızı 2700MB)",
         "url": "https://www.vatanbilgisayar.com/goodram-1tb-px500-gen3-nvme-m-2-ssd-okuma-hizi-3300mb-yazma-hizi-2700mb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5584,7 +6181,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Crucial 1TB X9 Serisi Portable 1050MB/1050MB SSD (Solid State Disk)",
         "url": "https://www.vatanbilgisayar.com/crucial-1tb-x9-serisi-portable-1050mb-1050mb-ssd-solid-state-disk.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5616,7 +6212,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Samsung 1TB 990 GEN4 NVMe M.2 SSD (Okuma Hızı 7150MB / Yazma Hızı 6450MB)",
         "url": "https://www.vatanbilgisayar.com/samsung-1tb-990-gen4-nvme-m-2-ssd-okuma-hizi-7150mb-yazma-hizi-6450mb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5627,7 +6222,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Samsung 1TB 990 EVO PLUS NVMe M.2 SSD (Okuma Hızı 7150MB / Yazma Hızı 6300MB)",
         "url": "https://www.vatanbilgisayar.com/samsung-1tb-990-evo-plus-nvme-m-2-ssd-okuma-hizi-7150mb-yazma-hizi-6300mb.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5658,7 +6252,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "KIOXIA Exceria Plus 1TB USB 3.2 (Okuma 1050MB / Yazma 1000MB) HARİCİ SSD",
         "url": "https://www.vatanbilgisayar.com/kioxia-exceria-plus-1tb-usb-3-2-okuma-1050mb-yazma-1000mb-harici-ssd.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5669,7 +6262,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "KIOXIA Exceria Plus 2TB USB 3.2 (Okuma 1050MB / Yazma 1000MB) HARİCİ SSD",
         "url": "https://www.vatanbilgisayar.com/kioxia-exceria-plus-2tb-usb-3-2-okuma-1050mb-yazma-1000mb-harici-ssd.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5700,7 +6292,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ADATA 1TB Legend 900 Pro NVMe M.2 SSD (Okuma 7400MB / Yazma 6000MB)",
         "url": "https://www.vatanbilgisayar.com/adata-1tb-legend-900-pro-nvme-m-2-ssd-okuma-7400mb-yazma-6000mb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5732,7 +6323,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "KIOXIA Exceria Basic 2TB Gen4 NVMe M.2 SSD (R:7300MB/s W:6800MB/s)",
         "url": "https://www.vatanbilgisayar.com/kioxia-exceria-basic-2tb-gen4-nvme-m-2-ssd-r-7300mb-s-w-6800mb-s.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5764,7 +6354,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 500GB SPATIUM M452 PCIE 4.0 NVME M.2 SSD (3600MB Okuma / 3100MB Yazma)",
         "url": "https://www.vatanbilgisayar.com/msi-500gb-spatium-m452-pcie-4-0-nvme-m-2-ssd-3600mb-okuma-3100mb-yazma.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5796,7 +6385,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "GOODRAM 1TB PX600 GEN4 NVMe M.2 SSD (Okuma Hızı 5000MB / Yazma Hızı 3200MB)",
         "url": "https://www.vatanbilgisayar.com/goodram-1tb-px600-gen4-nvme-m-2-ssd-okuma-hizi-5000mb-yazma-hizi-3200mb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5828,7 +6416,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Samsung 1TB T7 Serisi Mavi USB 3.2 (Okuma 1050MB / Yazma 1000MB) Harici SSD",
         "url": "https://www.vatanbilgisayar.com/samsung-1tb-portable-t7-touch-usb-3-2-okuma-1050mb-yazma-1000mb-mavi-ssd.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5860,7 +6447,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Samsung 1TB 9100 PRO GEN5 NVMe M.2 SSD (Okuma Hızı 14700MB / Yazma Hızı 13300MB)",
         "url": "https://www.vatanbilgisayar.com/samsung-1tb-9100-pro-gen5-nvme-m-2-ssd-okuma-hizi-14700mb-yazma-hizi-13300mb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5892,7 +6478,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 240GB SPATIUM S270 SATA 3.0 SSD (500MB Okuma / 400MB Yazma)",
         "url": "https://www.vatanbilgisayar.com/msi-240gb-spatium-s270-sata-3-0-2-5-ssd-500mb-okuma-400mb-yazma.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5924,7 +6509,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "KIOXIA 960GB Exceria Serisi Sata 3.0 SSD (555MB Okuma / 540MB Yazma)",
         "url": "https://www.vatanbilgisayar.com/kioxia-980gb-exceria-serisi-sata-3-0-ssd-555mb-okuma-540mb-yazma.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5956,7 +6540,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS TUF GAMING 650W 80PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/asus-tuf-gaming-650w-80plus-bronze-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -5967,7 +6550,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS TUF GAMING 750W 80PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/asus-tuf-gaming-750w-80plus-bronze-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -5998,7 +6580,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS PRIME GAMING 750W 80PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/asus-prime-gaming-750w-80plus-bronze-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6030,7 +6611,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A850GL PCIE5 850W 80 PLUS GOLD GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a750gl-pcie5-850w-80-plus-gold-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6041,7 +6621,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A750GL PCIE5 750W 80 PLUS GOLD GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a750gl-pcie5-750w-80-plus-gold-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6051,7 +6630,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A850GN PCIE5 850W 80 PLUS GOLD GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a850gn-pcie5-850w-80-plus-gold-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6061,7 +6639,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A1000GL PCIE5 II 1000W 80 PLUS GOLD GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a1000gl-pcie5-ii-1000w-80-plus-gold-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6092,7 +6669,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A500DN 500W 80 PLUS GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a500dn-500w-80-power-supply.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6103,7 +6679,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A500N-H 500W GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a500n-h-500w-80-plus-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6134,7 +6709,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "POWER BOOST 650W 80 PLUS 120mm FANLI GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/powerboost-fury-650w-80plus-120mm-fanli-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6166,7 +6740,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "POWER BOOST BRIO 600W 80PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/power-boost-brio-6000w-80plus-bronze-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6198,7 +6771,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A600DN 600W 80 PLUS 120MM FAN GÜÇ KAYNAGI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a600dn-600w-80-plus-120mm-fan-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6230,7 +6802,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MPG A1000G PCIE5 1000W 80 PLUS GOLD Full Modüler GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mpg-a1000g-pcie5-1300w-80-plus-platinum-full-moduler-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6262,7 +6833,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A550BNL 550W 80 PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a550bnl-550w-80-plus-bronze-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6273,7 +6843,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG A750BN PCIE5 II 750W 80 PLUS BRONZE GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/msi-mag-a750bn-pcie5-ii-750w-80-plus-bronze-guc-kaynagi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6304,7 +6873,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "CORSAIR CX750 750W 80PLUS BRONZE SİYAH GÜÇ KAYNAĞI",
         "url": "https://www.vatanbilgisayar.com/corsair-cx750-750w-80plus-bronze-siyah-guc-kaynagi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6336,7 +6904,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F1 650W 80PLUS BRONZE Mesh 4x120mm Rainbow Fanlı mATX Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f1-650w-80-bronze-mesh-4x-rainbow-fanli-matx-bilgisayar-kasasi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6347,7 +6914,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F1 650W 80PLUS BRONZE Mesh 4x120mm Rainbow Fanlı mATX Beyaz Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f1-650w-80plus-bronze-mesh-4x120mm-rainbow-fanli-matx-beyaz-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6357,7 +6923,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F9 650W 80PLUS BRONZE Mesh 4x120mm RGB Fanlı E-ATX Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f9-650w-80-bronze-mesh-4x-rgb-fanli-e-atx-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6367,7 +6932,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F21 650W 80PLUS BRONZE Mesh 4x120mm ARGB Fanlı E-ATX Siyah Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f21-650w-80plus-bronze-mesh-4x120mm-argb-fanli-e-atx-siyah-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6377,7 +6941,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F7 PLUS 650W 80PLUS BRONZE Mesh 4x120mm ARGB Fanlı ATX Siyah Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f7-plus-650w-80plus-bronze-mesh-4x120mm-argb-fanli-atx-siyah-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6408,7 +6971,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "POWER BOOST PB-X9032B 650W 80PLUS BRONZE 3x120mm ARGB FANLI GAMING KASA",
         "url": "https://www.vatanbilgisayar.com/power-boost-pb-x9032b-650w-80plus-bronze-3x120mm-argb-fanli-gaming-kasa.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6419,7 +6981,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "POWER BOOST PB-J903 750W 80PLUS BRONZE ATX 3.1 PCI-E 5.1 3x120mm ARGB FANLI ATX SİYAH KASA",
         "url": "https://www.vatanbilgisayar.com/power-boost-pb-j903-750w-80plus-bronze-atx-3-1-pci-e-5-1-4x120mm-argb-fanli-atx-siyah-kasa.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6450,7 +7011,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F17 750W 80PLUS BRONZE GEN5 3x120mm ARGB Fanlı ATX Siyah Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f17-750w-80plus-bronze-3x120mm-argb-fanli-atx-siyah-bilgisayar-kasasi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6461,7 +7021,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F2 750W 80PLUS BRONZE 3x120mm ARGB Fanlı ATX Siyah Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f2-750w-80plus-bronze-3x120mm-argb-fanli-atx-siyah-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6471,7 +7030,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F29 750W 80PLUS BRONZE 7x120mm ARGB Fanlı ATX Beyaz Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f29-750w-80plus-bronze-7x120mm-argb-fanli-atx-beyaz-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6481,7 +7039,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F29 750W 80PLUS BRONZE 7x120mm ARGB Fanlı ATX Siyah Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f29-750w-80plus-bronze-7x120mm-argb-fanli-atx-siyah-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6491,7 +7048,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F17 750W 80PLUS BRONZE GEN5 3x120mm ARGB Fanlı ATX Beyaz Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f17-750w-80plus-bronze-3x120mm-argb-fanli-atx-beyaz-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6501,7 +7057,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON F2 750W 80PLUS BRONZE 3x120mm ARGB Fanlı ATX Beyaz Bilgisayar Kasası",
         "url": "https://www.vatanbilgisayar.com/fazeon-f2-750w-80plus-bronze-3x120mm-argb-fanli-atx-beyaz-bilgisayar-kasasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6532,7 +7087,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG FORGE 121A B75 AIRFLOW PCIE5 750W 80 PLUS BRONZE RGB FANLI ATX KASA",
         "url": "https://www.vatanbilgisayar.com/msi-mag-forge-121a-b75-airflow-750w-80-plus-bronze-rgb-fanli-atx-kasa.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6543,7 +7097,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG FORGE 121A B75 PCIE5 II AIRFLOW 750W 80 PLUS BRONZE RGB FANLI ATX KASA",
         "url": "https://www.vatanbilgisayar.com/msi-mag-forge-121a-b75-ii-airflow-750w-80-plus-bronze-rgb-fanli-atx-kasa.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6574,7 +7127,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "BITFENIX P227 BLACK 4x120mm FRGB FANLI 750W BRONZE 80PLUS MidT ATX GAMING KASA",
         "url": "https://www.vatanbilgisayar.com/bitfenix-p227-black-4x120mm-frgb-fanli-750w-bronze-80plus-midt-atx-gaming-kasa.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6606,7 +7158,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "THERMALTAKE Vision 330 Siyah 850W 80PLUS GOLD 6x120mm ARGB Fanlı Back-Connect ATX KASA",
         "url": "https://www.vatanbilgisayar.com/thermaltake-vision-330-siyah-850w-80plus-gold-6x120mm-argb-fanli-back-connect-atx-kasa.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6638,7 +7189,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG FORGE 120A B65 650W 80PLUS BRONZE TEMPERED GLASS RGB FANLI ATX KASA",
         "url": "https://www.vatanbilgisayar.com/msi-mag-forge-120a-b65-650w-80-plus-tempered-glass-rgb-fanl-atx-kasa.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6671,7 +7221,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER CRYOFUSE 7 GRI 8gr THERMAL MACUN",
         "url": "https://www.vatanbilgisayar.com/cooler-master-cryofuse-7-gri-8gr-thermal-macun.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6682,7 +7231,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER CRYOFUSE 7 GRI 4gr THERMAL MACUN",
         "url": "https://www.vatanbilgisayar.com/cooler-master-cryofuse-7-gri-4gr-thermal-macun.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6714,7 +7262,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON A3120TRA 120MM RGB KULE TİPİ İŞLEMCİ SOĞUTUCU",
         "url": "https://www.vatanbilgisayar.com/fazeon-a3120tra-120mm-rgb-kule-tipi-islemci-sogutucu.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6725,7 +7272,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON A5120TRA 120MM RGB KULE TİPİ İŞLEMCİ SOĞUTUCU",
         "url": "https://www.vatanbilgisayar.com/fazeon-a5120tra-120mm-rgb-kule-tipi-islemci-sogutucu.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6756,7 +7302,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "THERMALTAKE UX400 Black 120mm ARGB Fanlı LGA1851/AM5 Uyumlu İşlemci Soğutucu",
         "url": "https://www.vatanbilgisayar.com/thermaltake-ux400-120mm-argb-fanli-lga1851-am5-uyumlu-islemci-sogutucu.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6767,7 +7312,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "THERMALTAKE UX400 White 120mm ARGB Fanlı LGA1851/AM5 Uyumlu İşlemci Soğutucu",
         "url": "https://www.vatanbilgisayar.com/thermaltake-ux400-white-120mm-argb-fanli-lga1851-am5-uyumlu-islemci-sogutucu.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6798,7 +7342,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER HYPER 212 SPECTRUM V3 1x120mm ARGB Intel1851/1700/AM5 CPU Soğutucu",
         "url": "https://www.vatanbilgisayar.com/cooler-master-hyper-212-spectrum-v3-1x120mm-argb-intel1851-1700-am5-cpu-sogutucu.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6809,7 +7352,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER HYPER 212 BLACK X DUO 2x120mm Intel1851/ 1700/AM5 CPU Soğutucu",
         "url": "https://www.vatanbilgisayar.com/cooler-master-hyper-212-x-dou-siyah-120mm-intel1700-amd-am5-islemci-sogutucu.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6819,7 +7361,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER HYPER 212 FLOW BLACK 1x120mm Intel1851/1700/AM5 CPU Soğutucu",
         "url": "https://www.vatanbilgisayar.com/cooler-master-hyper-212-flow-black-1x120mm-intel1851-1700-am5-cpu-sogutucu.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6850,7 +7391,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG COREFROZR AA13 1x120mm LGA1700-1851/AM4-AM5 Uyumlu CPU Soğutucu",
         "url": "https://www.vatanbilgisayar.com/msi-mag-corefrozr-aa13-1x120mm-lga1700-1851-am4-am5-uyumlu-cpu-sogutucu.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6861,7 +7401,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG COREFROZR AA13 WHITE 1x120mm LGA1700-1851/AM4-AM5 Uyumlu CPU Soğutucu",
         "url": "https://www.vatanbilgisayar.com/msi-mag-corefrozr-aa13-white-1x120mm-lga1700-1851-am4-am5-uyumlu-cpu-sogutucu.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6893,7 +7432,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER MASTERLIQUID CORE NEX ML240 2x120mm ARGB SIVI SOĞUTMA SİSTEMİ",
         "url": "https://www.vatanbilgisayar.com/cooler-master-masterliquid-core-nex-ml240-spectrum-2x120mm-argb-led-sivi-sogutma-sistemi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6904,7 +7442,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER MASTERLIQUID CORE NEX ML240 2x120mm ARGB BEYAZ SIVI SOĞUTMA SİSTEMİ",
         "url": "https://www.vatanbilgisayar.com/cooler-master-masterliquid-core-nex-ml240-spectrum-2x120mm-argb-beyaz-sivi-sogutma-sistemi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -6914,7 +7451,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "COOLER MASTER MASTERLIQUID CORE NEX ML360 3x120mm ARGB SIVI SOĞUTMA SİSTEMİ",
         "url": "https://www.vatanbilgisayar.com/cooler-master-masterliquid-core-nex-ml360-3x120mm-argb-sivi-sogutma-sistemi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -6946,7 +7482,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI MAG CORELIQUID A13 240 2x120mm ARGB FANLI SIVI SOĞUTMA SİSTEMİ",
         "url": "https://www.vatanbilgisayar.com/msi-mag-coreliquid-a13-240-2x120mm-argb-fanli-sivi-sogutma-sistemi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6978,7 +7513,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "POWER BOOST CIRCLE SİYAH LGA1700/AM5 3x120mm Rainbow Fanlı 360mm Sıvı Soğutma",
         "url": "https://www.vatanbilgisayar.com/powerboost-circle-siyah-lga1700-am5-3x120mm-rainbow-fanli-360mm-sivi-sogutma.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -6989,7 +7523,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "POWER BOOST CIRCLE SİYAH LGA1700/AM5 2x120mm Rainbow Fanlı 240mm Sıvı Soğutma",
         "url": "https://www.vatanbilgisayar.com/powerboost-circle-siyah-lga1700-am5-2x120mm-rainbow-fanli-240mm-sivi-sogutma.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -7021,7 +7554,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS PRIME LC 360 ARGB 360mm INTEL/AMD Uyumlu Sıvı Soğutucu",
         "url": "https://www.vatanbilgisayar.com/asus-prime-lc-360-argb-360mm-intel-amd-uyumlu-sivi-sogutucu.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7053,7 +7585,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS 27\" TUF GAMING VG27AQE5A 0.3Ms 165Hz QHD IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/asus-27-tuf-gaming-vg27aqe5a-0-3ms-165hz-qhd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7085,7 +7616,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 23,8'' MAG 242F 0.5Ms(GTG) 200Hz FHD IPS GAMING MONİTÖR",
         "url": "https://www.vatanbilgisayar.com/msi-23-8-mag-242f-0-5ms-gtg-200hz-fhd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7096,7 +7626,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 27'' MAG 276CF E20 0.5Ms(GTG) 200Hz FHD CURVED GAMING MONİTÖR",
         "url": "https://www.vatanbilgisayar.com/msi-mag-276cf-e20-fhd-27-200hz-0-5-ms-gtg-curved-freesync-premium-oyuncu-monitoru.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -7106,7 +7635,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 27'' MAG 272F 0.5Ms(GTG) 200Hz FHD IPS GAMING MONİTÖR",
         "url": "https://www.vatanbilgisayar.com/msi-mag272f-fhd-27-200hz-0-5-ms-gtg-oyuncu-monitoru.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -7137,7 +7665,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LG 27\" 27G411A-B 1Ms 144Hz FULL HD IPS GAMING MONİTÖR",
         "url": "https://www.vatanbilgisayar.com/lg-27-27g411a-b-1ms-144hz-full-hd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7169,7 +7696,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LG 27\" ULTRAGEAR 27G610A-B 1Ms 200Hz QHD IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/lg-27-ultragear-27g610a-b-1ms-200hz-qhd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7201,7 +7727,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS 23,8\" TUF GAMING VG249QM5F 0.3Ms 260Hz FULL HD IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/asus-23-8-tuf-gaming-vg249qm5f-0-3ms-260hz-full-hd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7212,7 +7737,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "ASUS 23,8\" TUF GAMING VG249Q5R 0.3Ms 200Hz FULL HD IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/asus-23-8-tuf-gaming-vg249q5r-0-3ms-200hz-full-hd-ips-gaming-monitor.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -7243,7 +7767,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "FAZEON 23.8\" X24F182S 0.5Ms 180Hz FHD IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/fazeon-23-8-x24f182s-1ms-180hz-fhd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7275,7 +7798,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "SAMSUNG 43\" LS43FM700UUXUF 4Ms 60Hz 4K SMART MONITOR",
         "url": "https://www.vatanbilgisayar.com/samsung-43-ls43fm700uuxuf-4ms-60hz-4k-smart-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7307,7 +7829,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "SAMSUNG 32\" ODYSSEY G5 1Ms 180Hz 2K IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/samsung-32-odyssey-g5-1ms-180hz-2k-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7318,7 +7839,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "SAMSUNG 27\" ODYSSEY G5 1Ms 200Hz 2K IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/samsung-27-odyssey-g5-1ms-200hz-2k-ips-gaming-monitor.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -7349,7 +7869,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LG 27\" ULTRAGEAR G5 1Ms 300Hz FHD IPS OYUNCU MONİTÖRÜ",
         "url": "https://www.vatanbilgisayar.com/lg-27-ultragear-g5-1ms-300hz-fhd-ips-oyuncu-monitoru.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7381,7 +7900,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "SAMSUNG 24\" ODYSSEY G3 LS24DG302EUXUF 1Ms 180Hz FULL HD GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/samsung-24-odyssey-g3-1ms-180hz-full-hd-freesync-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7413,7 +7931,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LENOVO 23.8\" L24-4C 1Ms(MPRT) 144Hz FULL HD MONITOR",
         "url": "https://www.vatanbilgisayar.com/lenovo-23-8-l24-4c-1ms-mprt-144hz-full-hd-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7445,7 +7962,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MSI 15.6'' PRO MP165 E6 4Ms 60Hz FHD IPS TAŞINABİLİR MONİTÖR",
         "url": "https://www.vatanbilgisayar.com/msi-15-6-pro-mp165-e6-4ms-60hz-fhd-ips-tasinabilir-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7477,7 +7993,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LG 23,8\" 24G411A-B 1Ms 144Hz FULL HD IPS GAMİNG MONİTÖR",
         "url": "https://www.vatanbilgisayar.com/lg-23-8-24g411a-b-1ms-144hz-full-hd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7509,7 +8024,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LENOVO 27\" LEGION 27-10 0.5Ms 240Hz FULL HD IPS GAMING MONITOR",
         "url": "https://www.vatanbilgisayar.com/lenovo-27-legion-27-10-0-5ms-240hz-full-hd-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7542,7 +8056,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH MK295 SESSİZ KABLOSUZ KLAVYE MOUSE SET",
         "url": "https://www.vatanbilgisayar.com/logitech-mk295-kablosuz-klavye-mouse-seti-siyah.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7553,7 +8066,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH MK295 SESSİZ KABLOSUZ KLAVYE MOUSE SET-BEYAZ",
         "url": "https://www.vatanbilgisayar.com/logitech-mk295-kablosuz-klavye-mouse-seti-beyaz.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -7563,7 +8075,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH MK345 KABLOSUZ KLAVYE MOUSE SET",
         "url": "https://www.vatanbilgisayar.com/logitech-mk345-wireless-desktop.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -7595,7 +8106,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH MK235 KABLOSUZ KLAVYE MOUSE SET-GRİ",
         "url": "https://www.vatanbilgisayar.com/logitech-wireless-desktop-mk235.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7628,7 +8138,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH MK120 KABLOLU KLAVYE MOUSE SET",
         "url": "https://www.vatanbilgisayar.com/logitech-mk120-desktop.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7661,7 +8170,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "STEELSERIES APEX 3 TKL TÜRKÇE GAMING KLAVYE - BEYAZ",
         "url": "https://www.vatanbilgisayar.com/steelseries-apex-3-tkl-turkce-gaming-klavye-beyaz.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7694,7 +8202,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH MK250 KABLOSUZ KLAVYE MOUSE SET-GRAFIT",
         "url": "https://www.vatanbilgisayar.com/logitech-mk250-kablosuz-klavye-mouse-set-grafit.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7727,7 +8234,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IK-274FU KABLOLU F KLAVYE",
         "url": "https://www.vatanbilgisayar.com/inca-ik-274fu-multimedia-klavye-f-usb.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7760,7 +8266,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LENOVO KB331U MULTI DEVICE KABLOSUZ KLAVYE",
         "url": "https://www.vatanbilgisayar.com/lenovo-zg38c05807-multi-device-kablosuz-klavye.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7793,7 +8298,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "RAZER ORNATA V3 X TR GAMING KLAVYE",
         "url": "https://www.vatanbilgisayar.com/razer-ornata-v3-x-turkce-klavye.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7826,7 +8330,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IKG-460IX PRO EMPOUSA MANYETİK WHITE SWITCH SOFTWARE GAMING KLAVYE",
         "url": "https://www.vatanbilgisayar.com/inca-ikg-460ix-pro-empousa-white-switch-software-mekanik-gaming-klavye.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7859,7 +8362,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IKG-448 RAINBOW EFECT MEKANİK HİSLİ GAMING KLAVYE & MOUSE SET",
         "url": "https://www.vatanbilgisayar.com/inca-ikg-448-rainbow-efect-mekanik-hisli-gaming-klavye-mouse-set.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7892,7 +8394,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH G316 X 98 TACTILE KABLOLU TÜRKÇE OYUNCU KLAVYESİ - SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-g316-x-98-tactile-kablolu-turkce-oyuncu-klavyesi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7925,7 +8426,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "STEELSERIES APEX 3 TKL TR RGB GAMING KLAVYE",
         "url": "https://www.vatanbilgisayar.com/steelseries-apex-3-tkl-turkce-rgb-gaming-klavye.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7958,7 +8458,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IKG-457 EMPOUSA HOT SWAP RED SWITCH RGB KABLOLU MAKRO MEKANIK GAMING KLAVYE-BEYAZ",
         "url": "https://www.vatanbilgisayar.com/inca-ikg-457-empousa-red-switch-rgb-kablolu-mekanik-gaming-klavye-beyaz.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -7969,7 +8468,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IKG-455 EMPOUSA GASKET HOT SWAP POSH TRİ-MODE MAKRO RGB MEKANIK GAMING KLAVYE-BEYAZ",
         "url": "https://www.vatanbilgisayar.com/inca-ikg-455-empousa-gasket-gray-switch-rgb-mekanik-gaming-klavye-beyaz.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8001,7 +8499,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IBK-572BT BLUETOOTH ŞARJ EDİLEBİLİR KABLOSUZ KLAVYE MOUSE SET",
         "url": "https://www.vatanbilgisayar.com/inca-ibk-572bt-dual-mod-bluetooth-2-4g-sarj-edilebilir-klavye-mouse-set.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8034,7 +8531,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IWS-537 KABLOSUZ KLAVYE MOUSE SET",
         "url": "https://www.vatanbilgisayar.com/inca-iws-537-kablosuz-klavye-mouse-set.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8067,7 +8563,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M185 KABLOSUZ MOUSE-GRİ",
         "url": "https://www.vatanbilgisayar.com/logitech-m185-nano-wireless-optical-nb-mouse-swift-grey-.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8100,7 +8595,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M330 SILENT KABLOSUZ MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-m330-silent-black-mouse.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8111,7 +8605,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M220 SILENT KABLOSUZ MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-m220-slient-mouse-charcoal.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -8121,7 +8614,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M171 KABLOSUZ MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-m171-wireless-mouse-siyah.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8153,7 +8645,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M196 GRAPHIT MOUSE + NERO NOTEBOOK SIRT CANTASI",
         "url": "https://www.vatanbilgisayar.com/logitech-m196-graphit-mouse-nero-notebook-sirt-cantasi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8164,7 +8655,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M240 GRAPHIT MOUSE + NOMAD NOTEBOOK SIRT CANTASI",
         "url": "https://www.vatanbilgisayar.com/logitech-m240-graphit-mouse-nomad-notebook-sirt-cantasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -8174,7 +8664,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M196 ROSE MOUSE + NERO NOTEBOOK SIRT CANTASI",
         "url": "https://www.vatanbilgisayar.com/logitech-m196-rose-mouse-nero-notebook-sirt-cantasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -8184,7 +8673,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M196 BEYAZ MOUSE + NERO NOTEBOOK SIRT CANTASI",
         "url": "https://www.vatanbilgisayar.com/logitech-m196-beyaz-mouse-nero-notebook-sirt-cantasi.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8216,7 +8704,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH M240 SILENT KABLOSUZ MOUSE-GRAFIT",
         "url": "https://www.vatanbilgisayar.com/logitech-m240-sessiz-kablosuz-mouse-grafit.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8249,7 +8736,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH SIGNATURE M650 BÜYÜK BOY (SAĞ EL İÇİN) SİLENT KABLOSUZ MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-m650-l-signature-kablosuz-tam-boyutlu-mouse-siyah.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8281,7 +8767,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH G203 LIGHTSYNC 8000 DPI RGB KABLOLU GAMING MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-g203-lightsync-kablolu-oyuncu-mouse-siyah.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8292,7 +8777,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH G502 HERO LIGHTSYNC 25600 DPI KABLOLU GAMING MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/logitech-g502-hero-gaming-mouse.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8324,7 +8808,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IWM-331RS SILENT KABLOSUZ MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/inca-iwm-331rs-silent-wireless-mouse.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8357,7 +8840,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "STEELSERIES RIVAL 3 GEN 2 KABLOSUZ GAMING MOUSE-SIYAH",
         "url": "https://www.vatanbilgisayar.com/steelseries-rival-3-gen-2-18000-dpi-gaming-mouse-siyah.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8389,7 +8871,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "STEELSERIES RIVAL 3 GEN 2 8500 DPI GAMING MOUSE-SİYAH",
         "url": "https://www.vatanbilgisayar.com/steelseries-rival-3-gen-2-8500-dpi-gaming-mouse.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8422,7 +8903,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH PEBBLE 2 M350S BLUETOOTH MOUSE-GRAFIT",
         "url": "https://www.vatanbilgisayar.com/logitech-pebble-mouse-2-m350s-bluetooth-mouse-grafit.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8454,7 +8934,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "INCA IMG-329MX EMPOUSA 12.000 DPI BLUETOOTH GAMING MOUSE",
         "url": "https://www.vatanbilgisayar.com/inca-img-329mx-empousa-12000-dpi-bluetooth-gaming-mouse.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8487,7 +8966,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "LOGITECH G402 HYPERION FURY OYUNCU MOUSE+MOUSEPAD 45X40 CM KİT",
         "url": "https://www.vatanbilgisayar.com/logitech-g402-hyperion-fury-oyuncu-mouse-mousepad-45x40-cm-kit.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8519,7 +8997,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Asus Vivobook Go 15 Ryzen 5 40-8Gb-256Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/asus-vivobook-go-15-4-nesil-ryzen-5-40-8gb-256gb-ssd-15-6inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8530,7 +9007,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Asus Vivobook Go 15 Ryzen 5 40-8Gb-512Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/asus-vivobook-go-15-7-nesil-ryzen-5-7520u-8gb-512gb-ssd-15-6inc-w11-156451.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8561,7 +9037,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lenovo Ideapad Slim 3 3.Nesil Core 3 304-8Gb-512Gb Ssd-15.3inc-W11",
         "url": "https://www.vatanbilgisayar.com/lenovo-ideapad-slim-3-3-nesil-core-3-304-8gb-512gb-ssd-15-3inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8572,7 +9047,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lenovo Ideapad Slim 3 13.Nesil Core i7 13620H-16Gb-512Gb Ssd-15.3inc-W11",
         "url": "https://www.vatanbilgisayar.com/lenovo-ideapad-slim-3-13-nesil-core-i7-13620h-16gb-512gb-ssd-15-3inc-w11-160508.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8603,7 +9077,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lenovo Ideapad Slim 3 13.Nesil Core i5 13420H-16Gb-512Gb Ssd-16inc-W11",
         "url": "https://www.vatanbilgisayar.com/lenovo-ideapad-slim-3-13-nesil-core-i5-13420h-16gb-512gb-ssd-16inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8635,7 +9108,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Asus Vivobook 15 3.Nesil Core 5 315-16Gb-512Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/asus-vivobook-15-1-nesil-core-5-315-16gb-512gb-ssd-15-6inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8646,7 +9118,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Asus Vivobook 15 1.Nesil Core 5 120U-8Gb-512Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/asus-vivobook-15-1-nesil-core-5-120u-8gb-512gb-ssd-15-6inc-w11-155220.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8677,7 +9148,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Casper Nirvana S100 13.Nesil Core i7 13620H-16Gb-1Tb Ssd-16inc-W11",
         "url": "https://www.vatanbilgisayar.com/casper-nirvana-s100-13-nesil-core-i7-13620h-32gb-1tb-ssd-16inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8688,7 +9158,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Casper Nirvana S100 13.Nesil Core i5 13420H-16Gb-500Gb Ssd-16inc-W11",
         "url": "https://www.vatanbilgisayar.com/casper-nirvana-s100-13-nesil-core-i5-13420h-16gb-500gb-ssd-16inc-w11.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       },
@@ -8698,7 +9167,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Casper Nirvana X650 13.Nesil Core i7 13620H-16Gb-500Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/casper-nirvana-x650-13-nesil-core-i7-13620h-16gb-500gb-ssd-15-6inc-w11.html",
         "updatedAt": "2026-12-21T13:15:14+03:00"
       }
@@ -8729,7 +9197,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MacBook Air MDHH4TU/A M5 16Gb-512Gb Ssd-Liquid Retina-13.6inc-Gök Mavisi",
         "url": "https://www.vatanbilgisayar.com/macbook-air-mdhh4tu-a-m5-16gb-512gb-ssd-liquid-retina-13-6inc-gok-mavisi.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8761,7 +9228,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Casper Excalibur 2.Nesil Core 7 230H-RTX3050 6Gb-16Gb-500Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/casper-excalibur-2-nesil-core-7-230h-rtx3050-8gb-16gb-500gb-ssd-15-6inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8793,7 +9259,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "MacBook Neo MHFC4TU/A A18 Pro 8Gb-512Gb Ssd-Liquid Retina ekran-13inc-Gümüş",
         "url": "https://www.vatanbilgisayar.com/macbook-neo-mhfc4tu-a-a18-pro-8gb-512gb-ssd-13inc-indigo.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8825,7 +9290,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lenovo LOQ 13.Nesil Core i7 13645HX-RTX5060 8Gb-16Gb-1Tb Ssd-15.6-W11",
         "url": "https://www.vatanbilgisayar.com/lenovo-loq-13-nesil-core-i7-13645hx-rtx5060-8gb-16gb-1tb-ssd-15-6-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8857,7 +9321,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Acer Aspire Go 16 1.Nesil Core 5 120U-8Gb-512Gb Ssd-16inc-W11",
         "url": "https://www.vatanbilgisayar.com/acer-aspire-go-16-1-nesil-core-5-120u-8gb-512gb-ssd-16inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8889,7 +9352,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Asus Tuf Gaming A16 2.Nesil Ryzen 7 260-RTX5050 8Gb-16Gb-512Gb-16inc-W11",
         "url": "https://www.vatanbilgisayar.com/asus-tuf-gaming-a16-2-nesil-ryzen-7-260-rtx5050-8gb-16gb-512gb-16inc-w11-160600.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8921,7 +9383,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Lenovo LOQ Essential 13.Nesil Core i7 13650HX-RTX5050 8Gb-16Gb-512Gb Ssd-15.6-W1",
         "url": "https://www.vatanbilgisayar.com/lenovo-loq-essential-13-nesil-core-i7-13650hx-rtx5050-8gb-16gb-512gb-ssd-15-6-w1.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"
@@ -8953,7 +9414,6 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
-        "variantTitle": "Casper Nirvana X600 7. Nesil Ryzen 5 7430U-8Gb-480Gb Ssd-15.6inc-W11",
         "url": "https://www.vatanbilgisayar.com/casper-nirvana-x600-7-nesil-ryzen-5-7430u-8gb-500gb-ssd-15-6inc-w11.html",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T13:15:14+03:00"

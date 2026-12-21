@@ -24,11 +24,11 @@
       { "date": "21 Ara", "minPrice": 12799 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 12799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4060+Ventus+2X&post_type=product", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
-      { "store": "İncehesap", "price": 13199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/rtx-4060-ventus/", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 12799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/urun/669701/msi-geforce-rtx-4060-ventus-2x-black-8g-8gb-gddr6-128-bit-dlss-3-ekran-karti/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "İncehesap", "price": 13199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/msi-geforce-rtx-4060-ventus-2x-black-8g-oc-gddr6-128bit-dx12-dlss-3-gaming-ekran-karti-fiyati-64836/", "updatedAt": "2026-12-21T09:15:00+03:00" },
       { "store": "Hepsiburada", "price": 13599, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+RTX+4060+Ventus+2X", "updatedAt": "2026-12-21T09:00:00+03:00" },
       { "store": "Amazon TR", "price": 13849, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+RTX+4060+Ventus+2X", "updatedAt": "2026-12-21T08:45:00+03:00" },
-      { "store": "İtopya", "price": 14199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/ekran-karti_k11", "updatedAt": "2026-12-21T08:30:00+03:00" }
+      { "store": "İtopya", "price": 14199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/msi-geforce-rtx-4060-ventus-2x-black-8gb-oc-gddr6-128-bit-ekran-karti_u23701", "updatedAt": "2026-12-21T08:30:00+03:00" }
     ]
   },
   {
@@ -56,8 +56,8 @@
       { "date": "21 Ara", "minPrice": 17699 }
     ],
     "offers": [
-      { "store": "Sinerji", "price": 17699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=RX+7700+XT", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
-      { "store": "Tebilon", "price": 18199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.tebilon.com/ekran-karti/", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Tebilon", "price": 17699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.tebilon.com/asus-dual-radeon-rx-7700-xt-oc-edition-12gb-gddr6-192bit-amd-fsr-ekran-karti/", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Sinerji", "price": 18199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=RX+7700+XT", "updatedAt": "2026-12-21T09:10:00+03:00" },
       { "store": "Hepsiburada", "price": 18999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Sapphire+RX+7700+XT+Pulse", "updatedAt": "2026-12-21T09:00:00+03:00" },
       { "store": "Amazon TR", "price": 19490, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Sapphire+RX+7700+XT+Pulse", "updatedAt": "2026-12-21T08:50:00+03:00" }
     ]
@@ -87,9 +87,9 @@
       { "date": "21 Ara", "minPrice": 26299 }
     ],
     "offers": [
-      { "store": "İncehesap", "price": 26299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/rtx-4070-super/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "İncehesap", "price": 26299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/asus-dual-geforce-rtx-4070-super-evo-12gb-fiyati-66675/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
       { "store": "Gaming.Gen.TR", "price": 26899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4070+SUPER+Dual&post_type=product", "updatedAt": "2026-12-21T09:10:00+03:00" },
-      { "store": "Vatan Bilgisayar", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/rtx%204070%20super/", "updatedAt": "2026-12-21T08:40:00+03:00" }
+      { "store": "Vatan Bilgisayar", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/asus-dual-geforce-rtx-4070-super-evo-12gb-gddr6x-192bit-dlss-3-ekran-karti.html", "updatedAt": "2026-12-21T08:40:00+03:00" }
     ]
   },
   {
@@ -118,8 +118,8 @@
       { "date": "21 Ara", "minPrice": 5899 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 5899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=Ryzen+5+7500F&post_type=product", "badge": "F/P Kralı", "updatedAt": "2026-12-21T09:45:00+03:00" },
-      { "store": "Sinerji", "price": 6049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=7500F", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Sinerji", "price": 5899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/amd-ryzen-5-7500f-370-ghz-6-cekirdek-38mb-am5-5nm-islemci-trayfansiz-p-55077", "badge": "F/P Kralı", "updatedAt": "2026-12-21T09:45:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 6049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=Ryzen+5+7500F&post_type=product", "updatedAt": "2026-12-21T09:20:00+03:00" },
       { "store": "Hepsiburada", "price": 6299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Ryzen+5+7500F", "updatedAt": "2026-12-21T09:05:00+03:00" },
       { "store": "Trendyol", "price": 6389, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Ryzen+5+7500F", "updatedAt": "2026-12-21T08:50:00+03:00" }
     ]
@@ -150,9 +150,9 @@
       { "date": "21 Ara", "minPrice": 16499 }
     ],
     "offers": [
-      { "store": "Amazon TR", "price": 16499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Ryzen+7+7800X3D", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
-      { "store": "İtopya", "price": 16999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/islemci_k8", "updatedAt": "2026-12-21T09:15:00+03:00" },
-      { "store": "İncehesap", "price": 17299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/7800x3d/", "updatedAt": "2026-12-21T09:00:00+03:00" }
+      { "store": "İtopya", "price": 16499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/amd-ryzen-7-7800x3d-42ghz-96mb-onbellek-8-cekirdek-am5-5nm-tray-islemci_u24307", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
+      { "store": "İncehesap", "price": 16999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "Amazon TR", "price": 17299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Ryzen+7+7800X3D", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
   {
@@ -181,7 +181,7 @@
       { "date": "21 Ara", "minPrice": 6849 }
     ],
     "offers": [
-      { "store": "Hepsiburada", "price": 6849, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=i5+14400F", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "Hepsiburada", "price": 6849, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/intel-core-i5-14400f-2-50ghz-10-cekirdek-20mb-tray-pm-HBC0000T91M7L", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
       { "store": "Amazon TR", "price": 6999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=i5+14400F", "updatedAt": "2026-12-21T09:10:00+03:00" },
       { "store": "Vatan Bilgisayar", "price": 7299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/14400f/", "updatedAt": "2026-12-21T08:40:00+03:00" }
     ]
@@ -211,9 +211,9 @@
       { "date": "21 Ara", "minPrice": 4699 }
     ],
     "offers": [
-      { "store": "Amazon TR", "price": 4699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+PRO+B650M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
-      { "store": "Hepsiburada", "price": 4899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+PRO+B650M-P", "updatedAt": "2026-12-21T09:15:00+03:00" },
-      { "store": "İncehesap", "price": 5049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/pro-b650m-p/", "updatedAt": "2026-12-21T08:55:00+03:00" }
+      { "store": "Hepsiburada", "price": 4699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/msi-mb-pro-b650m-p-am5-ddr5-6000mhz-oc-hdmi-dp-vga-2x-m-2-usb3-2-2-5g-lan-matx-pm-HBC00004QN1W3", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "İncehesap", "price": 4899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/msi-pro-b650m-p-amd-b650-am5-soket-ddr5-6000oc-mhz-matx-anakart-fiyati-65935/", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "Amazon TR", "price": 5049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+PRO+B650M-P", "updatedAt": "2026-12-21T08:55:00+03:00" }
     ]
   },
   {
@@ -241,8 +241,8 @@
       { "date": "21 Ara", "minPrice": 4449 }
     ],
     "offers": [
-      { "store": "Sinerji", "price": 4449, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=PRO+B760M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:10:00+03:00" },
-      { "store": "Hepsiburada", "price": 4690, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+PRO+B760M-P", "updatedAt": "2026-12-21T09:00:00+03:00" }
+      { "store": "Sinerji", "price": 4449, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/msi-pro-b760m-p-6800mhzoc-m2-1700p-matx-ddr5-anakart-p-46726", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Hepsiburada", "price": 4690, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/msi-pro-b760m-p-soket-1700-ddr5-6800-oc-pci-e-m-2-usb3-2-p-HBCV000045YVOT", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
   {
@@ -270,9 +270,9 @@
       { "date": "21 Ara", "minPrice": 3899 }
     ],
     "offers": [
-      { "store": "Amazon TR", "price": 3899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+Fury+Beast+32GB+6000+CL30", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
-      { "store": "İncehesap", "price": 4149, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/kingston-fury-32gb-ddr5/", "updatedAt": "2026-12-21T09:20:00+03:00" },
-      { "store": "Trendyol", "price": 4290, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Kingston+Fury+32GB+DDR5+6000", "updatedAt": "2026-12-21T09:00:00+03:00" }
+      { "store": "İncehesap", "price": 3899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/kingston-beast-kf560c30bbek2-32tr-32gb-2x16-ddr5-6000mhz-cl30-siyah-gaming-ram-fiyati-86231/", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Trendyol", "price": 4149, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/kingston/beast-kf560c30bbek2-32tr-32gb-2x16gb-ddr5-6000mhz-cl30-masaustu-bellek-p-870751878", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Amazon TR", "price": 4290, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+Fury+Beast+32GB+6000+CL30", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
   {
@@ -299,9 +299,9 @@
       { "date": "21 Ara", "minPrice": 2099 }
     ],
     "offers": [
-      { "store": "Hepsiburada", "price": 2099, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Kingston+NV3+1TB", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
+      { "store": "Hepsiburada", "price": 2099, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/kingston-snv3s-1000g-6000-4000mb-s-1tb-2280-nvme-ssd-pm-HBC00006TCEUL", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
       { "store": "Amazon TR", "price": 2189, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+NV3+1TB", "updatedAt": "2026-12-21T09:15:00+03:00" },
-      { "store": "İtopya", "price": 2299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/ssd_k23", "updatedAt": "2026-12-21T08:45:00+03:00" }
+      { "store": "İtopya", "price": 2299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/kingston-1tb-nv3-gen4-nvme-m2-ssd-6000mb-okuma-4000mb-yazma_u26550", "updatedAt": "2026-12-21T08:45:00+03:00" }
     ]
   },
   {
@@ -329,8 +329,8 @@
       { "date": "21 Ara", "minPrice": 2049 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 2049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=FSP+Hyper+650W&post_type=product", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
-      { "store": "Sinerji", "price": 2190, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=FSP+Hyper+650W", "updatedAt": "2026-12-21T09:05:00+03:00" }
+      { "store": "Gaming.Gen.TR", "price": 2049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/urun/203920/fsp-hyper-pro-h3-650-650w-80-bronze-bulk-guc-kaynagi/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Sinerji", "price": 2190, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/fsp-650w-hyper-80-pro-650w-80-bronze-guc-kaynagi-p-57274", "updatedAt": "2026-12-21T09:05:00+03:00" }
     ]
   },
   {
@@ -386,7 +386,7 @@
       { "date": "21 Ara", "minPrice": 7899 }
     ],
     "offers": [
-      { "store": "Hepsiburada", "price": 7899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+G274QPF+E2", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "Hepsiburada", "price": 7899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/msi-27-g274qpf-e2-2560x1440-wqhd-16-9-flat-rapid-ips-180hz-1ms-adaptive-sync-pivot-gaming-monitor-pm-HBC0000EIC0LN", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
       { "store": "Amazon TR", "price": 8199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+G274QPF+E2", "updatedAt": "2026-12-21T09:15:00+03:00" },
       { "store": "Vatan Bilgisayar", "price": 8599, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/G274QPF/", "updatedAt": "2026-12-21T08:50:00+03:00" }
     ]
@@ -415,7 +415,7 @@
       { "date": "21 Ara", "minPrice": 35999 }
     ],
     "offers": [
-      { "store": "Hepsiburada", "price": 35999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Lenovo+LOQ+RTX+4060", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Hepsiburada", "price": 35999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/lenovo-loq-15arp9-ai-amd-ryzen-7-7435hs-24-gb-ram-ddr5-1-tb-ssd-ssd-rtx4060-8gddr6-15-6-ips-144hz-fhd-freedos-83jc00fjtr-241c-dizustu-bilgisayar-yapay-zeka-destekli-canta-pm-HBC00008CZLEP", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
       { "store": "Amazon TR", "price": 36999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Lenovo+LOQ+RTX+4060", "updatedAt": "2026-12-21T09:20:00+03:00" },
       { "store": "Trendyol", "price": 37799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Lenovo+LOQ+RTX+4060", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
@@ -444,9 +444,9 @@
       { "date": "21 Ara", "minPrice": 27999 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/kategori/hazir-sistemler/", "badge": "Parçadan Ucuz", "updatedAt": "2026-12-21T09:45:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/urun/330122/gaming-7500f-amd-ryzen-5-7500f-mpk-asus-dual-geforce-rtx-4060-v2-bulk-oc-8gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/", "badge": "Parçadan Ucuz", "updatedAt": "2026-12-21T09:45:00+03:00" },
       { "store": "İncehesap", "price": 28999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/hazir-sistemler-fiyatlari/", "updatedAt": "2026-12-21T09:20:00+03:00" },
-      { "store": "İtopya", "price": 29499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/hazir-sistemler_k16", "updatedAt": "2026-12-21T09:00:00+03:00" }
+      { "store": "İtopya", "price": 29499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/planet-rapid_h24897", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
   {
@@ -473,8 +473,8 @@
       { "date": "21 Ara", "minPrice": 43999 }
     ],
     "offers": [
-      { "store": "Sinerji", "price": 43999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/hazir-sistemler-c-2040", "badge": "Parçadan Ucuz", "updatedAt": "2026-12-21T09:40:00+03:00" },
-      { "store": "Gaming.Gen.TR", "price": 44999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/kategori/hazir-sistemler/", "updatedAt": "2026-12-21T09:15:00+03:00" }
+      { "store": "Sinerji", "price": 43999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/sinerji-p-ryzen-5-7500f-32gb-1tb-nvme-m2-ssd-asus-geforce-dual-oc-12gb-rtx4070-super-oyun-bilgisayari-p-50728", "badge": "Parçadan Ucuz", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 44999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/urun/416359/gaming-4070superv1-amd-ryzen-5-7500f-mpk-asus-dual-geforce-rtx-4070-super-oc-12gb-16gb-ram-500gb-m-2-ssd-gaming-sistem-tavsiyesi/", "updatedAt": "2026-12-21T09:15:00+03:00" }
     ]
   }
 ]

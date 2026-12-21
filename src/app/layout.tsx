@@ -39,13 +39,13 @@ export default function RootLayout({
     <html lang="tr">
       <body className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
         <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
-          <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-            <Link href="/" className="flex items-center gap-2.5 group">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-slate-950 shadow-lg shadow-emerald-500/20 transition-transform group-hover:scale-105">
+          <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 lg:gap-10 px-4 py-4 sm:px-6 lg:px-8">
+            <Link href="/" className="flex shrink-0 items-center gap-3.5 group">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-slate-950 shadow-lg shadow-emerald-500/20 transition-transform group-hover:scale-105">
                 <Cpu className="h-5 w-5 stroke-[2.4]" />
               </div>
-              <div className="leading-tight">
-                <span className="text-lg font-extrabold tracking-tight text-white">
+              <div className="space-y-0.5 leading-tight">
+                <span className="block text-lg font-extrabold tracking-tight text-white">
                   F/P <span className="text-emerald-400">Avcısı</span>
                 </span>
                 <span className="block text-[11px] font-medium text-slate-400">
@@ -54,7 +54,7 @@ export default function RootLayout({
               </div>
             </Link>
 
-            <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+            <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
               <Link href="/#firsatlar" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
                 <Flame className="h-4 w-4 text-amber-400" />
                 Günün Fırsatları
@@ -68,7 +68,7 @@ export default function RootLayout({
               </Link>
             </nav>
 
-            <div className="flex items-center gap-2.5">
+            <div className="flex shrink-0 items-center gap-3">
               <Link
                 href="/pc-topla/"
                 className="md:hidden inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-500/60"
@@ -78,7 +78,7 @@ export default function RootLayout({
               </Link>
               <a
                 href="#telegram-bot"
-                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-3.5 py-2 text-xs sm:text-sm font-bold text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-4 py-2 text-xs sm:text-sm font-bold text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400 transition-colors"
               >
                 <Send className="h-3.5 w-3.5" />
                 <span>Fırsat Alarmı</span>

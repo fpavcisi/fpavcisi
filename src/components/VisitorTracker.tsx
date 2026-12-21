@@ -5,9 +5,14 @@ import { claim24HourAction, isLikelyBot } from '@/lib/antiBot';
 
 const NAMESPACE = 'fpavcisi.com';
 const API_BASE = 'https://abacus.jasoncameron.dev';
+const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+
+function getTrDate(offsetDays = 0, base = new Date()) {
+  return new Date(base.getTime() + 3 * 60 * 60 * 1000 + offsetDays * 86400000);
+}
 
 export function getVisitorBucketKeys(now = new Date()) {
-  const tr = new Date(now.getTime() + 3 * 60 * 60 * 1000);
+  const tr = getTrDate(0, now);
   const y = tr.getUTCFullYear();
   const m = String(tr.getUTCMonth() + 1).padStart(2, '0');
   const d = String(tr.getUTCDate()).padStart(2, '0');
@@ -17,9 +22,23 @@ export function getVisitorBucketKeys(now = new Date()) {
   return {
     liveKey: `live-${y}${m}${d}-${h}${min5}`,
     dayKey: `day-${y}${m}${d}`,
+    monthKey: `month-${y}${m}`,
     totalKey: 'total-visits',
     clicksKey: 'store-clicks',
   };
+}
+
+export function getLast7DayBuckets(now = new Date()) {
+  const list: { key: string; label: string }[] = [];
+  for (let i = -6; i <= 0; i++) {
+    const tr = getTrDate(i, now);
+    const y = tr.getUTCFullYear();
+    const m = String(tr.getUTCMonth() + 1).padStart(2, '0');
+    const d = String(tr.getUTCDate()).padStart(2, '0');
+    const label = i === 0 ? 'Bugün' : `${d} ${TR_MONTHS[tr.getUTCMonth()]}`;
+    list.push({ key: `day-${y}${m}${d}`, label });
+  }
+  return list;
 }
 
 export async function fetchAbacusValue(key: string): Promise<number> {
@@ -57,7 +76,7 @@ export function VisitorTracker() {
       counted = true;
       cleanup();
 
-      const { liveKey, dayKey, totalKey } = getVisitorBucketKeys();
+      const { liveKey, dayKey, monthKey, totalKey } = getVisitorBucketKeys();
 
       // Şu an sitede (son 5 dk aktif gerçek insan)
       try {
@@ -69,9 +88,10 @@ export function VisitorTracker() {
         // ignore
       }
 
-      // Aynı cihaz 24 saatte en fazla 1 kez günlük/toplam ziyaret olarak sayılır
+      // Aynı cihaz 24 saatte en fazla 1 kez günlük, aylık ve toplam ziyaret olarak sayılır
       if (claim24HourAction('visit')) {
         hitAbacusKey(dayKey);
+        hitAbacusKey(monthKey);
         hitAbacusKey(totalKey);
       }
     };

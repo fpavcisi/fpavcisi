@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import { AffiliateRule, XmlFeedConfig } from '@/data/types';
 import { formatTRY } from '@/lib/catalog';
-import { fetchAbacusValue, getVisitorBucketKeys } from '@/components/VisitorTracker';
+import { fetchAbacusValue, getLast7DayBuckets, getVisitorBucketKeys } from '@/components/VisitorTracker';
 
 export interface CategoryStatRow {
   id: string;
@@ -96,12 +96,15 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
   const [error, setError] = useState('');
   const [activeTab, setActiveTab] = useState<AdminTab>('overview');
 
-  // Canlı ziyaretçi sayıları
+  // Canlı + günlük / haftalık / aylık ziyaretçi sayıları
   const [liveStats, setLiveStats] = useState({
     online: 0,
     today: 0,
+    weekly: 0,
+    monthly: 0,
     total: 0,
     clicks: 0,
+    last7Days: [] as { label: string; count: number }[],
     loading: true,
   });
 
@@ -145,14 +148,26 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     }
 
     const loadLiveCounts = async () => {
-      const { liveKey, dayKey, totalKey, clicksKey } = getVisitorBucketKeys();
-      const [online, today, total, clicks] = await Promise.all([
+      const { liveKey, monthKey, totalKey, clicksKey } = getVisitorBucketKeys();
+      const sevenDays = getLast7DayBuckets();
+
+      const [online, monthRaw, total, clicks, ...dayCounts] = await Promise.all([
         fetchAbacusValue(liveKey),
-        fetchAbacusValue(dayKey),
+        fetchAbacusValue(monthKey),
         fetchAbacusValue(totalKey),
         fetchAbacusValue(clicksKey),
+        ...sevenDays.map((d) => fetchAbacusValue(d.key)),
       ]);
-      setLiveStats({ online, today, total, clicks, loading: false });
+
+      const last7Days = sevenDays.map((d, idx) => ({
+        label: d.label,
+        count: dayCounts[idx] ?? 0,
+      }));
+      const today = last7Days[last7Days.length - 1]?.count ?? 0;
+      const weekly = dayCounts.reduce((sum, n) => sum + (n ?? 0), 0);
+      const monthly = Math.max(monthRaw, weekly);
+
+      setLiveStats({ online, today, weekly, monthly, total, clicks, last7Days, loading: false });
     };
 
     loadLiveCounts();
@@ -500,6 +515,79 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Günlük / Haftalık / Aylık Ziyaretçi İstatistikleri */}
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 space-y-5">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-sm font-extrabold text-white">
+                <BarChart3 className="h-4 w-4 text-sky-400" />
+                Ziyaretçi İstatistikleri (Günlük / Haftalık / Aylık)
+              </div>
+              <span className="text-[11px] text-slate-400">24 saatte 1 tekil cihaz</span>
+            </div>
+
+            <div className="grid grid-cols-3 gap-3">
+              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3.5 sm:p-4">
+                <div className="text-[11px] font-semibold text-emerald-400">Günlük</div>
+                <div className="mt-1 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.today}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-500">Bugün</div>
+              </div>
+
+              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3.5 sm:p-4">
+                <div className="text-[11px] font-semibold text-sky-400">Haftalık</div>
+                <div className="mt-1 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.weekly}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-500">Son 7 gün</div>
+              </div>
+
+              <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3.5 sm:p-4">
+                <div className="text-[11px] font-semibold text-purple-400">Aylık</div>
+                <div className="mt-1 text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                  {liveStats.loading ? '...' : liveStats.monthly}
+                </div>
+                <div className="mt-0.5 text-[10px] text-slate-500">Bu ay</div>
+              </div>
+            </div>
+
+            {/* Son 7 Gün Mini Çubuk Grafiği */}
+            {liveStats.last7Days.length > 0 && (
+              <div>
+                <div className="text-[11px] font-semibold text-slate-400 mb-2.5">
+                  Son 7 Günlük Ziyaretçi Grafiği
+                </div>
+                <div className="flex h-28 items-end justify-between gap-2 px-1">
+                  {(() => {
+                    const maxDay = Math.max(1, ...liveStats.last7Days.map((d) => d.count));
+                    return liveStats.last7Days.map((day, idx) => {
+                      const pct = Math.max(8, Math.round((day.count / maxDay) * 100));
+                      const isToday = idx === liveStats.last7Days.length - 1;
+                      return (
+                        <div key={day.label} className="flex flex-1 flex-col items-center gap-1 h-full justify-end">
+                          <span className="text-[11px] font-bold text-slate-200 tabular-nums">{day.count}</span>
+                          <div className="w-full max-w-[36px] flex-1 flex items-end">
+                            <div
+                              className={`w-full rounded-t-md ${
+                                isToday
+                                  ? 'bg-gradient-to-t from-emerald-600 to-emerald-400'
+                                  : 'bg-gradient-to-t from-sky-700 to-sky-400/80'
+                              }`}
+                              style={{ height: `${pct}%` }}
+                            />
+                          </div>
+                          <span className="text-[10px] font-medium text-slate-400 text-center">
+                            {day.label}
+                          </span>
+                        </div>
+                      );
+                    });
+                  })()}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Compact Catalog Summary */}

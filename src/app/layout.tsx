@@ -205,17 +205,26 @@ export default function RootLayout({
                 </ul>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-white">Şeffaflık</h3>
-                <p className="mt-2 text-xs text-slate-400 leading-relaxed flex items-start gap-2">
-                  <ShieldCheck className="h-4 w-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span>
-                    Fiyatlar bilgilendirme amaçlıdır ve mağazalarda anlık değişebilir. Bazı mağaza bağlantıları satış ortaklığı (affiliate) içerebilir; bu durum size ek maliyet oluşturmaz.
-                  </span>
-                </p>
+                <h3 className="text-sm font-semibold text-white">Kurumsal &amp; Yasal</h3>
+                <ul className="mt-3 space-y-1.5 text-sm text-slate-400">
+                  <li><Link href="/hakkimizda/" className="hover:text-emerald-400">Hakkımızda</Link></li>
+                  <li><Link href="/iletisim/" className="hover:text-emerald-400">İletişim</Link></li>
+                  <li><Link href="/gizlilik-politikasi/" className="hover:text-emerald-400">Gizlilik Politikası (KVKK)</Link></li>
+                  <li><Link href="/cerez-politikasi/" className="hover:text-emerald-400">Çerez Politikası</Link></li>
+                  <li><Link href="/kullanim-kosullari/" className="hover:text-emerald-400">Kullanım Koşulları</Link></li>
+                </ul>
               </div>
             </div>
-            <div className="mt-8 border-t border-slate-800/80 pt-6 text-center text-xs text-slate-500">
-              © {new Date().getFullYear()} fpavcisi.com — Tüm hakları saklıdır.
+            <div className="mt-8 border-t border-slate-800/80 pt-6 space-y-3 text-center">
+              <p className="mx-auto max-w-3xl text-[11px] text-slate-500 leading-relaxed flex items-center justify-center gap-1.5">
+                <ShieldCheck className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+                <span>
+                  Fiyatlar bilgilendirme amaçlıdır ve mağazalarda anlık değişebilir. Bazı mağaza bağlantıları satış ortaklığı (affiliate) içerebilir; bu durum size ek maliyet oluşturmaz.
+                </span>
+              </p>
+              <div className="text-xs text-slate-500">
+                © {new Date().getFullYear()} fpavcisi.com — Tüm hakları saklıdır.
+              </div>
             </div>
           </div>
         </footer>

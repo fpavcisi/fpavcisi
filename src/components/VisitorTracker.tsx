@@ -41,6 +41,35 @@ export function getLast7DayBuckets(now = new Date()) {
   return list;
 }
 
+export function getTodayIsoTr(now = new Date()): string {
+  const tr = getTrDate(0, now);
+  const y = tr.getUTCFullYear();
+  const m = String(tr.getUTCMonth() + 1).padStart(2, '0');
+  const d = String(tr.getUTCDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function getDateRangeBuckets(startIso: string, endIso: string): { key: string; label: string }[] {
+  const start = new Date(`${startIso}T00:00:00Z`);
+  const end = new Date(`${endIso}T00:00:00Z`);
+  if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime()) || start > end) return [];
+
+  const list: { key: string; label: string }[] = [];
+  const cur = new Date(start.getTime());
+  // Tek sorguda en fazla 60 gün
+  while (cur <= end && list.length < 60) {
+    const y = cur.getUTCFullYear();
+    const m = String(cur.getUTCMonth() + 1).padStart(2, '0');
+    const d = String(cur.getUTCDate()).padStart(2, '0');
+    list.push({
+      key: `day-${y}${m}${d}`,
+      label: `${d} ${TR_MONTHS[cur.getUTCMonth()]}`,
+    });
+    cur.setUTCDate(cur.getUTCDate() + 1);
+  }
+  return list;
+}
+
 export async function fetchAbacusValue(key: string): Promise<number> {
   try {
     const res = await fetch(`${API_BASE}/get/${NAMESPACE}/${key}`, { cache: 'no-store' });

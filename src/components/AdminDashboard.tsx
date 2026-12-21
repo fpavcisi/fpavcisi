@@ -5,6 +5,7 @@ import Link from 'next/link';
 import {
   Activity,
   BarChart3,
+  Calendar,
   CheckCircle2,
   ExternalLink,
   FileCode2,
@@ -15,13 +16,20 @@ import {
   PieChart,
   Plus,
   Radio,
+  Search,
   Star,
   Trash2,
   TrendingUp,
 } from 'lucide-react';
 import { AffiliateRule, XmlFeedConfig } from '@/data/types';
 import { formatTRY } from '@/lib/catalog';
-import { fetchAbacusValue, getLast7DayBuckets, getVisitorBucketKeys } from '@/components/VisitorTracker';
+import {
+  fetchAbacusValue,
+  getDateRangeBuckets,
+  getLast7DayBuckets,
+  getTodayIsoTr,
+  getVisitorBucketKeys,
+} from '@/components/VisitorTracker';
 
 export interface CategoryStatRow {
   id: string;
@@ -107,6 +115,39 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     last7Days: [] as { label: string; count: number }[],
     loading: true,
   });
+
+  // Tarih aralığı ziyaretçi sorgusu
+  const [rangeStart, setRangeStart] = useState(() => {
+    const d = new Date();
+    d.setDate(d.getDate() - 6);
+    return getTodayIsoTr(d);
+  });
+  const [rangeEnd, setRangeEnd] = useState(() => getTodayIsoTr());
+  const [rangeResult, setRangeResult] = useState<{
+    loading: boolean;
+    total: number;
+    days: { label: string; count: number }[];
+    error: string;
+  } | null>(null);
+
+  const handleRangeQuery = async (e: FormEvent) => {
+    e.preventDefault();
+    const buckets = getDateRangeBuckets(rangeStart, rangeEnd);
+    if (buckets.length === 0) {
+      setRangeResult({
+        loading: false,
+        total: 0,
+        days: [],
+        error: 'Başlangıç tarihi bitiş tarihinden büyük olamaz.',
+      });
+      return;
+    }
+    setRangeResult({ loading: true, total: 0, days: [], error: '' });
+    const counts = await Promise.all(buckets.map((b) => fetchAbacusValue(b.key)));
+    const days = buckets.map((b, i) => ({ label: b.label, count: counts[i] ?? 0 }));
+    const total = counts.reduce((s, n) => s + (n ?? 0), 0);
+    setRangeResult({ loading: false, total, days, error: '' });
+  };
 
   // XML Mağaza state (sadece Mağaza Adı + XML Linki)
   const [feeds, setFeeds] = useState<XmlFeedConfig[]>(stats.xmlFeeds);
@@ -588,6 +629,74 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 </div>
               </div>
             )}
+
+            {/* Özel Tarih Aralığı Ziyaretçi Sorgulama */}
+            <div className="border-t border-slate-800 pt-4">
+              <div className="flex items-center gap-1.5 text-xs font-bold text-slate-200 mb-3">
+                <Calendar className="h-3.5 w-3.5 text-emerald-400" />
+                Tarih Aralığına Göre Ziyaretçi Sorgula
+              </div>
+
+              <form onSubmit={handleRangeQuery} className="grid gap-2.5 sm:grid-cols-12 items-end">
+                <div className="sm:col-span-4">
+                  <label className="block text-[11px] text-slate-400 mb-1">Başlangıç</label>
+                  <input
+                    type="date"
+                    required
+                    value={rangeStart}
+                    onChange={(e) => setRangeStart(e.target.value)}
+                    className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-base sm:text-xs text-white focus:border-emerald-500 focus:outline-none"
+                  />
+                </div>
+                <div className="sm:col-span-4">
+                  <label className="block text-[11px] text-slate-400 mb-1">Bitiş</label>
+                  <input
+                    type="date"
+                    required
+                    value={rangeEnd}
+                    onChange={(e) => setRangeEnd(e.target.value)}
+                    className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-base sm:text-xs text-white focus:border-emerald-500 focus:outline-none"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  disabled={rangeResult?.loading}
+                  className="sm:col-span-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2.5 sm:py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 disabled:opacity-50"
+                >
+                  <Search className="h-3.5 w-3.5" />
+                  {rangeResult?.loading ? 'Sorgulanıyor...' : 'Tarihi Göster'}
+                </button>
+              </form>
+
+              {rangeResult && !rangeResult.loading && (
+                <div className="mt-3 rounded-xl border border-slate-800 bg-slate-950/70 p-3.5">
+                  {rangeResult.error ? (
+                    <p className="text-xs font-semibold text-rose-400">{rangeResult.error}</p>
+                  ) : (
+                    <div className="space-y-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <span className="text-slate-400">
+                          Seçilen aralık (<strong className="text-slate-200">{rangeResult.days.length} gün</strong>) toplam ziyaretçi:
+                        </span>
+                        <span className="text-lg font-extrabold text-emerald-400 tabular-nums">
+                          {rangeResult.total} kişi
+                        </span>
+                      </div>
+                      <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto">
+                        {rangeResult.days.map((d) => (
+                          <span
+                            key={d.label}
+                            className="rounded-lg border border-slate-800 bg-slate-900 px-2 py-1 text-[11px] text-slate-300 tabular-nums"
+                          >
+                            {d.label}: <strong className="text-white">{d.count}</strong>
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
           </div>
 
           {/* Compact Catalog Summary */}

@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Cpu, Flame, Send, ShieldCheck, Wrench } from 'lucide-react';
+import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 import './globals.css';
+
+const GSC_VERIFICATION = process.env.NEXT_PUBLIC_GSC_VERIFICATION || '';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://fpavcisi.com'),
@@ -28,6 +31,13 @@ export const metadata: Metadata = {
     locale: 'tr_TR',
     type: 'website',
   },
+  ...(GSC_VERIFICATION
+    ? {
+        verification: {
+          google: GSC_VERIFICATION,
+        },
+      }
+    : {}),
 };
 
 export default function RootLayout({
@@ -38,6 +48,7 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
+        <GoogleAnalytics />
         <header className="sticky top-0 z-40 w-full transform-gpu border-b border-slate-800/80 bg-slate-950/95 backdrop-blur-md">
           <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 sm:gap-6 lg:gap-10 px-3 py-3 sm:px-6 sm:py-4 lg:px-8">
             <Link href="/" className="flex min-w-0 shrink-0 items-center gap-2 sm:gap-3.5 group">

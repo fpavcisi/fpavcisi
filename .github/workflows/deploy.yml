@@ -32,6 +32,10 @@ jobs:
         run: npm ci
 
       - name: Build static site
+        env:
+          NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID }}
+          NEXT_PUBLIC_GSC_VERIFICATION: ${{ vars.NEXT_PUBLIC_GSC_VERIFICATION }}
+          NEXT_PUBLIC_ADMIN_PIN: ${{ vars.NEXT_PUBLIC_ADMIN_PIN }}
         run: npm run build
 
       - name: Upload Pages artifact

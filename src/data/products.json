@@ -52,7 +52,8 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/669701/msi-geforce-rtx-4060-ventus-2x-black-8g-8gb-gddr6-128-bit-dlss-3-ekran-karti/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       },
       {
         "store": "İncehesap",
@@ -60,7 +61,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/msi-geforce-rtx-4060-ventus-2x-black-8g-oc-gddr6-128bit-dx12-dlss-3-gaming-ekran-karti-fiyati-64836/",
-        "updatedAt": "2026-12-21T09:15:00+03:00"
+        "updatedAt": "2026-12-21T09:15:00+03:00",
+        "verified": false
       },
       {
         "store": "İtopya",
@@ -68,7 +70,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": false,
         "url": "https://www.itopya.com/msi-geforce-rtx-4060-ventus-2x-black-8gb-oc-gddr6-128-bit-ekran-karti_u23701",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -125,7 +128,8 @@
         "inStock": true,
         "url": "https://www.tebilon.com/asus-dual-radeon-rx-7700-xt-oc-edition-12gb-gddr6-192bit-amd-fsr-ekran-karti/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T09:40:00+03:00"
+        "updatedAt": "2026-12-21T09:40:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -182,7 +186,8 @@
         "inStock": true,
         "url": "https://www.incehesap.com/asus-dual-geforce-rtx-4070-super-evo-12gb-fiyati-66675/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T09:20:00+03:00"
+        "updatedAt": "2026-12-21T09:20:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -241,7 +246,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/amd-ryzen-5-7500f-370-ghz-6-cekirdek-38mb-am5-5nm-islemci-trayfansiz-p-55077",
         "badge": "F/P Kralı",
-        "updatedAt": "2026-12-21T09:45:00+03:00"
+        "updatedAt": "2026-12-21T09:45:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -300,7 +306,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/amd-ryzen-7-7800x3d-42ghz-96mb-onbellek-8-cekirdek-am5-5nm-tray-islemci_u24307",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -308,7 +315,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/",
-        "updatedAt": "2026-12-21T09:15:00+03:00"
+        "updatedAt": "2026-12-21T09:15:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -414,7 +422,8 @@
         "inStock": true,
         "url": "https://www.hepsiburada.com/msi-mb-pro-b650m-p-am5-ddr5-6000mhz-oc-hdmi-dp-vga-2x-m-2-usb3-2-2-5g-lan-matx-pm-HBC00004QN1W3",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -422,7 +431,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/msi-pro-b650m-p-amd-b650-am5-soket-ddr5-6000oc-mhz-matx-anakart-fiyati-65935/",
-        "updatedAt": "2026-12-21T09:15:00+03:00"
+        "updatedAt": "2026-12-21T09:15:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -479,7 +489,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/msi-pro-b760m-p-6800mhzoc-m2-1700p-matx-ddr5-anakart-p-46726",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T09:10:00+03:00"
+        "updatedAt": "2026-12-21T09:10:00+03:00",
+        "verified": false
       },
       {
         "store": "Hepsiburada",
@@ -487,7 +498,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.hepsiburada.com/msi-pro-b760m-p-soket-1700-ddr5-6800-oc-pci-e-m-2-usb3-2-p-HBCV000045YVOT",
-        "updatedAt": "2026-12-21T09:00:00+03:00"
+        "updatedAt": "2026-12-21T09:00:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -543,7 +555,8 @@
         "inStock": true,
         "url": "https://www.incehesap.com/kingston-beast-kf560c30bbek2-32tr-32gb-2x16-ddr5-6000mhz-cl30-siyah-gaming-ram-fiyati-86231/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T09:40:00+03:00"
+        "updatedAt": "2026-12-21T09:40:00+03:00",
+        "verified": false
       },
       {
         "store": "Trendyol",
@@ -551,7 +564,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.trendyol.com/kingston/beast-kf560c30bbek2-32tr-32gb-2x16gb-ddr5-6000mhz-cl30-masaustu-bellek-p-870751878",
-        "updatedAt": "2026-12-21T09:20:00+03:00"
+        "updatedAt": "2026-12-21T09:20:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -604,7 +618,8 @@
         "inStock": true,
         "url": "https://www.hepsiburada.com/kingston-snv3s-1000g-6000-4000mb-s-1tb-2280-nvme-ssd-pm-HBC00006TCEUL",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İtopya",
@@ -612,7 +627,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": false,
         "url": "https://www.itopya.com/kingston-1tb-nv3-gen4-nvme-m2-ssd-6000mb-okuma-4000mb-yazma_u26550",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -668,7 +684,8 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/203920/fsp-hyper-pro-h3-650-650w-80-bronze-bulk-guc-kaynagi/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       },
       {
         "store": "Sinerji",
@@ -676,7 +693,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/fsp-650w-hyper-80-pro-650w-80-bronze-guc-kaynagi-p-57274",
-        "updatedAt": "2026-12-21T09:05:00+03:00"
+        "updatedAt": "2026-12-21T09:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -729,7 +747,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/asus-tuf-gaming-vg249q3a_u24982",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -782,7 +801,8 @@
         "inStock": true,
         "url": "https://www.hepsiburada.com/msi-27-g274qpf-e2-2560x1440-wqhd-16-9-flat-rapid-ips-180hz-1ms-adaptive-sync-pivot-gaming-monitor-pm-HBC0000EIC0LN",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -835,7 +855,8 @@
         "inStock": true,
         "url": "https://www.hepsiburada.com/lenovo-loq-15arp9-ai-amd-ryzen-7-7435hs-24-gb-ram-ddr5-1-tb-ssd-ssd-rtx4060-8gddr6-15-6-ips-144hz-fhd-freedos-83jc00fjtr-241c-dizustu-bilgisayar-yapay-zeka-destekli-canta-pm-HBC00008CZLEP",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -888,7 +909,8 @@
         "inStock": true,
         "url": "https://www.gaming.gen.tr/urun/330122/gaming-7500f-amd-ryzen-5-7500f-mpk-asus-dual-geforce-rtx-4060-v2-bulk-oc-8gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
         "badge": "Parçadan Ucuz",
-        "updatedAt": "2026-12-21T09:45:00+03:00"
+        "updatedAt": "2026-12-21T09:45:00+03:00",
+        "verified": false
       },
       {
         "store": "İtopya",
@@ -896,7 +918,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.itopya.com/planet-rapid_h24897",
-        "updatedAt": "2026-12-21T09:00:00+03:00"
+        "updatedAt": "2026-12-21T09:00:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -949,7 +972,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/sinerji-p-ryzen-5-7500f-32gb-1tb-nvme-m2-ssd-asus-geforce-dual-oc-12gb-rtx4070-super-oyun-bilgisayari-p-50728",
         "badge": "Parçadan Ucuz",
-        "updatedAt": "2026-12-21T09:40:00+03:00"
+        "updatedAt": "2026-12-21T09:40:00+03:00",
+        "verified": false
       },
       {
         "store": "Gaming.Gen.TR",
@@ -957,7 +981,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.gaming.gen.tr/urun/416359/gaming-4070superv1-amd-ryzen-5-7500f-mpk-asus-dual-geforce-rtx-4070-super-oc-12gb-16gb-ram-500gb-m-2-ssd-gaming-sistem-tavsiyesi/",
-        "updatedAt": "2026-12-21T09:15:00+03:00"
+        "updatedAt": "2026-12-21T09:15:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1010,7 +1035,8 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/385073/thermalright-peerless-assassin-120-se-tl-c12c-120mm-intel-amd-uyumlu-hava-sogutucu/",
         "badge": "F/P Kralı",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1063,7 +1089,8 @@
         "inStock": true,
         "url": "https://www.gaming.gen.tr/urun/383783/thermalright-frozen-notte-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -1116,7 +1143,8 @@
         "inStock": true,
         "url": "https://www.incehesap.com/msi-mag-coreliquid-m240-240mm-siyah-islemci-sivi-sogutucu-fiyati-65754/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:30:00+03:00"
+        "updatedAt": "2026-12-21T12:30:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1169,7 +1197,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/steelseries-apex-3-tkl-turkce-rgb-gaming-klavye_u15102",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "Vatan Bilgisayar",
@@ -1177,7 +1206,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.vatanbilgisayar.com/steelseries-apex-3-tkl-turkce-gaming-klavye.html",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -1230,7 +1260,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/logitech-g305-lightspeed-12000-dpi-siyah-kablosuz-gaming-mouse_u7278",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -1238,7 +1269,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/logitech-g-g305-lightspeed-910-005292-kablosuz-gaming-mouse-fiyati-63828/",
-        "updatedAt": "2026-12-21T12:20:00+03:00"
+        "updatedAt": "2026-12-21T12:20:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1291,7 +1323,8 @@
         "inStock": true,
         "url": "https://www.incehesap.com/razer-cobra-rz01-04650100-r3m1-8500-dpi-6-tus-rgb-kablolu-gaming-mouse-fiyati-65253/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:30:00+03:00"
+        "updatedAt": "2026-12-21T12:30:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1344,7 +1377,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/razer-blackshark-v2-x-green-gaming-kulaklik_u19978",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "Hepsiburada",
@@ -1352,7 +1386,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.hepsiburada.com/razer-blackshark-v2-x-kablolu-oyuncu-kulakligi-siyah-rz04-03240100-r3m1-pm-HB00000XAQV1",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -1360,7 +1395,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/razer-blackshark-v2-x-rz04-03240100-r3m1-siyah-kablolu-gaming-oyuncu-kulaklik-fiyati-84959/",
-        "updatedAt": "2026-12-21T12:15:00+03:00"
+        "updatedAt": "2026-12-21T12:15:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1413,7 +1449,8 @@
         "inStock": true,
         "url": "https://www.hepsiburada.com/hyperx-cloud-iii-kirmizi-siyah-kablolu-oyuncu-kulakligi-727a9aa-pm-HBC00004P17DF",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -1466,7 +1503,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/msi-mag-forge-m100a-akrilik-yan-panel-auto-rgb-fan-usb-32-matx-bilgisayar-kasasi_u19761",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -1474,7 +1512,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/msi-mag-forge-m100a-akrilik-mesh-4x120mm-auto-rgb-fan-usb-3-2-micro-atx-tower-gaming-kasa-fiyati-56798/",
-        "updatedAt": "2026-12-21T12:30:00+03:00"
+        "updatedAt": "2026-12-21T12:30:00+03:00",
+        "verified": false
       },
       {
         "store": "Hepsiburada",
@@ -1482,7 +1521,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.hepsiburada.com/msi-mag-forge-m100a-4x-120mm-argb-matx-gaming-kasa-pm-HBC00004JOJAO",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -1535,7 +1575,8 @@
         "inStock": true,
         "url": "https://www.incehesap.com/deepcool-cc560-v2-usb-3-0-atx-mid-tower-kasa-fiyati-74116/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T12:35:00+03:00"
+        "updatedAt": "2026-12-21T12:35:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1594,7 +1635,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/amd-ryzen-5-5600-440-ghz-6-cekirdek-35mb-am4-7nm-islemci-tray-p-42876",
         "badge": "F/P Kralı",
-        "updatedAt": "2026-12-21T12:40:00+03:00"
+        "updatedAt": "2026-12-21T12:40:00+03:00",
+        "verified": false
       },
       {
         "store": "İtopya",
@@ -1602,7 +1644,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.itopya.com/amd-ryzen-5-5600-35ghz-32mb-onbellek-6-cekirdek-am4-7nm-tray-islemci_u25653",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -1610,7 +1653,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/amd-ryzen-5-5600-3-50ghz-soket-am4-islemci-fiyati-55288/",
-        "updatedAt": "2026-12-21T12:30:00+03:00"
+        "updatedAt": "2026-12-21T12:30:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1667,7 +1711,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/msi-b550m-pro-vdh-wifi-4400mhzoc-m2-am4-matx-anakart-p-37466",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00"
+        "updatedAt": "2026-12-21T12:40:00+03:00",
+        "verified": false
       },
       {
         "store": "İncehesap",
@@ -1675,7 +1720,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/msi-b550m-pro-vdh-wifi-amd-b550-soket-am4-ddr4-4400-oc-mh-fiyati-47209/",
-        "updatedAt": "2026-12-21T12:35:00+03:00"
+        "updatedAt": "2026-12-21T12:35:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1732,7 +1778,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/asus-prime-b650m-k-6400mhz-oc-rgb-m2-am5-matx-ddr5-anakart-p-47802",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00"
+        "updatedAt": "2026-12-21T12:40:00+03:00",
+        "verified": false
       },
       {
         "store": "İncehesap",
@@ -1740,7 +1787,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/asus-prime-b650m-k-soket-am5-ddr5-6400mhz-micro-atx-anakart-fiyati-65637/",
-        "updatedAt": "2026-12-21T12:35:00+03:00"
+        "updatedAt": "2026-12-21T12:35:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1796,7 +1844,8 @@
         "inStock": false,
         "url": "https://www.itopya.com/corsair-32gb2x16gb-vengeance-6000mhz-cl36-ddr5-siyah-expoxmp-dual-kit-ram_u25448",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1852,7 +1901,8 @@
         "inStock": true,
         "url": "https://www.sinerji.gen.tr/gskill-16gb-ripjawsv-siyah-3200mhz-cl16-ddr4-ram-f4-3200c16s-16gvk-p-17662",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00"
+        "updatedAt": "2026-12-21T12:40:00+03:00",
+        "verified": false
       },
       {
         "store": "İtopya",
@@ -1860,7 +1910,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.itopya.com/gskill-16gb-ripjaws-v-siyah-3200mhz-cl16-ddr4-single-kit-ram_u85",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       }
     ]
   },
@@ -1913,7 +1964,8 @@
         "inStock": false,
         "url": "https://www.itopya.com/kioxia-1tb-exceria-plus-g3-nvme-m2-2280-ssd-5000mb-okuma-3900mb-yazma_u24713",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -1969,7 +2021,8 @@
         "inStock": true,
         "url": "https://www.hepsiburada.com/msi-mag-a650bn-650w-80-bronze-sertifikali-atx-guc-kaynagi-yuksek-verimlilik-ve-guvenilir-performans-pm-HBC0000113GIP",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -1977,7 +2030,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/msi-mag-a650bn-650w-power-supply-fiyati-52666/",
-        "updatedAt": "2026-12-21T12:35:00+03:00"
+        "updatedAt": "2026-12-21T12:35:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -2033,7 +2087,8 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/600245/corsair-rm750e-750w-80-gold-pcie-5-0-full-moduler-atx-guc-kaynagi-cp-9020262-eu/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       },
       {
         "store": "İncehesap",
@@ -2041,7 +2096,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/corsair-rm750-cp-9020195-eu-750w-full-moduler-power-supply-fiyati-46688/",
-        "updatedAt": "2026-12-21T12:30:00+03:00"
+        "updatedAt": "2026-12-21T12:30:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -2094,7 +2150,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/nzxt-h5-flow-edition-atx-usb-32-usb-c-beyaz-e-atx-kasa_u27183",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": true
       },
       {
         "store": "İncehesap",
@@ -2102,7 +2159,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/nzxt-h-series-h5-flow-cc-h52fw-01-beyaz-atx-mid-tower-gaming-oyuncu-kasa-fiyati-76278/",
-        "updatedAt": "2026-12-21T12:35:00+03:00"
+        "updatedAt": "2026-12-21T12:35:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -2155,7 +2213,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/logitech-g213-prodigy-rgb-turkce-siyah-gaming-klavye_u3638",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-21T12:40:00+03:00"
+        "updatedAt": "2026-12-21T12:40:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -2208,7 +2267,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/steelseries-arctis-nova-1-hi-fi-kablolu-siyah-oyuncu-kulakligi_u19777",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T12:40:00+03:00"
+        "updatedAt": "2026-12-21T12:40:00+03:00",
+        "verified": false
       },
       {
         "store": "İncehesap",
@@ -2216,7 +2276,8 @@
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.incehesap.com/steelseries-arctis-nova-1-black-mikrofonlu-siyah-kablolu-gaming-oyuncu-kulaklik-fiyati-58474/",
-        "updatedAt": "2026-12-21T12:35:00+03:00"
+        "updatedAt": "2026-12-21T12:35:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -2269,7 +2330,8 @@
         "inStock": false,
         "url": "https://www.itopya.com/asus-tuf-gaming-a15-fa507nvr-lp029-r7-7435hs-16gb-ddr5-512-gb-ssd-rtx4060-gddr6-8gb-156-full-hd-fr_u27086",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-21T13:05:00+03:00"
+        "updatedAt": "2026-12-21T13:05:00+03:00",
+        "verified": false
       }
     ]
   },
@@ -2299,7 +2361,8 @@
         "inStock": true,
         "url": "https://www.vatanbilgisayar.com/iphone-duo-akilli-telefon.html",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2329,7 +2392,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-192-bit-ekran-karti_u36151",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2360,7 +2424,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/asus-radeon-ai-pro-r9700-ai-top-32g-gddr6-256-bit-yapay-zeka-destekli-is-istasyonu-ekran-karti_u36052",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2390,7 +2455,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/amd-ryzen-5-5500f-3ghz-16mb-onbellek-6-cekirdek-am4-7nm-tray-islemci_u35500",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2420,7 +2486,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/amd-ryzen-7-7700x3d-4-ghz-104mb-onbellek-8-cekirdek-am5-5nm-tray-islemci_u33903",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2452,7 +2519,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/gigabyte-b760m-aorus-elite-wifi6e-gen5-7800mhzoc-ddr5-lga-1700-dp-hdmi-m2-matx-anakart_u36055",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2484,7 +2552,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/gigabyte-a520m-ds3h-ac-4733mhzoc-ddr4-soket-am4-m2-hdmi-dp-matx-anakart_u36027",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2516,7 +2585,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/goodram-rival-charge-16gb-5600mhz-cl36-ddr5-siyahkirmizi-single-kit-ram_u36159",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2548,7 +2618,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/gskill-64gb-2x32gb-trident-z5-royal-neo-rgb-ddr5-6000mhz-cl26-expo-beyaz-dual-kit-ram_u35928",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2579,7 +2650,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/msi-spatium-m580-pcie-50-m2-2280-2tb-ssd-14600mb-okuma-12700mb-yazma_u36195",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2610,7 +2682,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/gigabyte-2500e-1tb-gen3-nvme-m2-2280-ssd-2400mb-okuma-1800mb-yazma_u36056",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2641,7 +2714,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/sandisk-128-gb-express-microsd-hafiza-karti_u35543",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2672,7 +2746,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/sandisk-256-gb-cfexpress-type-b-fifa-world-cup-2026-surum-hafiza-karti_u33284",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2702,7 +2777,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/thonet-vander-kugel-gen2-bluetooh-53-rca-140w-rms-20-hoparlor_u35609",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2733,7 +2809,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/gravastar-mars-pro-20w-2000mah-led-isikli-siyah-bluetooth-hoparlor_u33493",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   },
@@ -2764,7 +2841,8 @@
         "inStock": true,
         "url": "https://www.itopya.com/logitech-yeti-2-beyaz-gaming-mikrofon_u36040",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00"
+        "updatedAt": "2026-12-21T13:07:23+03:00",
+        "verified": true
       }
     ]
   }

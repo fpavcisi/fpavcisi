@@ -299,10 +299,11 @@ async function main() {
 
       if (result.status === 'ok') {
         const oldPrice = offer.price;
+        offer.verified = true;
+        offer.updatedAt = nowIso;
         if (result.price !== oldPrice || result.inStock !== offer.inStock) {
           offer.price = result.price;
           offer.inStock = result.inStock;
-          offer.updatedAt = nowIso;
           updated++;
           anyFileChange = true;
           console.log(
@@ -310,11 +311,13 @@ async function main() {
           );
         } else {
           unchanged++;
-          console.log(`[AYNI] ${product.name} | ${offer.store}: ${oldPrice} TL (${result.source})`);
+          anyFileChange = true;
+          console.log(`[DOĞRULANDI] ${product.name} | ${offer.store}: ${oldPrice} TL (${result.source})`);
         }
       } else if (result.status === 'http-error' && result.code === 404) {
-        if (offer.inStock) {
+        if (offer.inStock || offer.verified) {
           offer.inStock = false;
+          offer.verified = false;
           offer.updatedAt = nowIso;
           updated++;
           anyFileChange = true;
@@ -322,6 +325,15 @@ async function main() {
         }
       } else if (result.status === 'http-error' && (result.code === 403 || result.code === 429 || result.code === 503)) {
         blocked++;
+        // 48 saatten uzun süredir canlı doğrulanamayan teklifleri bayat fiyat riskine karşı gizle
+        if (offer.verified && offer.updatedAt) {
+          const ageHours = (Date.now() - new Date(offer.updatedAt).getTime()) / (1000 * 60 * 60);
+          if (Number.isFinite(ageHours) && ageHours > 48) {
+            offer.verified = false;
+            anyFileChange = true;
+            console.log(`[BAYAT FİYAT GİZLENDİ >48s] ${offer.store} | ${offer.url}`);
+          }
+        }
         console.log(`[WAF/BOT KORUMASI ${result.code}] ${offer.store} | ${offer.url}`);
       } else {
         console.log(`[ATLANDI: ${result.status}] ${offer.store} | ${offer.url}`, result.parsedPrice ?? result.code ?? result.message ?? '');

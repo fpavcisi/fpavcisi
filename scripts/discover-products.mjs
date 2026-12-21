@@ -343,10 +343,11 @@ async function main() {
     if (existing) {
       const sameStore = existing.offers.find((o) => o.store === item.store);
       if (sameStore) {
-        if (sameStore.price !== item.price || sameStore.url !== item.url || !sameStore.inStock) {
+        if (sameStore.price !== item.price || sameStore.url !== item.url || !sameStore.inStock || !sameStore.verified) {
           sameStore.price = item.price;
           sameStore.url = item.url;
           sameStore.inStock = true;
+          sameStore.verified = true;
           sameStore.updatedAt = nowIso;
           updatedOffers++;
         }
@@ -356,6 +357,7 @@ async function main() {
           price: item.price,
           shipping: 'Ücretsiz Kargo',
           inStock: true,
+          verified: true,
           url: item.url,
           updatedAt: nowIso,
         });
@@ -390,6 +392,7 @@ async function main() {
           price: item.price,
           shipping: 'Ücretsiz Kargo',
           inStock: true,
+          verified: true,
           url: item.url,
           badge: 'Canlı Fiyat',
           updatedAt: nowIso,

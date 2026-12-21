@@ -21,12 +21,12 @@ export const CATEGORIES: CategoryInfo[] = [
 const RAW_PRODUCTS: Product[] = productsData as unknown as Product[];
 
 /**
- * Yalnızca geçerli fiyata sahip ve stokta olan mağaza tekliflerini tutar;
- * hiç stokta teklifi kalmayan ürünleri otomatik olarak katalogdan gizler.
+ * Yalnızca canlı doğrulanmış (verified: true), geçerli fiyata sahip ve stokta olan
+ * mağaza tekliflerini listeler; doğrulanmamış veya stoğu tükenen ürünleri gizler.
  */
 export const ALL_PRODUCTS: Product[] = RAW_PRODUCTS.map((product) => {
   const validInStockOffers = product.offers
-    .filter((o) => o.inStock && Number.isFinite(o.price) && o.price > 0)
+    .filter((o) => o.inStock && o.verified === true && Number.isFinite(o.price) && o.price > 0)
     .sort((a, b) => a.price - b.price);
 
   return {

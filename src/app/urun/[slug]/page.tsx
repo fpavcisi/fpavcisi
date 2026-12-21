@@ -8,6 +8,7 @@ import {
   Cpu,
   Flame,
   Info,
+  ShoppingBag,
   Store,
   TrendingDown,
   Truck,
@@ -139,7 +140,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
                     {/* 1. Satır: Mağaza adı + En Ucuz rozeti */}
                     <div className="flex flex-wrap items-center gap-2">
                       {idx === 0 && (
-                        <span className="rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                        <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                          <ShoppingBag className="h-3 w-3 stroke-[2.5]" />
                           EN UCUZ
                         </span>
                       )}

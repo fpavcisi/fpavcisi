@@ -1530,5 +1530,99 @@
         "updatedAt": "2026-12-21T12:15:00+03:00"
       }
     ]
+  },
+  {
+    "id": "case-msi-forge-m100a",
+    "slug": "msi-mag-forge-m100a-mesh-4x120mm-rgb-kasa",
+    "name": "MSI MAG FORGE M100A Mesh 4x120mm Auto RGB mATX Oyuncu Kasası",
+    "brand": "MSI",
+    "category": "case",
+    "shortDesc": "Ön mesh paneli ve dahili 4 adet 120mm RGB fanıyla yüksek hava akışı sunan en popüler F/P mATX kasa.",
+    "fpScore": 95,
+    "marketAvgPrice": 2490,
+    "specs": {
+      "Form": "Micro-ATX / Mini-ITX",
+      "Dahili Fan": "4x 120mm Auto RGB",
+      "Ön Panel": "Tam Mesh (Yüksek Hava Akışı)",
+      "GPU Desteği": "300 mm'ye kadar"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2599 },
+      { "date": "01 Ara", "minPrice": 2499 },
+      { "date": "06 Ara", "minPrice": 2399 },
+      { "date": "11 Ara", "minPrice": 2299 },
+      { "date": "16 Ara", "minPrice": 2199 },
+      { "date": "21 Ara", "minPrice": 2099 }
+    ],
+    "offers": [
+      {
+        "store": "İtopya",
+        "price": 2099,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.itopya.com/msi-mag-forge-m100a-akrilik-yan-panel-auto-rgb-fan-usb-32-matx-bilgisayar-kasasi_u19761",
+        "badge": "En Ucuz",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      },
+      {
+        "store": "İncehesap",
+        "price": 2199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/msi-mag-forge-m100a-akrilik-mesh-4x120mm-auto-rgb-fan-usb-3-2-micro-atx-tower-gaming-kasa-fiyati-56798/",
+        "updatedAt": "2026-12-21T12:30:00+03:00"
+      },
+      {
+        "store": "Hepsiburada",
+        "price": 2299,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/msi-mag-forge-m100a-4x-120mm-argb-matx-gaming-kasa-pm-HBC00004JOJAO",
+        "updatedAt": "2026-12-21T12:25:00+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-deepcool-cc560-v2",
+    "slug": "deepcool-cc560-v2-atx-mid-tower-kasa",
+    "name": "DeepCool CC560 V2 4x120mm LED Fanlı ATX Mid-Tower Oyuncu Kasası",
+    "brand": "DeepCool",
+    "category": "case",
+    "shortDesc": "Geniş ATX iç hacmi, temperli cam yan paneli ve 370mm ekran kartı desteğiyle fiyat/performans ATX kasa.",
+    "fpScore": 94,
+    "marketAvgPrice": 2890,
+    "specs": {
+      "Form": "ATX / mATX / Mini-ITX",
+      "Dahili Fan": "4x 120mm LED Fan",
+      "Yan Panel": "Temperli Cam",
+      "GPU / Radyatör": "370mm GPU / 360mm Ön Radyatör"
+    },
+    "priceHistory": [
+      { "date": "25 Kas", "minPrice": 2999 },
+      { "date": "01 Ara", "minPrice": 2899 },
+      { "date": "06 Ara", "minPrice": 2799 },
+      { "date": "11 Ara", "minPrice": 2699 },
+      { "date": "16 Ara", "minPrice": 2599 },
+      { "date": "21 Ara", "minPrice": 2449 }
+    ],
+    "offers": [
+      {
+        "store": "İncehesap",
+        "price": 2449,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.incehesap.com/deepcool-cc560-v2-usb-3-0-atx-mid-tower-kasa-fiyati-74116/",
+        "badge": "Süper Fırsat",
+        "updatedAt": "2026-12-21T12:35:00+03:00"
+      },
+      {
+        "store": "Hepsiburada",
+        "price": 2649,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "url": "https://www.hepsiburada.com/deepcool-cc560-mesh-v2-fiyati-pm-HBC00006L2X1W",
+        "updatedAt": "2026-12-21T12:25:00+03:00"
+      }
+    ]
   }
 ]

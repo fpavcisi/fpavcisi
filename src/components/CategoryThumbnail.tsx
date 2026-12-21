@@ -129,6 +129,26 @@ export function CategoryThumbnail({ category }: CategoryThumbnailProps) {
         </svg>
       );
 
+    case 'case':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-case" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#334155" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-case)" />
+          <rect x="20" y="12" width="40" height="56" rx="5" fill="#0f172a" stroke="#94a3b8" strokeWidth="2.2" />
+          <rect x="24" y="16" width="14" height="48" rx="2" fill="#1e293b" />
+          <circle cx="31" cy="25" r="5" fill="#0f172a" stroke="#34d399" strokeWidth="1.8" />
+          <circle cx="31" cy="40" r="5" fill="#0f172a" stroke="#38bdf8" strokeWidth="1.8" />
+          <circle cx="31" cy="55" r="5" fill="#0f172a" stroke="#a78bfa" strokeWidth="1.8" />
+          <rect x="42" y="18" width="14" height="32" rx="2" fill="#1e293b" stroke="#475569" strokeWidth="1.4" />
+          <rect x="42" y="54" width="14" height="8" rx="1.5" fill="#334155" />
+        </svg>
+      );
+
     case 'cooling':
       return (
         <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">

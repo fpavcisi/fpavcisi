@@ -5,6 +5,7 @@ export type CategoryId =
   | 'ram'
   | 'ssd'
   | 'psu'
+  | 'case'
   | 'cooling'
   | 'monitor'
   | 'keyboard'

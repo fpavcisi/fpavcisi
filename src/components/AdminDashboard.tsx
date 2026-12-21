@@ -6,11 +6,8 @@ import {
   Activity,
   BarChart3,
   CheckCircle2,
-  ChevronDown,
-  Copy,
   ExternalLink,
   FileCode2,
-  KeyRound,
   Link2,
   Lock,
   LogOut,
@@ -71,60 +68,26 @@ interface AdminDashboardProps {
 }
 
 const EXPECTED_PIN = process.env.NEXT_PUBLIC_ADMIN_PIN || '2026';
+const ADMIN_API_URL = process.env.NEXT_PUBLIC_ADMIN_API_URL || '';
 const DONUT_COLORS = ['#10b981', '#38bdf8', '#f59e0b', '#a855f7', '#f43f5e', '#14b8a6'];
 
 type AdminTab = 'overview' | 'xml' | 'affiliate';
 
-async function pushFileToGitHub(params: {
-  token: string;
-  filePath: string;
-  contentObj: unknown;
-  commitMessage: string;
-  triggerWorkflow?: boolean;
+async function syncViaAdminApi(params: {
+  pin: string;
+  type: 'xml' | 'affiliate';
+  data: unknown;
 }) {
-  const apiBase = 'https://api.github.com/repos/fpavcisi/fpavcisi';
-  const headers = {
-    Authorization: `Bearer ${params.token}`,
-    Accept: 'application/vnd.github+json',
-    'Content-Type': 'application/json',
-  };
-
-  const getRes = await fetch(`${apiBase}/contents/${params.filePath}`, { headers });
-  let sha: string | undefined;
-  if (getRes.ok) {
-    const meta = await getRes.json();
-    sha = meta.sha;
-  }
-
-  const jsonText = JSON.stringify(params.contentObj, null, 2) + '\n';
-  const bytes = new TextEncoder().encode(jsonText);
-  let binary = '';
-  bytes.forEach((b) => {
-    binary += String.fromCharCode(b);
+  const res = await fetch(ADMIN_API_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(params),
   });
-
-  const putRes = await fetch(`${apiBase}/contents/${params.filePath}`, {
-    method: 'PUT',
-    headers,
-    body: JSON.stringify({
-      message: params.commitMessage,
-      content: btoa(binary),
-      ...(sha ? { sha } : {}),
-    }),
-  });
-
-  if (!putRes.ok) {
-    const errBody = await putRes.json().catch(() => ({}));
-    throw new Error(errBody.message || `GitHub HTTP ${putRes.status}`);
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(body.error || `Sunucu hatası (${res.status})`);
   }
-
-  if (params.triggerWorkflow) {
-    await fetch(`${apiBase}/actions/workflows/update-prices.yml/dispatches`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ ref: 'main' }),
-    }).catch(() => {});
-  }
+  return body;
 }
 
 export function AdminDashboard({ stats }: AdminDashboardProps) {
@@ -160,16 +123,9 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     text: '',
   });
 
-  // Tek seferlik otomatik kayıt anahtarı (GitHub PAT)
-  const [ghToken, setGhToken] = useState('');
-  const [showTokenBox, setShowTokenBox] = useState(false);
-  const [copiedKey, setCopiedKey] = useState<string | null>(null);
-
   useEffect(() => {
     try {
       if (sessionStorage.getItem('fpavcisi_admin_auth') === 'ok') setUnlocked(true);
-      const savedToken = localStorage.getItem('fpavcisi_gh_pat') || '';
-      if (savedToken) setGhToken(savedToken);
 
       const savedFeeds = localStorage.getItem('fpavcisi_xml_feeds_draft');
       if (savedFeeds) {
@@ -229,16 +185,6 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     }
   };
 
-  const saveToken = (val: string) => {
-    setGhToken(val);
-    try {
-      if (val.trim()) localStorage.setItem('fpavcisi_gh_pat', val.trim());
-      else localStorage.removeItem('fpavcisi_gh_pat');
-    } catch {
-      // ignore
-    }
-  };
-
   const saveXmlFeeds = async (next: XmlFeedConfig[]) => {
     setFeeds(next);
     try {
@@ -247,28 +193,20 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       // ignore
     }
 
-    const token = ghToken.trim();
-    if (!token) {
-      setShowTokenBox(true);
+    if (!ADMIN_API_URL) {
       setXmlMsg({
-        type: 'err',
-        text: 'Eklendi! Otomatik çekilmesi için aşağıdan 1 kez GitHub anahtarınızı girin veya JSON kopyalayın.',
+        type: 'ok',
+        text: 'Listeye eklendi. Otomatik bulut senkronizasyonu (Worker) bağlandığında bot anında çekecek.',
       });
       return;
     }
 
     setXmlMsg({ type: 'loading', text: 'Kaydediliyor ve XML çekme botu başlatılıyor...' });
     try {
-      await pushFileToGitHub({
-        token,
-        filePath: 'src/data/xml-feeds.json',
-        contentObj: next,
-        commitMessage: 'chore(xml): update XML stores from admin panel',
-        triggerWorkflow: true,
-      });
+      await syncViaAdminApi({ pin: EXPECTED_PIN, type: 'xml', data: next });
       setXmlMsg({
         type: 'ok',
-        text: 'Kaydedildi ve bot başlatıldı! Ürünler ~2 dk içinde Sponsorlu Mağaza olarak yayında olacak.',
+        text: 'Otomatik kaydedildi ve bot başlatıldı! Ürünler ~2 dk içinde Sponsorlu Mağaza olarak yayında olacak.',
       });
     } catch (err) {
       setXmlMsg({
@@ -308,28 +246,20 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       // ignore
     }
 
-    const token = ghToken.trim();
-    if (!token) {
-      setShowTokenBox(true);
+    if (!ADMIN_API_URL) {
       setAffMsg({
-        type: 'err',
-        text: 'Eklendi! Canlıya alınması için aşağıdan 1 kez GitHub anahtarınızı girin veya JSON kopyalayın.',
+        type: 'ok',
+        text: 'Listeye eklendi. Otomatik bulut senkronizasyonu (Worker) bağlandığında tüm butonlara yansıyacak.',
       });
       return;
     }
 
     setAffMsg({ type: 'loading', text: 'Affiliate linki kaydediliyor ve site güncelleniyor...' });
     try {
-      await pushFileToGitHub({
-        token,
-        filePath: 'src/data/affiliate-links.json',
-        contentObj: next,
-        commitMessage: 'chore(affiliate): update store affiliate links from admin panel',
-        triggerWorkflow: false,
-      });
+      await syncViaAdminApi({ pin: EXPECTED_PIN, type: 'affiliate', data: next });
       setAffMsg({
         type: 'ok',
-        text: 'Kaydedildi! 1-2 dakika içinde bu mağazanın tüm "Mağazaya Git" butonları affiliate linkinizle çalışacak.',
+        text: 'Otomatik kaydedildi! 1-2 dakika içinde bu mağazanın tüm "Mağazaya Git" butonları affiliate linkinizle çalışacak.',
       });
     } catch (err) {
       setAffMsg({
@@ -362,16 +292,6 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     setAffStore('');
     setAffValue('');
     await saveAffiliateRules(next);
-  };
-
-  const copyJson = async (key: string, data: unknown) => {
-    try {
-      await navigator.clipboard.writeText(JSON.stringify(data, null, 2));
-      setCopiedKey(key);
-      setTimeout(() => setCopiedKey(null), 2000);
-    } catch {
-      // ignore
-    }
   };
 
   const maxCategoryProducts = useMemo(
@@ -891,60 +811,6 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
               ))
             )}
           </div>
-        </div>
-      )}
-
-      {/* Collapsible 1-Time Auto-Save Connection Drawer (only shown on XML / Affiliate tabs) */}
-      {(activeTab === 'xml' || activeTab === 'affiliate') && (
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/50">
-          <button
-            type="button"
-            onClick={() => setShowTokenBox((v) => !v)}
-            className="flex w-full items-center justify-between px-4 py-3 text-xs font-semibold text-slate-400 hover:text-slate-200"
-          >
-            <span className="inline-flex items-center gap-2">
-              <KeyRound className="h-3.5 w-3.5 text-emerald-400" />
-              Otomatik Kayıt Bağlantısı ({ghToken ? 'Bağlı ✓' : 'Tek Seferlik Ayar'})
-            </span>
-            <ChevronDown className={`h-4 w-4 transition-transform ${showTokenBox ? 'rotate-180' : ''}`} />
-          </button>
-
-          {showTokenBox && (
-            <div className="border-t border-slate-800 px-4 py-4 space-y-3">
-              <input
-                type="password"
-                value={ghToken}
-                onChange={(e) => saveToken(e.target.value)}
-                placeholder="GitHub Token (1 kez girin, her eklemede otomatik kaydeder ve botu çalıştırır)"
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-base sm:text-xs text-white placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
-              />
-              <div className="flex flex-wrap items-center gap-2 text-[11px]">
-                <button
-                  type="button"
-                  onClick={() =>
-                    copyJson(
-                      activeTab,
-                      activeTab === 'xml' ? feeds : affiliateRules
-                    )
-                  }
-                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-slate-300 hover:border-emerald-500/50"
-                >
-                  <Copy className="h-3 w-3" />
-                  {copiedKey === activeTab ? 'Kopyalandı!' : 'JSON Kopyala'}
-                </button>
-                <a
-                  href={`https://github.com/fpavcisi/fpavcisi/edit/main/src/data/${
-                    activeTab === 'xml' ? 'xml-feeds.json' : 'affiliate-links.json'
-                  }`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-sky-400 hover:underline"
-                >
-                  GitHub&apos;da Aç <ExternalLink className="h-3 w-3" />
-                </a>
-              </div>
-            </div>
-          )}
         </div>
       )}
     </div>

@@ -10,6 +10,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { isTitleValidForCategory } from './category-validator.mjs';
 
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const FEEDS_PATH = path.resolve(process.cwd(), 'src/data/xml-feeds.json');
@@ -202,7 +203,7 @@ function parseXmlItems(xml) {
     if (!isInStock(stock, availability)) continue;
 
     const category = detectCategory(title, xmlCategory);
-    if (!category) continue;
+    if (!category || !isTitleValidForCategory(title, category)) continue;
 
     parsed.push({
       title,

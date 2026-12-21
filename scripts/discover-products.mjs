@@ -9,6 +9,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { isTitleValidForCategory } from './category-validator.mjs';
 
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const REQUEST_TIMEOUT_MS = 12000;
@@ -489,8 +490,15 @@ async function main() {
   let addedProducts = 0;
   let addedOffers = 0;
   let updatedOffers = 0;
+  let skippedCategoryMismatch = 0;
 
   for (const item of discovered) {
+    // Başlık ile kategori uyuşmuyorsa (ör: anakart kategorisinden başka ürün geldiyse) reddet
+    if (!isTitleValidForCategory(item.name, item.category)) {
+      skippedCategoryMismatch++;
+      continue;
+    }
+
     const existing = findMatchingProduct(products, item);
 
     if (existing) {
@@ -573,7 +581,7 @@ async function main() {
   if (addedProducts > 0 || addedOffers > 0 || updatedOffers > 0) {
     fs.writeFileSync(PRODUCTS_PATH, JSON.stringify(products, null, 2) + '\n', 'utf8');
     console.log(
-      `\nKeşif tamamlandı => Yeni ürün/model: ${addedProducts} | Yeni satıcı teklifi: ${addedOffers} | Güncellenen teklif: ${updatedOffers}`
+      `\nKeşif tamamlandı => Yeni ürün/model: ${addedProducts} | Yeni satıcı teklifi: ${addedOffers} | Güncellenen teklif: ${updatedOffers} | Kategori uyumsuzluğu nedeniyle elenen: ${skippedCategoryMismatch}`
     );
   } else {
     console.log('\nKeşif tamamlandı => Yeni değişiklik yok.');

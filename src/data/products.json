@@ -1603,146 +1603,6 @@
     "image": "https://img.yenieera22.com/cdn/1000/g325e1tb-1-9f12c5.png"
   },
   {
-    "id": "keyboard-sandisk-128-gb-express-micro",
-    "slug": "sandisk-128-gb-express-microsd-hafiza-karti",
-    "name": "SanDisk 128 GB Express MicroSD Hafıza Kartı",
-    "brand": "SanDisk",
-    "category": "keyboard",
-    "shortDesc": "SanDisk SanDisk 128 GB Express MicroSD Hafıza Kartı için canlı mağaza fiyatı ve stok takibi.",
-    "fpScore": 90,
-    "marketAvgPrice": 8099,
-    "specs": {
-      "Marka": "SanDisk",
-      "Durum": "Stokta (Otomatik Tarandı)"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 4199
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 4199,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/sandisk-128-gb-express-microsd-hafiza-karti_u35543",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00",
-        "verified": true
-      },
-      {
-        "store": "İtopya",
-        "price": 11999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/sandisk-128-gb-sdxc-uhs-ii-fifa-world-cup-2026-surum-hafiza-karti_u33283",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/sdsqxfn-128g-gn4nn-1-a2c433.png"
-  },
-  {
-    "id": "keyboard-sandisk-256-gb-cfexpress-typ",
-    "slug": "sandisk-256-gb-cfexpress-type-b-fifa-world-cup-2026-surum-hafiza-karti",
-    "name": "SanDisk 256 GB CFexpress Type B FIFA World Cup 2026 Sürüm Hafıza Kartı",
-    "brand": "SanDisk",
-    "category": "keyboard",
-    "shortDesc": "SanDisk SanDisk 256 GB CFexpress Type B FIFA World Cup 2026 Sürüm Hafıza Kartı için canlı mağaza fiyatı ve stok takibi.",
-    "fpScore": 90,
-    "marketAvgPrice": 13499,
-    "specs": {
-      "Marka": "SanDisk",
-      "Durum": "Stokta (Otomatik Tarandı)"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 13499
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 13499,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/sandisk-256-gb-cfexpress-type-b-fifa-world-cup-2026-surum-hafiza-karti_u33284",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00",
-        "verified": true
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/1-350cdf.png"
-  },
-  {
-    "id": "mouse-thonet-vander-kugel-gen2-blu",
-    "slug": "thonet-vander-kugel-gen2-bluetooh-5-3-rca-140w-rms-2-0-hoparlor",
-    "name": "Thonet & Vander Kugel Gen2 Bluetooh 5.3 RCA 140W RMS 2.0 Hoparlör",
-    "brand": "Thonet",
-    "category": "mouse",
-    "shortDesc": "Thonet Thonet & Vander Kugel Gen2 Bluetooh 5.3 RCA 140W RMS 2.0 Hoparlör için canlı mağaza fiyatı ve stok takibi.",
-    "fpScore": 90,
-    "marketAvgPrice": 19999,
-    "specs": {
-      "Güç": "140W"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 19999
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 19999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/thonet-vander-kugel-gen2-bluetooh-53-rca-140w-rms-20-hoparlor_u35609",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00",
-        "verified": true
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/hk096-03547-2-1-57974b.png"
-  },
-  {
-    "id": "mouse-gravastar-mars-pro-20w-2000m",
-    "slug": "gravastar-mars-pro-20w-2000mah-led-isikli-siyah-bluetooth-hoparlor",
-    "name": "GravaStar Mars Pro 20W 2000mAh Led Işıklı Siyah Bluetooth Hoparlör",
-    "brand": "GravaStar",
-    "category": "mouse",
-    "shortDesc": "GravaStar GravaStar Mars Pro 20W 2000mAh Led Işıklı Siyah Bluetooth Hoparlör için canlı mağaza fiyatı ve stok takibi.",
-    "fpScore": 90,
-    "marketAvgPrice": 16999,
-    "specs": {
-      "Marka": "GravaStar",
-      "Durum": "Stokta (Otomatik Tarandı)"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 16999
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 16999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "url": "https://www.itopya.com/gravastar-mars-pro-20w-2000mah-led-isikli-siyah-bluetooth-hoparlor_u33493",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:07:23+03:00",
-        "verified": true
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/1-f8d36c.png"
-  },
-  {
     "id": "headset-logitech-yeti-2-siyah-gaming",
     "slug": "logitech-yeti-2-siyah-gaming-mikrofon",
     "name": "LOGITECH YETI 2 Siyah Gaming Mikrofon",
@@ -3471,7 +3331,7 @@
     "slug": "msi-mag-a500dn-ii-500w-80-standard-psu",
     "name": "MSI MAG A500DN II 500W 80+ Standard PSU",
     "brand": "MSI",
-    "category": "cooling",
+    "category": "psu",
     "shortDesc": "MSI MAG A500DN II 500W 80+ Standard PSU için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 3236,
@@ -3512,7 +3372,7 @@
     "slug": "gigabyte-p650g-650w-80-gold-gen-5-1-atx-3-1-psu",
     "name": "GIGABYTE P650G 650W 80+ Gold Gen 5.1 ATX 3.1 PSU",
     "brand": "Gigabyte",
-    "category": "cooling",
+    "category": "psu",
     "shortDesc": "GIGABYTE P650G 650W 80+ Gold Gen 5.1 ATX 3.1 PSU için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 3449,
@@ -3544,7 +3404,7 @@
     "slug": "corsair-rm850e-850w-80-platinum-140mm-gen-5-1-atx-3-1-full-moduler-fanli",
     "name": "CORSAIR RM850e 850W 80+ Platinum 140mm Gen 5.1 ATX 3.1 Full Modüler Fanlı PSU",
     "brand": "Corsair",
-    "category": "cooling",
+    "category": "psu",
     "shortDesc": "CORSAIR RM850e 850W 80+ Platinum 140mm Gen 5.1 ATX 3.1 Full Modüler Fanlı PSU için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 9599,
@@ -3585,7 +3445,7 @@
     "slug": "asus-rog-thor-3000wt3-20-yil-ozel-surum-rog-equalizer-3000w-80-titanium-",
     "name": "ASUS ROG THOR 3000WT3 20.Yıl Özel Sürüm ROG Equalizer 3000W 80+ Titanium ATX 3.1 Gen 5.1 Full Modüler PSU",
     "brand": "ASUS",
-    "category": "cooling",
+    "category": "psu",
     "shortDesc": "ASUS ROG THOR 3000WT3 20.Yıl Özel Sürüm ROG Equalizer 3000W 80+ Titanium ATX 3.1 Gen 5.1 Full Modüler PSU için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 57429,
@@ -3626,7 +3486,7 @@
     "slug": "msi-mpg-ai1300ts-pcie5-1300w-80-titanium-atx-3-1-gen-5-1-full-moduler-ps",
     "name": "MSI MPG AI1300TS PCIE5 1300W 80+ Titanium ATX 3.1 GEN 5.1 Full Modüler PSU",
     "brand": "MSI",
-    "category": "cooling",
+    "category": "psu",
     "shortDesc": "MSI MPG AI1300TS PCIE5 1300W 80+ Titanium ATX 3.1 GEN 5.1 Full Modüler PSU için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
     "marketAvgPrice": 32178,
@@ -3802,108 +3662,6 @@
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/spatium-m571-dlp-4tb-1-591c00.png"
-  },
-  {
-    "id": "mouse-gravastar-supernova-25w-3350",
-    "slug": "gravastar-supernova-25w-3350mah-led-isikli-mat-siyah-bluetooth-hoparlor",
-    "name": "GravaStar Supernova 25W 3350mAh Led Işıklı Mat Siyah Bluetooth Hoparlör",
-    "brand": "GravaStar",
-    "category": "mouse",
-    "shortDesc": "GravaStar Supernova 25W 3350mAh Led Işıklı Mat Siyah Bluetooth Hoparlör için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
-    "fpScore": 90,
-    "marketAvgPrice": 12999,
-    "specs": {
-      "Marka": "GravaStar",
-      "Durum": "Stokta (Canlı)"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 12999
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 12999,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/gravastar-supernova-25w-3350mah-led-isikli-mat-siyah-bluetooth-hoparlor_u32942",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/1-5755a3.png"
-  },
-  {
-    "id": "mouse-bitty-boomers-wolverine-mini",
-    "slug": "bitty-boomers-wolverine-mini-3w-tasinabilir-bluetooth-hoparlor",
-    "name": "Bitty Boomers Wolverine Mini 3W Taşınabilir Bluetooth Hoparlör",
-    "brand": "Bitty",
-    "category": "mouse",
-    "shortDesc": "Bitty Boomers Wolverine Mini 3W Taşınabilir Bluetooth Hoparlör için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
-    "fpScore": 90,
-    "marketAvgPrice": 1444,
-    "specs": {
-      "Marka": "Bitty",
-      "Durum": "Stokta (Canlı)"
-    },
-    "priceHistory": [
-      {
-        "date": "21 Ara",
-        "minPrice": 1444
-      }
-    ],
-    "offers": [
-      {
-        "store": "İtopya",
-        "price": 1444,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/bitty-boomers-wolverine-mini-3w-tasinabilir-bluetooth-hoparlor_u32706",
-        "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 1444,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/bitty-boomers-chewbacca-mini-3w-tasinabilir-bluetooth-hoparlor_u32705",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 1444,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/bitty-boomers-star-wars-mini-3w-tasinabilir-bluetooth-hoparlor_u32704",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 1444,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/bitty-boomers-groot-mini-3w-tasinabilir-bluetooth-hoparlor_u32703",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      },
-      {
-        "store": "İtopya",
-        "price": 1444,
-        "shipping": "Ücretsiz Kargo",
-        "inStock": true,
-        "verified": true,
-        "url": "https://www.itopya.com/bitty-boomers-venomized-captain-america-mini-3w-tasinabilir-bluetooth-hoparlor_u32702",
-        "updatedAt": "2026-12-21T13:13:06+03:00"
-      }
-    ],
-    "image": "https://img.yenieera22.com/cdn/1000/1-81834a.png"
   },
   {
     "id": "headset-elgato-wave-3-mk2-usb-c-siya",

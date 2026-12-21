@@ -14,10 +14,13 @@ import { isTitleValidForCategory } from './category-validator.mjs';
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const REQUEST_TIMEOUT_MS = 12000;
 const DELAY_MS = 350;
-const MAX_PRODUCTS_PER_CATEGORY = 45;
+const MAX_PRODUCTS_PER_CATEGORY = 65;
 const MAX_VATAN_ITEMS_PER_CAT = 18;
 const MAX_N11_ITEMS_PER_CAT = 15;
 const MAX_ITOPYA_ITEMS_PER_CAT = 8;
+const MAX_HB_ITEMS_PER_CAT = 15;
+const MAX_GG_ITEMS_PER_CAT = 12;
+const MAX_TB_ITEMS_PER_CAT = 10;
 
 const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -65,6 +68,49 @@ const ITOPYA_CATEGORIES = [
   { category: 'keyboard', url: 'https://www.itopya.com/klavye_k29', minPrice: 600 },
   { category: 'mouse', url: 'https://www.itopya.com/mouse_k30', minPrice: 500 },
   { category: 'headset', url: 'https://www.itopya.com/kulaklik_k31', minPrice: 600 },
+];
+
+const HEPSIBURADA_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.hepsiburada.com/ekran-kartlari-c-204', minPrice: 4000 },
+  { category: 'cpu', url: 'https://www.hepsiburada.com/islemciler-c-46', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://www.hepsiburada.com/anakartlar-c-152', minPrice: 2000 },
+  { category: 'ram', url: 'https://www.hepsiburada.com/bilgisayar-ram-bellek-c-47', minPrice: 800 },
+  { category: 'ssd', url: 'https://www.hepsiburada.com/ssd-solid-state-drive-c-114814', minPrice: 1200 },
+  { category: 'psu', url: 'https://www.hepsiburada.com/power-supply-psu-c-1012', minPrice: 1500 },
+  { category: 'case', url: 'https://www.hepsiburada.com/bilgisayar-kasalari-c-1013', minPrice: 1500 },
+  { category: 'cooling', url: 'https://www.hepsiburada.com/islemci-sogutuculari-c-1125', minPrice: 700 },
+  { category: 'monitor', url: 'https://www.hepsiburada.com/monitorler-c-57', minPrice: 2500 },
+  { category: 'keyboard', url: 'https://www.hepsiburada.com/klavyeler-c-51', minPrice: 600 },
+  { category: 'mouse', url: 'https://www.hepsiburada.com/mouse-c-52', minPrice: 500 },
+  { category: 'headset', url: 'https://www.hepsiburada.com/oyuncu-kulakliklari-c-60004547', minPrice: 600 },
+  { category: 'laptop', url: 'https://www.hepsiburada.com/laptop-notebook-dizustu-bilgisayarlar-c-98', minPrice: 15000 },
+  { category: 'prebuilt', url: 'https://www.hepsiburada.com/masaustu-bilgisayarlar-c-34', minPrice: 12000 },
+];
+
+const GAMINGGEN_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/ekran-karti/', minPrice: 4000 },
+  { category: 'cpu', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/islemci/', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/anakart/', minPrice: 2000 },
+  { category: 'ram', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/ram-bellek/', minPrice: 800 },
+  { category: 'ssd', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/ssd/', minPrice: 1200 },
+  { category: 'psu', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/guc-kaynagi-psu/', minPrice: 1500 },
+  { category: 'case', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/kasa/', minPrice: 1500 },
+  { category: 'cooling', url: 'https://www.gaming.gen.tr/kategori/bilgisayar-bilesenleri/islemci-sogutucu/', minPrice: 700 },
+  { category: 'monitor', url: 'https://www.gaming.gen.tr/kategori/monitor/', minPrice: 2500 },
+  { category: 'keyboard', url: 'https://www.gaming.gen.tr/kategori/cevre-birimleri/klavye/', minPrice: 600 },
+  { category: 'mouse', url: 'https://www.gaming.gen.tr/kategori/cevre-birimleri/mouse/', minPrice: 500 },
+  { category: 'headset', url: 'https://www.gaming.gen.tr/kategori/cevre-birimleri/kulaklik/', minPrice: 600 },
+  { category: 'prebuilt', url: 'https://www.gaming.gen.tr/kategori/hazir-sistemler/', minPrice: 15000 },
+];
+
+const TEKNOBIYOTIK_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.teknobiyotik.com/donanim/ekran-kart.html', minPrice: 4000 },
+  { category: 'cpu', url: 'https://www.teknobiyotik.com/donanim/islemci-cpu.html', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://www.teknobiyotik.com/donanim/anakart-mainboard.html', minPrice: 2000 },
+  { category: 'ram', url: 'https://www.teknobiyotik.com/donanim/ram-bellek.html', minPrice: 800 },
+  { category: 'psu', url: 'https://www.teknobiyotik.com/donanim/psu-guc-kaynagi-power-supply.html', minPrice: 1500 },
+  { category: 'case', url: 'https://www.teknobiyotik.com/donanim/pc-kasa.html', minPrice: 1500 },
+  { category: 'cooling', url: 'https://www.teknobiyotik.com/donanim/islemci-sogutucu.html', minPrice: 700 },
 ];
 
 const KNOWN_BRANDS = [
@@ -300,10 +346,10 @@ async function discoverVatanCategory(catConfig) {
     if (items.length >= MAX_VATAN_ITEMS_PER_CAT) break;
     if (/Tükendi|Stokta Yok|Tükendi!/i.test(block)) continue;
 
-    // Yalnızca ürün kartının kendi product-list__link bağlantısını al (banner/kampanya linklerini asla alma)
+    // Yalnızca ürün kartının kendi product-list-link bağlantısını al (banner/kampanya linklerini asla alma)
     const hrefMatch =
-      block.match(/<a[^>]+class=["'][^"']*product-list__link[^"']*["'][^>]+href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["']/i) ||
-      block.match(/<a[^>]+href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["'][^>]+class=["'][^"']*product-list__link[^"']*["']/i);
+      block.match(/<a[^>]+class=["'][^"']*product-list[-_]+link[^"']*["'][^>]+href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["']/i) ||
+      block.match(/<a[^>]+href=["']((?:https:\/\/www\.vatanbilgisayar\.com)?\/[a-z0-9-]+\.html)["'][^>]+class=["'][^"']*product-list[-_]+link[^"']*["']/i);
     const titleMatch = block.match(/product-list__product-name[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/i);
     const priceMatch = block.match(/product-list__price[^>]*>([\d.,]+)/i);
     const imgMatch =
@@ -442,6 +488,154 @@ async function discoverItopyaCategory(catConfig) {
   return items;
 }
 
+/**
+ * Hepsiburada kategori sayfasındaki Schema.org ItemList JSON-LD üzerinden stoktaki ürünleri çeker.
+ */
+async function discoverHepsiburadaCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const scripts = html.match(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi) || [];
+
+  for (const script of scripts) {
+    const inner = script.replace(/^<script[^>]*>/i, '').replace(/<\/script>$/i, '').trim();
+    try {
+      const parsed = JSON.parse(inner);
+      if (parsed?.['@type'] !== 'ItemList' || !Array.isArray(parsed.itemListElement)) continue;
+
+      for (const entry of parsed.itemListElement) {
+        if (items.length >= MAX_HB_ITEMS_PER_CAT) break;
+        const prod = entry?.item;
+        if (!prod || prod['@type'] !== 'Product') continue;
+
+        const offer = Array.isArray(prod.offers) ? prod.offers[0] : prod.offers;
+        const avail = String(offer?.availability || '');
+        if (avail && !/InStock/i.test(avail)) continue;
+
+        const name = decodeHtml(prod.name || '');
+        const url = String(offer?.url || prod.url || '').split('?')[0];
+        const price = parsePriceNumber(offer?.price);
+        const rawImg = Array.isArray(prod.image) ? prod.image[0] : prod.image;
+        const image = typeof rawImg === 'string' && rawImg.startsWith('http') ? rawImg : undefined;
+
+        if (!name || !url.startsWith('http') || !price || price < catConfig.minPrice || price > 250000) continue;
+        if (!urlMatchesTitle(url, name)) continue;
+
+        items.push({
+          store: 'Hepsiburada',
+          category: catConfig.category,
+          name,
+          brand: prod.brand?.name ? decodeHtml(prod.brand.name) : detectBrand(name),
+          price,
+          url,
+          image,
+          inStock: true,
+        });
+      }
+    } catch {
+      // ignore invalid JSON-LD
+    }
+  }
+
+  return items;
+}
+
+/**
+ * Gaming.Gen.TR kategori sayfasındaki WooCommerce ürün kartlarından stoktaki ürünleri çeker.
+ */
+async function discoverGamingGenCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const cards = html.split(/<li[^>]+class=["'][^"']*\bproduct\b[^"']*["']/i).slice(1);
+
+  for (const rawCard of cards) {
+    if (items.length >= MAX_GG_ITEMS_PER_CAT) break;
+    const endIdx = rawCard.indexOf('</li>');
+    const card = endIdx > 0 ? rawCard.slice(0, endIdx) : rawCard.slice(0, 3500);
+
+    if (/outofstock|Stokta Yok|Tükendi/i.test(card)) continue;
+    if (!/Sepete Ekle|add_to_cart_button/i.test(card)) continue;
+
+    const hrefMatch = card.match(/href=["'](https:\/\/www\.gaming\.gen\.tr\/urun\/[^"']+)["']/i);
+    const titleMatch = card.match(/woocommerce-loop-product__title[^>]*>([\s\S]*?)<\/h2>/i);
+    const priceBlock = card.match(/<span class=["']price["']>([\s\S]*?)<\/span>\s*<\/a>/i)?.[1] || card;
+    const insPrice = priceBlock.match(/<ins[^>]*>[\s\S]*?<bdi>([\d.,]+)/i);
+    const regPrice = priceBlock.match(/<bdi>([\d.,]+)/i);
+    const imgMatch =
+      card.match(/class=["'][^"']*attachment-woocommerce_thumbnail[^"']*["'][^>]*src=["'](https?:\/\/[^"']+)["']/i) ||
+      card.match(/<img[^>]+src=["'](https:\/\/www\.gaming\.gen\.tr\/wp-content\/uploads\/[^"']+\.(?:jpg|jpeg|png|webp))["']/i);
+
+    if (!hrefMatch || !titleMatch || (!insPrice && !regPrice)) continue;
+
+    const url = hrefMatch[1].split('?')[0];
+    const name = decodeHtml(titleMatch[1]);
+    const price = parsePriceNumber((insPrice || regPrice)[1]);
+
+    if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+    if (!urlMatchesTitle(url, name)) continue;
+
+    items.push({
+      store: 'Gaming.Gen.TR',
+      category: catConfig.category,
+      name,
+      brand: detectBrand(name),
+      price,
+      url,
+      image: imgMatch ? imgMatch[1] : undefined,
+      inStock: true,
+    });
+  }
+
+  return items;
+}
+
+/**
+ * Teknobiyotik kategori sayfasından stoktaki ürünleri çeker.
+ */
+async function discoverTeknobiyotikCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const blocks = html.split(/class=["'][^"']*product-image["']/i).slice(1);
+
+  for (const rawBlock of blocks) {
+    if (items.length >= MAX_TB_ITEMS_PER_CAT) break;
+    const block = rawBlock.slice(0, 3500);
+    if (/Stokta Yok|Tükendi|out-of-stock/i.test(block)) continue;
+
+    const linkMatch = block.match(/<h3[^>]+class=["'][^"']*product-name["'][^>]*>[\s\S]*?<a[^>]+href=["'](https:\/\/www\.teknobiyotik\.com\/[^"']+\.html)["'][^>]+title=["']([^"']+)["']/i);
+    const specialPrice = block.match(/special-price[\s\S]*?<span[^>]+class=["']price["'][^>]*>([\d.,]+)/i);
+    const regPrice = block.match(/<span[^>]+class=["']price["'][^>]*>([\d.,]+)/i);
+    const imgMatch = block.match(/<img[^>]+src=["'](https:\/\/www\.teknobiyotik\.com\/media\/catalog\/product\/[^"']+\.(?:jpg|jpeg|png|webp))["']/i);
+
+    if (!linkMatch || (!specialPrice && !regPrice)) continue;
+
+    const url = linkMatch[1].split('?')[0];
+    const name = decodeHtml(linkMatch[2]);
+    const price = parsePriceNumber((specialPrice || regPrice)[1]);
+
+    if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+    if (!urlMatchesTitle(url, name)) continue;
+
+    items.push({
+      store: 'Teknobiyotik',
+      category: catConfig.category,
+      name,
+      brand: detectBrand(name),
+      price,
+      url,
+      image: imgMatch ? imgMatch[1] : undefined,
+      inStock: true,
+    });
+  }
+
+  return items;
+}
+
 function findMatchingProduct(products, candidate) {
   // 1. Aynı URL zaten varsa doğrudan eşleştir
   for (const p of products) {
@@ -483,6 +677,30 @@ async function main() {
   for (const cat of ITOPYA_CATEGORIES) {
     const found = await discoverItopyaCategory(cat);
     console.log(`  [İtopya] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('Hepsiburada kategorileri taranıyor...');
+  for (const cat of HEPSIBURADA_CATEGORIES) {
+    const found = await discoverHepsiburadaCategory(cat);
+    console.log(`  [Hepsiburada] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('Gaming.Gen.TR kategorileri taranıyor...');
+  for (const cat of GAMINGGEN_CATEGORIES) {
+    const found = await discoverGamingGenCategory(cat);
+    console.log(`  [Gaming.Gen.TR] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('Teknobiyotik kategorileri taranıyor...');
+  for (const cat of TEKNOBIYOTIK_CATEGORIES) {
+    const found = await discoverTeknobiyotikCategory(cat);
+    console.log(`  [Teknobiyotik] ${cat.category}: ${found.length} stokta ürün bulundu`);
     discovered.push(...found);
     await sleep(DELAY_MS);
   }

@@ -158,7 +158,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
             <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400">
               <span className="flex items-center gap-1.5">
                 <Store className="h-4 w-4 text-emerald-400" />
-                <strong className="text-slate-200">{products.length}</strong> Canlı Ürün •{' '}
+                <strong className="text-slate-200">{products.length}</strong> Ürün •{' '}
                 <strong className="text-slate-200">{totalOfferCount}</strong> Teklif ({stores.length} Mağaza)
               </span>
               <span className="flex items-center gap-1.5">

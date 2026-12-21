@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
+import { FormEvent, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   ChevronLeft,
@@ -15,7 +15,7 @@ import {
   Wrench,
   X,
 } from 'lucide-react';
-import { CategoryId, Product } from '@/data/types';
+import { Product } from '@/data/types';
 import { CATEGORIES, formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
 import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
@@ -25,38 +25,26 @@ interface CatalogExplorerProps {
   stores: string[];
 }
 
-type SortKey = 'price-asc' | 'price-desc' | 'fp';
-
-const ITEMS_PER_PAGE = 4;
-
 export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
   const [query, setQuery] = useState('');
-  const [category, setCategory] = useState<CategoryId | 'all'>('all');
-  const [sortBy, setSortBy] = useState<SortKey>('price-asc');
-  const [page, setPage] = useState(1);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const sliderRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    setPage(1);
-  }, [query, category, sortBy]);
-
-  const isFiltering = query.trim().length > 0 || category !== 'all';
+  const isSearching = query.trim().length > 0;
 
   const handleSearchSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     searchInputRef.current?.blur();
-    const el = document.getElementById('firsatlar');
+    const el = document.getElementById('arama-sonuclari');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
 
-  const handleCategorySelect = (catId: CategoryId | 'all') => {
-    setCategory(catId);
-    const el = document.getElementById('firsatlar');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+  const scrollSlider = (direction: 'left' | 'right') => {
+    if (!sliderRef.current) return;
+    const offset = direction === 'left' ? -300 : 300;
+    sliderRef.current.scrollBy({ left: offset, behavior: 'smooth' });
   };
 
   const categoryStats = useMemo(() => {
@@ -67,78 +55,34 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
     }).filter((c) => c.count > 0);
   }, [products]);
 
-  // Her kategoriden en yüksek F/P skoruna sahip (eşitlikte en ucuz) 2 ürün
-  const topTwoPerCategory = useMemo(() => {
-    const result: Product[] = [];
+  // Her kategoriden günün en ucuz 1 ürünü
+  const dailyCheapestByCategory = useMemo(() => {
+    const list: Product[] = [];
     for (const cat of CATEGORIES) {
       const inCat = products
         .filter((p) => p.category === cat.id)
-        .sort(
-          (a, b) =>
-            b.fpScore - a.fpScore ||
-            b.offers.length - a.offers.length ||
-            getBestOffer(a).price - getBestOffer(b).price
-        )
-        .slice(0, 2);
-      result.push(...inCat);
+        .sort((a, b) => getBestOffer(a).price - getBestOffer(b).price);
+      if (inCat.length > 0) {
+        list.push(inCat[0]);
+      }
     }
-    return result;
+    return list;
   }, [products]);
 
-  const filteredProducts = useMemo(() => {
+  const searchResults = useMemo(() => {
     const q = query.trim().toLowerCase();
+    if (!q) return [];
     return products
       .filter((p) => {
-        if (category !== 'all' && p.category !== category) return false;
-        if (q) {
-          const hay = `${p.name} ${p.brand} ${p.shortDesc} ${Object.values(p.specs).join(' ')}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
+        const hay = `${p.name} ${p.brand} ${p.shortDesc} ${Object.values(p.specs).join(' ')}`.toLowerCase();
+        return hay.includes(q);
       })
-      .sort((a, b) => {
-        if (sortBy === 'price-asc') return getBestOffer(a).price - getBestOffer(b).price;
-        if (sortBy === 'price-desc') return getBestOffer(b).price - getBestOffer(a).price;
-        return b.fpScore - a.fpScore || getBestOffer(a).price - getBestOffer(b).price;
-      });
-  }, [products, query, category, sortBy]);
+      .sort((a, b) => getBestOffer(a).price - getBestOffer(b).price);
+  }, [products, query]);
 
   const totalOfferCount = useMemo(() => {
     return products.reduce((sum, p) => sum + p.offers.length, 0);
   }, [products]);
-
-  const displayedProducts = isFiltering ? filteredProducts : topTwoPerCategory;
-  const totalPages = Math.max(1, Math.ceil(displayedProducts.length / ITEMS_PER_PAGE));
-  const safePage = Math.min(page, totalPages);
-  const paginatedProducts = displayedProducts.slice(
-    (safePage - 1) * ITEMS_PER_PAGE,
-    safePage * ITEMS_PER_PAGE
-  );
-
-  const goToPage = (nextPage: number) => {
-    const clamped = Math.max(1, Math.min(nextPage, totalPages));
-    setPage(clamped);
-    const el = document.getElementById('firsatlar');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
-  const visiblePageNumbers = useMemo(() => {
-    const pages: (number | 'dots')[] = [];
-    if (totalPages <= 5) {
-      for (let i = 1; i <= totalPages; i++) pages.push(i);
-      return pages;
-    }
-    pages.push(1);
-    if (safePage > 3) pages.push('dots');
-    const start = Math.max(2, safePage - 1);
-    const end = Math.min(totalPages - 1, safePage + 1);
-    for (let i = start; i <= end; i++) pages.push(i);
-    if (safePage < totalPages - 2) pages.push('dots');
-    pages.push(totalPages);
-    return pages;
-  }, [safePage, totalPages]);
 
   return (
     <div>
@@ -204,7 +148,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               <span className="flex items-center gap-1.5">
                 <Store className="h-4 w-4 text-emerald-400" />
                 <strong className="text-slate-200">{products.length}</strong> Canlı Ürün •{' '}
-                <strong className="text-slate-200">{totalOfferCount}</strong> Doğrulanmış Teklif ({stores.length} Mağaza)
+                <strong className="text-slate-200">{totalOfferCount}</strong> Teklif ({stores.length} Mağaza)
               </span>
               <span className="flex items-center gap-1.5">
                 <TrendingDown className="h-4 w-4 text-amber-400" />
@@ -222,6 +166,41 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         </div>
       </section>
 
+      {/* Live Search Results (only shown when user searches) */}
+      {isSearching && (
+        <section id="arama-sonuclari" className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between gap-3 mb-5">
+            <div>
+              <h2 className="text-lg sm:text-xl font-extrabold text-white">
+                Arama Sonuçları ({searchResults.length} ürün)
+              </h2>
+              <p className="text-xs text-slate-400">
+                &ldquo;{query.trim()}&rdquo; için stoktaki en ucuz ürünler
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setQuery('')}
+              className="rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-emerald-400 hover:border-emerald-500/60"
+            >
+              Aramayı Temizle
+            </button>
+          </div>
+
+          {searchResults.length === 0 ? (
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-10 text-center">
+              <p className="text-sm font-semibold text-white">Aramanıza uygun stoktaki ürün bulunamadı.</p>
+            </div>
+          ) : (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {searchResults.slice(0, 12).map((product) => (
+                <ProductCard key={product.id} product={product} />
+              ))}
+            </div>
+          )}
+        </section>
+      )}
+
       {/* Categories Section — Directly Below Search */}
       <section id="kategoriler" className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-3 mb-4">
@@ -234,15 +213,6 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               <p className="text-xs text-slate-400">Stokta olan en uygun fiyatlı bilgisayar parçaları</p>
             </div>
           </div>
-          {category !== 'all' && (
-            <button
-              type="button"
-              onClick={() => handleCategorySelect('all')}
-              className="shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-emerald-400 hover:border-emerald-500/60"
-            >
-              Seçimi Kaldır
-            </button>
-          )}
         </div>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -277,134 +247,96 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         </div>
       </section>
 
-      {/* Top 2 F/P Per Category (or Active Category / Search Results) */}
+      {/* Günün Fırsat Ürünleri — Horizontal Visual Slider (1 Cheapest Per Category) */}
       <section id="firsatlar" className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <div className="flex items-center justify-between gap-3 mb-5">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-400 border border-emerald-500/25">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500/15 text-amber-400 border border-amber-500/25">
               <Flame className="h-4 w-4" />
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-extrabold text-white">
-                {isFiltering
-                  ? category !== 'all'
-                    ? `${getCategoryLabel(category)} (${filteredProducts.length} ürün)`
-                    : `Arama Sonuçları (${filteredProducts.length} ürün)`
-                  : 'En Çok Karşılaştırılan En Ucuz Ürünler'}
-              </h2>
+              <h2 className="text-lg sm:text-xl font-extrabold text-white">Günün Fırsat Ürünleri</h2>
               <p className="text-xs text-slate-400">
-                {isFiltering
-                  ? 'Seçtiğiniz kriterlere uyan, stokta olan canlı doğrulanmış ürünler'
-                  : 'Her kategoriden en yüksek F/P puanına sahip 2 ürün — tüm satıcıları görmek için ürüne tıklayın'}
+                Her kategoriden günün en ucuz ürünü — yana kaydırarak inceleyin
               </p>
             </div>
           </div>
 
-          {isFiltering && (
-            <div className="flex flex-wrap items-center gap-2">
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as SortKey)}
-                aria-label="Sıralama"
-                className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-base sm:text-xs font-medium text-slate-200 focus:border-emerald-500 focus:outline-none"
-              >
-                <option value="price-asc">En Düşük Fiyat</option>
-                <option value="price-desc">En Yüksek Fiyat</option>
-                <option value="fp">En Yüksek F/P Skoru</option>
-              </select>
-              <button
-                type="button"
-                onClick={() => {
-                  setQuery('');
-                  setCategory('all');
-                }}
-                className="rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-emerald-400 hover:border-emerald-500/60"
-              >
-                Filtreyi Temizle
-              </button>
-            </div>
-          )}
-        </div>
-
-        {displayedProducts.length === 0 ? (
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-12 text-center">
-            <p className="text-base font-semibold text-white">Aramanıza uygun stoktaki ürün bulunamadı.</p>
-            <p className="mt-1 text-sm text-slate-400">Farklı bir model adı deneyebilir veya filtreyi sıfırlayabilirsiniz.</p>
+          <div className="hidden sm:flex items-center gap-2">
             <button
               type="button"
-              onClick={() => {
-                setQuery('');
-                setCategory('all');
-              }}
-              className="mt-4 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
+              onClick={() => scrollSlider('left')}
+              aria-label="Sola kaydır"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-emerald-500/50 hover:text-white transition-colors"
             >
-              Öne Çıkanlara Dön
+              <ChevronLeft className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => scrollSlider('right')}
+              aria-label="Sağa kaydır"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-emerald-500/50 hover:text-white transition-colors"
+            >
+              <ChevronRight className="h-4 w-4" />
             </button>
           </div>
-        ) : (
-          <>
-            <div className="grid gap-5 sm:grid-cols-2">
-              {paginatedProducts.map((product) => (
-                <ProductCard key={product.id} product={product} />
-              ))}
-            </div>
+        </div>
 
-            {totalPages > 1 && (
-              <nav
-                aria-label="Sayfalandırma"
-                className="mt-8 flex flex-wrap items-center justify-center gap-2"
+        <div
+          ref={sliderRef}
+          className="flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory scroll-smooth"
+        >
+          {dailyCheapestByCategory.map((product) => {
+            const best = getBestOffer(product);
+            return (
+              <Link
+                key={product.id}
+                href={`/urun/${product.slug}/`}
+                className="group flex w-[250px] sm:w-[270px] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/70 transition-all hover:border-emerald-500/60 hover:bg-slate-900 hover:shadow-xl hover:shadow-emerald-950/30"
               >
-                <button
-                  type="button"
-                  onClick={() => goToPage(safePage - 1)}
-                  disabled={safePage === 1}
-                  className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-emerald-500/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
-                >
-                  <ChevronLeft className="h-4 w-4" />
-                  Önceki
-                </button>
-
-                <div className="flex items-center gap-1.5">
-                  {visiblePageNumbers.map((item, idx) =>
-                    item === 'dots' ? (
-                      <span key={`dots-${idx}`} className="px-1.5 text-xs text-slate-500">
-                        …
-                      </span>
-                    ) : (
-                      <button
-                        key={item}
-                        type="button"
-                        onClick={() => goToPage(item)}
-                        aria-current={item === safePage ? 'page' : undefined}
-                        className={`h-9 min-w-[36px] rounded-xl px-2.5 text-xs font-bold tabular-nums transition-colors ${
-                          item === safePage
-                            ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20'
-                            : 'border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-700 hover:text-white'
-                        }`}
-                      >
-                        {item}
-                      </button>
-                    )
-                  )}
+                {/* Visual Top Area */}
+                <div className="relative flex items-center justify-center bg-gradient-to-br from-slate-900 via-slate-950 to-emerald-950/30 p-5 border-b border-slate-800/80">
+                  <span className="absolute left-3 top-3 rounded-md bg-slate-900/90 border border-slate-700/80 px-2 py-0.5 text-[10px] font-bold text-slate-200">
+                    {getCategoryLabel(product.category)}
+                  </span>
+                  <span className="absolute right-3 top-3 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                    EN UCUZ
+                  </span>
+                  <div className="mt-4 h-24 w-24 overflow-hidden rounded-2xl border border-slate-700/70 shadow-lg transition-transform duration-300 group-hover:scale-105">
+                    <CategoryThumbnail category={product.category} />
+                  </div>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => goToPage(safePage + 1)}
-                  disabled={safePage === totalPages}
-                  className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-emerald-500/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
-                >
-                  Sonraki
-                  <ChevronRight className="h-4 w-4" />
-                </button>
-              </nav>
-            )}
-          </>
-        )}
+                {/* Card Body */}
+                <div className="flex flex-1 flex-col justify-between p-4">
+                  <h3 className="text-sm font-bold text-white leading-snug line-clamp-2 group-hover:text-emerald-400 transition-colors">
+                    {product.name}
+                  </h3>
+
+                  <div className="mt-4 pt-3 border-t border-slate-800/80">
+                    <div className="flex items-center gap-1.5 text-[11px] text-slate-400">
+                      <Store className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+                      <span className="truncate font-semibold text-slate-200">{best.store}</span>
+                    </div>
+                    <div className="mt-1.5 flex items-center justify-between gap-2">
+                      <span className="text-xl font-extrabold text-white tabular-nums">
+                        {formatTRY(best.price)}
+                      </span>
+                      <span className="inline-flex items-center gap-0.5 text-xs font-bold text-emerald-400 group-hover:translate-x-0.5 transition-transform">
+                        İncele
+                        <ChevronRight className="h-3.5 w-3.5" />
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
       </section>
 
       {/* Telegram Fırsat Kanalı CTA */}
-      <section id="telegram-bot" className="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+      <section id="telegram-bot" className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
         <div className="rounded-3xl border border-emerald-500/30 bg-gradient-to-r from-emerald-950/60 via-slate-900 to-slate-900 p-6 sm:p-10">
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">

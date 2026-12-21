@@ -59,8 +59,8 @@ export default function RootLayout({
                 <Flame className="h-4 w-4 text-amber-400" />
                 Günün Fırsatları
               </Link>
-              <Link href="/#katalog" className="whitespace-nowrap hover:text-emerald-400 transition-colors">
-                Tüm Parçalar
+              <Link href="/#kategoriler" className="whitespace-nowrap hover:text-emerald-400 transition-colors">
+                Kategoriler
               </Link>
               <Link href="/pc-topla/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Wrench className="h-4 w-4 text-emerald-400" />
@@ -105,7 +105,7 @@ export default function RootLayout({
                 <h3 className="text-sm font-semibold text-white">Hızlı Erişim</h3>
                 <ul className="mt-3 space-y-2 text-sm text-slate-400">
                   <li><Link href="/#firsatlar" className="hover:text-emerald-400">Günün F/P Fırsatları</Link></li>
-                  <li><Link href="/#katalog" className="hover:text-emerald-400">Donanım Fiyat Karşılaştırma</Link></li>
+                  <li><Link href="/#kategoriler" className="hover:text-emerald-400">Tüm Kategoriler</Link></li>
                   <li><Link href="/pc-topla/" className="hover:text-emerald-400">Uyumlu PC Toplama Sihirbazı</Link></li>
                 </ul>
               </div>

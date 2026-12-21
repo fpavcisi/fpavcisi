@@ -190,6 +190,7 @@ export default function RootLayout({
                   <li><Link href="/#kategoriler" className="hover:text-emerald-400">Tüm Kategoriler</Link></li>
                   <li><Link href="/karsilastir/" className="hover:text-emerald-400">Yan Yana Karşılaştır</Link></li>
                   <li><Link href="/pc-topla/" className="hover:text-emerald-400">Uyumlu PC Toplama Sihirbazı</Link></li>
+                  <li><Link href="/rehber/" className="hover:text-emerald-400">2026 Alım Rehberleri</Link></li>
                 </ul>
               </div>
               <div>

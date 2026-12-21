@@ -27,6 +27,7 @@ import {
   getProductBySlug,
   sortOffersWithSponsored,
 } from '@/lib/catalog';
+import { getBrandPageBySlug, slugifyBrand } from '@/lib/brands';
 import { getDetailedSpecs } from '@/lib/specs';
 
 interface ProductPageProps {
@@ -190,9 +191,18 @@ export default async function ProductPage({ params }: ProductPageProps) {
               >
                 {getCategoryLabel(product.category)}
               </Link>
-              <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
-                {product.brand}
-              </span>
+              {getBrandPageBySlug(slugifyBrand(product.brand)) ? (
+                <Link
+                  href={`/marka/${slugifyBrand(product.brand)}/`}
+                  className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 transition-colors"
+                >
+                  {product.brand}
+                </Link>
+              ) : (
+                <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
+                  {product.brand}
+                </span>
+              )}
               <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2.5 py-1 text-xs font-bold text-emerald-400 border border-emerald-500/25">
                 <Flame className="h-3.5 w-3.5" />
                 F/P Skoru: {product.fpScore}/100

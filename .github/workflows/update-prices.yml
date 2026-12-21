@@ -37,6 +37,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/update-prices.mjs
 
+      - name: Ping IndexNow for instant search indexing
+        run: node scripts/ping-indexnow.mjs
+
       - name: Commit updated prices if changed
         id: commit
         run: |

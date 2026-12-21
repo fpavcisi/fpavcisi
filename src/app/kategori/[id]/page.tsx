@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { CategoryView } from '@/components/CategoryView';
 import { ALL_PRODUCTS, CATEGORIES, formatTRY, getBestOffer } from '@/lib/catalog';
+import { BUYING_GUIDES } from '@/lib/guides';
 import { SEO_LANDING_PAGES } from '@/lib/seoLandingPages';
 
 interface CategoryPageProps {
@@ -46,6 +47,28 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   );
   const pageUrl = `https://fpavcisi.com/kategori/${cat.id}/`;
   const relatedSeoPages = SEO_LANDING_PAGES.filter((p) => p.category === cat.id);
+  const relatedGuides = BUYING_GUIDES.filter((g) => g.category === cat.id);
+
+  const cheapest = products[0];
+  const cheapestOffer = cheapest ? getBestOffer(cheapest) : null;
+  const storeCount = new Set(products.flatMap((p) => p.offers.map((o) => o.store))).size;
+
+  const faqItems = [
+    {
+      q: `2026 yılında en ucuz ${cat.label.toLowerCase()} ne kadar?`,
+      a: cheapest && cheapestOffer
+        ? `Stokta olan en ucuz ${cat.label.toLowerCase()} modeli şu an ${cheapestOffer.store} mağazasında ${formatTRY(cheapestOffer.price)} fiyatla (${cheapest.name}) listelenmektedir.`
+        : `Bu kategorideki stoktaki en ucuz ürünler düzenli olarak güncellenmektedir.`,
+    },
+    {
+      q: `${cat.label} kategorisinde kaç ürün ve mağaza karşılaştırılıyor?`,
+      a: `Şu an stokta olan ${products.length} adet ${cat.label.toLowerCase()} modeli, Türkiye’nin ${storeCount} güvenilir bilgisayar mağazası arasında karşılaştırılmaktadır.`,
+    },
+    {
+      q: `En uygun fiyatlı ${cat.label.toLowerCase()} modelini nasıl seçerim?`,
+      a: `Sayfadaki marka ve mağaza filtrelerini kullanabilir, beğendiğiniz modelleri Yan Yana Karşılaştır aracında teknik özellikleriyle kıyaslayabilirsiniz.`,
+    },
+  ];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -68,6 +91,14 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           name: p.name,
         })),
       },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqItems.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      },
     ],
   };
 
@@ -79,11 +110,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       />
       <CategoryView category={cat} products={products} />
 
-      {relatedSeoPages.length > 0 && (
-        <section className="mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8">
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+      <div className="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8 space-y-6">
+        {(relatedSeoPages.length > 0 || relatedGuides.length > 0) && (
+          <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
             <h2 className="text-sm font-extrabold text-white mb-3">
-              Popüler {cat.label} Aramaları
+              Popüler {cat.label} Aramaları ve Rehberleri
             </h2>
             <div className="flex flex-wrap gap-2">
               {relatedSeoPages.map((seo) => (
@@ -95,10 +126,37 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   {seo.h1} →
                 </Link>
               ))}
+              {relatedGuides.map((g) => (
+                <Link
+                  key={g.slug}
+                  href={`/rehber/${g.slug}/`}
+                  className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 transition-colors"
+                >
+                  Rehber: {g.h1} →
+                </Link>
+              ))}
             </div>
+          </section>
+        )}
+
+        {/* Kategori SSS */}
+        <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6">
+          <h2 className="text-base font-extrabold text-white mb-4">
+            {cat.label} Fiyatları Hakkında Sık Sorulan Sorular
+          </h2>
+          <div className="divide-y divide-slate-800/80">
+            {faqItems.map((item) => (
+              <details key={item.q} className="group py-3 first:pt-0 last:pb-0">
+                <summary className="cursor-pointer list-none flex items-center justify-between gap-3 text-sm font-bold text-slate-200 group-open:text-emerald-400">
+                  <span>{item.q}</span>
+                  <span className="text-slate-500 text-xs group-open:rotate-45 transition-transform">+</span>
+                </summary>
+                <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">{item.a}</p>
+              </details>
+            ))}
           </div>
         </section>
-      )}
+      </div>
     </>
   );
 }

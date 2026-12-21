@@ -148,19 +148,17 @@ export default async function ProductPage({ params }: ProductPageProps) {
                           </span>
                         )}
                       </div>
-                      {offer.variantTitle && offer.variantTitle !== product.name && (
-                        <p className="mt-0.5 text-xs text-slate-300 line-clamp-1">
-                          {offer.variantTitle}
-                        </p>
-                      )}
-                      <div className="mt-1 flex flex-wrap items-center gap-3 text-xs text-slate-400">
+                      <p className="mt-1 text-xs text-slate-300 leading-snug break-words">
+                        {offer.variantTitle || product.name}
+                      </p>
+                      <div className="mt-1.5 flex flex-wrap items-center gap-3 text-xs text-slate-400">
                         <span className="inline-flex items-center gap-1">
                           <Truck className="h-3.5 w-3.5 text-slate-500" />
                           {offer.shipping}
                         </span>
                         <span className="inline-flex items-center gap-1 text-emerald-400">
                           <CheckCircle2 className="h-3.5 w-3.5" />
-                          Stokta • Canlı Doğrulandı
+                          Stokta
                         </span>
                       </div>
                     </div>

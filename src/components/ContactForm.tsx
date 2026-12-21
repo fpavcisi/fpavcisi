@@ -1,9 +1,10 @@
 'use client';
 
 import { FormEvent, useState } from 'react';
-import { CheckCircle2, Mail, Send, AlertCircle } from 'lucide-react';
+import { CheckCircle2, Copy, Mail, Send, AlertCircle } from 'lucide-react';
 
 const CONTACT_EMAIL = 'fpavcisicom@gmail.com';
+const FORM_ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_FORM_URL || '';
 
 const SUBJECT_OPTIONS = [
   'Genel Soru / Öneri',
@@ -18,48 +19,87 @@ export function ContactForm() {
   const [subject, setSubject] = useState(SUBJECT_OPTIONS[0]);
   const [message, setMessage] = useState('');
   const [honeypot, setHoneypot] = useState('');
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'mailto' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState('');
+  const [lastMailtoHref, setLastMailtoHref] = useState('');
+  const [lastPlainText, setLastPlainText] = useState('');
+  const [copied, setCopied] = useState(false);
+
+  const buildMailto = () => {
+    const mailSubject = `[fpavcisi.com] ${subject} — ${name.trim()}`;
+    const mailBody = [
+      `Ad Soyad: ${name.trim()}`,
+      `E-Posta: ${email.trim()}`,
+      `Konu: ${subject}`,
+      ``,
+      `Mesaj:`,
+      message.trim(),
+    ].join('\n');
+
+    const href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+    return { href, mailBody };
+  };
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (honeypot) return; // bot tuzağı
+    if (honeypot) return;
 
-    setStatus('sending');
-    setErrorMsg('');
+    const { href, mailBody } = buildMailto();
+    setLastMailtoHref(href);
+    setLastPlainText(mailBody);
 
-    try {
-      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          Ad_Soyad: name.trim(),
-          Eposta: email.trim(),
-          Konu: subject,
-          Mesaj: message.trim(),
-          _subject: `[fpavcisi.com İletişim] ${subject} — ${name.trim()}`,
-          _template: 'table',
-          _captcha: 'false',
-        }),
-      });
+    // Eğer Formspree vb. bir sunucu endpoint'i tanımlıysa 8 sn zaman aşımı ile gönder
+    if (FORM_ENDPOINT) {
+      setStatus('sending');
+      setErrorMsg('');
+      const controller = new AbortController();
+      const timer = window.setTimeout(() => controller.abort(), 8000);
 
-      const data = await res.json().catch(() => ({}));
-      if (res.ok && (data.success === 'true' || data.success === true)) {
-        setStatus('sent');
-        setName('');
-        setEmail('');
-        setMessage('');
-      } else {
-        throw new Error(data.message || 'Gönderim sırasında bir sorun oluştu.');
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          signal: controller.signal,
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            name: name.trim(),
+            email: email.trim(),
+            subject,
+            message: message.trim(),
+          }),
+        });
+
+        if (res.ok) {
+          setStatus('sent');
+          setName('');
+          setEmail('');
+          setMessage('');
+          return;
+        }
+        throw new Error('Sunucu yanıt vermedi');
+      } catch {
+        setStatus('error');
+        setErrorMsg('Form servisi şu an yanıt vermedi. Aşağıdaki butondan doğrudan mail uygulamanızla gönderebilirsiniz.');
+      } finally {
+        window.clearTimeout(timer);
       }
+      return;
+    }
+
+    // Harici form servisi yoksa bekletmeden doğrudan hazır e-posta taslağını aç
+    setStatus('mailto');
+    window.location.href = href;
+  };
+
+  const copyMessage = async () => {
+    try {
+      await navigator.clipboard.writeText(lastPlainText);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
     } catch {
-      setStatus('error');
-      setErrorMsg(
-        'Form şu an geçici olarak gönderilemedi. Dilerseniz aşağıdaki doğrudan e-posta bağlantısını kullanabilirsiniz.'
-      );
+      // ignore
     }
   };
 
@@ -82,9 +122,49 @@ export function ContactForm() {
     );
   }
 
+  if (status === 'mailto') {
+    return (
+      <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-6 space-y-4">
+        <div className="flex items-start gap-3">
+          <CheckCircle2 className="h-6 w-6 text-emerald-400 shrink-0 mt-0.5" />
+          <div>
+            <h2 className="text-base font-extrabold text-white">E-Posta Taslağınız Hazır!</h2>
+            <p className="mt-1 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Mesajınız <strong>{CONTACT_EMAIL}</strong> adresine gönderilmek üzere e-posta uygulamanızda açıldı. Otomatik açılmadıysa aşağıdaki butona tıklayabilir veya metni kopyalayabilirsiniz.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2.5">
+          <a
+            href={lastMailtoHref}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2.5 text-xs font-extrabold text-slate-950 hover:bg-emerald-400"
+          >
+            <Mail className="h-4 w-4" />
+            E-Posta Uygulamasını Aç
+          </a>
+          <button
+            type="button"
+            onClick={copyMessage}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-xs font-bold text-slate-200 hover:border-emerald-500/50"
+          >
+            <Copy className="h-3.5 w-3.5" />
+            {copied ? 'Kopyalandı!' : 'Mesajı Kopyala'}
+          </button>
+          <button
+            type="button"
+            onClick={() => setStatus('idle')}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-800 bg-slate-950 px-4 py-2.5 text-xs font-semibold text-slate-400 hover:text-white"
+          >
+            Forma Dön
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
-      {/* Gizli spam koruma alanı */}
       <input
         type="text"
         name="_honey"
@@ -169,8 +249,8 @@ export function ContactForm() {
           <div>
             <p>{errorMsg}</p>
             <a
-              href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`}
-              className="mt-1 inline-flex items-center gap-1 font-bold text-emerald-400 underline"
+              href={lastMailtoHref}
+              className="mt-1.5 inline-flex items-center gap-1 font-bold text-emerald-400 underline"
             >
               <Mail className="h-3.5 w-3.5" />
               {CONTACT_EMAIL} adresine doğrudan mail at

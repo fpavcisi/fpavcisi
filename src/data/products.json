@@ -24,11 +24,11 @@
       { "date": "21 Ara", "minPrice": 12799 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 12799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4060+Ventus+2X", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
-      { "store": "İncehesap", "price": 13199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/rtx+4060+ventus/", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 12799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4060+Ventus+2X&post_type=product", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
+      { "store": "İncehesap", "price": 13199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/rtx-4060-ventus/", "updatedAt": "2026-12-21T09:15:00+03:00" },
       { "store": "Hepsiburada", "price": 13599, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+RTX+4060+Ventus+2X", "updatedAt": "2026-12-21T09:00:00+03:00" },
       { "store": "Amazon TR", "price": 13849, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+RTX+4060+Ventus+2X", "updatedAt": "2026-12-21T08:45:00+03:00" },
-      { "store": "İtopya", "price": 14199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=rtx+4060+ventus", "updatedAt": "2026-12-21T08:30:00+03:00" }
+      { "store": "İtopya", "price": 14199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/ekran-karti_k11", "updatedAt": "2026-12-21T08:30:00+03:00" }
     ]
   },
   {
@@ -56,8 +56,8 @@
       { "date": "21 Ara", "minPrice": 17699 }
     ],
     "offers": [
-      { "store": "Sinerji", "price": 17699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=RX+7700+XT+Pulse", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
-      { "store": "Tebilon", "price": 18199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.tebilon.com/arama?q=RX+7700+XT", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Sinerji", "price": 17699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=RX+7700+XT", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "Tebilon", "price": 18199, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.tebilon.com/ekran-karti/", "updatedAt": "2026-12-21T09:10:00+03:00" },
       { "store": "Hepsiburada", "price": 18999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Sapphire+RX+7700+XT+Pulse", "updatedAt": "2026-12-21T09:00:00+03:00" },
       { "store": "Amazon TR", "price": 19490, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Sapphire+RX+7700+XT+Pulse", "updatedAt": "2026-12-21T08:50:00+03:00" }
     ]
@@ -87,8 +87,8 @@
       { "date": "21 Ara", "minPrice": 26299 }
     ],
     "offers": [
-      { "store": "İncehesap", "price": 26299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/rtx+4070+super+asus/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
-      { "store": "Gaming.Gen.TR", "price": 26899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4070+SUPER+Dual", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "İncehesap", "price": 26299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/rtx-4070-super/", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 26899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=RTX+4070+SUPER+Dual&post_type=product", "updatedAt": "2026-12-21T09:10:00+03:00" },
       { "store": "Vatan Bilgisayar", "price": 27999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.vatanbilgisayar.com/arama/rtx%204070%20super/", "updatedAt": "2026-12-21T08:40:00+03:00" }
     ]
   },
@@ -118,8 +118,8 @@
       { "date": "21 Ara", "minPrice": 5899 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 5899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=Ryzen+5+7500F", "badge": "F/P Kralı", "updatedAt": "2026-12-21T09:45:00+03:00" },
-      { "store": "Sinerji", "price": 6049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=7500F", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Gaming.Gen.TR", "price": 5899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=Ryzen+5+7500F&post_type=product", "badge": "F/P Kralı", "updatedAt": "2026-12-21T09:45:00+03:00" },
+      { "store": "Sinerji", "price": 6049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=7500F", "updatedAt": "2026-12-21T09:20:00+03:00" },
       { "store": "Hepsiburada", "price": 6299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Ryzen+5+7500F", "updatedAt": "2026-12-21T09:05:00+03:00" },
       { "store": "Trendyol", "price": 6389, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Ryzen+5+7500F", "updatedAt": "2026-12-21T08:50:00+03:00" }
     ]
@@ -151,8 +151,8 @@
     ],
     "offers": [
       { "store": "Amazon TR", "price": 16499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Ryzen+7+7800X3D", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
-      { "store": "İtopya", "price": 16999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=7800X3D", "updatedAt": "2026-12-21T09:15:00+03:00" },
-      { "store": "İncehesap", "price": 17299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/7800x3d/", "updatedAt": "2026-12-21T09:00:00+03:00" }
+      { "store": "İtopya", "price": 16999, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/islemci_k8", "updatedAt": "2026-12-21T09:15:00+03:00" },
+      { "store": "İncehesap", "price": 17299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/7800x3d/", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
   {
@@ -213,7 +213,7 @@
     "offers": [
       { "store": "Amazon TR", "price": 4699, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=MSI+PRO+B650M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:30:00+03:00" },
       { "store": "Hepsiburada", "price": 4899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+PRO+B650M-P", "updatedAt": "2026-12-21T09:15:00+03:00" },
-      { "store": "İncehesap", "price": 5049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/pro+b650m-p/", "updatedAt": "2026-12-21T08:55:00+03:00" }
+      { "store": "İncehesap", "price": 5049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/pro-b650m-p/", "updatedAt": "2026-12-21T08:55:00+03:00" }
     ]
   },
   {
@@ -241,7 +241,7 @@
       { "date": "21 Ara", "minPrice": 4449 }
     ],
     "offers": [
-      { "store": "Sinerji", "price": 4449, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=MSI+PRO+B760M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:10:00+03:00" },
+      { "store": "Sinerji", "price": 4449, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=PRO+B760M-P", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:10:00+03:00" },
       { "store": "Hepsiburada", "price": 4690, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=MSI+PRO+B760M-P", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
@@ -271,7 +271,7 @@
     ],
     "offers": [
       { "store": "Amazon TR", "price": 3899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+Fury+Beast+32GB+6000+CL30", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
-      { "store": "İncehesap", "price": 4149, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/arama/kingston+fury+32gb+ddr5/", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "İncehesap", "price": 4149, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.incehesap.com/q/kingston-fury-32gb-ddr5/", "updatedAt": "2026-12-21T09:20:00+03:00" },
       { "store": "Trendyol", "price": 4290, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.trendyol.com/sr?q=Kingston+Fury+32GB+DDR5+6000", "updatedAt": "2026-12-21T09:00:00+03:00" }
     ]
   },
@@ -301,7 +301,7 @@
     "offers": [
       { "store": "Hepsiburada", "price": 2099, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=Kingston+NV3+1TB", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:35:00+03:00" },
       { "store": "Amazon TR", "price": 2189, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=Kingston+NV3+1TB", "updatedAt": "2026-12-21T09:15:00+03:00" },
-      { "store": "İtopya", "price": 2299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=kingston+nv3+1tb", "updatedAt": "2026-12-21T08:45:00+03:00" }
+      { "store": "İtopya", "price": 2299, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/ssd_k23", "updatedAt": "2026-12-21T08:45:00+03:00" }
     ]
   },
   {
@@ -329,8 +329,8 @@
       { "date": "21 Ara", "minPrice": 2049 }
     ],
     "offers": [
-      { "store": "Gaming.Gen.TR", "price": 2049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=FSP+Hyper+650W", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
-      { "store": "Sinerji", "price": 2190, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?q=FSP+Hyper+650W", "updatedAt": "2026-12-21T09:05:00+03:00" }
+      { "store": "Gaming.Gen.TR", "price": 2049, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.gaming.gen.tr/?s=FSP+Hyper+650W&post_type=product", "badge": "En Ucuz", "updatedAt": "2026-12-21T09:20:00+03:00" },
+      { "store": "Sinerji", "price": 2190, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.sinerji.gen.tr/arama?word=FSP+Hyper+650W", "updatedAt": "2026-12-21T09:05:00+03:00" }
     ]
   },
   {
@@ -357,7 +357,7 @@
       { "date": "21 Ara", "minPrice": 4499 }
     ],
     "offers": [
-      { "store": "İtopya", "price": 4499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/arama/?q=VG249Q3A", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
+      { "store": "İtopya", "price": 4499, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.itopya.com/asus-tuf-gaming-vg249q3a_u24982", "badge": "Süper Fırsat", "updatedAt": "2026-12-21T09:40:00+03:00" },
       { "store": "Amazon TR", "price": 4799, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.amazon.com.tr/s?k=VG249Q3A", "updatedAt": "2026-12-21T09:10:00+03:00" },
       { "store": "Hepsiburada", "price": 4899, "shipping": "Ücretsiz Kargo", "inStock": true, "url": "https://www.hepsiburada.com/ara?q=VG249Q3A", "updatedAt": "2026-12-21T08:55:00+03:00" }
     ]

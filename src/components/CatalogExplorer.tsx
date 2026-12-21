@@ -3,7 +3,9 @@
 import { FormEvent, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
+  ChevronRight,
   Flame,
+  LayoutGrid,
   Search,
   Send,
   SlidersHorizontal,
@@ -15,6 +17,7 @@ import {
 } from 'lucide-react';
 import { CategoryId, Product } from '@/data/types';
 import { CATEGORIES, formatTRY, getBestOffer, getDiscountPercent } from '@/lib/catalog';
+import { CategoryThumbnail } from '@/components/CategoryThumbnail';
 import { ProductCard } from '@/components/ProductCard';
 
 interface CatalogExplorerProps {
@@ -74,6 +77,22 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
   const avgSavings = useMemo(() => {
     const total = products.reduce((sum, p) => sum + getDiscountPercent(p), 0);
     return Math.round(total / Math.max(products.length, 1));
+  }, [products]);
+
+  const handleCategorySelect = (catId: CategoryId | 'all') => {
+    setCategory(catId);
+    const catalogEl = document.getElementById('katalog');
+    if (catalogEl) {
+      catalogEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const categoryStats = useMemo(() => {
+    return CATEGORIES.map((cat) => {
+      const items = products.filter((p) => p.category === cat.id);
+      const minPrice = items.length > 0 ? Math.min(...items.map((p) => getBestOffer(p).price)) : 0;
+      return { ...cat, count: items.length, minPrice };
+    }).filter((c) => c.count > 0);
   }, [products]);
 
   return (
@@ -157,6 +176,69 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
         </div>
       </section>
 
+      {/* Categories Section — Directly Below Search */}
+      <section id="kategoriler" className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-3 mb-4">
+          <div className="flex items-center gap-2.5">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-400 border border-emerald-500/25">
+              <LayoutGrid className="h-4 w-4" />
+            </div>
+            <div>
+              <h2 className="text-lg sm:text-xl font-extrabold text-white">Kategoriler</h2>
+              <p className="text-xs text-slate-400">Stokta olan en uygun fiyatlı bilgisayar parçaları</p>
+            </div>
+          </div>
+          {category !== 'all' && (
+            <button
+              type="button"
+              onClick={() => handleCategorySelect('all')}
+              className="shrink-0 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-emerald-400 hover:border-emerald-500/60"
+            >
+              Tümünü Göster
+            </button>
+          )}
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {categoryStats.map((cat) => {
+            const isActive = category === cat.id;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => handleCategorySelect(cat.id)}
+                className={`group flex w-full min-w-0 items-center gap-3.5 rounded-2xl border p-3 text-left transition-all ${
+                  isActive
+                    ? 'border-emerald-500 bg-emerald-500/10 shadow-lg shadow-emerald-950/30'
+                    : 'border-slate-800/90 bg-slate-900/60 hover:border-emerald-500/50 hover:bg-slate-900'
+                }`}
+              >
+                <div className="h-14 w-14 sm:h-16 sm:w-16 shrink-0 overflow-hidden rounded-xl border border-slate-700/80 shadow-md transition-transform group-hover:scale-105">
+                  <CategoryThumbnail category={cat.id} />
+                </div>
+
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <h3 className="truncate text-sm sm:text-base font-bold text-white group-hover:text-emerald-400 transition-colors">
+                      {cat.label}
+                    </h3>
+                    <span className="shrink-0 rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-300">
+                      {cat.count} ürün
+                    </span>
+                  </div>
+                  <p className="mt-0.5 truncate text-xs text-slate-400">{cat.description}</p>
+                  <div className="mt-1.5 text-xs font-semibold text-emerald-400 tabular-nums">
+                    {formatTRY(cat.minPrice)}&apos;den başlayan
+                  </div>
+                </div>
+
+                <ChevronRight className="h-4 w-4 shrink-0 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:text-emerald-400" />
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
       {/* Top Deals Highlight */}
       <section id="firsatlar" className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
@@ -175,7 +257,23 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
           {topDeals.map((product) => {
             const best = getBestOffer(product);
             const pct = getDiscountPercent(product);
-            return (
+            const handleCategorySelect = (catId: CategoryId | 'all') => {
+    setCategory(catId);
+    const catalogEl = document.getElementById('katalog');
+    if (catalogEl) {
+      catalogEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const categoryStats = useMemo(() => {
+    return CATEGORIES.map((cat) => {
+      const items = products.filter((p) => p.category === cat.id);
+      const minPrice = items.length > 0 ? Math.min(...items.map((p) => getBestOffer(p).price)) : 0;
+      return { ...cat, count: items.length, minPrice };
+    }).filter((c) => c.count > 0);
+  }, [products]);
+
+  return (
               <Link
                 key={product.id}
                 href={`/urun/${product.slug}/`}
@@ -222,7 +320,23 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
           </button>
           {CATEGORIES.map((cat) => {
             const count = products.filter((p) => p.category === cat.id).length;
-            return (
+            const handleCategorySelect = (catId: CategoryId | 'all') => {
+    setCategory(catId);
+    const catalogEl = document.getElementById('katalog');
+    if (catalogEl) {
+      catalogEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const categoryStats = useMemo(() => {
+    return CATEGORIES.map((cat) => {
+      const items = products.filter((p) => p.category === cat.id);
+      const minPrice = items.length > 0 ? Math.min(...items.map((p) => getBestOffer(p).price)) : 0;
+      return { ...cat, count: items.length, minPrice };
+    }).filter((c) => c.count > 0);
+  }, [products]);
+
+  return (
               <button
                 key={cat.id}
                 type="button"

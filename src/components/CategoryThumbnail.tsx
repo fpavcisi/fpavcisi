@@ -1,0 +1,184 @@
+import { CategoryId } from '@/data/types';
+
+interface CategoryThumbnailProps {
+  category: CategoryId;
+}
+
+export function CategoryThumbnail({ category }: CategoryThumbnailProps) {
+  switch (category) {
+    case 'gpu':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-gpu" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#064e3b" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-gpu)" />
+          <rect x="10" y="23" width="60" height="32" rx="6" fill="#0f172a" stroke="#34d399" strokeWidth="2.2" />
+          <circle cx="28" cy="39" r="10" fill="#1e293b" stroke="#10b981" strokeWidth="2" />
+          <circle cx="28" cy="39" r="3" fill="#34d399" />
+          <circle cx="52" cy="39" r="10" fill="#1e293b" stroke="#10b981" strokeWidth="2" />
+          <circle cx="52" cy="39" r="3" fill="#34d399" />
+          <rect x="18" y="55" width="30" height="5" rx="1.5" fill="#fbbf24" />
+          <rect x="52" y="55" width="10" height="5" rx="1.5" fill="#fbbf24" />
+          <rect x="15" y="18" width="18" height="3.5" rx="1.5" fill="#34d399" opacity="0.85" />
+        </svg>
+      );
+
+    case 'cpu':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-cpu" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#1e3a8a" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-cpu)" />
+          <g stroke="#38bdf8" strokeWidth="2.2" strokeLinecap="round">
+            <line x1="28" y1="12" x2="28" y2="19" />
+            <line x1="40" y1="12" x2="40" y2="19" />
+            <line x1="52" y1="12" x2="52" y2="19" />
+            <line x1="28" y1="61" x2="28" y2="68" />
+            <line x1="40" y1="61" x2="40" y2="68" />
+            <line x1="52" y1="61" x2="52" y2="68" />
+            <line x1="12" y1="28" x2="19" y2="28" />
+            <line x1="12" y1="40" x2="19" y2="40" />
+            <line x1="12" y1="52" x2="19" y2="52" />
+            <line x1="61" y1="28" x2="68" y2="28" />
+            <line x1="61" y1="40" x2="68" y2="40" />
+            <line x1="61" y1="52" x2="68" y2="52" />
+          </g>
+          <rect x="20" y="20" width="40" height="40" rx="7" fill="#0f172a" stroke="#60a5fa" strokeWidth="2.4" />
+          <rect x="29" y="29" width="22" height="22" rx="4" fill="#1e293b" stroke="#34d399" strokeWidth="2" />
+          <circle cx="40" cy="40" r="3.5" fill="#34d399" />
+        </svg>
+      );
+
+    case 'motherboard':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-mb" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#312e81" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-mb)" />
+          <rect x="14" y="14" width="52" height="52" rx="6" fill="#0f172a" stroke="#818cf8" strokeWidth="2.2" />
+          <rect x="22" y="22" width="18" height="18" rx="3" fill="#1e293b" stroke="#34d399" strokeWidth="2" />
+          <rect x="46" y="20" width="4" height="22" rx="1.5" fill="#a78bfa" />
+          <rect x="53" y="20" width="4" height="22" rx="1.5" fill="#a78bfa" />
+          <rect x="22" y="48" width="35" height="4.5" rx="2" fill="#38bdf8" />
+          <rect x="22" y="56" width="24" height="4" rx="2" fill="#64748b" />
+        </svg>
+      );
+
+    case 'ram':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-ram" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#581c87" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-ram)" />
+          <rect x="12" y="22" width="56" height="14" rx="3.5" fill="#0f172a" stroke="#c084fc" strokeWidth="2" />
+          <rect x="16" y="24" width="48" height="3" rx="1.5" fill="#34d399" />
+          <rect x="12" y="43" width="56" height="14" rx="3.5" fill="#0f172a" stroke="#c084fc" strokeWidth="2" />
+          <rect x="16" y="45" width="48" height="3" rx="1.5" fill="#f59e0b" />
+          <rect x="18" y="57" width="16" height="4" rx="1" fill="#fbbf24" />
+          <rect x="42" y="57" width="20" height="4" rx="1" fill="#fbbf24" />
+        </svg>
+      );
+
+    case 'ssd':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-ssd" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#0f766e" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-ssd)" />
+          <rect x="12" y="28" width="56" height="24" rx="4" fill="#0f172a" stroke="#2dd4bf" strokeWidth="2.2" />
+          <rect x="18" y="34" width="12" height="12" rx="2" fill="#1e293b" stroke="#34d399" strokeWidth="1.8" />
+          <rect x="34" y="34" width="14" height="12" rx="2" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.8" />
+          <rect x="52" y="34" width="10" height="12" rx="2" fill="#fbbf24" />
+        </svg>
+      );
+
+    case 'psu':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-psu" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#78350f" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-psu)" />
+          <rect x="14" y="18" width="52" height="44" rx="6" fill="#0f172a" stroke="#fbbf24" strokeWidth="2.2" />
+          <circle cx="34" cy="40" r="13" fill="#1e293b" stroke="#f59e0b" strokeWidth="2" />
+          <circle cx="34" cy="40" r="4" fill="#fbbf24" />
+          <path d="M56 30 L51 41 H56 L53 50 L61 38 H56 Z" fill="#34d399" />
+        </svg>
+      );
+
+    case 'monitor':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-mon" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#0369a1" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-mon)" />
+          <rect x="12" y="16" width="56" height="36" rx="5" fill="#0f172a" stroke="#38bdf8" strokeWidth="2.2" />
+          <rect x="17" y="21" width="46" height="26" rx="2.5" fill="#1e293b" />
+          <path d="M24 38 L34 29 L43 35 L55 25" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+          <rect x="36" y="52" width="8" height="8" fill="#64748b" />
+          <rect x="26" y="60" width="28" height="4" rx="2" fill="#94a3b8" />
+        </svg>
+      );
+
+    case 'laptop':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-lap" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#1d4ed8" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-lap)" />
+          <rect x="17" y="18" width="46" height="32" rx="4" fill="#0f172a" stroke="#60a5fa" strokeWidth="2.2" />
+          <rect x="22" y="23" width="36" height="22" rx="2" fill="#1e293b" />
+          <circle cx="40" cy="34" r="6" fill="#10b981" opacity="0.85" />
+          <path d="M10 54 H70 L66 61 H14 Z" fill="#334155" stroke="#94a3b8" strokeWidth="1.6" />
+        </svg>
+      );
+
+    case 'prebuilt':
+      return (
+        <svg viewBox="0 0 80 80" className="h-full w-full" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg-pre" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#047857" />
+              <stop offset="100%" stopColor="#0f172a" />
+            </linearGradient>
+          </defs>
+          <rect width="80" height="80" rx="14" fill="url(#bg-pre)" />
+          <rect x="22" y="12" width="36" height="56" rx="6" fill="#0f172a" stroke="#34d399" strokeWidth="2.2" />
+          <circle cx="40" cy="27" r="7" fill="#1e293b" stroke="#38bdf8" strokeWidth="2" />
+          <circle cx="40" cy="44" r="7" fill="#1e293b" stroke="#34d399" strokeWidth="2" />
+          <rect x="28" y="57" width="24" height="4.5" rx="2" fill="#f59e0b" />
+        </svg>
+      );
+  }
+}

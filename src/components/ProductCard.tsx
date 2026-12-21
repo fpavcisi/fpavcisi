@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowUpRight, Flame, Store } from 'lucide-react';
+import { ChevronRight, Flame, Store } from 'lucide-react';
 import { Product } from '@/data/types';
 import { formatTRY, getBestOffer, getCategoryLabel } from '@/lib/catalog';
 
@@ -15,27 +15,26 @@ export function ProductCard({ product }: ProductCardProps) {
   const specEntries = Object.entries(product.specs).slice(0, 3);
 
   return (
-    <article className="group flex min-w-0 flex-col justify-between overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/60 p-4 sm:p-5 transition-all hover:border-emerald-500/50 hover:bg-slate-900/95 hover:shadow-xl hover:shadow-emerald-950/30">
+    <Link
+      href={`/urun/${product.slug}/`}
+      className="group flex min-w-0 flex-col justify-between overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/60 p-4 sm:p-5 transition-all hover:border-emerald-500/60 hover:bg-slate-900/95 hover:shadow-xl hover:shadow-emerald-950/30"
+    >
       <div>
         {/* Top Badges */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
           <span className="rounded-md bg-slate-800 px-2.5 py-1 text-[11px] font-semibold text-slate-300">
             {getCategoryLabel(product.category)}
           </span>
-          <div className="flex items-center gap-1.5">
-            <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">
-              <Flame className="h-3 w-3" />
-              F/P {product.fpScore}
-            </span>
-          </div>
+          <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">
+            <Flame className="h-3 w-3" />
+            F/P {product.fpScore}
+          </span>
         </div>
 
         {/* Title & Desc */}
-        <Link href={`/urun/${product.slug}/`} className="block">
-          <h3 className="text-base font-bold text-white leading-snug group-hover:text-emerald-400 transition-colors line-clamp-2">
-            {product.name}
-          </h3>
-        </Link>
+        <h3 className="text-base font-bold text-white leading-snug group-hover:text-emerald-400 transition-colors line-clamp-2">
+          {product.name}
+        </h3>
         <p className="mt-1.5 text-xs text-slate-400 line-clamp-2 leading-relaxed">
           {product.shortDesc}
         </p>
@@ -55,12 +54,12 @@ export function ProductCard({ product }: ProductCardProps) {
 
       {/* Pricing Footer */}
       <div className="mt-5 pt-4 border-t border-slate-800/80">
-        <div className="flex items-end justify-between gap-2">
-          <div>
+        <div className="flex items-end justify-between gap-3">
+          <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-400">
-              <Store className="h-3.5 w-3.5 text-emerald-400" />
+              <Store className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
               <span className="font-semibold text-slate-200">{best.store}</span>
-              <span>• {product.offers.length} mağazada</span>
+              <span>• {product.offers.length} satıcı</span>
             </div>
             <div className="mt-1 flex flex-wrap items-baseline gap-2">
               <span className="text-2xl font-extrabold tracking-tight text-white tabular-nums">
@@ -73,26 +72,13 @@ export function ProductCard({ product }: ProductCardProps) {
               )}
             </div>
           </div>
-        </div>
 
-        <div className="mt-4 grid grid-cols-2 gap-2">
-          <Link
-            href={`/urun/${product.slug}/`}
-            className="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-800/70 px-3 py-2 text-xs font-semibold text-slate-200 hover:border-slate-500 hover:text-white transition-colors"
-          >
-            Fiyatları Kıyasla
-          </Link>
-          <a
-            href={best.url}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="inline-flex items-center justify-center gap-1 rounded-xl bg-emerald-500 px-3 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400 transition-colors"
-          >
-            Mağazaya Git
-            <ArrowUpRight className="h-3.5 w-3.5" />
-          </a>
+          <span className="shrink-0 inline-flex items-center gap-1 rounded-xl bg-emerald-500/15 border border-emerald-500/30 px-3 py-2 text-xs font-bold text-emerald-400 transition-colors group-hover:bg-emerald-500 group-hover:text-slate-950">
+            <span>Mağazaları Gör</span>
+            <ChevronRight className="h-3.5 w-3.5" />
+          </span>
         </div>
       </div>
-    </article>
+    </Link>
   );
 }

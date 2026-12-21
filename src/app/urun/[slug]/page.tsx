@@ -80,8 +80,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
         Tüm Ürünlere Dön
       </Link>
 
-      {/* Header Card */}
-      <div className="mt-4 rounded-3xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
+      {/* Compact Product Title Header */}
+      <div className="mt-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <span className="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300">
             {getCategoryLabel(product.category)}
@@ -101,48 +101,25 @@ export default async function ProductPage({ params }: ProductPageProps) {
           )}
         </div>
 
-        <div className="mt-4 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-3xl">
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
-              {product.name}
-            </h1>
-            <p className="mt-2 text-sm text-slate-300 leading-relaxed">{product.shortDesc}</p>
-          </div>
-
-          <div className="shrink-0 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-4 sm:min-w-[270px]">
-            <div className="text-xs font-semibold text-emerald-300">En Ucuz Fiyat ({best.store})</div>
-            <div className="mt-1 flex items-baseline gap-2">
-              <span className="text-3xl font-extrabold text-white tabular-nums">
-                {formatTRY(best.price)}
-              </span>
-              <span className="text-xs text-slate-400">
-                ({sortedOffers.length} mağazada en ucuz)
-              </span>
-            </div>
-            <a
-              href={best.url}
-              target="_blank"
-              rel="noopener noreferrer sponsored"
-              className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 hover:bg-emerald-400 transition-colors"
-            >
-              En Ucuz Mağazaya Git
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
-          </div>
-        </div>
+        <h1 className="mt-3 text-xl sm:text-3xl font-extrabold text-white leading-tight">
+          {product.name}
+        </h1>
+        <p className="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+          {product.shortDesc}
+        </p>
       </div>
 
-      {/* Main Content Grid */}
-      <div className="mt-8 grid gap-8 lg:grid-cols-3">
+      {/* Main Content Grid — Cheapest Stores Listed Immediately */}
+      <div className="mt-6 grid gap-8 lg:grid-cols-3">
         {/* Store Comparison Table */}
         <div className="min-w-0 lg:col-span-2 space-y-6">
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 overflow-hidden">
-            <div className="border-b border-slate-800 px-5 py-4 flex items-center justify-between">
-              <h2 className="text-base font-bold text-white flex items-center gap-2">
+          <div className="rounded-2xl border border-emerald-500/30 bg-slate-900/70 overflow-hidden">
+            <div className="border-b border-slate-800 bg-emerald-500/5 px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-base font-extrabold text-white flex items-center gap-2">
                 <Store className="h-4 w-4 text-emerald-400" />
-                Mağaza Fiyat Karşılaştırması ({sortedOffers.length} Satıcı)
+                En Ucuz Mağazalar ({sortedOffers.length} Satıcı)
               </h2>
-              <span className="text-xs text-slate-400">En ucuzdan pahalıya</span>
+              <span className="text-xs font-medium text-emerald-400">En ucuzdan pahalıya sıralı</span>
             </div>
 
             <div className="divide-y divide-slate-800/80">
@@ -203,13 +180,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         href={offer.url}
                         target="_blank"
                         rel="noopener noreferrer sponsored"
-                        className={`inline-flex items-center gap-1 rounded-xl px-4 py-2 text-xs font-bold transition-colors ${
+                        className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-extrabold transition-colors ${
                           idx === 0
-                            ? 'bg-emerald-500 text-slate-950 hover:bg-emerald-400'
-                            : 'border border-slate-700 bg-slate-800 text-slate-200 hover:border-emerald-500/50 hover:text-white'
+                            ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20 hover:bg-emerald-400'
+                            : 'border border-emerald-500/40 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500 hover:text-slate-950'
                         }`}
                       >
-                        Git
+                        Mağazaya Git
                         <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
                     </div>

@@ -312,6 +312,14 @@ async function main() {
           unchanged++;
           console.log(`[AYNI] ${product.name} | ${offer.store}: ${oldPrice} TL (${result.source})`);
         }
+      } else if (result.status === 'http-error' && result.code === 404) {
+        if (offer.inStock) {
+          offer.inStock = false;
+          offer.updatedAt = nowIso;
+          updated++;
+          anyFileChange = true;
+          console.log(`[STOK DIŞI / 404] ${product.name} | ${offer.store} kaldırıldı (inStock=false)`);
+        }
       } else if (result.status === 'http-error' && (result.code === 403 || result.code === 429 || result.code === 503)) {
         blocked++;
         console.log(`[WAF/BOT KORUMASI ${result.code}] ${offer.store} | ${offer.url}`);
@@ -322,9 +330,18 @@ async function main() {
       await sleep(DELAY_BETWEEN_REQUESTS_MS);
     }
 
-    // En ucuz fiyat değiştiyse priceHistory'yi güncelle
-    const newBestOffer = getCheapestOffer(product.offers);
+    // En ucuz stoktaki fiyat değiştiyse priceHistory ve marketAvgPrice'ı güncelle
+    const inStockOffers = product.offers.filter((o) => o.inStock && o.price > 0);
+    const newBestOffer = inStockOffers.sort((a, b) => a.price - b.price)[0];
     if (newBestOffer && newBestOffer.price > 0) {
+      const avgInStock = Math.round(
+        inStockOffers.reduce((sum, o) => sum + o.price, 0) / inStockOffers.length
+      );
+      if (avgInStock > product.marketAvgPrice) {
+        product.marketAvgPrice = avgInStock;
+        anyFileChange = true;
+      }
+
       const history = Array.isArray(product.priceHistory) ? product.priceHistory : [];
       const lastPoint = history[history.length - 1];
 

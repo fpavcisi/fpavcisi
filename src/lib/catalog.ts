@@ -13,12 +13,25 @@ export const CATEGORIES: CategoryInfo[] = [
   { id: 'prebuilt', label: 'Hazır Sistem', shortLabel: 'Hazır Sistem', description: 'Parça maliyetinden ucuz kampanyalı kasalar' },
 ];
 
-export const ALL_PRODUCTS: Product[] = productsData as unknown as Product[];
+const RAW_PRODUCTS: Product[] = productsData as unknown as Product[];
+
+/**
+ * Yalnızca geçerli fiyata sahip ve stokta olan mağaza tekliflerini tutar;
+ * hiç stokta teklifi kalmayan ürünleri otomatik olarak katalogdan gizler.
+ */
+export const ALL_PRODUCTS: Product[] = RAW_PRODUCTS.map((product) => {
+  const validInStockOffers = product.offers
+    .filter((o) => o.inStock && Number.isFinite(o.price) && o.price > 0)
+    .sort((a, b) => a.price - b.price);
+
+  return {
+    ...product,
+    offers: validInStockOffers,
+  };
+}).filter((product) => product.offers.length > 0);
 
 export function getBestOffer(product: Product): StoreOffer {
-  const inStockOffers = product.offers.filter((o) => o.inStock);
-  const pool = inStockOffers.length > 0 ? inStockOffers : product.offers;
-  return [...pool].sort((a, b) => a.price - b.price)[0];
+  return [...product.offers].sort((a, b) => a.price - b.price)[0];
 }
 
 export function getDiscountPercent(product: Product): number {

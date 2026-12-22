@@ -7,10 +7,12 @@ import {
   ChevronRight,
   Flame,
   LayoutGrid,
+  Package,
   Search,
   Send,
   Sparkles,
   Store,
+  Tag,
   TrendingDown,
   Wrench,
   X,
@@ -175,10 +177,21 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
 
             {/* Quick Stats */}
             <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400">
-              <span className="flex items-center gap-1.5">
-                <Store className="h-4 w-4 text-emerald-400" />
-                <strong className="text-slate-200">{products.length}</strong> Ürün •{' '}
-                <strong className="text-slate-200">{totalOfferCount}</strong> Teklif ({stores.length} Mağaza)
+              <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+                <span className="inline-flex items-center gap-1">
+                  <Package className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+                  <strong className="text-slate-200">{products.length}</strong> Ürün
+                </span>
+                <span className="text-slate-600">•</span>
+                <span className="inline-flex items-center gap-1">
+                  <Tag className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+                  <strong className="text-slate-200">{totalOfferCount}</strong> Fiyat
+                </span>
+                <span className="text-slate-600">•</span>
+                <span className="inline-flex items-center gap-1">
+                  <Store className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+                  <strong className="text-slate-200">{stores.length}</strong> Mağaza
+                </span>
               </span>
               <span className="flex items-center gap-1.5">
                 <TrendingDown className="h-4 w-4 text-amber-400" />

@@ -396,7 +396,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
                 En Ucuz Fiyatları İlk Sen Yakala
               </h2>
               <p className="mt-2 text-sm text-slate-300 leading-relaxed">
-                fpavcisi.com botu her 6 saatte bir mağazaları tarar ve yeni en düşük fiyatları yakalar. Telegram kanalımıza katıl, stok bitmeden haberdar ol.
+                fpavcisi.com sistemi mağazaları düzenli olarak tarar ve gerçek fiyat düşüşlerini anında yakalar. Telegram kanalımıza katıl, stok bitmeden fırsatları ilk sen gör.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">

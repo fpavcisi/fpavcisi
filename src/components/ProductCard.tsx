@@ -3,6 +3,7 @@ import { ChevronRight, Flame, Star, Store } from 'lucide-react';
 import { Product } from '@/data/types';
 import { formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
 import { ProductImage } from '@/components/ProductImage';
+import { FavoriteButton } from '@/components/FavoriteButton';
 
 interface ProductCardProps {
   product: Product;
@@ -39,10 +40,13 @@ export function ProductCard({ product }: ProductCardProps) {
               {getCategoryLabel(product.category)}
             </span>
           </div>
-          <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">
-            <Flame className="h-3 w-3" />
-            F/P {product.fpScore}
-          </span>
+          <div className="flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">
+              <Flame className="h-3 w-3" />
+              F/P {product.fpScore}
+            </span>
+            <FavoriteButton productId={product.id} size="sm" />
+          </div>
         </div>
 
         {/* Image + Title Row */}

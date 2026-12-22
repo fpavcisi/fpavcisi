@@ -1,0 +1,18 @@
+{
+  "name": "F/P Avcısı — Bilgisayar & Donanım Fiyat Karşılaştırma",
+  "short_name": "F/P Avcısı",
+  "description": "8 büyük Türkiye mağazasında ekran kartı, işlemci, RAM, SSD, monitör ve hazır sistemlerin en ucuz canlı fiyatları.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

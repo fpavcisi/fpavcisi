@@ -1,6 +1,6 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import Link from 'next/link';
-import { Cpu, Flame, Newspaper, Scale, Send, ShieldCheck, Wrench } from 'lucide-react';
+import { Cpu, Flame, Heart, Newspaper, Scale, Send, ShieldCheck, Wrench } from 'lucide-react';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 import { VisitorTracker } from '@/components/VisitorTracker';
 import { SEO_LANDING_PAGES } from '@/lib/seoLandingPages';
@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     icon: '/icon.jpg',
     apple: '/icon.jpg',
   },
+  manifest: '/manifest.json',
   robots: {
     index: true,
     follow: true,
@@ -74,6 +75,10 @@ export const metadata: Metadata = {
         },
       }
     : {}),
+};
+
+export const viewport: Viewport = {
+  themeColor: '#020617',
 };
 
 const SITE_JSON_LD = {
@@ -156,6 +161,15 @@ export default function RootLayout({
 
             <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
               <Link
+                href="/favoriler/"
+                aria-label="Favori Ürünlerim"
+                title="Favori Ürünlerim"
+                className="inline-flex items-center justify-center rounded-lg border border-slate-700 bg-slate-900 p-1.5 sm:px-2.5 sm:py-1.5 text-slate-300 hover:border-rose-500/50 hover:text-rose-400 transition-colors"
+              >
+                <Heart className="h-3.5 w-3.5" />
+                <span className="hidden lg:inline ml-1 text-[11px] font-semibold">Favoriler</span>
+              </Link>
+              <Link
                 href="/pc-topla/"
                 className="md:hidden inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-[11px] font-semibold text-slate-200 hover:border-emerald-500/60"
               >
@@ -211,6 +225,7 @@ export default function RootLayout({
                   <li><Link href="/#firsatlar" className="hover:text-emerald-400">Günün F/P Fırsatları</Link></li>
                   <li><Link href="/#kategoriler" className="hover:text-emerald-400">Tüm Kategoriler</Link></li>
                   <li><Link href="/karsilastir/" className="hover:text-emerald-400">Yan Yana Karşılaştır</Link></li>
+                  <li><Link href="/favoriler/" className="hover:text-emerald-400">Favori Ürünlerim</Link></li>
                   <li><Link href="/pc-topla/" className="hover:text-emerald-400">Uyumlu PC Toplama Sihirbazı</Link></li>
                   <li><Link href="/haberler/" className="hover:text-emerald-400">Donanım Haberleri &amp; Yorumlar</Link></li>
                   <li><Link href="/rehber/" className="hover:text-emerald-400">2026 Alım Rehberleri</Link></li>

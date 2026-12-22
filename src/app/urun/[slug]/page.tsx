@@ -15,6 +15,7 @@ import {
   Truck,
 } from 'lucide-react';
 import { PriceAlertBox } from '@/components/PriceAlertBox';
+import { FavoriteButton } from '@/components/FavoriteButton';
 import { PriceChart } from '@/components/PriceChart';
 import { ProductCard } from '@/components/ProductCard';
 import { ProductImage } from '@/components/ProductImage';
@@ -220,6 +221,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 <Scale className="h-3.5 w-3.5" />
                 Karşılaştır
               </Link>
+              <FavoriteButton productId={product.id} size="md" showLabel />
             </div>
 
             <h1 className="mt-3 text-xl sm:text-3xl font-extrabold text-white leading-tight">

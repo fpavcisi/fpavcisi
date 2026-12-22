@@ -3,8 +3,8 @@
 import { FormEvent, useState } from 'react';
 import { AlertCircle, CheckCircle2, Send } from 'lucide-react';
 
-const FORMSPREE_ENDPOINT =
-  process.env.NEXT_PUBLIC_CONTACT_FORM_URL || 'https://formspree.io/f/xrpkyjkj';
+const CONTACT_API_ENDPOINT =
+  process.env.NEXT_PUBLIC_CONTACT_FORM_URL || 'https://fpavcisi-api.fpavcisicom.workers.dev/contact';
 
 const SUBJECT_OPTIONS = [
   'Genel Soru / Öneri',
@@ -33,7 +33,7 @@ export function ContactForm() {
     const timer = window.setTimeout(() => controller.abort(), 10000);
 
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
+      const res = await fetch(CONTACT_API_ENDPOINT, {
         method: 'POST',
         signal: controller.signal,
         headers: {
@@ -45,7 +45,7 @@ export function ContactForm() {
           email: email.trim(),
           subject,
           message: message.trim(),
-          _subject: `[fpavcisi.com İletişim] ${subject} — ${name.trim()}`,
+          _gotcha: honeypot,
         }),
       });
 

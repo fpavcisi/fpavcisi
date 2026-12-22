@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, Clock, Mail, MessageSquare, Send } from 'lucide-react';
+import { ArrowLeft, Clock, Instagram, Mail, MessageSquare, Send } from 'lucide-react';
 import { ContactForm } from '@/components/ContactForm';
 
 export const metadata: Metadata = {
@@ -71,6 +71,24 @@ export default function ContactPage() {
               className="mt-2.5 inline-block text-sm font-bold text-sky-400 hover:underline"
             >
               t.me/fpavcisi →
+            </a>
+          </div>
+
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <div className="flex items-center gap-2 text-sm font-bold text-white">
+              <Instagram className="h-4 w-4 text-pink-400" />
+              Instagram
+            </div>
+            <p className="mt-2 text-xs text-slate-400 leading-relaxed">
+              Günün öne çıkan F/P donanım paylaşımları ve duyurular için takip edin:
+            </p>
+            <a
+              href="https://www.instagram.com/fpavcisicom/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2.5 inline-block text-sm font-bold text-pink-400 hover:underline"
+            >
+              @fpavcisicom →
             </a>
           </div>
 

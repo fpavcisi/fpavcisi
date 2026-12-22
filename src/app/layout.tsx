@@ -88,7 +88,7 @@ const SITE_JSON_LD = {
         '@type': 'ImageObject',
         url: 'https://fpavcisi.com/icon.jpg',
       },
-      sameAs: ['https://t.me/fpavcisi'],
+      sameAs: ['https://t.me/fpavcisi', 'https://www.instagram.com/fpavcisicom/'],
     },
     {
       '@type': 'WebSite',
@@ -186,6 +186,24 @@ export default function RootLayout({
                 <p className="mt-2 text-sm text-slate-400 leading-relaxed">
                   Bilgisayar parçaları, gaming laptoplar ve hazır sistemler için Türkiye’nin bağımsız fiyat/performans karşılaştırma platformu.
                 </p>
+                <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                  <a
+                    href="https://www.instagram.com/fpavcisicom/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-lg border border-slate-800 bg-slate-950/70 px-2.5 py-1 font-semibold text-slate-300 hover:border-pink-500/50 hover:text-pink-400 transition-colors"
+                  >
+                    Instagram (@fpavcisicom)
+                  </a>
+                  <a
+                    href="https://t.me/fpavcisi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-lg border border-slate-800 bg-slate-950/70 px-2.5 py-1 font-semibold text-slate-300 hover:border-emerald-500/50 hover:text-emerald-400 transition-colors"
+                  >
+                    Telegram (@fpavcisi)
+                  </a>
+                </div>
               </div>
               <div>
                 <h3 className="text-sm font-semibold text-white">Hızlı Erişim</h3>

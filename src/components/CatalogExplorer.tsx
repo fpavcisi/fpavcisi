@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useMemo, useRef, useState } from 'react';
+import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   ChevronLeft,
@@ -26,10 +26,26 @@ interface CatalogExplorerProps {
   stores: string[];
 }
 
+function getTurkeyDaySeed(): number {
+  return Math.floor((Date.now() + 3 * 60 * 60 * 1000) / 86_400_000);
+}
+
 export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
   const [query, setQuery] = useState('');
+  const [daySeed, setDaySeed] = useState<number>(0);
   const searchInputRef = useRef<HTMLInputElement>(null);
   const sliderRef = useRef<HTMLDivElement>(null);
+
+  // Türkiye saatine (UTC+3) göre her gün 00:00'da otomatik yeni ürünler seç
+  useEffect(() => {
+    const updateSeed = () => setDaySeed(getTurkeyDaySeed());
+    updateSeed();
+
+    const nowTr = Date.now() + 3 * 60 * 60 * 1000;
+    const msUntilMidnightTr = 86_400_000 - (nowTr % 86_400_000) + 1000;
+    const timer = window.setTimeout(updateSeed, msUntilMidnightTr);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   const isSearching = query.trim().length > 0;
 
@@ -56,24 +72,27 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
     }).filter((c) => c.count > 0);
   }, [products]);
 
-  // Her kategoriden günün en ucuz 1 ürünü
+  // Her kategoriden günün fırsat ürünü — her gece 00:00 (TSİ) otomatik değişir
   const dailyCheapestByCategory = useMemo(() => {
     const list: Product[] = [];
-    for (const cat of CATEGORIES) {
+    for (let catIdx = 0; catIdx < CATEGORIES.length; catIdx++) {
+      const cat = CATEGORIES[catIdx];
       const inCat = products
         .filter((p) => p.category === cat.id)
         .sort((a, b) => {
-        const sa = isSponsoredProduct(a) ? 1 : 0;
-        const sb = isSponsoredProduct(b) ? 1 : 0;
-        if (sa !== sb) return sb - sa;
-        return getBestOffer(a).price - getBestOffer(b).price;
-      });
+          const sa = isSponsoredProduct(a) ? 1 : 0;
+          const sb = isSponsoredProduct(b) ? 1 : 0;
+          if (sa !== sb) return sb - sa;
+          return getBestOffer(a).price - getBestOffer(b).price;
+        });
       if (inCat.length > 0) {
-        list.push(inCat[0]);
+        const pool = inCat.slice(0, Math.min(12, inCat.length));
+        const pickIdx = daySeed > 0 ? (daySeed + catIdx * 3) % pool.length : 0;
+        list.push(pool[pickIdx]);
       }
     }
     return list;
-  }, [products]);
+  }, [products, daySeed]);
 
   const searchResults = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -268,7 +287,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
             <div>
               <h2 className="text-lg sm:text-xl font-extrabold text-white">Günün Fırsat Ürünleri</h2>
               <p className="text-xs text-slate-400">
-                Her kategoriden günün en ucuz ürünü — yana kaydırarak inceleyin
+                Her kategoriden günün fırsat ürünü — her gece 00:00&apos;da yenilenir
               </p>
             </div>
           </div>

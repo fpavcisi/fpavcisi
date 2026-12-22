@@ -182,7 +182,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
               </span>
               <span className="flex items-center gap-1.5">
                 <TrendingDown className="h-4 w-4 text-amber-400" />
-                Her Üründe <strong className="text-slate-200">En Ucuz Satıcı</strong> Önde
+                Her Üründe <strong className="text-slate-200">En Uygun Fiyatı</strong> Keşfet
               </span>
               <Link
                 href="/pc-topla/"

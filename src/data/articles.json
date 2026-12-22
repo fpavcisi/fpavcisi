@@ -1,5 +1,89 @@
 [
   {
+    "slug": "rtx-5070-vs-rx-9070-xt-2k-oyunculuk-gercek-kazanan",
+    "title": "RTX 5070 vs RX 9070: 2K Oyunculukta Gerçek F/P Kazananı Kim?",
+    "summary": "2K (1440p) monitör sahipleri için en büyük ikilem: NVIDIA DLSS 4 ekosistemiyle RTX 5070 mi, yoksa yüksek VRAM avantajıyla AMD Radeon RX 9070 mi?",
+    "tag": "Ekran Kartı",
+    "category": "gpu",
+    "publishedAt": "2026-12-22",
+    "readMinutes": 5,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Yayın, video kurgu ve Ray Tracing önceliğinizse RTX 5070 çok dengeli. Sadece saf oyun performansı ve uzun vadeli 16GB VRAM rahatlığı istiyorsanız RX 9070 serisi fiyat/performans tahtına oynuyor.",
+    "paragraphs": [
+      "2K (2560x1440) oyunculuk bugün Türkiye'de yeni sistem toplayan oyuncuların en çok hedeflediği çözünürlük. Bu segmentte RTX 5070 ve AMD Radeon RX 9070 serisi doğrudan kafa kafaya rekabet ediyor.",
+      "RTX 5070 tarafında NVIDIA'nın DLSS 4 ve Frame Generation teknolojisi oyun desteğinde hâlâ çok güçlü. Özellikle Ray Tracing açtığınız hikayeli oyunlarda NVIDIA'nın yazılım avantajı hissediliyor. Ancak 12GB VRAM sınırı, 3-4 yıl sonraki AAA oyunlar için soru işareti oluşturabiliyor.",
+      "AMD Radeon RX 9070 cephesinde ise 16GB VRAM ve güçlü saf rasterizasyon performansı öne çıkıyor. Mağazalar arası fiyat farklarını incelediğimizde hangi model o hafta kampanyada en az 3.000–4.000 TL daha ucuza düşüyorsa, F/P açısından kazanan doğrudan o oluyor."
+    ],
+    "keyPoints": [
+      "RTX 5070: DLSS 4, yayın/render (NVENC) ve Ray Tracing tarafında lider.",
+      "RX 9070: 16GB VRAM ile 2K Ultra doku paketlerinde uzun ömür avantajı.",
+      "Satın almadan önce iki modelin de tüm mağazalardaki anlık fiyat farkını mutlaka kıyaslayın."
+    ]
+  },
+  {
+    "slug": "gaming-laptop-alirken-watt-tgp-tuzagina-dusmeyin",
+    "title": "2026'da Gaming Laptop Alırken Watt (TGP) Tuzağına Düşmeyin!",
+    "summary": "İki laptopun kutusunda da RTX 4060 veya RTX 5060 yazıyor ama biri diğerinden %35 daha yavaş çalışabiliyor. Sebebi: Ekran kartı Watt (TGP) limiti.",
+    "tag": "Piyasa Analizi",
+    "category": "laptop",
+    "publishedAt": "2026-12-22",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Sırf ucuz diye 45W kısıtlı bir RTX 4060/5060 laptop almak yerine, 100W-140W tam güçlü (Full Watt) bir modeli seçin; kağıt üstünde aynı kart gibi görünse de oyunlarda neredeyse bir üst ekran kartı kadar FPS farkı alırsınız.",
+    "paragraphs": [
+      "Oyuncu dizüstü bilgisayarlarında en çok yapılan hata sadece ürün başlığındaki ekran kartı adına bakmak. Oysa masaüstü ekran kartlarından farklı olarak laptoplarda üreticiler ince kasa ve pil ömrü uğruna aynı GPU çipini 45W ile 140W arasında çok farklı güç limitleriyle sınırlayabiliyor.",
+      "Örneğin 45W limitli ince bir kasadaki RTX 4060/5060 laptop, 105W–140W güç çeken bir gaming laptopun çok gerisinde kalır ve sıcaklıktan dolayı hız kısar (thermal throttling).",
+      "Laptop seçerken mutlaka ürünün ekran kartı TGP (Watt) değerine, MUX Switch desteğine ve soğutma tasarımına (çift fan + geniş ızgara) dikkat edin. Ayrıca 8GB RAM ile gelen cihazlarda boş RAM slotu olup olmadığını kontrol etmek ileride ucuz yükseltme yapmanızı sağlar."
+    ],
+    "keyPoints": [
+      "Aynı RTX modelinde 45W ile 105W+ arasında %25-35'e varan FPS farkı oluşabilir.",
+      "MUX Switch olan laptoplar harici GPU'yu doğrudan ekrana bağlayarak ek FPS kazandırır.",
+      "FreeDOS gaming laptoplar Windows kurulu modellere göre genellikle 3.000-5.000 TL daha ucuzdur."
+    ]
+  },
+  {
+    "slug": "80-plus-bronze-mu-gold-mu-ucuz-psu-riskleri",
+    "title": "80+ Bronze mu, Gold mu? Ucuz Güç Kaynağı Sisteminizi Nasıl Riske Atar?",
+    "summary": "40.000 TL'lik ekran kartını 1.500 TL'lik isimsiz bir güç kaynağına emanet etmek neden yapılan en pahalı hatadır? PSU seçiminin altın kuralları.",
+    "tag": "PC Toplama",
+    "category": "psu",
+    "publishedAt": "2026-12-22",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "PC toplarken bütçeden kısmamanız gereken tek parça Güç Kaynağı (PSU). En azından güvenilir bir markanın (FSP, Corsair, MSI, DeepCool, Seasonic vb.) 80+ Bronze veya Gold, koruma devreleri tam bir modelini seçin.",
+    "paragraphs": [
+      "Bilgisayar toplarken kullanıcıların çoğu bütçeyi ekran kartı ve işlemciye ayırıp son kalan parayla en ucuz güç kaynağını (PSU) seçiyor. Oysa kaliteli bir güç kaynağı tüm bilgisayarınızın sigortasıdır.",
+      "80+ Bronze ile 80+ Gold arasındaki fark sadece elektrik faturasındaki %3-5 verimlilik değildir; Gold sertifikalı modellerde genellikle daha kaliteli Japon kapasitörler, daha sessiz fanlar ve daha kararlı voltaj regülasyonu (OVP, UVP, OCP, SCP korumaları) bulunur.",
+      "Yeni nesil RTX 5060 / RTX 5070 sistemlerde mümkünse ATX 3.0 / 3.1 ve PCIe 5.1 (12VHPWR / 12V-2x6) uyumlu 650W–750W bir PSU seçmek hem dönüştürücü kablo karmaşasını bitirir hem de ani güç sıçramalarında sistemi korur."
+    ],
+    "keyPoints": [
+      "RTX 5060 sistemler için 600W-650W, RTX 5070/RX 9070 için 750W 80+ Bronze/Gold idealdir.",
+      "ATX 3.0 / 3.1 destekli modeller yeni nesil ekran kartlarıyla tek kablo uyumu sunar.",
+      "Güç kaynağında yapılan 1.000 TL tasarruf, elektrik dalgalanmasında tüm sistemi riske atabilir."
+    ]
+  },
+  {
+    "slug": "mekanik-klavye-red-brown-blue-switch-farki",
+    "title": "Mekanik Klavyede Red, Brown ve Blue Switch Farkı: Hangisi Size Göre?",
+    "summary": "İlk mekanik oyuncu klavyesini alacaklar için en kafa karıştırıcı konu: Hangi switch sesi ve basış hissi oyun ile yazı yazma arasında en iyi dengeyi verir?",
+    "tag": "F/P Yorumu",
+    "category": "keyboard",
+    "publishedAt": "2026-12-22",
+    "readMinutes": 3,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Evde başkalarıyla yaşıyor veya gece oyun oynuyorsanız kesinlikle Red (Linear) ya da Brown (Tactile) switch seçin. Blue switch'in yüksek 'tık' sesi ilk hafta hoş gelse de gece saatlerinde mikrofonunuzdan arkadaşlarınıza bile gider.",
+    "paragraphs": [
+      "Mekanik klavye piyasasında fiyatlar oldukça erişilebilir seviyelere indi; ancak yanlış switch seçimi klavyeden soğumanın bir numaralı sebebi. Temelde 3 ana switch karakteri vardır: Red (Doğrusal), Brown (Hissedilir) ve Blue (Sesli/Clicky).",
+      "Red Switch'ler yumuşak, takılmadan düz inen ve nispeten sessiz yapısıyla FPS/rekabetçi oyuncuların bir numaralı tercihidir. Brown Switch ise ortada hafif bir basış hissi vererek hem oyun oynayan hem de gün içinde çok yazı/kod yazanlar için mükemmel bir orta yoldur.",
+      "Ayrıca son dönemde yaygınlaşan Hot-Swap (lehimsiz switch değiştirilebilir) ve TKL (numpad'siz kompakt) mekanik klavyeler masada fare için çok daha geniş alan bırakır ve bir tuş bozulduğunda klavyeyi çöpe atmadan sadece tek switch'i değiştirmenizi sağlar."
+    ],
+    "keyPoints": [
+      "Red Switch: Sessiz, hızlı ve yumuşak — FPS oyunları için en popüler seçim.",
+      "Brown Switch: Hem oyun hem yazı yazma için dengeli dokunsal his.",
+      "Blue Switch: Yüksek daktilo sesi — yalnızca yalnız bir odada yazı odaklı sevenlere."
+    ]
+  },
+  {
     "slug": "rtx-5060-8gb-turkiye-fiyatlari-gercekten-fp-mi",
     "title": "RTX 5060 8GB Türkiye Fiyatları: Gerçekten F/P mi Yoksa 8GB Tuzağı mı?",
     "summary": "Yeni nesil GDDR7 bellekli RTX 5060 Türkiye mağazalarında yaygınlaştı. Peki 8GB VRAM 2026 yılında hâlâ mantıklı mı, yoksa bütçeyi biraz zorlayıp 12GB/16GB kartlara mı geçmeli?",

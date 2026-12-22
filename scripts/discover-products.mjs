@@ -14,13 +14,15 @@ import { isTitleValidForCategory } from './category-validator.mjs';
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const REQUEST_TIMEOUT_MS = 12000;
 const DELAY_MS = 350;
-const MAX_PRODUCTS_PER_CATEGORY = 65;
+const MAX_PRODUCTS_PER_CATEGORY = 75;
 const MAX_VATAN_ITEMS_PER_CAT = 18;
 const MAX_N11_ITEMS_PER_CAT = 15;
 const MAX_ITOPYA_ITEMS_PER_CAT = 8;
 const MAX_HB_ITEMS_PER_CAT = 15;
 const MAX_GG_ITEMS_PER_CAT = 12;
 const MAX_TB_ITEMS_PER_CAT = 10;
+const MAX_INV_ITEMS_PER_CAT = 10;
+const MAX_GAMEGARAJ_ITEMS_PER_CAT = 10;
 
 const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -111,6 +113,29 @@ const TEKNOBIYOTIK_CATEGORIES = [
   { category: 'psu', url: 'https://www.teknobiyotik.com/donanim/psu-guc-kaynagi-power-supply.html', minPrice: 1500 },
   { category: 'case', url: 'https://www.teknobiyotik.com/donanim/pc-kasa.html', minPrice: 1500 },
   { category: 'cooling', url: 'https://www.teknobiyotik.com/donanim/islemci-sogutucu.html', minPrice: 700 },
+];
+
+const INVENTUS_CATEGORIES = [
+  { category: 'gpu', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=21', minPrice: 4000 },
+  { category: 'cpu', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=2', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=1', minPrice: 2000 },
+  { category: 'ram', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=26', minPrice: 800 },
+  { category: 'ssd', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=2267', minPrice: 1200 },
+  { category: 'psu', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=41', minPrice: 1500 },
+  { category: 'case', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=40', minPrice: 1500 },
+  { category: 'cooling', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=1979', minPrice: 700 },
+  { category: 'monitor', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=2215', minPrice: 2500 },
+  { category: 'keyboard', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=43', minPrice: 600 },
+  { category: 'mouse', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=44', minPrice: 500 },
+  { category: 'headset', url: 'https://inventus.com.tr/mi_products/ProductList.aspx?DTID=34', minPrice: 600 },
+];
+
+const GAMEGARAJ_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.gamegaraj.com/bilgisayar-parcalari/ekran-karti/?stock=true', minPrice: 4000 },
+  { category: 'motherboard', url: 'https://www.gamegaraj.com/bilgisayar-parcalari/anakart/?stock=true', minPrice: 2000 },
+  { category: 'monitor', url: 'https://www.gamegaraj.com/oyuncu-monitoru/?stock=true', minPrice: 2500 },
+  { category: 'laptop', url: 'https://www.gamegaraj.com/laptop/gaming-laptop/?stock=true', minPrice: 15000 },
+  { category: 'prebuilt', url: 'https://www.gamegaraj.com/oem-paketler/?stock=true', minPrice: 15000 },
 ];
 
 const KNOWN_BRANDS = [
@@ -636,6 +661,94 @@ async function discoverTeknobiyotikCategory(catConfig) {
   return items;
 }
 
+/**
+ * İnventus kategori tablosundan (ProductList.aspx?DTID=...) stoktaki ürünleri çeker.
+ */
+async function discoverInventusCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const rows = html.split(/<tr><td><div class=["']alc["']>/i).slice(1);
+
+  for (const row of rows) {
+    if (items.length >= MAX_INV_ITEMS_PER_CAT) break;
+    // Yalnızca Sepete Ekle (ATC) butonu olan stoktaki ürünler
+    if (!/onclick=['"]ATC\(["']?\d+/i.test(row)) continue;
+
+    const linkMatch = row.match(/<strong>\s*<a[^>]+href=["'](\/mi_products\/Product\.aspx\?PID=\d+)["'][^>]*>([\s\S]*?)<\/a>\s*<\/strong>/i);
+    const priceMatch = row.match(/class=["']lblrowUrunFiyat1["'][^>]*>([\d.,]+)/i);
+    const imgMatch = row.match(/<img[^>]+src=["']((?:https?:)?\/\/inventus\.com\.tr\/images\/products\/[^"']+)["']/i);
+
+    if (!linkMatch || !priceMatch) continue;
+
+    const url = `https://inventus.com.tr${linkMatch[1]}`;
+    const name = decodeHtml(linkMatch[2]);
+    const price = parsePriceNumber(priceMatch[1]);
+    const rawImg = imgMatch ? imgMatch[1] : undefined;
+    const image = rawImg ? (rawImg.startsWith('//') ? `https:${rawImg}` : rawImg) : undefined;
+
+    if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+
+    items.push({
+      store: 'İnventus',
+      category: catConfig.category,
+      name,
+      brand: detectBrand(name),
+      price,
+      url,
+      image,
+      inStock: true,
+    });
+  }
+
+  return items;
+}
+
+/**
+ * GameGaraj kategori sayfasından (?stock=true) stoktaki ürünleri çeker.
+ */
+async function discoverGameGarajCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const cards = html.split(/js-product-card-fold-image/i).slice(1);
+
+  for (const rawCard of cards) {
+    if (items.length >= MAX_GAMEGARAJ_ITEMS_PER_CAT) break;
+    const card = rawCard.slice(0, 3200);
+    if (/Stokta Yok|Tükendi|role="alert"/i.test(card)) continue;
+
+    const linkMatch = card.match(/<a[^>]+href=["'](\/[^"']+\/)["'][^>]+title=["']([^"']+)["'][^>]*class=["'][^"']*btn-product-review/i);
+    const priceMatch = card.match(/([\d]{1,3}(?:\.[\d]{3})+(?:,[\d]{2})?)\s*(?:TL|₺)/i);
+    const imgMatch = rawCard.slice(0, 300).match(/data-src=["'](https:\/\/[^"']+)["']/i) ||
+      card.match(/data-src=["'](https:\/\/gamegaraj\.mncdn\.com\/[^"']+)["']/i);
+
+    if (!linkMatch || !priceMatch) continue;
+
+    const url = `https://www.gamegaraj.com${linkMatch[1]}`;
+    const name = decodeHtml(linkMatch[2]);
+    const price = parsePriceNumber(priceMatch[1]);
+
+    if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+    if (!urlMatchesTitle(url, name)) continue;
+
+    items.push({
+      store: 'GameGaraj',
+      category: catConfig.category,
+      name,
+      brand: detectBrand(name),
+      price,
+      url,
+      image: imgMatch ? imgMatch[1] : undefined,
+      inStock: true,
+    });
+  }
+
+  return items;
+}
+
 function findMatchingProduct(products, candidate) {
   // 1. Aynı URL zaten varsa doğrudan eşleştir
   for (const p of products) {
@@ -701,6 +814,22 @@ async function main() {
   for (const cat of TEKNOBIYOTIK_CATEGORIES) {
     const found = await discoverTeknobiyotikCategory(cat);
     console.log(`  [Teknobiyotik] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('İnventus kategorileri taranıyor...');
+  for (const cat of INVENTUS_CATEGORIES) {
+    const found = await discoverInventusCategory(cat);
+    console.log(`  [İnventus] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('GameGaraj kategorileri taranıyor...');
+  for (const cat of GAMEGARAJ_CATEGORIES) {
+    const found = await discoverGameGarajCategory(cat);
+    console.log(`  [GameGaraj] ${cat.category}: ${found.length} stokta ürün bulundu`);
     discovered.push(...found);
     await sleep(DELAY_MS);
   }

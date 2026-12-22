@@ -365,7 +365,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </div>
           </div>
 
-          <PriceAlertBox productId={product.id} currentBestPrice={best.price} />
+          <PriceAlertBox productId={product.id} productName={product.name} currentBestPrice={best.price} />
         </div>
       </div>
 

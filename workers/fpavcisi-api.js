@@ -67,7 +67,18 @@ async function handleContact(request, env, origin) {
 
   let delivered = false;
 
-  // 1) Doğrudan kendi Telegram botumuzla size özel mesaj olarak anında ilet
+  // 1) Doğrudan kendi Google Apps Script hattımızla fpavcisicom@gmail.com gelen kutusuna mail at
+  if (env.GMAIL_SCRIPT_URL) {
+    const mailRes = await fetch(env.GMAIL_SCRIPT_URL, {
+      method: 'POST',
+      redirect: 'follow',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, subject, message }),
+    });
+    if (mailRes.ok) delivered = true;
+  }
+
+  // 2) İsteğe bağlı: Doğrudan kendi Telegram botumuzla size özel mesaj olarak da ilet
   if (env.TELEGRAM_BOT_TOKEN && env.OWNER_CHAT_ID) {
     const tgText = [
       `📩 <b>fpavcisi.com Yeni İletişim Mesajı</b>`,

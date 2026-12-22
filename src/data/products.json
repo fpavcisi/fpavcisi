@@ -107,7 +107,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14629",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/34/91/60/IMG-6005143091656635750.jpg"
@@ -403,7 +403,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12867",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -412,7 +412,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14130",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/08/82/27/03/IMG-3992791727537726069.jpg"
@@ -663,7 +663,7 @@
     "category": "mouse",
     "shortDesc": "1ms Lightspeed kablosuz bağlantı, HERO sensör ve 250 saat pil ömrüyle F/P kablosuz mouse efsanesi.",
     "fpScore": 96,
-    "marketAvgPrice": 1484,
+    "marketAvgPrice": 1513,
     "specs": {
       "Bağlantı": "Kablosuz (1ms Lightspeed)",
       "Sensör": "HERO 12.000 DPI",
@@ -996,7 +996,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15265",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/yeni-proje-2022-04-07t153752023-424f86-6d3a85-f23c9a-e9e528.png"
@@ -1210,7 +1210,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17072",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/131083-1_small.jpg"
@@ -1356,7 +1356,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10086",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/03/11/79/58/IMG-4750786770196883250.jpg"
@@ -4259,7 +4259,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16603",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152385-1_small.jpg"
@@ -4304,7 +4304,7 @@
     "category": "gpu",
     "shortDesc": "MSI GeForce RTX 5070 SHADOW 2X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 73851,
+    "marketAvgPrice": 72647,
     "specs": {
       "VRAM": "12GB GDDR7"
     },
@@ -4312,6 +4312,10 @@
       {
         "date": "21 Ara",
         "minPrice": 64999
+      },
+      {
+        "date": "22 Ara",
+        "minPrice": 63199
       }
     ],
     "offers": [
@@ -4344,12 +4348,21 @@
       },
       {
         "store": "GameGaraj",
-        "price": 67486,
+        "price": 63199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192bit-ekran-karti/",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
+      },
+      {
+        "store": "GameGaraj",
+        "price": 63499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-rtx-5070-12g-ventus-2x-oc-12gb-192bit-gddr7-ekran-karti/",
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/149971-1_small.jpg"
@@ -9158,7 +9171,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15402",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -9167,7 +9180,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12583",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/146571-1_small.jpg"
@@ -9722,7 +9735,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16607",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -9731,7 +9744,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16609",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/13/44/15/99/IMG-8726664407884558769.jpg"
@@ -12911,7 +12924,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7143",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/11/58/61/54/IMG-2236748830777131580.jpg"
@@ -16060,7 +16073,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15492",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -16510,7 +16523,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13636",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -18022,7 +18035,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17299",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -18938,7 +18951,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=4699",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20238,7 +20251,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20247,7 +20260,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478058/asus-prime-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20311,7 +20324,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/356621/amd-ryzen-5-7600x-tray-5-3ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20320,7 +20333,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/237762/amd-ryzen-5-7600-3-80ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20352,7 +20365,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20361,7 +20374,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/822006/amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-soket-am5-5nm-islemci/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20393,7 +20406,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/555347/amd-ryzen-5-7500f-tray-5-0ghz-6-cekirdek-32mb-onbellek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20425,7 +20438,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/500845/amd-ryzen-5-9600x-3-9ghz-32mb-onbellek-6-cekirdek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20459,7 +20472,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/857353/asus-rog-strix-b850-f-gaming-wifi7-neo-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20493,7 +20506,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/338898/asus-prime-a520m-e-csm-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20502,7 +20515,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/481293/asus-prime-a520m-r-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20540,7 +20553,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933613/asus-b850-max-gaming-wifi-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20549,7 +20562,7 @@
         "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/709980/asus-b850-max-gaming-wifi-w-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20583,7 +20596,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/735814/asus-b850m-max-gaming-wifi-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20617,7 +20630,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20651,7 +20664,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/807501/asus-prime-a620am-k-7600mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20685,7 +20698,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945294/gameraider-stark-8gb-1x8gb-3200mhz-cl22-sogutuculu-ddr4-ram-gr83200u22-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20719,7 +20732,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1009535/corsair-vengeance-rgb-128gb-2x64gb-6000mhz-cl40-intel-xmp-ddr5-ram-cmh128gx5m2d6000c40/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20753,7 +20766,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855307/crucial-basics-16gb-4800mhz-cl40-ddr5-notebook-ram-cb16gs4800e/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20787,7 +20800,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880669/crucial-pro-overclocking-16gb-1x16gb-6400mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cp16g64c38u5b/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20821,7 +20834,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/872079/gameraider-32gb1x32gb-5600mhz-cl46-ddr5-bulk-notebook-ram-gr325600s46-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20855,7 +20868,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945298/gameraider-rift-16gb-1x16gb-5600mhz-cl46-rgb-sogutuculu-ddr5-ram-gr165600u46rgb-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20889,7 +20902,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/834667/goodram-irdm-16gb-1x16gb-5600mhz-cl36-intel-xmp-3-0-amd-expo-ddr5-ram-ir-5600d564l36s-16g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20923,7 +20936,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/868895/kingston-impact-32gb1x32gb-5600mhz-cl40-ddr5-notebook-ram-kf556s40ib-32tr/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -20991,7 +21004,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/647365/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-60a300j-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21000,7 +21013,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618364/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-64a320j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21009,7 +21022,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/622181/klevv-cras-v-rgb-32gb-2x16gb-7200mhz-cl34-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-72b340j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21041,7 +21054,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21073,7 +21086,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/729793/corsair-mp600-core-xt-1tb-nvme-1-4-pcie-gen4-x4-okuma-5000mb-yazma-4400mb-m-2-ssd-cssd-f1000gbmp600cxtr2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21105,7 +21118,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/508757/kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2-ssd-snv3s-1000g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21137,7 +21150,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/916568/klevv-cras-910g-4tb-nvme-pcie-gen4-x4-okuma-5200mb-yazma-4800mb-m-2-ssd-k04tbm2sp0-10g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21169,7 +21182,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/650812/lexar-lnm1090-1tb-nvme-pcie-gen5-x4-okuma-12000mb-yazma-11000mb-sogutuculu-m-2-ssd-lnm1090001t-rnang/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21201,7 +21214,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/523359/lexar-nm610pro-500gb-pcie-gen3-x4-okuma-3300mb-yazma-1700mb-m-2-ssd-lnm610p500g-rnnng/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21233,7 +21246,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/638118/msi-spatium-m450-v1-1tb-nvme-pcie-gen4-x4-okuma-3400mb-yazma-2400mb-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21265,7 +21278,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/311254/msi-spatium-m461-1tb-nvme-okuma-5000-yazma-3200-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21297,7 +21310,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/749044/msi-spatium-m560-1tb-nvme-pcie-gen5-x4-okuma-10200mb-8400mb-yazma-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21329,7 +21342,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/533622/bitfenix-bfg-gold-1200w-80-gold-full-moduler-fanli-guc-kaynagi-bp-bga1200umag-9r/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21361,7 +21374,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/867589/enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-erv850g-ahg-mac-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21393,7 +21406,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810167/asus-prime-750b-white-edition-750w-bronze-80-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21425,7 +21438,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880709/asus-prime-650b-650w-80-bronze-atx-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21457,7 +21470,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757717/asus-pro-ws-1600w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21466,7 +21479,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757667/asus-pro-ws-3000w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21498,7 +21511,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/442891/asus-rog-loki-1200t-sfx-l-1200w-80-titanium-full-moduler-120mm-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21530,7 +21543,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574708/asus-rog-strix-850p-850w-80-platinum-full-moduler-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21562,7 +21575,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/231435/asus-rog-strix-loki-sfx-l-1000w-80-platinum-argb-full-moduler-psu-90ye00n1-b0na00/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21595,7 +21608,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/915714/hyte-y70-touch-gundam-wing-temperli-cam-usb-3-2-e-atx-dual-chamber-mid-tower-dokunmatik-ekranli-gaming-kasa-cs-hyte-y70tti-gwing-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21628,7 +21641,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/299082/asus-tuf-gaming-gt301-gaminggentr-edition-rgb-temperli-cam-usb-3-1-mid-tower-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21661,7 +21674,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/501358/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-beyaz-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21670,7 +21683,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574755/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-beyaz-gaming-kasa/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21703,7 +21716,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/449859/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-siyah-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21712,7 +21725,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574749/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-siyah-gaming-kasa/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21745,7 +21758,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810805/asus-prime-ap303-tg-white-1x120mm-fan-mesh-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -21754,7 +21767,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18106",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21787,7 +21800,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001578/asus-prime-ap304-tg-argb-kavisli-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21820,7 +21833,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/864198/asus-proart-pa401-wood-edition-beige-mesh-panel-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21829,7 +21842,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574777/asus-proart-pa401-wood-edition-metal-panel-siyah-usb-3-2-mid-tower-atx-gaming-kasa/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21838,7 +21851,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593559/asus-proart-pa602-wood-edition-metal-panel-usb-3-2-mid-tower-e-atx-siyah-kasa/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21871,7 +21884,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855342/thermalright-peerless-vision-240-argb-white-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21904,7 +21917,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568937/thermalright-phantom-spirit-120-evo-tl-k12-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21913,7 +21926,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/407574/thermalright-assassin-spirit-120-plus-v2-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21922,7 +21935,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568921/thermalright-phantom-spirit-120-tl-c12b-v2-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21955,7 +21968,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/560777/thermalright-peerless-assassin-140-white-tl-d14cw-140mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -21988,7 +22001,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/384690/thermalright-assassin-king-120-se-tl-c12c-120mm-5-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22021,7 +22034,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/383707/thermalright-aqua-elite-240-argb-v3-240mm-intel-amd-uyumlu-siyah-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22054,7 +22067,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1021013/asus-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22063,7 +22076,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/554453/asus-prime-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22095,7 +22108,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808342/arzopa-z3fc-16-1-inc-180hz-2k-qhd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22127,7 +22140,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593870/asus-rog-strix-oled-xg27aqdpg-26-5-inc-500hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22159,7 +22172,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933378/asus-rog-swift-oled-pg27aqwp-g-edition-20-yil-26-5-inc-720-hd-540hz-2k-qhd-dual-mode-0-02ms-adaptive-sync-tandem-woled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22191,7 +22204,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/769765/dell-alienware-aw2525hm-24-5-inc-320hz-0-5ms-full-hd-adaptive-sync-fast-ips-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22223,7 +22236,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882459/gameraider-osiris-gr34uc18v-34-inc-180hz-0-5ms-uwqhd-adaptive-sync-va-kavisli-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22255,7 +22268,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882437/gameraider-sobek-gr27q24i-27-inc-240hz-0-5ms-2k-qhd-adaptive-sync-ips-pivot-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22276,18 +22289,22 @@
       {
         "date": "21 Ara",
         "minPrice": 36099
+      },
+      {
+        "date": "22 Ara",
+        "minPrice": 35999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 36099,
+        "price": 35999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/701367/msi-mpg-271qr-qd-oled-x50-26-5-inc-500hz-0-03ms-2k-wqhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22308,18 +22325,22 @@
       {
         "date": "21 Ara",
         "minPrice": 39199
+      },
+      {
+        "date": "22 Ara",
+        "minPrice": 38999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 39199,
+        "price": 38999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593112/msi-mpg-272urx-qd-oled-26-5-inc-240hz-0-03ms-4k-uhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22351,7 +22372,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808275/arzopa-a1-gamut-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22360,7 +22381,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1006093/arzopa-a1-pro-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22369,7 +22390,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808335/arzopa-a1m-17-3-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22402,7 +22423,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/959397/asus-rog-azoth-extreme-edition-20-yil-nx-mekanik-switch-8k-hz-hotswap-rgb-kablosuz-turkce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22435,7 +22456,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005619/logitech-g316-x-75-gx-tactile-switch-8k-hz-hotswap-rgb-kablolu-turkce-siyah-mekanik-gaming-klavye-920-014280/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22468,7 +22489,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/583941/akko-5087s-sp-qmk-mint-tkl-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22501,7 +22522,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582051/akko-jin01-santorini-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22534,7 +22555,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585042/akko-the-kings-avatar-5108b-plus-ye-xiu-rgb-hotswap-mekanik-kablosuz-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22567,7 +22588,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585019/akko-sakura-miku-5108b-plus-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22600,7 +22621,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582630/akko-mod-007-he-pc-stellar-journey-hall-effect-manyetik-switch-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22633,7 +22654,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/724347/ajazz-ak680-max-gri-front-printed-magnetic-rice-manyetik-switch-8k-hz-rgb-hotswap-mekanik-gaming-klavye-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22666,7 +22687,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584364/akko-3098b-plus-black-gold-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22699,7 +22720,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/934560/akko-3108rf-black-gold-frost-pink-switch-kablosuz-ingilizce-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22732,7 +22753,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984691/akko-5075-v5-he-black-z-caps-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22741,7 +22762,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984679/akko-5075-v5-he-comic-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22773,7 +22794,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3964/logitech-g102-lightsync-black-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22806,7 +22827,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977080/asus-rog-gladius-iv-ace-black-8k-hz-aimpoint-pro-65k-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22839,7 +22860,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984145/akko-echo-ultra-silver-8k-hz-pixart-3950-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22872,7 +22893,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618574/pulsar-x2a-demon-slayer-himejima-gyomei-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2tg/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22881,7 +22902,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618545/pulsar-x2a-demon-slayer-sanemi-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2sn/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22913,7 +22934,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/169166/logitech-g-pro-x-superlight-ultra-hafif-hero-25-600-dpi-400-ips-lightspeed-kablosuz-oyuncu-mouse-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22946,7 +22967,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3828/logitech-g305-lightspeed-siyah-kablosuz-gaming-mouse-910-005283/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -22979,7 +23000,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618617/pulsar-x2h-demon-slayer-giyu-kablosuz-size-2-medium-simetrik-gaming-mouse-px2h2gy/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23012,7 +23033,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602497/akko-ag-one-8k-hz-joy-of-life-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23045,7 +23066,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/657856/akko-ag-one-8k-hz-lord-of-mysteries-pixart-3395-sensor-kablosuz-simetrik-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23078,7 +23099,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602459/akko-ag-one-8k-hz-the-kings-avatar-ye-xiu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23111,7 +23132,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984602/akko-ag-one-light-dudu-and-bubu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23144,7 +23165,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005347/logitech-g325-lightspeed-beyaz-kablosuz-gaming-kulaklik-981-001531/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23177,7 +23198,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/944284/razer-kraken-v4-rgb-ps5-uyumlu-kablosuz-gaming-kulaklik-rz04-05170100-r3m1/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23210,7 +23231,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001892/mchose-v9-turbo-white-gold-7-1-surround-kablosuz-gaming-kulaklik-hw-v9-13-2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23243,7 +23264,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/116607/logitech-g-g335-kablolu-gaming-kulaklik-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23276,7 +23297,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890960/akko-gh300-black-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23285,7 +23306,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983508/akko-verge-s9-master-black-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23294,7 +23315,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983537/akko-verge-s9-master-crimson-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23303,7 +23324,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983550/akko-verge-s9-the-legend-of-hei-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23336,7 +23357,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890824/akko-gh300-white-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23369,7 +23390,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/695282/akko-ma02w-wasteland-survival-rgb-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -23402,7 +23423,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933127/akko-verge-s9-ultra-black-ps5-uyumlu-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23411,7 +23432,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933151/akko-verge-s9-ultra-black-red-ps5-uyumlu-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -24719,7 +24740,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584662/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-64a320g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -24728,7 +24749,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584644/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-60a300g-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -24827,7 +24848,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/677798/asus-dual-geforce-rtx-5060-ti-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -24861,7 +24882,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/709957/asus-prime-b850-plus-csm-8000mhz-oc-ddr5-am5-soket-m-2-hdmi-dp-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T12:38:32+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26331,7 +26352,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12931",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26364,7 +26385,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15770",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26397,7 +26418,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16248",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26430,7 +26451,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16605",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26462,7 +26483,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16735",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16735_01.jpg"
@@ -26495,7 +26516,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11577",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/11577_01.jpg"
@@ -26528,7 +26549,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15622",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26560,7 +26581,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17445",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26593,7 +26614,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17328",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26624,7 +26645,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15653",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15653_01.jpg"
@@ -26657,7 +26678,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15638",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -26666,7 +26687,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12534",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15638_01.jpg"
@@ -26700,7 +26721,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15636",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15636_01.jpg"
@@ -26732,7 +26753,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15153",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15153_01.jpg"
@@ -26766,7 +26787,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11689",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26799,7 +26820,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14592",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -26808,7 +26829,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18338",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -26817,7 +26838,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14608",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26851,7 +26872,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15057",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26884,7 +26905,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14595",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -26893,7 +26914,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13954",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26925,7 +26946,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14326",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14326_01.jpg"
@@ -26960,7 +26981,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13446",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -26994,7 +27015,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10601",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27028,7 +27049,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11014",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27062,7 +27083,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7410",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27096,7 +27117,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15904",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27129,7 +27150,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13442",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/13442_01.jpg"
@@ -27163,7 +27184,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14914",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14914_01.jpg"
@@ -27197,7 +27218,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17536",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -27206,7 +27227,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17537",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17536_01.jpg"
@@ -27239,7 +27260,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18000",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27271,7 +27292,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15688",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27303,7 +27324,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16766",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27335,7 +27356,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17683",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27367,7 +27388,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18038",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27399,7 +27420,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16683",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27430,7 +27451,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16205",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16205_01.jpg"
@@ -27462,7 +27483,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16765",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16765_01.jpg"
@@ -27494,7 +27515,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16301",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16301_01.jpg"
@@ -27527,7 +27548,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17565",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -27536,7 +27557,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17566",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27568,7 +27589,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14457",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27599,7 +27620,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17551",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -27608,7 +27629,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17552",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17551_01.jpg"
@@ -27640,7 +27661,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16886",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16886_01.jpg"
@@ -27672,7 +27693,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15051",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15051_01.jpg"
@@ -27706,7 +27727,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18348",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27739,7 +27760,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10916",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27772,7 +27793,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13094",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27805,7 +27826,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16777",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27838,7 +27859,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14330",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27871,7 +27892,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16064",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -27903,7 +27924,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14253",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14253_01.jpg"
@@ -27936,7 +27957,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18054",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/18054_01.jpg"
@@ -27969,7 +27990,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14356",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14356_01.jpg"
@@ -28002,7 +28023,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17393",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28034,7 +28055,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16495",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28066,7 +28087,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18034",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28099,7 +28120,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10948",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28132,7 +28153,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16770",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28163,7 +28184,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17986",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17986_01.jpg"
@@ -28195,7 +28216,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15873",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15873_01.jpg"
@@ -28227,7 +28248,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15878",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15878_01.jpg"
@@ -28259,7 +28280,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16499",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16499_01.jpg"
@@ -28292,7 +28313,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16769",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16769_01.jpg"
@@ -28325,7 +28346,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16547",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28357,7 +28378,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17269",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28389,7 +28410,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17305",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28421,7 +28442,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17304",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28453,7 +28474,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17280",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -28462,7 +28483,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17282",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28494,7 +28515,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17265",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28525,7 +28546,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16632",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16632_01.jpg"
@@ -28557,7 +28578,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17099",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17099_01.jpg"
@@ -28591,7 +28612,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17745",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28624,7 +28645,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13553",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28657,7 +28678,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15047",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28690,7 +28711,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12561",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28722,7 +28743,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10896",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       },
       {
         "store": "İnventus",
@@ -28731,7 +28752,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12560",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/10896_01.jpg"
@@ -28764,7 +28785,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17697",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17697_01.jpg"
@@ -28797,7 +28818,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12558",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/12558_01.jpg"
@@ -28831,7 +28852,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10899",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28863,7 +28884,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17748",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28896,7 +28917,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=4701",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28929,7 +28950,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13552",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28961,7 +28982,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17747",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -28993,7 +29014,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13547",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/13547_01.jpg"
@@ -29026,7 +29047,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17788",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17788_01.jpg"
@@ -29059,7 +29080,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17789",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17789_01.jpg"
@@ -29091,7 +29112,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12131",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/12131_01.jpg"
@@ -29125,7 +29146,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7753",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -29158,7 +29179,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7118",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -29191,7 +29212,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11713",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -29224,7 +29245,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12125",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -29257,7 +29278,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15036",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -29290,7 +29311,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10900",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ]
   },
@@ -29322,7 +29343,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16118",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16118_01.jpg"
@@ -29355,7 +29376,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7005",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/7005_01.jpg"
@@ -29388,7 +29409,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15191",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15191_01.jpg"
@@ -29421,7 +29442,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16121",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16121_01.jpg"
@@ -29453,7 +29474,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/inno3d-rtx5070-twin-x2-white-oc-12gb-gddr7-192bit-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Ekran-Karti/Inno3D/VGA16XNVDINN5075/VGA16XNVDINN5075-RTX5070-1.webp"
@@ -29474,19 +29495,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3605
+        "minPrice": 3349
       }
     ],
     "offers": [
       {
         "store": "GameGaraj",
-        "price": 3605,
+        "price": 3349,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-a520m-k-amd-am4-ddr4-micro-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/ASUS/ANAAMDAM4ASU0189/ANAAMDAM4ASU0189-1.jpg"
@@ -29520,7 +29541,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/biostar-b760mx2-e-ddr4-4400mhz-1700p-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/BIOSTAR/ANAINT1700BI0051/webp/ANAINT1700BI0051-1.webp"
@@ -29553,7 +29574,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-b650m-r-am5-ddr5-micro-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/ASUS/ANAAMDAM5ASU0116/webp/ANAAMDAM5ASU0116-11.webp"
@@ -29587,7 +29608,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/biostar-b850mt2-e-dj-ddr5-8000mhz-am5-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/BIOSTAR/ANAAMDAM5BIO5023/webp/ANAAMDAM5BIO5023-1.webp"
@@ -29619,7 +29640,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/monitor/koorui-e1512a-156-60hz-full-hd-ips-type-c-mini-hdmi-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/Koorui/MONLCD16KOOE1512/KOORUI E1512A-1.webp"
@@ -29651,7 +29672,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/monitor/npc-238-mf2408-a-120hz-5ms-ips-fhd-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/NPC/MONLCD24NPCMF248/webp/MONLCD24NPCMF248-1.webp"
@@ -29683,7 +29704,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/monitor/npc-236-md240k-v181-170hz-1ms-va-curved-fhd-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/NPC/MONLCD24NPCMD241/webp/MONLCD24NPCMD241-1-170hz.webp"
@@ -29715,7 +29736,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/cevre-birimleri/npc-mz2456-b-238-ips-180hz-1ms-qhd-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/NPC/MONLCD24NPCMZ245/webp/MONLCD24NPCMZ245-1.webp"
@@ -29735,21 +29756,52 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 232999
+        "minPrice": 229999
       }
     ],
     "offers": [
       {
         "store": "GameGaraj",
-        "price": 232999,
+        "price": 229999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gamegaraj.com/laptop/game-garaj-slayer-r9t3d-5080-amd-ryzen-9-9955hx3d/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-22T18:35:16+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Laptop/Gamegaraj/NTBGRJUN558Y0174/NTBGRJUN558Y0174-bag-1.webp"
+  },
+  {
+    "id": "gpu-asus-prime-rtx5070-o12g-oc-12gb-",
+    "slug": "asus-prime-rtx5070-o12g-oc-12gb-gddr7-192bit-ekran-karti",
+    "name": "ASUS PRIME RTX5070 O12G OC 12GB GDDR7 192bit Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "shortDesc": "ASUS PRIME RTX5070 O12G OC 12GB GDDR7 192bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 72677,
+    "specs": {
+      "VRAM": "12GB GDDR7"
+    },
+    "priceHistory": [
+      {
+        "date": "22 Ara",
+        "minPrice": 64699
+      }
+    ],
+    "offers": [
+      {
+        "store": "GameGaraj",
+        "price": 64699,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-rtx5070-o12g-oc-12gb-gddr7-192bit-ekran-karti/",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-22T18:35:16+03:00"
+      }
+    ]
   }
 ]

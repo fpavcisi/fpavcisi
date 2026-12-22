@@ -7,7 +7,7 @@
     "category": "gpu",
     "shortDesc": "1080p yüksek ayarlar ve DLSS 3 Frame Generation için en popüler F/P ekran kartı.",
     "fpScore": 94,
-    "marketAvgPrice": 27619,
+    "marketAvgPrice": 27625,
     "specs": {
       "VRAM": "8 GB GDDR6",
       "Veri Yolu": "128-bit",
@@ -52,7 +52,7 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/669701/msi-geforce-rtx-4060-ventus-2x-black-8g-8gb-gddr6-128-bit-dlss-3-ekran-karti/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-22T06:37:22+03:00",
+        "updatedAt": "2026-12-22T12:38:32+03:00",
         "verified": true
       },
       {
@@ -93,12 +93,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 33979,
+        "price": 33999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/837978/msi-geforce-rtx-5050-8g-ventus-2x-oc-8gb-gddr6-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/34/91/60/IMG-6005143091656635750.jpg"
@@ -366,7 +366,7 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/203920/fsp-hyper-pro-h3-650-650w-80-bronze-bulk-guc-kaynagi/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-22T06:37:22+03:00",
+        "updatedAt": "2026-12-22T12:38:32+03:00",
         "verified": true
       },
       {
@@ -508,7 +508,7 @@
     "category": "cooling",
     "shortDesc": "5300 RPM yüksek devirli pompa, ARGB ayna blok ve TF7 termal macun dahil 240mm F/P sıvı soğutucu.",
     "fpScore": 95,
-    "marketAvgPrice": 4118,
+    "marketAvgPrice": 4199,
     "specs": {
       "Tip": "240mm Sıvı Soğutucu (AIO)",
       "Fan": "2x 120mm ARGB PWM (2000 RPM)",
@@ -538,18 +538,18 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 4118
+        "minPrice": 4199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4118,
+        "price": 4199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "url": "https://www.gaming.gen.tr/urun/383783/thermalright-frozen-notte-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-22T06:37:22+03:00",
+        "updatedAt": "2026-12-22T12:38:32+03:00",
         "verified": true
       }
     ],
@@ -973,7 +973,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen™5 5600 Soket AM4 3.5GHz 32MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7251,
+    "marketAvgPrice": 7239,
     "specs": {
       "Soket": "AM4",
       "Çekirdek / İzlek": "6 / 12",
@@ -999,12 +999,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 7722,
+        "price": 7699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/242493/amd-ryzen-5-5600-tray-3-5ghz-32mb-onbellek-6-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/154429-1_small.jpg"
@@ -1371,7 +1371,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 5 5500F 3GHz 16MB Önbellek 6 Çekirdek AM4 7nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5838,
+    "marketAvgPrice": 5849,
     "specs": {
       "Soket": "AM4"
     },
@@ -1394,12 +1394,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 6177,
+        "price": 6199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/991128/amd-ryzen-5-5500f-tray-4-4ghz-6-cekirdek-16mb-onbellek-soket-am4-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-3555f5.png"
@@ -1412,7 +1412,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 7 7700X3D 4 GHz 104MB Önbellek 8 Çekirdek AM5 5nm Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 20514,
+    "marketAvgPrice": 20499,
     "specs": {
       "Soket": "AM5"
     },
@@ -1435,12 +1435,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 21829,
+        "price": 21799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/958604/amd-ryzen-7-7700x3d-tray-4-5ghz-8-cekirdek-96mb-onbellek-am5-5nm-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-137f20.png"
@@ -1780,7 +1780,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 37175,
+    "marketAvgPrice": 37215,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -1821,30 +1821,30 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 41187,
+        "price": 41499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/678004/asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 37068,
+        "price": 36999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/949023/asus-dual-geforce-rtx-5060-evo-oc-8gb-gddr7-128-bit-dlss-4-bulk-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 41702,
+        "price": 41699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1008640/asus-dual-geforce-rtx-5060-oc-edition-advanced-8gb-gddr7-128-bit-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/151636-1_small.jpg"
@@ -1857,7 +1857,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 3050 OC 6GB GDDR6 96Bit Nvidia Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 25676,
+    "marketAvgPrice": 25664,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -1865,7 +1865,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 21623
+        "minPrice": 21599
       }
     ],
     "offers": [
@@ -1880,12 +1880,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 21623,
+        "price": 21599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/426201/asus-dual-geforce-rtx-3050-oc-6gb-gddr6-96-bit-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144316-1_small.jpg"
@@ -2167,7 +2167,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 7 5800X3D 10th Anniversary Edition 3.4GHz 96MB Önbellek 8 Çekirdek AM4 7nm İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 23737,
+    "marketAvgPrice": 23732,
     "specs": {
       "Soket": "AM4"
     },
@@ -2199,12 +2199,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 24712,
+        "price": 24699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/200404/amd-ryzen-7-5800x3d-10th-anniversary-edition-4-5ghz-96mb-onbellek-8-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/2-568f9f.png"
@@ -2474,14 +2474,14 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen™7 5700X Soket AM4 3.4GHz 32MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 11548,
+    "marketAvgPrice": 11634,
     "specs": {
       "Soket": "AM4"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 11326
+        "minPrice": 11499
       }
     ],
     "offers": [
@@ -2496,12 +2496,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 11326,
+        "price": 11499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/388938/amd-ryzen-7-5700x-tray-3-4ghz-32mb-onbellek-8-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/155704-1_small.jpg"
@@ -3707,7 +3707,7 @@
     "category": "ssd",
     "shortDesc": "Lexar 1TB Play 2280 Gen4 M.2 PS5 Uyumlu Soğutuculu SSD 7400MB Okuma / 6500MB Yazma için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 11676,
+    "marketAvgPrice": 11799,
     "specs": {
       "Marka": "Lexar",
       "Durum": "Stokta (Canlı)"
@@ -3731,12 +3731,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 12252,
+        "price": 12499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/997452/lexar-play-2280-1tb-nvme-pcie-gen4-x4-okuma-7400mb-yazma-6500mb-ps5-uyumlu-sogutuculu-m-2-ssd-lnmply8001t-rnnng/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/lnmply8001t-rnnng-1-8695e9.png"
@@ -4101,7 +4101,7 @@
     "category": "gpu",
     "shortDesc": "ASUS PRIME RADEON RX 9070 XT OC 16GB GDDR6 256Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 77572,
+    "marketAvgPrice": 77569,
     "specs": {
       "VRAM": "8GB GDDR6"
     },
@@ -4132,12 +4132,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 87009,
+        "price": 86999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/599588/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-256-bit-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/150866-1_small.jpg"
@@ -4150,7 +4150,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5050 OC 8GB GDDR6 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 31666,
+    "marketAvgPrice": 31662,
     "specs": {
       "VRAM": "8GB GDDR6"
     },
@@ -4182,12 +4182,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 35009,
+        "price": 34999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/748260/asus-dual-geforce-rtx-5050-oc-8gb-gddr6-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152385-1_small.jpg"
@@ -4232,14 +4232,14 @@
     "category": "gpu",
     "shortDesc": "MSI GeForce RTX 5070 SHADOW 2X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 81529,
+    "marketAvgPrice": 81459,
     "specs": {
       "VRAM": "12GB GDDR7"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 74138
+        "minPrice": 73999
       }
     ],
     "offers": [
@@ -4254,12 +4254,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 74138,
+        "price": 73999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/569411/msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/149971-1_small.jpg"
@@ -5265,14 +5265,14 @@
     "category": "ssd",
     "shortDesc": "KIOXIA Exceria Basic 2TB Gen4 NVMe M.2 SSD (R:7300MB/s W:6800MB/s) için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 17527,
+    "marketAvgPrice": 17539,
     "specs": {
       "Kapasite": "2TB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 16474
+        "minPrice": 16499
       }
     ],
     "offers": [
@@ -5288,12 +5288,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 16474,
+        "price": 16499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1002733/kioxia-exceria-basic-2tb-nvme-pcie-4-0-okuma-7300mb-s-yazma-6800mb-s-m-2-ssd-lsf10z002tg8/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/kioxia/thumb/155216-1_small.jpg"
@@ -5306,7 +5306,7 @@
     "category": "ssd",
     "shortDesc": "MSI 500GB SPATIUM M452 PCIE 4.0 NVME M.2 SSD (3600MB Okuma / 3100MB Yazma) için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 9384,
+    "marketAvgPrice": 9309,
     "specs": {
       "Kapasite": "500GB"
     },
@@ -5329,12 +5329,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 12149,
+        "price": 11999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/973163/msi-spatium-m452-1tb-nvme-pcie-gen4-x4-okuma-3600mb-yazma-3100mb-m-2-ssd/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/159547-1_small.jpg"
@@ -5516,7 +5516,7 @@
     "category": "psu",
     "shortDesc": "ASUS TUF GAMING 650W 80PLUS BRONZE GÜÇ KAYNAĞI için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 4261,
+    "marketAvgPrice": 4276,
     "specs": {
       "Güç": "650W"
     },
@@ -5548,12 +5548,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5456,
+        "price": 5499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/34136/asus-tuf-gaming-650b-650w-80-bronze-psu-guc-kaynagi/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/117831_small.jpg"
@@ -5594,7 +5594,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/754554/asus-prime-750w-bronze-80-guc-kaynagi/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152864-1_small.jpg"
@@ -6608,7 +6608,7 @@
     "category": "cooling",
     "shortDesc": "ASUS PRIME LC 360 ARGB 360mm INTEL/AMD Uyumlu Sıvı Soğutucu için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 5580,
+    "marketAvgPrice": 5577,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -6641,21 +6641,21 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5868,
+        "price": 5899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810661/asus-max-gaming-lc-360-argb-lcd-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 4942,
+        "price": 4899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983142/asus-lc-360-argb-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/149528-1-1_small.jpg"
@@ -6832,7 +6832,7 @@
     "category": "monitor",
     "shortDesc": "ASUS 23,8\" TUF GAMING VG249QM5F 0.3Ms 260Hz FULL HD IPS GAMING MONITOR için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 6255,
+    "marketAvgPrice": 6196,
     "specs": {
       "Yenileme Hızı": "260 Hz"
     },
@@ -6864,12 +6864,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 6177,
+        "price": 5999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/963708/asus-tuf-gaming-vg249qm5f-23-8-inc-260hz-0-3ms-full-hd-adaptive-sync-fast-ips-gaming-monitor/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/160471-1_small.jpg"
@@ -8755,7 +8755,7 @@
     "category": "motherboard",
     "shortDesc": "ASUS PRIME B650M-R AMD B650M Soket AM5 mATX DDR5 7000MHz (OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6770,
+    "marketAvgPrice": 6775,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -8764,7 +8764,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6383
+        "minPrice": 6399
       }
     ],
     "offers": [
@@ -8780,21 +8780,21 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 7207,
+        "price": 7299,
         "shipping": "Ücretsiz Kargo",
-        "inStock": true,
+        "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/332468/asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 6383,
+        "price": 6399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144066-1_small.jpg"
@@ -8807,7 +8807,7 @@
     "category": "motherboard",
     "shortDesc": "ASUS PRIME A620M-K 6400MHz(OC) DDR5 Soket AM5 M.2 HDMI VGA mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5607,
+    "marketAvgPrice": 5524,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -8816,7 +8816,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5559
+        "minPrice": 5199
       }
     ],
     "offers": [
@@ -8832,21 +8832,30 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5559,
+        "price": 5599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/330060/asus-prime-a620m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5662,
+        "price": 5699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/327810/asus-prime-a620m-e-csm-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-vga-matx-anakart/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
+      },
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 5199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gaming.gen.tr/urun/923738/asus-prime-b840m-k-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/140832-1_small.jpg"
@@ -14883,7 +14892,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001839089285.jpg",
     "shortDesc": "ASUS DUAL-RTX5060TI-O16G-NVIDIA-GEFORCE-RTX 5060 TI-16G-16GB GDDR7-128bit--OC-HDMI-3xDP-DLSS4 EKRAN KARTI için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 62964,
+    "marketAvgPrice": 62984,
     "specs": {
       "VRAM": "16GB GDDR7"
     },
@@ -14906,12 +14915,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 67959,
+        "price": 67999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478072/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -16673,7 +16682,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110002037415912.jpg",
     "shortDesc": "Asus Rog Strıx 1200W Platınum Psu – 80 Plus Platınum, Cybenetıcs Platınum, Atx 3.1, Pcıe 5.1, Rog Equalızer, 12V-2X6, 10 Yıl Garanti için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 16924,
+    "marketAvgPrice": 16899,
     "specs": {
       "Güç": "1200W"
     },
@@ -16696,12 +16705,12 @@
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 19048,
+        "price": 18999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/950131/asus-rog-strix-1200w-platinum-rog-equalizer-1200w-80platinum-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -19931,35 +19940,35 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/06/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti-2-3-300x300.jpg",
     "shortDesc": "ASUS DUAL GeForce RTX 5070 OC 12GB GDDR7 192 Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 83663,
+    "marketAvgPrice": 83749,
     "specs": {
       "VRAM": "12GB GDDR7"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 79801
+        "minPrice": 79999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 79801,
+        "price": 79999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 87524,
+        "price": 87499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478058/asus-prime-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20004,35 +20013,35 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/10/amd-ryzen-5-7600x-tray-5-3ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci-1-300x300.jpeg",
     "shortDesc": "AMD Ryzen 5 7600X Tray 5.3GHz 6 Çekirdek 38MB Önbellek Soket AM5 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 11995,
+    "marketAvgPrice": 11999,
     "specs": {
       "Soket": "AM5"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 11635
+        "minPrice": 11599
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 12355,
+        "price": 12399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/356621/amd-ryzen-5-7600x-tray-5-3ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 11635,
+        "price": 11599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/237762/amd-ryzen-5-7600-3-80ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20045,35 +20054,35 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/10/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci-yy1-300x300.jpeg",
     "shortDesc": "AMD Ryzen 7 7800X3D Tray 5.0GHz 8 Çekirdek 96MB Önbellek Soket AM5 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 18894,
+    "marketAvgPrice": 18899,
     "specs": {
       "Soket": "AM5"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 15753
+        "minPrice": 15799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 22035,
+        "price": 21999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 15753,
+        "price": 15799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/822006/amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-soket-am5-5nm-islemci/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20086,26 +20095,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/11/amd-ryzen-5-7500f-tray-5-0ghz-6-cekirdek-32mb-onbellek-am5-islemci-1-300x300.jpg",
     "shortDesc": "AMD Ryzen 5 7500F Tray 5.0GHz 6 Çekirdek 32MB Önbellek AM5 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9781,
+    "marketAvgPrice": 9799,
     "specs": {
       "Soket": "AM5"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 9781
+        "minPrice": 9799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 9781,
+        "price": 9799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/555347/amd-ryzen-5-7500f-tray-5-0ghz-6-cekirdek-32mb-onbellek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20118,26 +20127,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/07/amd-ryzen-5-9600x-5-4ghz-38mb-onbellek-6-cekirdek-am5-4nm-islemci-1-300x300.jpg",
     "shortDesc": "AMD Ryzen 5 9600X 3.9GHz 32MB Önbellek 6 Çekirdek AM5 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 14209,
+    "marketAvgPrice": 14499,
     "specs": {
       "Soket": "AM5"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 14209
+        "minPrice": 14499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 14209,
+        "price": 14499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/500845/amd-ryzen-5-9600x-3-9ghz-32mb-onbellek-6-cekirdek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20150,7 +20159,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2021/10/proart-rog-tuf-5-year-qr-300x300.jpg",
     "shortDesc": "ASUS ROG STRIX B850-F GAMING WIFI7 NEO 9000MHz (OC) DDR5 Soket AM5 M.2 HDMI ATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 20593,
+    "marketAvgPrice": 20599,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -20159,19 +20168,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 20593
+        "minPrice": 20599
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 20593,
+        "price": 20599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/857353/asus-rog-strix-b850-f-gaming-wifi7-neo-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20184,7 +20193,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/09/asus-prime-a520m-e-csm-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart-2-300x300.jpg",
     "shortDesc": "ASUS PRIME A520M-E CSM 5100MHz (OC) DDR4 Soket AM4 M.2 HDMI mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4170,
+    "marketAvgPrice": 4249,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4",
@@ -20193,28 +20202,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3912
+        "minPrice": 3999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4427,
+        "price": 4499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/338898/asus-prime-a520m-e-csm-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 3912,
+        "price": 3999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/481293/asus-prime-a520m-r-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20227,7 +20236,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/06/asus-b850-max-gaming-wifi-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart-1-300x300.jpg",
     "shortDesc": "ASUS B850 MAX GAMING WIFI 9000MHz (OC) DDR5 Soket AM5 M.2 HDMI DP ATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 12201,
+    "marketAvgPrice": 12999,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -20237,27 +20246,31 @@
       {
         "date": "21 Ara",
         "minPrice": 11223
+      },
+      {
+        "date": "22 Ara",
+        "minPrice": 12999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 13179,
+        "price": 12999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933613/asus-b850-max-gaming-wifi-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 11223,
+        "price": 11499,
         "shipping": "Ücretsiz Kargo",
-        "inStock": true,
+        "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/709980/asus-b850-max-gaming-wifi-w-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20270,7 +20283,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/06/asus-b850m-max-gaming-wifi-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart-1-300x300.jpg",
     "shortDesc": "ASUS B850M MAX GAMING WIFI 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI DP mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 10193,
+    "marketAvgPrice": 10499,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -20279,19 +20292,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 10193
+        "minPrice": 10499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 10193,
+        "price": 10499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/735814/asus-b850m-max-gaming-wifi-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20304,7 +20317,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/10/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart-1-300x300.jpg",
     "shortDesc": "ASUS EX-B650M-V7 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8031,
+    "marketAvgPrice": 8199,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -20313,19 +20326,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 8031
+        "minPrice": 8199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 8031,
+        "price": 8199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20338,7 +20351,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/10/asus-prime-a620am-k-7600mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart-1-300x300.jpg",
     "shortDesc": "ASUS PRIME A620AM-K 7600MHz (OC) DDR5 Soket AM5 M.2 HDMI DP mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5559,
+    "marketAvgPrice": 5599,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -20347,19 +20360,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5559
+        "minPrice": 5599
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5559,
+        "price": 5599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/807501/asus-prime-a620am-k-7600mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20372,7 +20385,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/07/gameraider-stark-8gb-1x8gb-3200mhz-cl22-sogutuculu-ddr4-ram-gr83200u22-2-300x300.jpg",
     "shortDesc": "GameRaider STARK 8GB (1x8GB) 3200MHz CL22 Soğutuculu DDR4 Ram (GR83200U22) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3706,
+    "marketAvgPrice": 3699,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -20381,19 +20394,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3706
+        "minPrice": 3699
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3706,
+        "price": 3699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945294/gameraider-stark-8gb-1x8gb-3200mhz-cl22-sogutuculu-ddr4-ram-gr83200u22-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20406,7 +20419,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/03/corsair-vengeance-rgb-32gb-2x16gb-6400mhz-cl36-intel-xmp-3-0-amd-expo-ddr5-ram-cmh32gx5m2b6400z36-2-300x300.jpg",
     "shortDesc": "Corsair Vengeance RGB 128GB (2x64GB) 6000MHz CL40 Intel XMP DDR5 RAM (CMH128GX5M2D6000C40) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 205940,
+    "marketAvgPrice": 205899,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6000 MHz",
@@ -20415,19 +20428,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 205940
+        "minPrice": 205899
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 205940,
+        "price": 205899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1009535/corsair-vengeance-rgb-128gb-2x64gb-6000mhz-cl40-intel-xmp-ddr5-ram-cmh128gx5m2d6000c40/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20440,7 +20453,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/01/crucial-basics-16gb-4800mhz-ddr5-notebook-ram-cb16gs4800e-1-300x300.jpg",
     "shortDesc": "Crucial Basics 16GB 4800MHz CL40 DDR5 Notebook Ram (CB16GS4800E) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 13938,
+    "marketAvgPrice": 14352,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "4800 MHz",
@@ -20449,7 +20462,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 13938
+        "minPrice": 14352
       }
     ],
     "offers": [
@@ -20457,11 +20470,11 @@
         "store": "Gaming.Gen.TR",
         "price": 14352,
         "shipping": "Ücretsiz Kargo",
-        "inStock": false,
+        "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855307/crucial-basics-16gb-4800mhz-cl40-ddr5-notebook-ram-cb16gs4800e/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20474,7 +20487,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/02/crucial-pro-overclocking-16gb-1x16gb-6400mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cp16g64c38u5b-1-300x300.jpg",
     "shortDesc": "Crucial Pro Overclocking 16GB (1x16GB) 6400MHz CL38 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CP16G64C38U5B) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 18019,
+    "marketAvgPrice": 17999,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6400 MHz",
@@ -20483,19 +20496,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 18019
+        "minPrice": 17999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 18019,
+        "price": 17999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880669/crucial-pro-overclocking-16gb-1x16gb-6400mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cp16g64c38u5b/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20508,7 +20521,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/02/gameraider-32gb1x32gb-5600mhz-cl46-ddr5-bulk-notebook-ram-gr325600s46-2-yil-birebir-degisim-garantili-y1-300x300.jpg",
     "shortDesc": "GameRaider 32GB(1x32GB) 5600MHz CL46 DDR5 Bulk Notebook Ram (GR325600S46) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 28110,
+    "marketAvgPrice": 27999,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "5600 MHz",
@@ -20517,19 +20530,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 28110
+        "minPrice": 27999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 28110,
+        "price": 27999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/872079/gameraider-32gb1x32gb-5600mhz-cl46-ddr5-bulk-notebook-ram-gr325600s46-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20542,7 +20555,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/07/gameraider-rift-16gb-1x16gb-5600mhz-cl46-rgb-sogutuculu-ddr5-ram-gr165600u46rgb-fc1-300x300.jpg",
     "shortDesc": "GameRaider RIFT 16GB (1x16GB) 5600MHz CL46 RGB Soğutuculu DDR5 Ram (GR165600U46RGB) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 15959,
+    "marketAvgPrice": 15999,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "5600 MHz",
@@ -20551,19 +20564,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 15959
+        "minPrice": 15999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 15959,
+        "price": 15999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945298/gameraider-rift-16gb-1x16gb-5600mhz-cl46-rgb-sogutuculu-ddr5-ram-gr165600u46rgb-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20576,7 +20589,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/12/goodram-irdm-16gb-1x16gb-5600mhz-cl36-intel-xmp-3-0--amd-expo-ddr5-ram-ir-5600d564l36s16g-1-300x300.jpg",
     "shortDesc": "GOODRAM IRDM 16GB (1x16GB) 5600MHz CL36 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (IR-5600D564L36S/16G) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 18328,
+    "marketAvgPrice": 18499,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "5600 MHz",
@@ -20585,19 +20598,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 18328
+        "minPrice": 18499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 18328,
+        "price": 18499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/834667/goodram-irdm-16gb-1x16gb-5600mhz-cl36-intel-xmp-3-0-amd-expo-ddr5-ram-ir-5600d564l36s-16g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20610,7 +20623,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/01/kingston-impact-32gb1x32gb-5600mhz-cl40-ddr5-notebook-ram-kf556s40ib-32tr-1-300x300.jpg",
     "shortDesc": "Kingston Impact 32GB(1x32GB) 5600MHz CL40 DDR5 Notebook Ram (KF556S40IB-32TR) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 30890,
+    "marketAvgPrice": 30899,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "5600 MHz",
@@ -20619,19 +20632,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 30890
+        "minPrice": 30899
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 30890,
+        "price": 30899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/868895/kingston-impact-32gb1x32gb-5600mhz-cl40-ddr5-notebook-ram-kf556s40ib-32tr/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20678,7 +20691,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/03/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-60a300j-2-yil-birebir-degisim-garantili-1-300x300.jpg",
     "shortDesc": "KLEVV Cras V RGB 32GB (2x16GB) 6000MHz CL30 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Brilliant White Ram (KD5AGUA80-60A300J) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 43933,
+    "marketAvgPrice": 44166,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6000 MHz",
@@ -20687,37 +20700,37 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 43247
+        "minPrice": 43499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 44276,
+        "price": 44499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/647365/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-60a300j-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 43247,
+        "price": 43499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618364/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-64a320j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 44276,
+        "price": 44499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/622181/klevv-cras-v-rgb-32gb-2x16gb-7200mhz-cl34-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-72b340j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20730,26 +20743,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/08/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili-fc2-300x300.jpg",
     "shortDesc": "KLEVV CRAS 910G 1TB NVMe PCIe Gen4 x4 Okuma 5000MB – Yazma 4800MB NVMe M.2 SSD (K01TBM2SP0-10G) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9266,
+    "marketAvgPrice": 9299,
     "specs": {
       "Kapasite": "1TB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 9266
+        "minPrice": 9299
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 9266,
+        "price": 9299,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20762,26 +20775,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/06/corsair-mp600-core-xt-1tb-nvme-1-4-pcie-gen4-x4-okuma-5000mb-yazma-3500mb-m-2-ssd-cssd-f1000gbmp600cxtr2-2-300x300.jpg",
     "shortDesc": "Corsair MP600 Core XT 1TB NVMe 1.4 PCIe Gen4 x4 Okuma 5000MB – Yazma 4400MB M.2 SSD (CSSD-F1000GBMP600CXTR2) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8546,
+    "marketAvgPrice": 8499,
     "specs": {
       "Kapasite": "1TB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 8546
+        "minPrice": 8499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 8546,
+        "price": 8499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/729793/corsair-mp600-core-xt-1tb-nvme-1-4-pcie-gen4-x4-okuma-5000mb-yazma-4400mb-m-2-ssd-cssd-f1000gbmp600cxtr2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20794,26 +20807,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/08/kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2-ssd-snv3s-1000g-1-300x300.jpg",
     "shortDesc": "Kingston NV3 1TB NVMe PCIe 4.0 Okuma 6000MB – Yazma 4000MB M.2 SSD (SNV3S/1000G) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9266,
+    "marketAvgPrice": 9299,
     "specs": {
       "Kapasite": "1TB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 9266
+        "minPrice": 9299
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 9266,
+        "price": 9299,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/508757/kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2-ssd-snv3s-1000g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20826,26 +20839,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/04/klevv-cras-910g-4tb-nvme-pcie-gen4-x4-okuma-5200mb-yazma-4800mb-m-2-ssd-k04tbm2sp0-10g-1-300x300.jpg",
     "shortDesc": "KLEVV CRAS 910G 4TB NVMe PCIe Gen4 x4 Okuma 5200MB – Yazma 4800MB M.2 SSD (K04TBM2SP0-10G) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 47365,
+    "marketAvgPrice": 47399,
     "specs": {
       "Kapasite": "4TB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 47365
+        "minPrice": 47399
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 47365,
+        "price": 47399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/916568/klevv-cras-910g-4tb-nvme-pcie-gen4-x4-okuma-5200mb-yazma-4800mb-m-2-ssd-k04tbm2sp0-10g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20858,26 +20871,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/03/lexar-lnm1090-1tb-nvme-pcie-gen5-x4-okuma-12000mb-yazma-11000mb-sogutuculu-m-2-ssd-lnm1090001t-rnang-1-300x300.jpg",
     "shortDesc": "Lexar LNM1090 1TB NVMe PCIe Gen5 x4 Okuma 12000MB – Yazma 11000MB Soğutuculu M.2 SSD (LNM1090001T-RNANG) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 15753,
+    "marketAvgPrice": 15799,
     "specs": {
       "Kapasite": "1TB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 15753
+        "minPrice": 15799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 15753,
+        "price": 15799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/650812/lexar-lnm1090-1tb-nvme-pcie-gen5-x4-okuma-12000mb-yazma-11000mb-sogutuculu-m-2-ssd-lnm1090001t-rnang/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20890,26 +20903,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/09/lexar-nm610pro-500gb-pcie-gen3-x4-okuma-3300mb-yazma-1700mb-m-2-ssd-lnm610p500g-rnnng-1-300x300.jpg",
     "shortDesc": "Lexar NM610PRO 500GB PCIe Gen3 x4 Okuma 3300MB – Yazma 1700MB M.2 SSD (LNM610P500G-RNNNG) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5147,
+    "marketAvgPrice": 5199,
     "specs": {
       "Kapasite": "500GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5147
+        "minPrice": 5199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5147,
+        "price": 5199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/523359/lexar-nm610pro-500gb-pcie-gen3-x4-okuma-3300mb-yazma-1700mb-m-2-ssd-lnm610p500g-rnnng/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20941,7 +20954,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/638118/msi-spatium-m450-v1-1tb-nvme-pcie-gen4-x4-okuma-3400mb-yazma-2400mb-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -20973,7 +20986,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/311254/msi-spatium-m461-1tb-nvme-okuma-5000-yazma-3200-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21005,7 +21018,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/749044/msi-spatium-m560-1tb-nvme-pcie-gen5-x4-okuma-10200mb-8400mb-yazma-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21018,26 +21031,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/09/bitfenix-bfg-gold-1200w-80-gold-full-moduler-fanli-guc-kaynagi-2-300x300.jpg",
     "shortDesc": "Bitfenix BFG Gold 1200W 80+ Gold Full Modüler Fanlı Güç Kaynağı (BP-BGA1200UMAG-9R) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9833,
+    "marketAvgPrice": 9799,
     "specs": {
       "Güç": "1200W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 9833
+        "minPrice": 9799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 9833,
+        "price": 9799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/533622/bitfenix-bfg-gold-1200w-80-gold-full-moduler-fanli-guc-kaynagi-bp-bga1200umag-9r/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21050,26 +21063,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/01/enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-erv850g-ahg-mac-2-yil-birebir-degisim-garantili-2-300x300.jpg",
     "shortDesc": "Enermax REVOLUTION III 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (ERV850G-AHG-MAC) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5868,
+    "marketAvgPrice": 5899,
     "specs": {
       "Güç": "850W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5868
+        "minPrice": 5899
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5868,
+        "price": 5899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/867589/enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-erv850g-ahg-mac-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21082,26 +21095,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/10/asus-prime-750b-white-edition-750w-bronze-80-guc-kaynagi-1-300x300.jpg",
     "shortDesc": "ASUS Prime 750B White Edition 750W Bronze 80+ Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6795,
+    "marketAvgPrice": 6799,
     "specs": {
       "Güç": "750W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6795
+        "minPrice": 6799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 6795,
+        "price": 6799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810167/asus-prime-750b-white-edition-750w-bronze-80-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21114,26 +21127,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/02/asus-prime-650b-650w-80-bronze-atx-guc-kaynagi-1-300x300.jpg",
     "shortDesc": "ASUS PRIME-650B 650W 80+ Bronze ATX Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5147,
+    "marketAvgPrice": 5199,
     "specs": {
       "Güç": "650W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5147
+        "minPrice": 5199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5147,
+        "price": 5199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880709/asus-prime-650b-650w-80-bronze-atx-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21146,35 +21159,35 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/07/asus-pro-ws-1600w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-1-2-300x300.jpg",
     "shortDesc": "ASUS Pro WS 1600W Platinum 80+ Platinum PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 41702,
+    "marketAvgPrice": 41699,
     "specs": {
       "Güç": "1600W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 31920
+        "minPrice": 31899
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 31920,
+        "price": 31899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757717/asus-pro-ws-1600w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 51484,
+        "price": 51499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757667/asus-pro-ws-3000w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21187,26 +21200,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/03/asus-rog-loki-1200t-sfx-l-1200w-80-titanium-full-moduler-120mm-fanli-guc-kaynagi-1-1-300x300.jpg",
     "shortDesc": "ASUS ROG Loki 1200T SFX-L 1200W 80+ Titanium Full Modüler 120mm Fanlı Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 17813,
+    "marketAvgPrice": 17799,
     "specs": {
       "Güç": "1200W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 17813
+        "minPrice": 17799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 17813,
+        "price": 17799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/442891/asus-rog-loki-1200t-sfx-l-1200w-80-titanium-full-moduler-120mm-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21219,26 +21232,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/asus-rog-strix-850p-850w-80-platinum-full-moduler-fanli-guc-kaynagi-1-300x300.jpg",
     "shortDesc": "ASUS ROG Strix 850P 850W 80+ Platinum Full Modüler Fanlı Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 11738,
+    "marketAvgPrice": 11699,
     "specs": {
       "Güç": "850W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 11738
+        "minPrice": 11699
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 11738,
+        "price": 11699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574708/asus-rog-strix-850p-850w-80-platinum-full-moduler-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21251,26 +21264,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/01/asus-rog-strix-loki-sfx-l-1000w-80-platinum-argb-full-moduler-psu-90ye00n1-b0na00-1-1-300x300.jpg",
     "shortDesc": "ASUS ROG STRIX Loki SFX-L 1000W 80+ Platinum ARGB Full Modüler Güç Kaynağı (90YE00N1-B0NA00) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 16989,
+    "marketAvgPrice": 16999,
     "specs": {
       "Güç": "1000W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 16989
+        "minPrice": 16999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 16989,
+        "price": 16999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/231435/asus-rog-strix-loki-sfx-l-1000w-80-platinum-argb-full-moduler-psu-90ye00n1-b0na00/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21283,7 +21296,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/04/hyte-y70-touch-gundam-wing-temperli-cam-usb-3-2-e-atx-dual-chamber-mid-tower-dokunmatik-ekranli-gaming-kasa-cs-hyte-y70tti-gwing-2-yil-birebir-degisim-garantili-t2-300x300.jpg",
     "shortDesc": "HYTE Y70 Touch Gundam Wing Temperli Cam USB 3.2 E-ATX Dual Chamber Mid Tower Dokunmatik Ekranlı Gaming Kasa (CS-HYTE-Y70TTI-GWING) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 25433,
+    "marketAvgPrice": 25399,
     "specs": {
       "Marka": "HYTE",
       "Durum": "Stokta (Canlı)"
@@ -21291,19 +21304,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 25433
+        "minPrice": 25399
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 25433,
+        "price": 25399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/915714/hyte-y70-touch-gundam-wing-temperli-cam-usb-3-2-e-atx-dual-chamber-mid-tower-dokunmatik-ekranli-gaming-kasa-cs-hyte-y70tti-gwing-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21316,7 +21329,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/05/asus-tuf-gaming-gt301-gaminggentr-edition-rgb-temperli-cam-usb-3-2-mid-tower-kasa-300x300.jpg",
     "shortDesc": "ASUS TUF GAMING GT301 GamingGenTR Edition RGB Temperli Cam USB 3.1 Mid Tower Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4736,
+    "marketAvgPrice": 4699,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21324,19 +21337,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4736
+        "minPrice": 4699
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4736,
+        "price": 4699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/299082/asus-tuf-gaming-gt301-gaminggentr-edition-rgb-temperli-cam-usb-3-1-mid-tower-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21349,7 +21362,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/07/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-beyaz-mid-tower-gaming-kasa-y1-300x300.jpg",
     "shortDesc": "ASUS A21 Plus ARGB Temperli Cam USB 3.2 mATX Mesh Beyaz Mid Tower Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4942,
+    "marketAvgPrice": 4999,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21357,28 +21370,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4427
+        "minPrice": 4499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4427,
+        "price": 4499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/501358/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-beyaz-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5456,
+        "price": 5499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574755/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-beyaz-gaming-kasa/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21391,7 +21404,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/03/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-siyah-mid-tower-gaming-kasa-y1-300x300.jpg",
     "shortDesc": "ASUS A21 Plus ARGB Temperli Cam USB 3.2 mATX Mesh Siyah Mid Tower Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5508,
+    "marketAvgPrice": 5549,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21399,28 +21412,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4427
+        "minPrice": 4499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4427,
+        "price": 4499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/449859/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-siyah-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 6589,
+        "price": 6599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574749/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-siyah-gaming-kasa/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21453,7 +21466,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810805/asus-prime-ap303-tg-white-1x120mm-fan-mesh-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21466,7 +21479,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/10/asus-prime-ap304-tg-argb-kavisli-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa-1-300x300.jpg",
     "shortDesc": "ASUS PRIME AP304 TG ARGB Kavisli Temperli Cam USB 3.2 Mid Tower ATX Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 10605,
+    "marketAvgPrice": 10599,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21474,19 +21487,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 10605
+        "minPrice": 10599
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 10605,
+        "price": 10599,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001578/asus-prime-ap304-tg-argb-kavisli-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21499,7 +21512,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/01/asus-proart-pa401-wood-edition-beige-mesh-panel-gaming-kasa-3-1-300x300.jpg",
     "shortDesc": "ASUS ProArt PA401 Wood Edition Mesh Panel Bej USB 3.2 Mid Tower ATX Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 11600,
+    "marketAvgPrice": 11566,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21507,37 +21520,37 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 8237
+        "minPrice": 8199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 8237,
+        "price": 8199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/864198/asus-proart-pa401-wood-edition-beige-mesh-panel-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 10090,
+        "price": 9999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574777/asus-proart-pa401-wood-edition-metal-panel-siyah-usb-3-2-mid-tower-atx-gaming-kasa/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 16474,
+        "price": 16499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593559/asus-proart-pa602-wood-edition-metal-panel-usb-3-2-mid-tower-e-atx-siyah-kasa/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21550,7 +21563,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/01/thermalright-peerless-vision-240-argb-white-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu-2-yil-birebir-degisim-garantili-1-300x300.jpg",
     "shortDesc": "Thermalright Peerless Vision 240 ARGB WHITE 240mm Intel-AMD Uyumlu İşlemci Sıvı Soğutucu – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5045,
+    "marketAvgPrice": 4999,
     "specs": {
       "Marka": "AMD",
       "Durum": "Stokta (Canlı)"
@@ -21558,19 +21571,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5045
+        "minPrice": 4999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5045,
+        "price": 4999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855342/thermalright-peerless-vision-240-argb-white-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21583,7 +21596,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/11/thermalright-phantom-spirit-120-evo-tl-k12-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili-1-300x300.jpg",
     "shortDesc": "Thermalright Phantom Spirit 120 EVO TL-K12 120mm 7 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3054,
+    "marketAvgPrice": 3099,
     "specs": {
       "Marka": "AMD",
       "Durum": "Stokta (Canlı)"
@@ -21591,37 +21604,37 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1441
+        "minPrice": 1499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4427,
+        "price": 4499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568937/thermalright-phantom-spirit-120-evo-tl-k12-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 1441,
+        "price": 1499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/407574/thermalright-assassin-spirit-120-plus-v2-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 3294,
+        "price": 3299,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568921/thermalright-phantom-spirit-120-tl-c12b-v2-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21634,7 +21647,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/11/thermalright-peerless-assassin-140-white-tl-d14cw-140mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili-1-300x300.jpg",
     "shortDesc": "Thermalright Peerless Assassin 140 White TL-D14CW 140mm 6 x 6mm Isı Borulu Intel-AMD Uyumlu Beyaz Hava Soğutucu – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2985,
+    "marketAvgPrice": 2999,
     "specs": {
       "Marka": "AMD",
       "Durum": "Stokta (Canlı)"
@@ -21642,19 +21655,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2985
+        "minPrice": 2999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 2985,
+        "price": 2999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/560777/thermalright-peerless-assassin-140-white-tl-d14cw-140mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21667,7 +21680,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2023/12/thermalright-assassin-king-120-se-tl-c12c-120mm-intel-amd-uyumlu-hava-sogutucu-300x300.jpg",
     "shortDesc": "Thermalright Assassin King 120 SE TL-C12C 120mm 5 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2058,
+    "marketAvgPrice": 2199,
     "specs": {
       "Marka": "AMD",
       "Durum": "Stokta (Canlı)"
@@ -21675,19 +21688,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2058
+        "minPrice": 2199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 2058,
+        "price": 2199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/384690/thermalright-assassin-king-120-se-tl-c12c-120mm-5-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21720,7 +21733,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/383707/thermalright-aqua-elite-240-argb-v3-240mm-intel-amd-uyumlu-siyah-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21733,7 +21746,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/12/asus-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu-1-300x300.jpg",
     "shortDesc": "ASUS LC 240 ARGB 240mm Intel-AMD Uyumlu İşlemci Sıvı Soğutucu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4993,
+    "marketAvgPrice": 4999,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21741,7 +21754,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4324
+        "minPrice": 4299
       }
     ],
     "offers": [
@@ -21753,16 +21766,16 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1021013/asus-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 4324,
+        "price": 4299,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/554453/asus-prime-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21775,26 +21788,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/10/arzopa-z3fc-16-1-inc-180hz-2k-qhd-ips-type-c-tasinabilir-monitor-2-300x300.jpg",
     "shortDesc": "ARZOPA Z3FC 16.1 inç 180Hz 2K QHD IPS Type-C Taşınabilir Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 10914,
+    "marketAvgPrice": 10899,
     "specs": {
       "Yenileme Hızı": "180 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 10914
+        "minPrice": 10899
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 10914,
+        "price": 10899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808342/arzopa-z3fc-16-1-inc-180hz-2k-qhd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21807,26 +21820,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/01/asus-rog-strix-oled-xg27aqdpg-26-5-inc-500hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor-2-1-300x300.jpg",
     "shortDesc": "ASUS ROG Strix OLED XG27AQDPG 26.5 inç 500Hz 0.03ms 2K QHD Adaptive Sync QD-OLED Pivot Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 44997,
+    "marketAvgPrice": 44999,
     "specs": {
       "Yenileme Hızı": "500 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 44997
+        "minPrice": 44999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 44997,
+        "price": 44999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593870/asus-rog-strix-oled-xg27aqdpg-26-5-inc-500hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21839,26 +21852,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/06/asus-rog-swift-oled-pg27aqwp-g-edition-20-yil-26-5-inc-720-hd-540hz-2k-qhd-dual-mode-0-02ms-adaptive-sync-tandem-woled-pivot-gaming-monitor-fc1-300x300.jpg",
     "shortDesc": "ASUS ROG Swift OLED PG27AQWP-G EDITION 20. Yıl 26.5 inç 720 HD – 540Hz 2K QHD Dual-Mode 0.02ms Adaptive Sync Tandem WOLED Pivot Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 85155,
+    "marketAvgPrice": 85199,
     "specs": {
       "Yenileme Hızı": "540 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 85155
+        "minPrice": 85199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 85155,
+        "price": 85199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933378/asus-rog-swift-oled-pg27aqwp-g-edition-20-yil-26-5-inc-720-hd-540hz-2k-qhd-dual-mode-0-02ms-adaptive-sync-tandem-woled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21871,26 +21884,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/08/dell-alienware-aw2525hm-24-5-inc-320hz-0-5ms-full-hd-adaptive-sync-fast-ips-pivot-gaming-monitor--3-yil-yerinde-servis-garantisi-1-300x300.jpg",
     "shortDesc": "Dell Alienware AW2525HM 24.5 inç 320Hz 0.5ms Full HD Adaptive Sync Fast IPS Pivot Gaming Monitör – 3 Yıl Yerinde Servis Garantisi için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 11738,
+    "marketAvgPrice": 11799,
     "specs": {
       "Yenileme Hızı": "320 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 11738
+        "minPrice": 11799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 11738,
+        "price": 11799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/769765/dell-alienware-aw2525hm-24-5-inc-320hz-0-5ms-full-hd-adaptive-sync-fast-ips-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21903,26 +21916,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/02/gameraider-osiris-gr34uc18v-34-inc-180hz-0-5ms-uwqhd-adaptive-sync-va-kavisli-gaming-monitor-2-yil-birebir-degisim-garantili-fc2-300x300.jpg",
     "shortDesc": "GameRaider OSIRIS GR34UC18V 34 inç 180Hz 0.5ms UWQHD Adaptive Sync VA Kavisli Gaming Monitör – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 12664,
+    "marketAvgPrice": 12699,
     "specs": {
       "Yenileme Hızı": "180 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 12664
+        "minPrice": 12699
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 12664,
+        "price": 12699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882459/gameraider-osiris-gr34uc18v-34-inc-180hz-0-5ms-uwqhd-adaptive-sync-va-kavisli-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21935,26 +21948,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/02/gameraider-sobek-gr27q24i-27-inc-240hz-0-5ms-2k-qhd-adaptive-sync-ips-pivot-gaming-monitor-2-yil-birebir-degisim-garantili-y1-300x300.jpg",
     "shortDesc": "GameRaider SOBEK GR27Q24I 27 inç 240Hz 0.5ms 2K QHD Adaptive Sync IPS Pivot Gaming Monitör – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9781,
+    "marketAvgPrice": 9799,
     "specs": {
       "Yenileme Hızı": "240 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 9781
+        "minPrice": 9799
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 9781,
+        "price": 9799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882437/gameraider-sobek-gr27q24i-27-inc-240hz-0-5ms-2k-qhd-adaptive-sync-ips-pivot-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21967,26 +21980,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/05/msi-mpg-271qr-qd-oled-x50-26-5-inc-500hz-0-03ms-2k-wqhd-adaptive-sync-pivot-gaming-monitor-1-300x300.jpg",
     "shortDesc": "MSI MPG 271QR QD-OLED X50 26.5 inç 500Hz 0.03ms 2K WQHD Adaptive Sync Pivot Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 36039,
+    "marketAvgPrice": 36099,
     "specs": {
       "Yenileme Hızı": "500 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 36039
+        "minPrice": 36099
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 36039,
+        "price": 36099,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/701367/msi-mpg-271qr-qd-oled-x50-26-5-inc-500hz-0-03ms-2k-wqhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -21999,26 +22012,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/01/msi-mpg-272urx-qd-oled-27-inc-240hz-0-03ms-4k-uhd-adaptive-sync-qd-oled-pivot-gaming-monitor-f1-300x300.jpg",
     "shortDesc": "MSI MPG 272URX QD-OLED 26.5 inç 240Hz 0.03ms 4K UHD Adaptive Sync Pivot Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 39128,
+    "marketAvgPrice": 39199,
     "specs": {
       "Yenileme Hızı": "240 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 39128
+        "minPrice": 39199
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 39128,
+        "price": 39199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593112/msi-mpg-272urx-qd-oled-26-5-inc-240hz-0-03ms-4k-uhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22031,44 +22044,44 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/10/arzopa-a1-gamut-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor-1-1-300x300.jpg",
     "shortDesc": "ARZOPA A1 GAMUT 15.6 inç 60Hz Full HD IPS Type-C Taşınabilir Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6212,
+    "marketAvgPrice": 6232,
     "specs": {
       "Yenileme Hızı": "60 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4839
+        "minPrice": 4899
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4942,
+        "price": 4899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808275/arzopa-a1-gamut-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 4839,
+        "price": 4899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1006093/arzopa-a1-pro-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 8854,
+        "price": 8899,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808335/arzopa-a1m-17-3-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22081,7 +22094,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/07/asus-rog-azoth-extreme-edition-20--yil-nx-mekanik-switch-8k-hz-hotswap-rgb-kablosuz-turkce-gaming-klavye-2-1-300x300.jpg",
     "shortDesc": "ASUS ROG Azoth Extreme Edition 20. Yıl NX Mekanik Switch 8K Hz Hotswap RGB Kablosuz Türkçe Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 39128,
+    "marketAvgPrice": 37999,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -22089,19 +22102,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 39128
+        "minPrice": 37999
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 39128,
+        "price": 37999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/959397/asus-rog-azoth-extreme-edition-20-yil-nx-mekanik-switch-8k-hz-hotswap-rgb-kablosuz-turkce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22114,7 +22127,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/11/logitech-g316-x-75-gx-tactile-switch-8k-hz-hotswap-rgb-kablolu-turkce-siyah-mekanik-gaming-klavye-920-014280-2-300x300.jpg",
     "shortDesc": "Logitech G316 X 75 GX Tactile Switch 8K Hz Hotswap RGB Kablolu Türkçe Siyah Mekanik Gaming Klavye (920-014280) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4736,
+    "marketAvgPrice": 4739,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -22122,19 +22135,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4736
+        "minPrice": 4739
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4736,
+        "price": 4739,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005619/logitech-g316-x-75-gx-tactile-switch-8k-hz-hotswap-rgb-kablolu-turkce-siyah-mekanik-gaming-klavye-920-014280/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22147,7 +22160,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/akko-5087s-sp-qmk-mint-rgb-hotswap-ingilizce-mekanik-gaming-klavye-1-300x300.jpg",
     "shortDesc": "AKKO 5087S-SP QMK Mint TKL RGB Hotswap Mekanik Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3541,
+    "marketAvgPrice": 3539,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22155,19 +22168,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3541
+        "minPrice": 3539
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3541,
+        "price": 3539,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/583941/akko-5087s-sp-qmk-mint-tkl-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22180,7 +22193,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/akko-jin01-santorini-rgb-kablosuz-hotswap-ingilizce-mekanik-gaming-klavye-y1-300x300.jpg",
     "shortDesc": "AKKO JIN01 Santorini RGB Kablosuz Hotswap Mekanik Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6136,
+    "marketAvgPrice": 6139,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22188,19 +22201,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6136
+        "minPrice": 6139
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 6136,
+        "price": 6139,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582051/akko-jin01-santorini-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22213,7 +22226,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/akko-the-kings-avatar-5108b-plus-ye-xiu-rgb-hotswap-mekanik-kablosuz-gaming-klavye-1-300x300.jpg",
     "shortDesc": "AKKO The King’s Avatar 5108B Plus – Ye Xiu RGB Kablosuz Hotswap Mekanik Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4736,
+    "marketAvgPrice": 4739,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22221,19 +22234,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4736
+        "minPrice": 4739
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4736,
+        "price": 4739,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585042/akko-the-kings-avatar-5108b-plus-ye-xiu-rgb-hotswap-mekanik-kablosuz-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22246,7 +22259,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/akko-sakura-miku-5108b-plus-rgb-hotswap-mekanik-kablosuz-gaming-klavye-1-300x300.jpg",
     "shortDesc": "AKKO Sakura Miku 5108B Plus RGB Kablosuz Hotswap Mekanik Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6496,
+    "marketAvgPrice": 6499,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22254,19 +22267,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6496
+        "minPrice": 6499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 6496,
+        "price": 6499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585019/akko-sakura-miku-5108b-plus-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22279,7 +22292,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/akko-mod-007-he-pc-stellar-journey-hall-effect-rgb-ingilizce-mekanik-gaming-klavye-y1-300x300.jpg",
     "shortDesc": "AKKO MOD 007 HE PC Stellar Journey Hall Effect Manyetik Switch RGB Hotswap Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7320,
+    "marketAvgPrice": 7319,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22287,19 +22300,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 7320
+        "minPrice": 7319
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 7320,
+        "price": 7319,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582630/akko-mod-007-he-pc-stellar-journey-hall-effect-manyetik-switch-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22312,7 +22325,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/06/ajazz-ak680-max-gri-front-printed-magnetic-rice-manyetik-switch-rgb-hotswap-mekanik-gaming-klavye-1-300x300.jpg",
     "shortDesc": "AJAZZ AK680 Max Gri Front Printed Magnetic Rice Manyetik Switch 8K Hz RGB Hotswap Gaming Klavye – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2470,
+    "marketAvgPrice": 2469,
     "specs": {
       "Marka": "AJAZZ",
       "Durum": "Stokta (Canlı)"
@@ -22320,19 +22333,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2470
+        "minPrice": 2469
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 2470,
+        "price": 2469,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/724347/ajazz-ak680-max-gri-front-printed-magnetic-rice-manyetik-switch-8k-hz-rgb-hotswap-mekanik-gaming-klavye-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22345,7 +22358,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/akko-3098b-plus-black-gold-rgb-kablosuz-hotswap-ingilizce-mekanik-gaming-klavye-1-300x300.jpg",
     "shortDesc": "AKKO 3098B Plus Black – Gold RGB Kablosuz Hotswap Mekanik Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4241,
+    "marketAvgPrice": 4239,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22353,19 +22366,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4241
+        "minPrice": 4239
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4241,
+        "price": 4239,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584364/akko-3098b-plus-black-gold-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22398,7 +22411,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/934560/akko-3108rf-black-gold-frost-pink-switch-kablosuz-ingilizce-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22411,7 +22424,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/09/akko-5075-v5-he-black-z-caps-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye-fc1-300x300.jpg",
     "shortDesc": "AKKO 5075 V5 HE Black Z Caps %75 Prism Manyetik Switch 8K Hz Hall Effect Hotswap ARGB Kablosuz İngilizce Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6157,
+    "marketAvgPrice": 6159,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22419,28 +22432,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6157
+        "minPrice": 6159
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 6157,
+        "price": 6159,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984691/akko-5075-v5-he-black-z-caps-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 6157,
+        "price": 6159,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984679/akko-5075-v5-he-comic-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22453,26 +22466,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2020/08/logitech-g102-lightsync-black-gaming-mouse-9-300x300.jpg",
     "shortDesc": "Logitech G G102 LIGHTSYNC RGB Aydınlatmalı 8.000 DPI Kablolu Oyuncu Mouse – Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 606,
+    "marketAvgPrice": 609,
     "specs": {
       "Sensör": "8.000 DPI"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 606
+        "minPrice": 609
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 606,
+        "price": 609,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3964/logitech-g102-lightsync-black-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22485,7 +22498,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/11/asus-rog-gladius-iv-ace-65-000-dpi-8k-hz-siyah-kablosuz-gaming-mouse-90mp04r0-bmua00-1-300x300.jpg",
     "shortDesc": "ASUS ROG Gladius IV Ace Black 8K Hz Aimpoint Pro 65K Sensör Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8237,
+    "marketAvgPrice": 8239,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -22493,19 +22506,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 8237
+        "minPrice": 8239
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 8237,
+        "price": 8239,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977080/asus-rog-gladius-iv-ace-black-8k-hz-aimpoint-pro-65k-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22518,7 +22531,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/09/akko-echo-ultra-silver-8k-hz-pixart-3950-sensor-kablosuz-gaming-mouse-fc1-300x300.jpg",
     "shortDesc": "AKKO Echo Ultra Silver 8K Hz PixArt 3950 Sensör Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4880,
+    "marketAvgPrice": 4879,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22526,19 +22539,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4880
+        "minPrice": 4879
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4880,
+        "price": 4879,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984145/akko-echo-ultra-silver-8k-hz-pixart-3950-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22551,7 +22564,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/02/pulsar-x2a-demon-slayer-himejima-gyomei-kablosuz-size-2-medium-simetrik-gaming-mouse-px2a2tg-y1-300x300.jpg",
     "shortDesc": "Pulsar X2A Demon Slayer Himejima Gyomei Kablosuz Size 2 Medium Çift El Simetrik Gaming Mouse (PX2A2TG) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5250,
+    "marketAvgPrice": 5249,
     "specs": {
       "Marka": "Pulsar",
       "Durum": "Stokta (Canlı)"
@@ -22559,28 +22572,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5250
+        "minPrice": 5249
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5250,
+        "price": 5249,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618574/pulsar-x2a-demon-slayer-himejima-gyomei-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2tg/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5250,
+        "price": 5249,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618545/pulsar-x2a-demon-slayer-sanemi-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2sn/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22593,26 +22606,26 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2022/04/logitech-g-pro-x-superlight-ultra-hafif-hero-25-600-dpi-400-ips-lightspeed-kablosuz-oyuncu-mouse-beyaz-1-1-300x300.jpg",
     "shortDesc": "Logitech G PRO X Superlight Ultra Hafif HERO 25.600 DPI 400 IPS LIGHTSPEED Kablosuz Oyuncu Mouse – Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6857,
+    "marketAvgPrice": 6859,
     "specs": {
       "Sensör": "25.600 DPI"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6857
+        "minPrice": 6859
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 6857,
+        "price": 6859,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/169166/logitech-g-pro-x-superlight-ultra-hafif-hero-25-600-dpi-400-ips-lightspeed-kablosuz-oyuncu-mouse-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22625,7 +22638,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2020/08/logitech-g305-lightspeed-siyah-kablosuz-gaming-mouse-910-005283-canta-hediyeli-1-300x300.jpg",
     "shortDesc": "Logitech G305 LIGHTSPEED Siyah Kablosuz Gaming Mouse (910-005283) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1338,
+    "marketAvgPrice": 1339,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -22633,19 +22646,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1338
+        "minPrice": 1339
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 1338,
+        "price": 1339,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3828/logitech-g305-lightspeed-siyah-kablosuz-gaming-mouse-910-005283/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22658,7 +22671,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/02/pulsar-x2h-demon-slayer-giyu-kablosuz-size-2-medium-simetrik-gaming-mouse-px2h2gy-y1-300x300.jpg",
     "shortDesc": "Pulsar X2H Demon Slayer Giyu Kablosuz Size 2 Medium Simetrik Gaming Mouse (PX2H2GY) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5147,
+    "marketAvgPrice": 5149,
     "specs": {
       "Marka": "Pulsar",
       "Durum": "Stokta (Canlı)"
@@ -22666,19 +22679,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5147
+        "minPrice": 5149
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5147,
+        "price": 5149,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618617/pulsar-x2h-demon-slayer-giyu-kablosuz-size-2-medium-simetrik-gaming-mouse-px2h2gy/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22691,7 +22704,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/01/akko-ag-one-8k-hz-joy-of-life-kablosuz-gaming-mouse-1-300x300.jpg",
     "shortDesc": "AKKO AG ONE 8K Hz Joy of Life Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3273,
+    "marketAvgPrice": 3269,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22699,19 +22712,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3273
+        "minPrice": 3269
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3273,
+        "price": 3269,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602497/akko-ag-one-8k-hz-joy-of-life-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22724,7 +22737,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/03/akko-ag-one-8k-hz-lord-of-mysteries-pixart-3395-sensor-kablosuz-simetrik-gaming-mouse-1-300x300.jpg",
     "shortDesc": "AKKO AG ONE 8K Hz Lord of Mysteries PixArt 3395 Sensör Kablosuz Simetrik Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4241,
+    "marketAvgPrice": 4239,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22732,19 +22745,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4241
+        "minPrice": 4239
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4241,
+        "price": 4239,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/657856/akko-ag-one-8k-hz-lord-of-mysteries-pixart-3395-sensor-kablosuz-simetrik-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22757,7 +22770,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/01/akko-ag-one-8k-hz-the-kings-avatar-ye-xiu-kablosuz-gaming-mouse-1-300x300.jpg",
     "shortDesc": "AKKO AG ONE 8K Hz The King’s Avatar – Ye Xiu Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3078,
+    "marketAvgPrice": 3079,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22765,19 +22778,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3078
+        "minPrice": 3079
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3078,
+        "price": 3079,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602459/akko-ag-one-8k-hz-the-kings-avatar-ye-xiu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22790,7 +22803,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/09/akko-ag-one-light-dudu-and-bubu-kablosuz-gaming-mouse-fc1-300x300.jpg",
     "shortDesc": "AKKO AG ONE Light Dudu and Bubu Kablosuz Gaming Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2326,
+    "marketAvgPrice": 2329,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22798,19 +22811,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2326
+        "minPrice": 2329
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 2326,
+        "price": 2329,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984602/akko-ag-one-light-dudu-and-bubu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22823,7 +22836,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/02/logitech-g-g325-lightspeed-beyaz-kablosuz-gaming-kulaklik-981-001532-2-300x300.jpg",
     "shortDesc": "Logitech G325 LIGHTSPEED Beyaz Kablosuz Gaming Kulaklık (981-001531) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4468,
+    "marketAvgPrice": 4469,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -22831,19 +22844,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4468
+        "minPrice": 4469
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4468,
+        "price": 4469,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005347/logitech-g325-lightspeed-beyaz-kablosuz-gaming-kulaklik-981-001531/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22856,7 +22869,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/07/razer-kraken-v4-rgb-ps5-uyumlu-kablosuz-gaming-kulaklik-rz04-05170100-r3m1-2-300x300.jpg",
     "shortDesc": "Razer Kraken V4 RGB PS5 Uyumlu Kablosuz Gaming Kulaklık (RZ04-05170100-R3M1) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4468,
+    "marketAvgPrice": 4469,
     "specs": {
       "Marka": "Razer",
       "Durum": "Stokta (Canlı)"
@@ -22864,19 +22877,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4468
+        "minPrice": 4469
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4468,
+        "price": 4469,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/944284/razer-kraken-v4-rgb-ps5-uyumlu-kablosuz-gaming-kulaklik-rz04-05170100-r3m1/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22889,7 +22902,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/04/mchose-v9-turbo-white-gold-7-1-surround-kablosuz-gaming-kulaklik-hw-v9-13-1-300x300.jpg",
     "shortDesc": "MCHOSE V9 Turbo+ White Gold 7.1 Surround Kablosuz Gaming Kulaklık (HW-V9-13) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6486,
+    "marketAvgPrice": 6489,
     "specs": {
       "Marka": "MCHOSE",
       "Durum": "Stokta (Canlı)"
@@ -22897,19 +22910,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6486
+        "minPrice": 6489
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 6486,
+        "price": 6489,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001892/mchose-v9-turbo-white-gold-7-1-surround-kablosuz-gaming-kulaklik-hw-v9-13-2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22922,7 +22935,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2021/10/logitech-g-g335-kablolu-gaming-kulaklik-beyaz-300x300.jpg",
     "shortDesc": "LOGITECH G G335 Kablolu Gaming Kulaklık – Beyaz (981-001018) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3500,
+    "marketAvgPrice": 3499,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -22930,19 +22943,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3500
+        "minPrice": 3499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3500,
+        "price": 3499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/116607/logitech-g-g335-kablolu-gaming-kulaklik-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -22955,7 +22968,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/03/akko-gh300-black-7-1-sanal-surround-kablosuz-gaming-kulaklik-1-300x300.jpg",
     "shortDesc": "AKKO GH300 Black 7.1 Sanal Surround Kablosuz Gaming Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4939,
+    "marketAvgPrice": 4937,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -22963,46 +22976,46 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3273
+        "minPrice": 3269
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3273,
+        "price": 3269,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890960/akko-gh300-black-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5302,
+        "price": 5299,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983508/akko-verge-s9-master-black-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5518,
+        "price": 5519,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983537/akko-verge-s9-master-crimson-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 5662,
+        "price": 5659,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983550/akko-verge-s9-the-legend-of-hei-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -23015,7 +23028,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/03/akko-gh300-white-7-1-sanal-surround-kablosuz-gaming-kulaklik-1-300x300.jpg",
     "shortDesc": "AKKO GH300 White 7.1 Sanal Surround Kablosuz Gaming Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3551,
+    "marketAvgPrice": 3549,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -23023,19 +23036,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3551
+        "minPrice": 3549
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 3551,
+        "price": 3549,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890824/akko-gh300-white-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -23048,7 +23061,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/05/akko-ma02w-wasteland-survival-rgb-kablosuz-gaming-kulaklik-1-300x300.jpg",
     "shortDesc": "AKKO MA02W Wasteland Survival RGB Kablosuz Gaming Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4437,
+    "marketAvgPrice": 4439,
     "specs": {
       "Marka": "AKKO",
       "Durum": "Stokta (Canlı)"
@@ -23056,19 +23069,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4437
+        "minPrice": 4439
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4437,
+        "price": 4439,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/695282/akko-ma02w-wasteland-survival-rgb-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -23089,28 +23102,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3706
+        "minPrice": 3709
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 4241,
+        "price": 4239,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933127/akko-verge-s9-ultra-black-ps5-uyumlu-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 3706,
+        "price": 3709,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933151/akko-verge-s9-ultra-black-red-ps5-uyumlu-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -24397,7 +24410,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/12/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-60a300g-2-yil-birebir-degisim-garantili-y-300x300.jpg",
     "shortDesc": "KLEVV Cras V RGB 32GB (2x16GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Obsidian Black Ram (KD5AGUA80-64A320G) – 2 Yıl Birebir Değişim Garantili için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 47880,
+    "marketAvgPrice": 47899,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6400 MHz",
@@ -24406,28 +24419,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 47365
+        "minPrice": 47399
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 47365,
+        "price": 47399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584662/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-64a320g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
-        "price": 48395,
+        "price": 48399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584644/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-60a300g-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   },
@@ -24507,26 +24520,60 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/04/asus-dual-geforce-rtx-5060-ti-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti-1-300x300.jpg",
     "shortDesc": "ASUS DUAL GeForce RTX 5060 Ti OC 8GB GDDR7 128 Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 45306,
+    "marketAvgPrice": 45499,
     "specs": {
       "VRAM": "8GB GDDR7"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 45306
+        "minPrice": 45499
       }
     ],
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 45306,
+        "price": 45499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/677798/asus-dual-geforce-rtx-5060-ti-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T06:37:22+03:00"
+        "updatedAt": "2026-12-22T12:38:32+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-b850-plus-csm-8000mhz",
+    "slug": "asus-prime-b850-plus-csm-8000mhz-oc-ddr5-am5-soket-m-2-hdmi-dp-atx-anaka",
+    "name": "ASUS PRIME B850-PLUS-CSM 8000MHz (OC) DDR5 AM5 Soket M.2 HDMI DP ATX Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/05/asus-prime-b850-plus-csm-8000mhz-oc-ddr5-am5-soket-m-2-hdmi-dp-atx-anakart-1-300x300.jpg",
+    "shortDesc": "ASUS PRIME B850-PLUS-CSM 8000MHz (OC) DDR5 AM5 Soket M.2 HDMI DP ATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 11499,
+    "specs": {
+      "Soket": "AM5",
+      "Bellek Tipi": "DDR5",
+      "Frekans": "8000 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "22 Ara",
+        "minPrice": 11499
+      }
+    ],
+    "offers": [
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 11499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gaming.gen.tr/urun/709957/asus-prime-b850-plus-csm-8000mhz-oc-ddr5-am5-soket-m-2-hdmi-dp-atx-anakart/",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-22T12:38:32+03:00"
       }
     ]
   }

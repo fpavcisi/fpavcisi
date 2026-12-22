@@ -287,7 +287,7 @@ export function CatalogExplorer({ products, stores }: CatalogExplorerProps) {
             <div>
               <h2 className="text-lg sm:text-xl font-extrabold text-white">Günün Fırsat Ürünleri</h2>
               <p className="text-xs text-slate-400">
-                Her kategoriden günün fırsat ürünü — her gece 00:00&apos;da yenilenir
+                Her kategoriden sizin için seçilmiş en uygun fiyatlı günün ürünleri
               </p>
             </div>
           </div>

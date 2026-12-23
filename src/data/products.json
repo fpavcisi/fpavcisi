@@ -7,7 +7,7 @@
     "category": "gpu",
     "shortDesc": "1080p yüksek ayarlar ve DLSS 3 Frame Generation için en popüler F/P ekran kartı.",
     "fpScore": 94,
-    "marketAvgPrice": 27042,
+    "marketAvgPrice": 27393,
     "specs": {
       "VRAM": "8 GB GDDR6",
       "Veri Yolu": "128-bit",
@@ -52,7 +52,7 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/669701/msi-geforce-rtx-4060-ventus-2x-black-8g-8gb-gddr6-128-bit-dlss-3-ekran-karti/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-23T18:35:59+03:00",
+        "updatedAt": "2026-12-24T00:27:14+03:00",
         "verified": true
       },
       {
@@ -98,16 +98,16 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/837978/msi-geforce-rtx-5050-8g-ventus-2x-oc-8gb-gddr6-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 25168,
+        "price": 25180,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14629",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/34/91/60/IMG-6005143091656635750.jpg"
@@ -331,7 +331,7 @@
     "category": "psu",
     "shortDesc": "Güvenilir tek 12V hattı ve sessiz fanıyla RTX 4060 / 4070 sistemler için sağlam PSU.",
     "fpScore": 92,
-    "marketAvgPrice": 3347,
+    "marketAvgPrice": 3442,
     "specs": {
       "Güç": "650W",
       "Sertifika": "80+ Bronze",
@@ -364,7 +364,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 3161
+        "minPrice": 3170
       }
     ],
     "offers": [
@@ -375,7 +375,7 @@
         "inStock": false,
         "url": "https://www.gaming.gen.tr/urun/203920/fsp-hyper-pro-h3-650-650w-80-bronze-bulk-guc-kaynagi/",
         "badge": "En Ucuz",
-        "updatedAt": "2026-12-23T18:35:59+03:00",
+        "updatedAt": "2026-12-24T00:27:14+03:00",
         "verified": true
       },
       {
@@ -398,21 +398,21 @@
       },
       {
         "store": "İnventus",
-        "price": 3168,
+        "price": 3170,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12867",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 3711,
+        "price": 3713,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14130",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/08/82/27/03/IMG-3992791727537726069.jpg"
@@ -576,7 +576,7 @@
         "inStock": true,
         "url": "https://www.gaming.gen.tr/urun/383783/thermalright-frozen-notte-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Süper Fırsat",
-        "updatedAt": "2026-12-23T18:35:59+03:00",
+        "updatedAt": "2026-12-24T00:27:14+03:00",
         "verified": true
       }
     ],
@@ -946,7 +946,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 5 5600 3.5GHz (4.4GHz Boost) 32MB AM4 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7260,
+    "marketAvgPrice": 7262,
     "specs": {
       "Soket": "AM4",
       "Çekirdek / İzlek": "6 / 12",
@@ -957,7 +957,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6866
+        "minPrice": 6869
       }
     ],
     "offers": [
@@ -991,12 +991,12 @@
       },
       {
         "store": "İnventus",
-        "price": 6866,
+        "price": 6869,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15265",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/yeni-proje-2022-04-07t153752023-424f86-6d3a85-f23c9a-e9e528.png"
@@ -1009,7 +1009,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen™5 5600 Soket AM4 3.5GHz 32MB 65W 7nm Tray Kutusuz İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7239,
+    "marketAvgPrice": 7699,
     "specs": {
       "Soket": "AM4",
       "Çekirdek / İzlek": "6 / 12",
@@ -1020,7 +1020,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6779
+        "minPrice": 7699
       }
     ],
     "offers": [
@@ -1040,7 +1040,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/242493/amd-ryzen-5-5600-tray-3-5ghz-32mb-onbellek-6-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/154429-1_small.jpg"
@@ -1120,7 +1120,7 @@
     "category": "psu",
     "shortDesc": "DC-DC devre tasarımı, sessiz 120mm fan ve 5 yıl garantiyle orta segment sistemlerin vazgeçilmez PSU'su.",
     "fpScore": 95,
-    "marketAvgPrice": 3739,
+    "marketAvgPrice": 3525,
     "specs": {
       "Güç": "650W",
       "Sertifika": "80+ Bronze",
@@ -1153,7 +1153,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 3340
+        "minPrice": 3342
       }
     ],
     "offers": [
@@ -1205,12 +1205,12 @@
       },
       {
         "store": "İnventus",
-        "price": 3340,
+        "price": 3342,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17072",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/131083-1_small.jpg"
@@ -1351,12 +1351,12 @@
       },
       {
         "store": "İnventus",
-        "price": 2165,
+        "price": 2166,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10086",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/03/11/79/58/IMG-4750786770196883250.jpg"
@@ -1462,7 +1462,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/991128/amd-ryzen-5-5500f-tray-4-4ghz-6-cekirdek-16mb-onbellek-soket-am4-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-3555f5.png"
@@ -1503,7 +1503,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/958604/amd-ryzen-7-7700x3d-tray-4-5ghz-8-cekirdek-96mb-onbellek-am5-5nm-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-137f20.png"
@@ -1843,7 +1843,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 37228,
+    "marketAvgPrice": 39015,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -1851,7 +1851,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 32899
+        "minPrice": 35862
       }
     ],
     "offers": [
@@ -1889,7 +1889,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/678004/asus-dual-geforce-rtx-5060-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -1898,7 +1898,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/949023/asus-dual-geforce-rtx-5060-evo-oc-8gb-gddr7-128-bit-dlss-4-bulk-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -1907,7 +1907,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1008640/asus-dual-geforce-rtx-5060-oc-edition-advanced-8gb-gddr7-128-bit-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/151636-1_small.jpg"
@@ -1948,7 +1948,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/426201/asus-dual-geforce-rtx-3050-oc-6gb-gddr6-96-bit-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144316-1_small.jpg"
@@ -2267,7 +2267,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/200404/amd-ryzen-7-5800x3d-10th-anniversary-edition-4-5ghz-96mb-onbellek-8-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/2-568f9f.png"
@@ -2338,7 +2338,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/851643/amd-ryzen-7-8700f-tray-5-0-ghz-16mb-onbellek-8-cekirdek-am5-4nm-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/1-5df0d4.png"
@@ -2573,7 +2573,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/388938/amd-ryzen-7-5700x-tray-3-4ghz-32mb-onbellek-8-cekirdek-am4-7nm-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/amd/thumb/155704-1_small.jpg"
@@ -3384,7 +3384,7 @@
         "price": 167196,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-prestige-14-flip-ai-the-starry-night-291try-core-ultra-x9-378h-32gb-lpddr5x-intel-arc-gpu-b390-_u36155",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3394,7 +3394,7 @@
         "price": 167196,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-prestige-14-flip-ai-the-starry-night-over-the-rhone-290try-core-ultra-x9-378h-32gb-lpddr5x-inte_u36154",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -3426,7 +3426,7 @@
         "price": 127856,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-cyborg-17-b13wfkg-484xtry-i7-13620h-16gb-ddr5-rtx5060-gddr7-8gb-1tb-ssd-173-fhd-144hz-freedos-n_u36150",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3436,7 +3436,7 @@
         "price": 90199,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-cyborg-15-max-c13wf-469xtry-i7-13620h-16gb-ddr5-rtx5060-gddr7-8gb-1tb-ssd-156-fhd-144hz-dos-not_u35970",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -3468,7 +3468,7 @@
         "price": 144247,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-crosshair-18-hx-ai-a2xwfkg-209xtry-core-ultra-7-255hx-16gb-ddr5-rtx5060-gddr7-8gb-512gb-ssd-18-_u36082",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3501,7 +3501,7 @@
         "price": 127299,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-crosshair-16-max-hx-e2wgxk-064xtry-core-ultra-7-255hx-16gb-ddr5-rtx5070-gddr7-12gb-1tb-ssd-16-q_u35971",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3534,7 +3534,7 @@
         "price": 59999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/lenovo-loq-15ahp9-ryzen-7-7445hs-16gb-ddr5-rtx3050-gddr6-6gb-512gb-ssd-156-ips-144hz-w11h-notebook_u35839",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3566,7 +3566,7 @@
         "price": 3105,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-mag-a500dn-ii-500w-80-standard-psu_u36107",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3576,7 +3576,7 @@
         "price": 3367,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-mag-a600dn-ii-600w-80-standard-psu_u36106",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -3607,7 +3607,7 @@
         "price": 3449,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/gigabyte-p650g-650w-80-gold-gen-51-atx-31-psu_u36054",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3639,7 +3639,7 @@
         "price": 8699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/corsair-rm850e-850w-80-platinum-140mm-gen-51-atx-31-full-moduler-fanli-psu_u35751",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3649,7 +3649,7 @@
         "price": 10499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/corsair-rm1000e-1000w-80-platinum-140mm-gen-51-atx-31-full-moduler-fanli-psu_u35750",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -3680,7 +3680,7 @@
         "price": 81999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/asus-rog-thor-3000wt3-20yil-ozel-surum-rog-equalizer-3000w-80-titanium-atx-31-gen-51-full-module_u34251",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3690,7 +3690,7 @@
         "price": 32859,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/asus-rog-thor-1000p3-rog-equalizer-1000w-80-platinum-atx-31-gen-51-full-moduler-psu_u34120",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -3721,7 +3721,7 @@
         "price": 32178,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-mpg-ai1300ts-pcie5-1300w-80-titanium-atx-31-gen-51-full-moduler-psu_u34099",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3754,7 +3754,7 @@
         "price": 8268,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-500gb-spatium-m470-pro-gen4-m2-2280-ssd-5500mb-okuma-3600mb-yazma_u35941",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3764,7 +3764,7 @@
         "price": 5739,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-spatium-m452-gen4-m2-2280-500gb-ssd-3600mb-okuma-3100mb-yazma_u35560",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -3796,7 +3796,7 @@
         "price": 11099,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/lexar-1tb-play-2280-gen4-m2-ps5-uyumlu-sogutuculu-ssd-7400mb-okuma-6500mb-yazma_u35938",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3808,7 +3808,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/997452/lexar-play-2280-1tb-nvme-pcie-gen4-x4-okuma-7400mb-yazma-6500mb-ps5-uyumlu-sogutuculu-m-2-ssd-lnmply8001t-rnnng/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/lnmply8001t-rnnng-1-8695e9.png"
@@ -3838,7 +3838,7 @@
         "price": 13393,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/gigabyte-4000e-1tb-gen4-nvme-m2-2280-ssd-4000mb-okuma-3900mb-yazma_u35881",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3871,7 +3871,7 @@
         "price": 34980,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-spatium-m571-dlp-2tb-gen5-m2-2280-ssd-14500mb-okuma-11000mb-yazma_u35636",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3881,7 +3881,7 @@
         "price": 56032,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-spatium-m571-dlp-4tb-gen5-m2-2280-ssd-14500mb-okuma-11000mb-yazma_u35635",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       },
@@ -3892,7 +3892,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/917712/msi-spatium-m571-dlp-2tb-nvme-pcie-gen5-x4-okuma-14500mb-yazma-11000mb-m-2-ssd/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/spatium-m571-dlp-4tb-1-591c00.png"
@@ -3922,7 +3922,7 @@
         "price": 11999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/elgato-wave-3-mk2-usb-c-siyah-mikrofon_u35864",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3955,7 +3955,7 @@
         "price": 3399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/thonet-vander-vx500-bundle-mikrofon-seti_u35633",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -3988,7 +3988,7 @@
         "price": 7559,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/razer-seiren-v3-chroma-siyah-32-bit-dsp-gaming-mikrofon_u35595",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -4021,7 +4021,7 @@
         "price": 2099,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/rampage-arpej-rbg-standli-ses-gostergeli-siyah-gaming-mikrofon_u34209",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -4031,7 +4031,7 @@
         "price": 2099,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/rampage-arpej-rbg-standli-ses-gostergeli-beyaz-gaming-mikrofon_u34208",
         "updatedAt": "2026-12-22T00:29:30+03:00"
       }
@@ -4063,7 +4063,7 @@
         "price": 14999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/razer-seiren-v3-pro-rgb-gaming-mikrofon_u33781",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -4182,14 +4182,14 @@
     "category": "gpu",
     "shortDesc": "ASUS PRIME RADEON RX 9070 XT OC 16GB GDDR6 256Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 77569,
+    "marketAvgPrice": 86999,
     "specs": {
       "VRAM": "8GB GDDR6"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 71209
+        "minPrice": 86999
       }
     ],
     "offers": [
@@ -4218,7 +4218,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/599588/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-256-bit-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/150866-1_small.jpg"
@@ -4231,7 +4231,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5050 OC 8GB GDDR6 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 30412,
+    "marketAvgPrice": 30415,
     "specs": {
       "VRAM": "8GB GDDR6"
     },
@@ -4268,16 +4268,16 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/748260/asus-dual-geforce-rtx-5050-oc-8gb-gddr6-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 27215,
+        "price": 27228,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16603",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152385-1_small.jpg"
@@ -4322,7 +4322,7 @@
     "category": "gpu",
     "shortDesc": "MSI GeForce RTX 5070 SHADOW 2X OC 12G GDDR7 192Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 71780,
+    "marketAvgPrice": 70923,
     "specs": {
       "VRAM": "12GB GDDR7"
     },
@@ -4337,6 +4337,10 @@
       },
       {
         "date": "23 Ara",
+        "minPrice": 63499
+      },
+      {
+        "date": "24 Ara",
         "minPrice": 63199
       }
     ],
@@ -4357,7 +4361,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/569411/msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Hepsiburada",
@@ -4375,7 +4379,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192bit-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "GameGaraj",
@@ -4384,7 +4388,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/msi-rtx-5070-12g-ventus-2x-oc-12gb-192bit-gddr7-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/149971-1_small.jpg"
@@ -4827,7 +4831,7 @@
     "category": "ram",
     "shortDesc": "XPG 8GB (1x8GB) Gammix D30 Kırmızı DDR4 3600MHz CL18 1.35V PC Ram için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 5192,
+    "marketAvgPrice": 5348,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3600 MHz",
@@ -4836,7 +4840,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5039
+        "minPrice": 5348
       }
     ],
     "offers": [
@@ -4852,12 +4856,12 @@
       },
       {
         "store": "İnventus",
-        "price": 5345,
+        "price": 5348,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17518",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/xpg/thumb/136799-1_small.jpg"
@@ -5436,7 +5440,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1002733/kioxia-exceria-basic-2tb-nvme-pcie-4-0-okuma-7300mb-s-yazma-6800mb-s-m-2-ssd-lsf10z002tg8/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/kioxia/thumb/155216-1_small.jpg"
@@ -5449,14 +5453,14 @@
     "category": "ssd",
     "shortDesc": "MSI 500GB SPATIUM M452 PCIE 4.0 NVME M.2 SSD (3600MB Okuma / 3100MB Yazma) için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 9309,
+    "marketAvgPrice": 11999,
     "specs": {
       "Kapasite": "500GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6619
+        "minPrice": 11999
       }
     ],
     "offers": [
@@ -5477,7 +5481,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/973163/msi-spatium-m452-1tb-nvme-pcie-gen4-x4-okuma-3600mb-yazma-3100mb-m-2-ssd/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/159547-1_small.jpg"
@@ -5659,14 +5663,14 @@
     "category": "psu",
     "shortDesc": "ASUS TUF GAMING 650W 80PLUS BRONZE GÜÇ KAYNAĞI için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 4276,
+    "marketAvgPrice": 5499,
     "specs": {
       "Güç": "650W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3299
+        "minPrice": 5499
       }
     ],
     "offers": [
@@ -5696,7 +5700,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/34136/asus-tuf-gaming-650b-650w-80-bronze-psu-guc-kaynagi/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/117831_small.jpg"
@@ -5709,14 +5713,14 @@
     "category": "psu",
     "shortDesc": "ASUS PRIME GAMING 750W 80PLUS BRONZE GÜÇ KAYNAĞI için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 5214,
+    "marketAvgPrice": 6399,
     "specs": {
       "Güç": "750W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4029
+        "minPrice": 6399
       }
     ],
     "offers": [
@@ -5737,7 +5741,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/754554/asus-prime-750w-bronze-80-guc-kaynagi/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152864-1_small.jpg"
@@ -6533,7 +6537,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2009
+        "minPrice": 2426
       }
     ],
     "offers": [
@@ -6567,12 +6571,12 @@
       },
       {
         "store": "İnventus",
-        "price": 2425,
+        "price": 2426,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16771",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/cooler-master/thumb/159185-1-1_small.jpg"
@@ -6798,7 +6802,7 @@
         "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810661/asus-max-gaming-lc-360-argb-lcd-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -6807,7 +6811,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983142/asus-lc-360-argb-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/149528-1-1_small.jpg"
@@ -6991,7 +6995,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5739
+        "minPrice": 5999
       }
     ],
     "offers": [
@@ -7021,7 +7025,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/963708/asus-tuf-gaming-vg249qm5f-23-8-inc-260hz-0-3ms-full-hd-adaptive-sync-fast-ips-gaming-monitor/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/160471-1_small.jpg"
@@ -8937,7 +8941,7 @@
         "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/332468/asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -8946,7 +8950,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144066-1_small.jpg"
@@ -8989,7 +8993,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/330060/asus-prime-a620m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -8998,7 +9002,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/327810/asus-prime-a620m-e-csm-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-vga-matx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -9007,7 +9011,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/923738/asus-prime-b840m-k-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/140832-1_small.jpg"
@@ -9173,7 +9177,7 @@
     "category": "motherboard",
     "shortDesc": "ASUS PRIME H610M-K D4 ARGB Intel H610 LGA1700 DDR4 3200 HDMI M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4875,
+    "marketAvgPrice": 4876,
     "specs": {
       "Soket": "LGA1700",
       "Bellek Tipi": "DDR4"
@@ -9181,7 +9185,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4701
+        "minPrice": 4703
       }
     ],
     "offers": [
@@ -9206,21 +9210,21 @@
       },
       {
         "store": "İnventus",
-        "price": 4701,
+        "price": 4703,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15402",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 4948,
+        "price": 4951,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12583",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/146571-1_small.jpg"
@@ -9746,7 +9750,7 @@
     "category": "gpu",
     "shortDesc": "MSI GeForce RTX 5050 8GB GAMING OC GDDR6 128Bit DX12 Gaming Ekran Kart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 28820,
+    "marketAvgPrice": 28830,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -9770,21 +9774,21 @@
       },
       {
         "store": "İnventus",
-        "price": 29244,
+        "price": 29258,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16607",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 30257,
+        "price": 30271,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16609",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/13/44/15/99/IMG-8726664407884558769.jpg"
@@ -12926,7 +12930,7 @@
     "category": "keyboard",
     "shortDesc": "Logitech K270 Kablosuz Türkçe Q Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1010,
+    "marketAvgPrice": 1045,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -12934,7 +12938,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 941
+        "minPrice": 1030
       }
     ],
     "offers": [
@@ -12964,7 +12968,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7143",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/11/58/61/54/IMG-2236748830777131580.jpg"
@@ -14061,7 +14065,7 @@
         "price": 175760,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/gigabyte-radeon-ai-pro-r9700-ai-top-32g-gddr6-256-bit-yapay-zeka-destekli-is-istasyonu-ekran-karti_u36052",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -15153,7 +15157,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478072/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-128-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Vatan Bilgisayar",
@@ -16065,7 +16069,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110000874776276.jpg",
     "shortDesc": "Kingston 16Gb 3200Mhz Ddr4 KVR32S22D8-16 Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6610,
+    "marketAvgPrice": 6815,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -16108,12 +16112,12 @@
       },
       {
         "store": "İnventus",
-        "price": 9410,
+        "price": 9414,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15492",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -16535,7 +16539,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001193819274.jpg",
     "shortDesc": "Samsung 1Tb 990 Pro Mz-V9P1T0Bw 7450-6900Mb-S Pcie Nvme M.2 Ssd Harddisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 14233,
+    "marketAvgPrice": 14236,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -16558,12 +16562,12 @@
       },
       {
         "store": "İnventus",
-        "price": 14655,
+        "price": 14662,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13636",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -16608,14 +16612,14 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110002183554256.jpg",
     "shortDesc": "Kioxia Exceria 480GB 2.5\" SATA 6Gb/s SSD 3D NAND 555/540 MB/s (LTC10Z480GG8) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5576,
+    "marketAvgPrice": 5955,
     "specs": {
       "Kapasite": "480GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5199
+        "minPrice": 5955
       }
     ],
     "offers": [
@@ -16631,12 +16635,12 @@
       },
       {
         "store": "İnventus",
-        "price": 5952,
+        "price": 5955,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18319",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -16978,14 +16982,14 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110002037415912.jpg",
     "shortDesc": "Asus Rog Strıx 1200W Platınum Psu – 80 Plus Platınum, Cybenetıcs Platınum, Atx 3.1, Pcıe 5.1, Rog Equalızer, 12V-2X6, 10 Yıl Garanti için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 16899,
+    "marketAvgPrice": 18999,
     "specs": {
       "Güç": "1200W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 14799
+        "minPrice": 18999
       }
     ],
     "offers": [
@@ -17006,7 +17010,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/950131/asus-rog-strix-1200w-platinum-rog-equalizer-1200w-80platinum-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -18056,7 +18060,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001179666398.jpg",
     "shortDesc": "Msı 24.5\" Mag 255F E20 1920X1080 (Fhd) 16:9 Flat Rapıd IPS 200HZ 0.5ms (Gtg) Freesync Premıum Gamıng Monıtor için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6288,
+    "marketAvgPrice": 6290,
     "specs": {
       "Yenileme Hızı": "200 Hz"
     },
@@ -18079,12 +18083,12 @@
       },
       {
         "store": "İnventus",
-        "price": 7376,
+        "price": 7380,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17299",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -18971,7 +18975,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001042441212.jpg",
     "shortDesc": "Logitech M185 Kablosuz Kırmızı Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 943,
+    "marketAvgPrice": 1238,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -18979,7 +18983,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 649
+        "minPrice": 1238
       }
     ],
     "offers": [
@@ -18995,12 +18999,12 @@
       },
       {
         "store": "İnventus",
-        "price": 1237,
+        "price": 1238,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=4699",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20300,7 +20304,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/736054/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20309,7 +20313,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/478058/asus-prime-geforce-rtx-5070-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20373,7 +20377,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/356621/amd-ryzen-5-7600x-tray-5-3ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20382,7 +20386,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/237762/amd-ryzen-5-7600-3-80ghz-6-cekirdek-38mb-onbellek-soket-am5-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20414,7 +20418,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20423,7 +20427,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/822006/amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-soket-am5-5nm-islemci/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20455,7 +20459,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/555347/amd-ryzen-5-7500f-tray-5-0ghz-6-cekirdek-32mb-onbellek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20487,7 +20491,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/500845/amd-ryzen-5-9600x-3-9ghz-32mb-onbellek-6-cekirdek-am5-islemci/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20521,7 +20525,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/857353/asus-rog-strix-b850-f-gaming-wifi7-neo-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20555,7 +20559,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/338898/asus-prime-a520m-e-csm-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20564,7 +20568,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/481293/asus-prime-a520m-r-5100mhz-oc-ddr4-soket-am4-m-2-hdmi-matx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20602,7 +20606,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933613/asus-b850-max-gaming-wifi-9000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -20611,7 +20615,7 @@
         "inStock": false,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/709980/asus-b850-max-gaming-wifi-w-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-atx-anakart/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20645,7 +20649,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/735814/asus-b850m-max-gaming-wifi-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20679,7 +20683,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20713,7 +20717,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/807501/asus-prime-a620am-k-7600mhz-oc-ddr5-soket-am5-m-2-hdmi-dp-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20747,7 +20751,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945294/gameraider-stark-8gb-1x8gb-3200mhz-cl22-sogutuculu-ddr4-ram-gr83200u22-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20781,7 +20785,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1009535/corsair-vengeance-rgb-128gb-2x64gb-6000mhz-cl40-intel-xmp-ddr5-ram-cmh128gx5m2d6000c40/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20815,7 +20819,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855307/crucial-basics-16gb-4800mhz-cl40-ddr5-notebook-ram-cb16gs4800e/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20849,7 +20853,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880669/crucial-pro-overclocking-16gb-1x16gb-6400mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cp16g64c38u5b/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20883,7 +20887,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/872079/gameraider-32gb1x32gb-5600mhz-cl46-ddr5-bulk-notebook-ram-gr325600s46-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20917,7 +20921,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/945298/gameraider-rift-16gb-1x16gb-5600mhz-cl46-rgb-sogutuculu-ddr5-ram-gr165600u46rgb-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20951,7 +20955,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/834667/goodram-irdm-16gb-1x16gb-5600mhz-cl36-intel-xmp-3-0-amd-expo-ddr5-ram-ir-5600d564l36s-16g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -20985,7 +20989,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/868895/kingston-impact-32gb1x32gb-5600mhz-cl40-ddr5-notebook-ram-kf556s40ib-32tr/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21053,7 +21057,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/647365/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-60a300j-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21062,7 +21066,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618364/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-64a320j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21071,7 +21075,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/622181/klevv-cras-v-rgb-32gb-2x16gb-7200mhz-cl34-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-72b340j-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21103,7 +21107,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21135,7 +21139,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/729793/corsair-mp600-core-xt-1tb-nvme-1-4-pcie-gen4-x4-okuma-5000mb-yazma-4400mb-m-2-ssd-cssd-f1000gbmp600cxtr2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21167,7 +21171,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/508757/kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2-ssd-snv3s-1000g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21199,7 +21203,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/916568/klevv-cras-910g-4tb-nvme-pcie-gen4-x4-okuma-5200mb-yazma-4800mb-m-2-ssd-k04tbm2sp0-10g/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21231,7 +21235,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/650812/lexar-lnm1090-1tb-nvme-pcie-gen5-x4-okuma-12000mb-yazma-11000mb-sogutuculu-m-2-ssd-lnm1090001t-rnang/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21263,7 +21267,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/523359/lexar-nm610pro-500gb-pcie-gen3-x4-okuma-3300mb-yazma-1700mb-m-2-ssd-lnm610p500g-rnnng/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21295,7 +21299,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/638118/msi-spatium-m450-v1-1tb-nvme-pcie-gen4-x4-okuma-3400mb-yazma-2400mb-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21327,7 +21331,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/311254/msi-spatium-m461-1tb-nvme-okuma-5000-yazma-3200-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21359,7 +21363,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/749044/msi-spatium-m560-1tb-nvme-pcie-gen5-x4-okuma-10200mb-8400mb-yazma-m-2-ssd/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21391,7 +21395,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/533622/bitfenix-bfg-gold-1200w-80-gold-full-moduler-fanli-guc-kaynagi-bp-bga1200umag-9r/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21423,7 +21427,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/867589/enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-erv850g-ahg-mac-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21455,7 +21459,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810167/asus-prime-750b-white-edition-750w-bronze-80-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21487,7 +21491,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/880709/asus-prime-650b-650w-80-bronze-atx-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21519,7 +21523,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757717/asus-pro-ws-1600w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21528,7 +21532,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/757667/asus-pro-ws-3000w-platinum-80-platinum-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21560,7 +21564,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/442891/asus-rog-loki-1200t-sfx-l-1200w-80-titanium-full-moduler-120mm-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21592,7 +21596,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574708/asus-rog-strix-850p-850w-80-platinum-full-moduler-fanli-guc-kaynagi/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21624,7 +21628,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/231435/asus-rog-strix-loki-sfx-l-1000w-80-platinum-argb-full-moduler-psu-90ye00n1-b0na00/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21657,7 +21661,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/915714/hyte-y70-touch-gundam-wing-temperli-cam-usb-3-2-e-atx-dual-chamber-mid-tower-dokunmatik-ekranli-gaming-kasa-cs-hyte-y70tti-gwing-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21690,7 +21694,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/299082/asus-tuf-gaming-gt301-gaminggentr-edition-rgb-temperli-cam-usb-3-1-mid-tower-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21723,7 +21727,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/501358/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-beyaz-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21732,7 +21736,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574755/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-beyaz-gaming-kasa/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21765,7 +21769,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/449859/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-siyah-mid-tower-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21774,7 +21778,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574749/asus-a23-plus-tg-argb-temperli-cam-usb-3-2-mid-tower-matx-siyah-gaming-kasa/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21787,7 +21791,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2025/10/asus-prime-ap303-tg-white-1x120mm-fan-mesh-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa-1-300x300.jpg",
     "shortDesc": "ASUS PRIME AP303 TG WHITE 1x120mm Fan Mesh Temperli Cam USB 3.2 Mid Tower ATX Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4474,
+    "marketAvgPrice": 4475,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21807,16 +21811,16 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810805/asus-prime-ap303-tg-white-1x120mm-fan-mesh-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 4748,
+        "price": 4751,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18106",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21849,7 +21853,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001578/asus-prime-ap304-tg-argb-kavisli-temperli-cam-usb-3-2-mid-tower-atx-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21882,7 +21886,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/864198/asus-proart-pa401-wood-edition-beige-mesh-panel-gaming-kasa/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21891,7 +21895,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/574777/asus-proart-pa401-wood-edition-metal-panel-siyah-usb-3-2-mid-tower-atx-gaming-kasa/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21900,7 +21904,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593559/asus-proart-pa602-wood-edition-metal-panel-usb-3-2-mid-tower-e-atx-siyah-kasa/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21933,7 +21937,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/855342/thermalright-peerless-vision-240-argb-white-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -21966,7 +21970,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568937/thermalright-phantom-spirit-120-evo-tl-k12-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21975,7 +21979,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/407574/thermalright-assassin-spirit-120-plus-v2-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -21984,7 +21988,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/568921/thermalright-phantom-spirit-120-tl-c12b-v2-120mm-7-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22017,7 +22021,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/560777/thermalright-peerless-assassin-140-white-tl-d14cw-140mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22050,7 +22054,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/384690/thermalright-assassin-king-120-se-tl-c12c-120mm-5-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22083,7 +22087,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/383707/thermalright-aqua-elite-240-argb-v3-240mm-intel-amd-uyumlu-siyah-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22110,13 +22114,13 @@
     "offers": [
       {
         "store": "Gaming.Gen.TR",
-        "price": 5662,
+        "price": 5699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1021013/asus-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22125,7 +22129,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/554453/asus-prime-lc-240-argb-240mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22157,7 +22161,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808342/arzopa-z3fc-16-1-inc-180hz-2k-qhd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22189,7 +22193,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593870/asus-rog-strix-oled-xg27aqdpg-26-5-inc-500hz-0-03ms-2k-qhd-adaptive-sync-qd-oled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22221,7 +22225,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933378/asus-rog-swift-oled-pg27aqwp-g-edition-20-yil-26-5-inc-720-hd-540hz-2k-qhd-dual-mode-0-02ms-adaptive-sync-tandem-woled-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22253,7 +22257,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/769765/dell-alienware-aw2525hm-24-5-inc-320hz-0-5ms-full-hd-adaptive-sync-fast-ips-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22285,7 +22289,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882459/gameraider-osiris-gr34uc18v-34-inc-180hz-0-5ms-uwqhd-adaptive-sync-va-kavisli-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22317,7 +22321,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/882437/gameraider-sobek-gr27q24i-27-inc-240hz-0-5ms-2k-qhd-adaptive-sync-ips-pivot-gaming-monitor-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22353,7 +22357,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/701367/msi-mpg-271qr-qd-oled-x50-26-5-inc-500hz-0-03ms-2k-wqhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22389,7 +22393,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/593112/msi-mpg-272urx-qd-oled-26-5-inc-240hz-0-03ms-4k-uhd-adaptive-sync-pivot-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22421,7 +22425,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808275/arzopa-a1-gamut-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22430,7 +22434,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1006093/arzopa-a1-pro-15-6-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22439,7 +22443,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/808335/arzopa-a1m-17-3-inc-60hz-full-hd-ips-type-c-tasinabilir-monitor/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22472,7 +22476,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/959397/asus-rog-azoth-extreme-edition-20-yil-nx-mekanik-switch-8k-hz-hotswap-rgb-kablosuz-turkce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22505,7 +22509,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005619/logitech-g316-x-75-gx-tactile-switch-8k-hz-hotswap-rgb-kablolu-turkce-siyah-mekanik-gaming-klavye-920-014280/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22538,7 +22542,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/583941/akko-5087s-sp-qmk-mint-tkl-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22571,7 +22575,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582051/akko-jin01-santorini-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22604,7 +22608,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585042/akko-the-kings-avatar-5108b-plus-ye-xiu-rgb-hotswap-mekanik-kablosuz-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22637,7 +22641,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/585019/akko-sakura-miku-5108b-plus-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22670,7 +22674,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/582630/akko-mod-007-he-pc-stellar-journey-hall-effect-manyetik-switch-rgb-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22703,7 +22707,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/724347/ajazz-ak680-max-gri-front-printed-magnetic-rice-manyetik-switch-8k-hz-rgb-hotswap-mekanik-gaming-klavye-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22736,7 +22740,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584364/akko-3098b-plus-black-gold-rgb-kablosuz-hotswap-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22769,7 +22773,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/934560/akko-3108rf-black-gold-frost-pink-switch-kablosuz-ingilizce-mekanik-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22802,7 +22806,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984691/akko-5075-v5-he-black-z-caps-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22811,7 +22815,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984679/akko-5075-v5-he-comic-u-prism-manyetik-switch-8k-hz-hall-effect-hotswap-argb-kablosuz-ingilizce-gaming-klavye/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22843,7 +22847,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3964/logitech-g102-lightsync-black-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22876,7 +22880,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/977080/asus-rog-gladius-iv-ace-black-8k-hz-aimpoint-pro-65k-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22909,7 +22913,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984145/akko-echo-ultra-silver-8k-hz-pixart-3950-sensor-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22942,7 +22946,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618574/pulsar-x2a-demon-slayer-himejima-gyomei-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2tg/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -22951,7 +22955,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618545/pulsar-x2a-demon-slayer-sanemi-kablosuz-size-2-medium-cift-el-simetrik-gaming-mouse-px2a2sn/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -22983,7 +22987,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/169166/logitech-g-pro-x-superlight-ultra-hafif-hero-25-600-dpi-400-ips-lightspeed-kablosuz-oyuncu-mouse-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23016,7 +23020,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/3828/logitech-g305-lightspeed-siyah-kablosuz-gaming-mouse-910-005283/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23049,7 +23053,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/618617/pulsar-x2h-demon-slayer-giyu-kablosuz-size-2-medium-simetrik-gaming-mouse-px2h2gy/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23082,7 +23086,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602497/akko-ag-one-8k-hz-joy-of-life-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23115,7 +23119,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/657856/akko-ag-one-8k-hz-lord-of-mysteries-pixart-3395-sensor-kablosuz-simetrik-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23148,7 +23152,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/602459/akko-ag-one-8k-hz-the-kings-avatar-ye-xiu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23181,7 +23185,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/984602/akko-ag-one-light-dudu-and-bubu-kablosuz-gaming-mouse/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23214,7 +23218,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1005347/logitech-g325-lightspeed-beyaz-kablosuz-gaming-kulaklik-981-001531/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23247,7 +23251,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/944284/razer-kraken-v4-rgb-ps5-uyumlu-kablosuz-gaming-kulaklik-rz04-05170100-r3m1/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23280,7 +23284,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1001892/mchose-v9-turbo-white-gold-7-1-surround-kablosuz-gaming-kulaklik-hw-v9-13-2/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23313,7 +23317,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/116607/logitech-g-g335-kablolu-gaming-kulaklik-beyaz/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23346,7 +23350,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890960/akko-gh300-black-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23355,7 +23359,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983508/akko-verge-s9-master-black-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23364,7 +23368,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983537/akko-verge-s9-master-crimson-gold-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23373,7 +23377,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/983550/akko-verge-s9-the-legend-of-hei-ps5-uyumlu-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23406,7 +23410,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/890824/akko-gh300-white-7-1-sanal-surround-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23439,7 +23443,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/695282/akko-ma02w-wasteland-survival-rgb-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -23472,7 +23476,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933127/akko-verge-s9-ultra-black-ps5-uyumlu-kablosuz-gaming-kulaklik/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -23481,7 +23485,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/933151/akko-verge-s9-ultra-black-red-ps5-uyumlu-kablosuz-gaming-kulaklik/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -24789,7 +24793,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584662/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-64a320g-2-yil-birebir-degisim-garantili/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -24798,7 +24802,7 @@
         "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/584644/klevv-cras-v-rgb-32gb-2x16gb-6000mhz-cl30-intel-xmp-3-0-amd-expo-ddr5-heatsink-obsidian-black-ram-kd5agua80-60a300g-2-yil-birebir-degisim-garantili/",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -24828,7 +24832,7 @@
         "price": 91028,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/pny-rtx-2000-ada-16g-gddr6-128-bit-is-istasyonu-ekran-karti_u35975",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -24862,7 +24866,7 @@
         "price": 58229,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": true,
+        "verified": false,
         "url": "https://www.itopya.com/msi-meg-x870e-ace-max-draco-epic-edition-9000mhzoc-ddr5-soket-am5-m2-hdmi-atx-anakart_u36196",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-22T00:29:30+03:00"
@@ -24897,7 +24901,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/677798/asus-dual-geforce-rtx-5060-ti-oc-8gb-gddr7-128-bit-dlss-4-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -24931,7 +24935,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/709957/asus-prime-b850-plus-csm-8000mhz-oc-ddr5-am5-soket-m-2-hdmi-dp-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26382,26 +26386,26 @@
     "image": "https://inventus.com.tr/images/products/v3/12931_01.jpg",
     "shortDesc": "ASUS GeForce GT730-SL-2GD5-BRK 2GB, DDR5, 64bit, 927Mhz, LP, DVI, HDMI Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4967,
+    "marketAvgPrice": 4969,
     "specs": {
       "Bellek Tipi": "DDR5"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4967
+        "minPrice": 4969
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4967,
+        "price": 4969,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12931",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26414,7 +26418,7 @@
     "image": "https://inventus.com.tr/images/products/v3/15770_01.jpg",
     "shortDesc": "ASUS GeForce DUAL-RTX3050-O6G RTX3050, PCI-E16 4.0, 6GB/96bit GDDR6, DVI-D, HDMI, DisplayPort Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 17695,
+    "marketAvgPrice": 17703,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -26422,19 +26426,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 17695
+        "minPrice": 17703
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 17695,
+        "price": 17703,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15770",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26447,7 +26451,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16248_01.jpg",
     "shortDesc": "MSI GeForce RTX 3050 VENTUS 2X E 6G OC RTX3050, PCI-E16 4.0, 6GB/96bit GDDR6, 2xHDMI, DisplayPort Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 18647,
+    "marketAvgPrice": 18656,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -26455,19 +26459,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 18647
+        "minPrice": 18656
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 18647,
+        "price": 18656,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16248",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26480,7 +26484,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16605_01.jpg",
     "shortDesc": "PALIT GeForce RTX 5050 Dual 8GB RTX5050, PCI-E16 5.0, 8GB/128bit GDDR6, HDMI, 3xDP, DLSS4 Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 27834,
+    "marketAvgPrice": 27847,
     "specs": {
       "Marka": "Palit",
       "Durum": "Stokta (Canlı)"
@@ -26488,19 +26492,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 27834
+        "minPrice": 27847
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 27834,
+        "price": 27847,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16605",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26512,7 +26516,7 @@
     "category": "gpu",
     "shortDesc": "GIGABYTE GeForce RTX5050 WINDFORCE OC GV-N5050WF2OC-8GD, PCI-E16 5.0, 8GB/128bit GDDR6, HDMI, 3xDP, DLSS4 Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 29999,
+    "marketAvgPrice": 30013,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -26520,19 +26524,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 29999
+        "minPrice": 30013
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 29999,
+        "price": 30013,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16735",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16735_01.jpg"
@@ -26545,7 +26549,7 @@
     "category": "gpu",
     "shortDesc": "MSI GeForce RTX 3060 VENTUS 2X 12G OC RTX3060, PCI-E16 4.0, 12GB/192bit GDDR6, HDMI, 3xDisplayPort Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 33232,
+    "marketAvgPrice": 33248,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -26554,18 +26558,22 @@
       {
         "date": "22 Ara",
         "minPrice": 33232
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 33248
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 33232,
+        "price": 33248,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11577",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/11577_01.jpg"
@@ -26579,26 +26587,26 @@
     "image": "https://inventus.com.tr/images/products/v3/15622_01.jpg",
     "shortDesc": "AMD Ryzen 5 5500 TRAY 3.6GHz-4.2GHz, 16MB, 65W, 6/12, AM4 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5443,
+    "marketAvgPrice": 5446,
     "specs": {
       "Soket": "AM4"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5443
+        "minPrice": 5446
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5443,
+        "price": 5446,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15622",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26611,26 +26619,26 @@
     "image": "https://inventus.com.tr/images/products/v3/17445_01.jpg",
     "shortDesc": "INTEL Core i3-10105 TRAY Comet Lake 3.70GHz-4.40GHz, 6MB, 65W, 4/8, DDR4, 14nm, LGA1200, UHD 630 Grafik İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6023,
+    "marketAvgPrice": 6026,
     "specs": {
       "Bellek Tipi": "DDR4"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 6023
+        "minPrice": 6026
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 6023,
+        "price": 6026,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17445",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26643,7 +26651,7 @@
     "image": "https://inventus.com.tr/images/products/v3/17328_01.jpg",
     "shortDesc": "INTEL Core i3-13100F TRAY Raptor Lake, 3.4GHz-4.5GHz, 12MB, 58W, 4/8, DDR4/ DDR5, LGA1700 FANSIZ İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6897,
+    "marketAvgPrice": 6900,
     "specs": {
       "Soket": "LGA1700",
       "Bellek Tipi": "DDR4"
@@ -26651,19 +26659,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 6897
+        "minPrice": 6900
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 6897,
+        "price": 6900,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17328",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26675,26 +26683,26 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 5 7500F TRAY 3.7GHz-5GHz, 38MB, 65W, 6/12, AM5 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7260,
+    "marketAvgPrice": 7264,
     "specs": {
       "Soket": "AM5"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 7260
+        "minPrice": 7264
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7260,
+        "price": 7264,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15653",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15653_01.jpg"
@@ -26707,7 +26715,7 @@
     "category": "cpu",
     "shortDesc": "INTEL Core i5-12400F TRAY Alder Lake 2.50GHz-4.40GHz, 18MB, 65W,6/12, DDR4/DDR5, 10nm, LGA1700 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7836,
+    "marketAvgPrice": 7840,
     "specs": {
       "Soket": "LGA1700",
       "Bellek Tipi": "DDR4"
@@ -26715,28 +26723,28 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 7384
+        "minPrice": 7388
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7384,
+        "price": 7388,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15638",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 8288,
+        "price": 8292,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12534",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15638_01.jpg"
@@ -26749,7 +26757,7 @@
     "category": "cpu",
     "shortDesc": "INTEL Core i5-14400F TRAY Raptor Lake-S, 2.5GHz-4.7GHz, 20MB, 65/148W, 10/16, DDR5/DDR4, LGA1700 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7941,
+    "marketAvgPrice": 7945,
     "specs": {
       "Soket": "LGA1700",
       "Bellek Tipi": "DDR5",
@@ -26758,19 +26766,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 7941
+        "minPrice": 7945
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7941,
+        "price": 7945,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15636",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15636_01.jpg"
@@ -26783,26 +26791,26 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 5 7600 TRAY 3.8GHz-5.1GHz, 38MB, 65W, 6/12, AM5 İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8041,
+    "marketAvgPrice": 8045,
     "specs": {
       "Soket": "AM5"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 8041
+        "minPrice": 8045
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 8041,
+        "price": 8045,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15153",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15153_01.jpg"
@@ -26816,7 +26824,7 @@
     "image": "https://inventus.com.tr/images/products/v3/11689_01.jpg",
     "shortDesc": "MSI A520M-A PRO AMD A520, DDR4, AM4 Ryzen, SATA6Gb/s, USB3.2, DVI-D, HDMI microATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3320,
+    "marketAvgPrice": 3322,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4"
@@ -26824,19 +26832,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3320
+        "minPrice": 3322
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3320,
+        "price": 3322,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11689",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26849,7 +26857,7 @@
     "image": "https://inventus.com.tr/images/products/v3/14592_01.jpg",
     "shortDesc": "ASUS PRIME H610M-K Intel H610, LGA1700, DDR5, HDMI, D-SUB microATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3945,
+    "marketAvgPrice": 3947,
     "specs": {
       "Soket": "LGA1700",
       "Bellek Tipi": "DDR5"
@@ -26857,37 +26865,37 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3419
+        "minPrice": 3420
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3419,
+        "price": 3420,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14592",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 3530,
+        "price": 3532,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18338",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 4886,
+        "price": 4889,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14608",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26900,7 +26908,7 @@
     "image": "https://inventus.com.tr/images/products/v3/15057_01.jpg",
     "shortDesc": "GIGABYTE A520M K V2 (rev.1.0) AMD A520, 5100MHz DDR4, AM4 Ryzen, PCIe Gen3 x4 M.2, HDMI, microATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3587,
+    "marketAvgPrice": 3589,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4",
@@ -26909,19 +26917,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3587
+        "minPrice": 3589
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3587,
+        "price": 3589,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15057",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26934,7 +26942,7 @@
     "image": "https://inventus.com.tr/images/products/v3/14595_01.jpg",
     "shortDesc": "MSI PRO H610M-E Intel H610, LGA1700, DDR5, HDMI, D-SUB microATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4091,
+    "marketAvgPrice": 4092,
     "specs": {
       "Soket": "LGA1700",
       "Bellek Tipi": "DDR5"
@@ -26942,28 +26950,28 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4037
+        "minPrice": 4038
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4037,
+        "price": 4038,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14595",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 4144,
+        "price": 4146,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13954",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -26975,7 +26983,7 @@
     "category": "motherboard",
     "shortDesc": "MSI PRO A620M-E AMD A620, AM5, DDR5 6800+MHz(OC), PCIe 4.0, HDMI, VGA, Gbit LAN, MicroATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4700,
+    "marketAvgPrice": 4702,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5"
@@ -26983,19 +26991,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4700
+        "minPrice": 4702
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4700,
+        "price": 4702,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14326",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14326_01.jpg"
@@ -27009,7 +27017,7 @@
     "image": "https://inventus.com.tr/images/products/v3/13446_01.jpg",
     "shortDesc": "GSKILL F4-3600C18S-8GVK G.SKILL RipjawsV Siyah DDR4-3600Mhz C18 8GB (1X8GB) (18-22-22-42) 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4206,
+    "marketAvgPrice": 4208,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3600 MHz",
@@ -27018,19 +27026,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4206
+        "minPrice": 4208
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4206,
+        "price": 4208,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13446",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27043,7 +27051,7 @@
     "image": "https://inventus.com.tr/images/products/v3/10601_01.jpg",
     "shortDesc": "GSKILL F4-3200C16S-8GVKB G.SKILL RipjawsV DDR4-3200Mhz C16 8GB (1x8GB) (16-18-18-38) 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4455,
+    "marketAvgPrice": 4457,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -27052,19 +27060,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4455
+        "minPrice": 4457
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4455,
+        "price": 4457,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10601",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27077,7 +27085,7 @@
     "image": "https://inventus.com.tr/images/products/v3/11014_01.jpg",
     "shortDesc": "XPG AX4U300038G16A-DR80 XPG Spectrix D80 RGB LED Sıvı Soğutma DDR4-3000Mhz C16 16GB (2x8GB) DUAL (16-20-20) 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7840,
+    "marketAvgPrice": 7844,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3000 MHz",
@@ -27086,19 +27094,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 7840
+        "minPrice": 7844
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7840,
+        "price": 7844,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11014",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27111,7 +27119,7 @@
     "image": "https://inventus.com.tr/images/products/v3/7410_01.jpg",
     "shortDesc": "GSKILL F4-3200C16S-16GVK G.SKILL RipjawsV DDR4-3200Mhz C16 16GB (1x16GB) (16-18-18-38) 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9428,
+    "marketAvgPrice": 9432,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -27120,19 +27128,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 9428
+        "minPrice": 9432
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 9428,
+        "price": 9432,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7410",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27145,7 +27153,7 @@
     "image": "https://inventus.com.tr/images/products/v3/15904_01.jpg",
     "shortDesc": "XPG AX4U36008G18I-DT41 16GB (2x8GB) Spectrix D41 RGB DDR4 3600MHz CL18 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8886,
+    "marketAvgPrice": 8890,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3600 MHz",
@@ -27154,19 +27162,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 8886
+        "minPrice": 8890
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 8886,
+        "price": 8890,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15904",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27178,7 +27186,7 @@
     "category": "ram",
     "shortDesc": "GSKILL F4-3200C16D-32GVK G.SKILL RipjawsV Siyah DDR4-3200Mhz C16 32GB (2X16GB) DUAL (16-18-18-38) 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 16175,
+    "marketAvgPrice": 16182,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -27188,18 +27196,22 @@
       {
         "date": "22 Ara",
         "minPrice": 16175
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 16182
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 16175,
+        "price": 16182,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13442",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/13442_01.jpg"
@@ -27212,7 +27224,7 @@
     "category": "ram",
     "shortDesc": "GSKILL F5-6000J3636F16GX1-RS5K G.SKILL Ripjaws S5 Siyah DDR5-6000Mhz 16GB(1X16GB) C36(36-36-36-96) 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 17429,
+    "marketAvgPrice": 17437,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6000 MHz",
@@ -27222,18 +27234,22 @@
       {
         "date": "22 Ara",
         "minPrice": 17429
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 17437
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 17429,
+        "price": 17437,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14914",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14914_01.jpg"
@@ -27246,7 +27262,7 @@
     "category": "ram",
     "shortDesc": "XPG AX5U6000C4816G-SLABBK Lancer Blade Siyah DDR5-6000Mhz CL48 16GB (1x16GB) Single (48-48-48) 1.25V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 17942,
+    "marketAvgPrice": 17951,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "6000 MHz",
@@ -27260,27 +27276,31 @@
       {
         "date": "23 Ara",
         "minPrice": 17838
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 17847
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 17838,
+        "price": 17847,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17536",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 18045,
+        "price": 18054,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17537",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17536_01.jpg"
@@ -27294,26 +27314,26 @@
     "image": "https://inventus.com.tr/images/products/v3/18000_01.jpg",
     "shortDesc": "KINGSTON SNV3S/500G 500GB NV3 NVMe PCIe 4.0 x4, 5000-3000MB/s SSD SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5956,
+    "marketAvgPrice": 5959,
     "specs": {
       "Kapasite": "500GB"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5956
+        "minPrice": 5959
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5956,
+        "price": 5959,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18000",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27326,26 +27346,26 @@
     "image": "https://inventus.com.tr/images/products/v3/15688_01.jpg",
     "shortDesc": "KINGSTON SNV3S/1000G 1TB NV3 NVMe PCIe 4.0 x4, 6000-4000MB/s SSD SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9216,
+    "marketAvgPrice": 9221,
     "specs": {
       "Kapasite": "1TB"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 9216
+        "minPrice": 9221
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 9216,
+        "price": 9221,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15688",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27358,26 +27378,26 @@
     "image": "https://inventus.com.tr/images/products/v3/16766_01.jpg",
     "shortDesc": "KINGSTON SKC3000S/512G 512GB KC3000 NVMe 7000-3900MB/s SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9464,
+    "marketAvgPrice": 9468,
     "specs": {
       "Kapasite": "512GB"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 9464
+        "minPrice": 9468
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 9464,
+        "price": 9468,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16766",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27390,7 +27410,7 @@
     "image": "https://inventus.com.tr/images/products/v3/17683_01.jpg",
     "shortDesc": "KIOXIA LSF10Z001TG8 Exceria Basic 1TB M.2 7200/6600MB/s NVMe Gen4 m.2 SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 10643,
+    "marketAvgPrice": 10648,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -27398,18 +27418,22 @@
       {
         "date": "22 Ara",
         "minPrice": 10643
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 10648
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 10643,
+        "price": 10648,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17683",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27422,7 +27446,7 @@
     "image": "https://inventus.com.tr/images/products/v3/18038_01.jpg",
     "shortDesc": "SAMSUNG MZ-V9V1T0BW 1TB 990 PCIe 4.0 7150-6450MB/s SSD NVMe M.2 SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 12531,
+    "marketAvgPrice": 12537,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -27430,18 +27454,22 @@
       {
         "date": "22 Ara",
         "minPrice": 12531
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 12537
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 12531,
+        "price": 12537,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18038",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27454,7 +27482,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16683_01.jpg",
     "shortDesc": "KIOXIA Exceria PLUS G4 1TB LVD10Z001TG8 10000-7900MB/s NVMe Gen5 M.2 SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 12661,
+    "marketAvgPrice": 12667,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -27462,18 +27490,22 @@
       {
         "date": "22 Ara",
         "minPrice": 12661
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 12667
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 12661,
+        "price": 12667,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16683",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27485,7 +27517,7 @@
     "category": "ssd",
     "shortDesc": "SAMSUNG MZ-V9S1T0BW 1TB 990 EVO Plus PCIe 4.0 7150-6300MB/s SSD NVMe M.2 SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 14243,
+    "marketAvgPrice": 14250,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -27493,18 +27525,22 @@
       {
         "date": "22 Ara",
         "minPrice": 14243
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 14250
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 14243,
+        "price": 14250,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16205",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16205_01.jpg"
@@ -27517,7 +27553,7 @@
     "category": "ssd",
     "shortDesc": "KINGSTON SKC3000S/1024G 1TB KC3000 NVMe 7000-6000MB/s SSD SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 14431,
+    "marketAvgPrice": 14438,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -27525,18 +27561,22 @@
       {
         "date": "22 Ara",
         "minPrice": 14431
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 14438
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 14431,
+        "price": 14438,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16765",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16765_01.jpg"
@@ -27549,7 +27589,7 @@
     "category": "ssd",
     "shortDesc": "SAMSUNG MZ-VAP1T0BW 1TB 9100 PRO PCIe 5.0 14700-13300MB/s SSD NVMe M.2 SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 16729,
+    "marketAvgPrice": 16737,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -27557,18 +27597,22 @@
       {
         "date": "22 Ara",
         "minPrice": 16729
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 16737
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 16729,
+        "price": 16737,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16301",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16301_01.jpg"
@@ -27582,35 +27626,35 @@
     "image": "https://inventus.com.tr/images/products/v3/17565_01.jpg",
     "shortDesc": "THERMALTAKE PS-TRS-0650NNSAWE-T TR2 ST 650W 80+ APFC 12cm Fanlı Güç kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3575,
+    "marketAvgPrice": 3577,
     "specs": {
       "Güç": "650W"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3501
+        "minPrice": 3503
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3501,
+        "price": 3503,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17565",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 3649,
+        "price": 3651,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17566",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27623,26 +27667,26 @@
     "image": "https://inventus.com.tr/images/products/v3/14457_01.jpg",
     "shortDesc": "COOLER MASTER MPW-7001-ACBW 700W 80+ EU kutusuz Güç kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3711,
+    "marketAvgPrice": 3713,
     "specs": {
       "Güç": "700W"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3711
+        "minPrice": 3713
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3711,
+        "price": 3713,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14457",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27654,44 +27698,44 @@
     "category": "psu",
     "shortDesc": "THERMALTAKE PS-SPD-0650NNSABE-T Smart Serisi BX1 650W 80+ Bronze Güç kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4591,
+    "marketAvgPrice": 4593,
     "specs": {
       "Güç": "650W"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4337
+        "minPrice": 4339
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4337,
+        "price": 4339,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17551",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 4794,
+        "price": 4797,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17552",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 4642,
+        "price": 4644,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17550",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17551_01.jpg"
@@ -27704,26 +27748,26 @@
     "category": "psu",
     "shortDesc": "FSP Hydro K PRO 750W ATX 3.1 750W 80+ Bronze PCI-E 5.1 kutusuz Güç kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5072,
+    "marketAvgPrice": 5074,
     "specs": {
       "Güç": "750W"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5072
+        "minPrice": 5074
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5072,
+        "price": 5074,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16886",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16886_01.jpg"
@@ -27736,7 +27780,7 @@
     "category": "psu",
     "shortDesc": "FSP Hydro K PRO ATX3.0(PCIe5.0) 850W 80+ Bronze, 120mm Fan, Gen 5 kutusuz Güç kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5259,
+    "marketAvgPrice": 5261,
     "specs": {
       "Güç": "850W"
     },
@@ -27744,18 +27788,22 @@
       {
         "date": "22 Ara",
         "minPrice": 5259
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 5261
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5259,
+        "price": 5261,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15051",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15051_01.jpg"
@@ -27769,7 +27817,7 @@
     "image": "https://inventus.com.tr/images/products/v3/18348_01.jpg",
     "shortDesc": "VENTO VS119S Micro ATX Tower Güç Kaynaksız Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2189,
+    "marketAvgPrice": 2190,
     "specs": {
       "Marka": "VENTO",
       "Durum": "Stokta (Canlı)"
@@ -27777,19 +27825,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2189
+        "minPrice": 2190
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2189,
+        "price": 2190,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18348",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27802,7 +27850,7 @@
     "image": "https://inventus.com.tr/images/products/v3/10916_01.jpg",
     "shortDesc": "PHANTEKS P300A MESH TEMPERED GLASS ECLIPSE P300A (PH-EC300ATG_BK) Mid-Tower Pencereli Güç Kaynaksız Siyah Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3309,
+    "marketAvgPrice": 3306,
     "specs": {
       "Marka": "PHANTEKS",
       "Durum": "Stokta (Canlı)"
@@ -27810,19 +27858,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3309
+        "minPrice": 3306
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3309,
+        "price": 3306,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10916",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27835,7 +27883,7 @@
     "image": "https://inventus.com.tr/images/products/v3/13094_01.jpg",
     "shortDesc": "PHANTEKS PH-EC200AC_BK01 Eclipse P200 Air iTX Performance Edition 2x120mm Fan dahil Siyah mini Tower Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3781,
+    "marketAvgPrice": 3778,
     "specs": {
       "Marka": "PHANTEKS",
       "Durum": "Stokta (Canlı)"
@@ -27843,19 +27891,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3781
+        "minPrice": 3778
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3781,
+        "price": 3778,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13094",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27868,7 +27916,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16777_01.jpg",
     "shortDesc": "VENTO VG4202FLA ARGB Temperli Cam Tasarımlı, 4x120mm ARGB Fan, Mid-Tower Güç kaynaksız Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4056,
+    "marketAvgPrice": 4058,
     "specs": {
       "Marka": "VENTO",
       "Durum": "Stokta (Canlı)"
@@ -27876,19 +27924,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4056
+        "minPrice": 4058
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4056,
+        "price": 4058,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16777",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27901,7 +27949,7 @@
     "image": "https://inventus.com.tr/images/products/v3/14330_01.jpg",
     "shortDesc": "VENTO Neptune VG07F ARGB TEMPERED GLASS Adreslenebilir RGB 4ad120mm Mid-Tower Pencereli Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2103,
+    "marketAvgPrice": 2104,
     "specs": {
       "Marka": "VENTO",
       "Durum": "Stokta (Canlı)"
@@ -27909,19 +27957,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2103
+        "minPrice": 2104
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2103,
+        "price": 2104,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14330",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27934,7 +27982,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16064_01.jpg",
     "shortDesc": "MSI MAG FORGE 120A Airflow Temperli Cam, 6x120mm RGB Fan, Gaming, ATX Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4291,
+    "marketAvgPrice": 4293,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -27942,19 +27990,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4291
+        "minPrice": 4293
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4291,
+        "price": 4293,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16064",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -27966,7 +28014,7 @@
     "category": "case",
     "shortDesc": "PHANTEKS ECLIPSE G300A Black Single Fan PH-EC300GA_DBK01, DRGB, Temperli Yan Cam, Tek Fan, Siyah, Mid Tower Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4665,
+    "marketAvgPrice": 4661,
     "specs": {
       "Marka": "PHANTEKS",
       "Durum": "Stokta (Canlı)"
@@ -27974,19 +28022,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4665
+        "minPrice": 4661
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4665,
+        "price": 4661,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14253",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14253_01.jpg"
@@ -27999,7 +28047,7 @@
     "category": "case",
     "shortDesc": "LIAN LI Vector V100RMIX Mini Siyah M-ATX 4x120mm ARGB fan, Type-C, Mini-Tower Kasa (G99.V100RMIX.00) Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4678,
+    "marketAvgPrice": 4680,
     "specs": {
       "Marka": "Lian Li",
       "Durum": "Stokta (Canlı)"
@@ -28007,19 +28055,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 4678
+        "minPrice": 4680
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 4678,
+        "price": 4680,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18054",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/18054_01.jpg"
@@ -28032,7 +28080,7 @@
     "category": "case",
     "shortDesc": "BITFENIX Enso Mesh 4ARGB BLACK Siyah BFC-ESM-150-KKWGK-4A, 4x120mm ARGB Fan, Temperli Yan Cam, 272mm E-ATX desteği, MidTower Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2384,
+    "marketAvgPrice": 2386,
     "specs": {
       "Marka": "BitFenix",
       "Durum": "Stokta (Canlı)"
@@ -28040,19 +28088,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2384
+        "minPrice": 2386
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2384,
+        "price": 2386,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14356",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14356_01.jpg"
@@ -28085,7 +28133,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17393",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28098,26 +28146,26 @@
     "image": "https://inventus.com.tr/images/products/v3/16495_01.jpg",
     "shortDesc": "DARKFLASH Shadow Pro Fantasy RGB 100mm 1700,115x,1200,AM4,AM5,TDP 90W İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1246,
+    "marketAvgPrice": 1247,
     "specs": {
       "Soket": "AM4"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1246
+        "minPrice": 1247
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1246,
+        "price": 1247,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16495",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28130,26 +28178,26 @@
     "image": "https://inventus.com.tr/images/products/v3/18034_01.jpg",
     "shortDesc": "MSI MAG COREFROZR AA13 120MM ARGB fan, LGA1851/1700/1200, AM5, AM4 İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1462,
+    "marketAvgPrice": 1463,
     "specs": {
       "Soket": "LGA1851"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1462
+        "minPrice": 1463
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1462,
+        "price": 1463,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18034",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28182,7 +28230,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10948",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28195,7 +28243,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16770_01.jpg",
     "shortDesc": "COOLER MASTER Hyper 212 Pro RR-212S-25PZ-R1 ARGB LED İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2227,
+    "marketAvgPrice": 2228,
     "specs": {
       "Marka": "Cooler Master",
       "Durum": "Stokta (Canlı)"
@@ -28203,19 +28251,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2227
+        "minPrice": 2228
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2227,
+        "price": 2228,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16770",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28227,35 +28275,35 @@
     "category": "cooling",
     "shortDesc": "COOLER MASTER Hyper 212 Spectrum V3 ARGB RR-S4NA-17PA-R2, Rainbow Led 120mm, LGA1851-AM5 İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2476,
+    "marketAvgPrice": 2478,
     "specs": {
       "Soket": "LGA1851"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2425
+        "minPrice": 2426
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2527,
+        "price": 2529,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17986",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 2425,
+        "price": 2426,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18139",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17986_01.jpg"
@@ -28268,7 +28316,7 @@
     "category": "cooling",
     "shortDesc": "COOLER MASTER Hyper 212 Halo Black RR-S4KK-20PA-R1 Intel1700/AMD AM5 Uyumlu İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2898,
+    "marketAvgPrice": 2900,
     "specs": {
       "Soket": "AM5"
     },
@@ -28276,18 +28324,22 @@
       {
         "date": "22 Ara",
         "minPrice": 2898
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 2900
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2898,
+        "price": 2900,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15873",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15873_01.jpg"
@@ -28300,7 +28352,7 @@
     "category": "cooling",
     "shortDesc": "COOLER MASTER Hyper 212 Halo White RR-S4WW-20PA-R1 Intel1700/AMD AM5 Uyumlu Beyaz İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3402,
+    "marketAvgPrice": 3404,
     "specs": {
       "Soket": "AM5"
     },
@@ -28308,18 +28360,22 @@
       {
         "date": "22 Ara",
         "minPrice": 3402
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 3404
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3402,
+        "price": 3404,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15878",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15878_01.jpg"
@@ -28332,7 +28388,7 @@
     "category": "cooling",
     "shortDesc": "MSI MAG CORELIQUID E240 ARGB WHITE 75.04CFM, 240mm, 3000RPM, 20dBA, AM5, LGA1700, LGA115x Beyaz Sıvı İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3506,
+    "marketAvgPrice": 3508,
     "specs": {
       "Soket": "AM5"
     },
@@ -28340,18 +28396,22 @@
       {
         "date": "22 Ara",
         "minPrice": 3506
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 3508
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3506,
+        "price": 3508,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16499",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16499_01.jpg"
@@ -28364,7 +28424,7 @@
     "category": "cooling",
     "shortDesc": "COOLER MASTER MASTERLIQUID ML120L V2 MLW-D12M-A18PC-R2 SICKLEFLOW RGB LED İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3587,
+    "marketAvgPrice": 3589,
     "specs": {
       "Marka": "Cooler Master",
       "Durum": "Stokta (Canlı)"
@@ -28373,18 +28433,22 @@
       {
         "date": "22 Ara",
         "minPrice": 3587
+      },
+      {
+        "date": "24 Ara",
+        "minPrice": 3589
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3587,
+        "price": 3589,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16769",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16769_01.jpg"
@@ -28398,26 +28462,26 @@
     "image": "https://inventus.com.tr/images/products/v3/16547_01.jpg",
     "shortDesc": "PHILIPS 24E1N1100A/01/00 23,8 IPS MM 1ms 1920x1080, Siyah, 120Hz, HDMI, VGA, Hoparlör, Vesa LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5386,
+    "marketAvgPrice": 5389,
     "specs": {
       "Yenileme Hızı": "120 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5386
+        "minPrice": 5389
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5386,
+        "price": 5389,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16547",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28430,26 +28494,26 @@
     "image": "https://inventus.com.tr/images/products/v3/17269_01.jpg",
     "shortDesc": "BENQ GW2491 23.8 FHD IPS, 5ms 100Hz HDMI DP Eye Care LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5826,
+    "marketAvgPrice": 5829,
     "specs": {
       "Yenileme Hızı": "100 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5826
+        "minPrice": 5829
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5826,
+        "price": 5829,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17269",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28462,26 +28526,26 @@
     "image": "https://inventus.com.tr/images/products/v3/17305_01.jpg",
     "shortDesc": "MSI PRO MP2412W 1920x1080 (FHD) 16:9 FLAT VA 100HZ 1MS ADAPTIVE-SYNC BEYAZ LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5826,
+    "marketAvgPrice": 5829,
     "specs": {
       "Yenileme Hızı": "100 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5826
+        "minPrice": 5829
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5826,
+        "price": 5829,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17305",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28494,26 +28558,26 @@
     "image": "https://inventus.com.tr/images/products/v3/17304_01.jpg",
     "shortDesc": "MSI PRO MP243X 1920x1080 (FHD) 16:9 FLAT IPS 100HZ 1MS FREESYNC LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5826,
+    "marketAvgPrice": 5829,
     "specs": {
       "Yenileme Hızı": "100 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5826
+        "minPrice": 5829
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5826,
+        "price": 5829,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17304",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28526,35 +28590,35 @@
     "image": "https://inventus.com.tr/images/products/v3/17280_01.jpg",
     "shortDesc": "PHILIPS 27E2N1100L LED Monitör Siyah 1ms 1920x1080, VGA, HDMI, 100Hz, Vesa LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6510,
+    "marketAvgPrice": 6514,
     "specs": {
       "Yenileme Hızı": "100 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 5895
+        "minPrice": 5898
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5895,
+        "price": 5898,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17280",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 7125,
+        "price": 7129,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17282",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28567,26 +28631,26 @@
     "image": "https://inventus.com.tr/images/products/v3/17265_01.jpg",
     "shortDesc": "DELL E2425HM 24 FHD, 5ms, 100Hz, DP, HDMI, VGA, Siyah LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6897,
+    "marketAvgPrice": 6900,
     "specs": {
       "Yenileme Hızı": "100 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 6897
+        "minPrice": 6900
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 6897,
+        "price": 6900,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17265",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28598,26 +28662,26 @@
     "category": "monitor",
     "shortDesc": "DELL SE2725H 27 LED 5ms 1920x1080, Siyah, 75Hz, HDMI, VGA LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7113,
+    "marketAvgPrice": 7117,
     "specs": {
       "Yenileme Hızı": "75 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 7113
+        "minPrice": 7117
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7113,
+        "price": 7117,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16632",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16632_01.jpg"
@@ -28630,26 +28694,26 @@
     "category": "monitor",
     "shortDesc": "PHILIPS 27E1N1200A/00 27 IPS, 1ms, 1920x1080, 120Hz, HDMI, VGA,DP, Hoparlör, Vesa LCD ekran için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7261,
+    "marketAvgPrice": 7264,
     "specs": {
       "Yenileme Hızı": "120 Hz"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 7261
+        "minPrice": 7264
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7261,
+        "price": 7264,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17099",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17099_01.jpg"
@@ -28663,7 +28727,7 @@
     "image": "https://inventus.com.tr/images/products/v3/17745_01.jpg",
     "shortDesc": "T-DAGGER T-TGK106 Tanker T-TGK106 104 tuşlu membran TÜRKÇE Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1299,
+    "marketAvgPrice": 1300,
     "specs": {
       "Marka": "T-DAGGER",
       "Durum": "Stokta (Canlı)"
@@ -28671,19 +28735,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1299
+        "minPrice": 1300
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1299,
+        "price": 1300,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17745",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28696,7 +28760,7 @@
     "image": "https://inventus.com.tr/images/products/v3/13553_01.jpg",
     "shortDesc": "LOGITECH K400 Plus 920-007149 Siyah Touchpad Dokunmatik Yüzeyli Kablosuz Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1979,
+    "marketAvgPrice": 1980,
     "specs": {
       "Marka": "HP",
       "Durum": "Stokta (Canlı)"
@@ -28704,19 +28768,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1979
+        "minPrice": 1980
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1979,
+        "price": 1980,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13553",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28729,7 +28793,7 @@
     "image": "https://inventus.com.tr/images/products/v3/15047_01.jpg",
     "shortDesc": "RAZER ORNATA V3 X RZ03-04471200-R3L1 RGB, Düşük Profil, Türkçe Oyuncu Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2041,
+    "marketAvgPrice": 2042,
     "specs": {
       "Marka": "Razer",
       "Durum": "Stokta (Canlı)"
@@ -28737,19 +28801,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2041
+        "minPrice": 2042
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2041,
+        "price": 2042,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15047",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28762,7 +28826,7 @@
     "image": "https://inventus.com.tr/images/products/v3/12561_01.jpg",
     "shortDesc": "REDRAGON K568R DARK AVENGER RED Rainbow 7 Renk Arka Işıklı Mekanik Gaming RED Switch Türkçe Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2350,
+    "marketAvgPrice": 2352,
     "specs": {
       "Marka": "Redragon",
       "Durum": "Stokta (Canlı)"
@@ -28770,19 +28834,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2350
+        "minPrice": 2352
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2350,
+        "price": 2352,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12561",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28794,7 +28858,7 @@
     "category": "keyboard",
     "shortDesc": "REDRAGON K568 RGB DARK AVENGER Mekanik Gaming Blue Switch Türkçe Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2969,
+    "marketAvgPrice": 2970,
     "specs": {
       "Marka": "Redragon",
       "Durum": "Stokta (Canlı)"
@@ -28802,28 +28866,28 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2969
+        "minPrice": 2970
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2969,
+        "price": 2970,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10896",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       },
       {
         "store": "İnventus",
-        "price": 2969,
+        "price": 2970,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12560",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/10896_01.jpg"
@@ -28836,7 +28900,7 @@
     "category": "keyboard",
     "shortDesc": "KEYCHRON C1 Pro 8k Qmk Kablolu Özel Mekanik Klavye Süper Kırmızı Switch (C1PX-M1-TR) Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3431,
+    "marketAvgPrice": 3433,
     "specs": {
       "Marka": "KEYCHRON",
       "Durum": "Stokta (Canlı)"
@@ -28844,19 +28908,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3431
+        "minPrice": 3433
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3431,
+        "price": 3433,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17697",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17697_01.jpg"
@@ -28869,7 +28933,7 @@
     "category": "keyboard",
     "shortDesc": "REDRAGON K582R SURARA Mechanical Gaming Türkçe Rainbow Aydınlatmalı Red Switch Mekanik Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3458,
+    "marketAvgPrice": 3459,
     "specs": {
       "Marka": "Redragon",
       "Durum": "Stokta (Canlı)"
@@ -28877,19 +28941,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 3458
+        "minPrice": 3459
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3458,
+        "price": 3459,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12558",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/12558_01.jpg"
@@ -28923,7 +28987,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10899",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28955,7 +29019,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17748",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -28968,7 +29032,7 @@
     "image": "https://inventus.com.tr/images/products/v3/4701_01.jpg",
     "shortDesc": "LOGITECH M185 Mavi 910-002236 Kablosuz Nano Fare için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 698,
+    "marketAvgPrice": 699,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -28976,19 +29040,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 698
+        "minPrice": 699
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 698,
+        "price": 699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=4701",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29001,7 +29065,7 @@
     "image": "https://inventus.com.tr/images/products/v3/13552_01.jpg",
     "shortDesc": "LOGITECH M191 910-005922 Kablosuz Mid Grey Gri Fare için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 748,
+    "marketAvgPrice": 749,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -29009,19 +29073,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 748
+        "minPrice": 749
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 748,
+        "price": 749,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13552",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29034,26 +29098,26 @@
     "image": "https://inventus.com.tr/images/products/v3/17747_01.jpg",
     "shortDesc": "T-DAGGER T-TGM202RGB Sergeant T-TGM202RGB Kablolu Gaming Mouse, 10.000 DPI Fare için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 773,
+    "marketAvgPrice": 774,
     "specs": {
       "Sensör": "10.000 DPI"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 773
+        "minPrice": 774
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 773,
+        "price": 774,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17747",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29085,7 +29149,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13547",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/13547_01.jpg"
@@ -29098,7 +29162,7 @@
     "category": "mouse",
     "shortDesc": "PHILIPS EVNIA SPK9418B/38 SPK9418B Pixart PAW3311 sensör,52 gram, Siyah, Şarjlı Optik Kablosuz Oyuncu Fare için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1113,
+    "marketAvgPrice": 1114,
     "specs": {
       "Marka": "PHILIPS",
       "Durum": "Stokta (Canlı)"
@@ -29106,19 +29170,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1113
+        "minPrice": 1114
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1113,
+        "price": 1114,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17788",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17788_01.jpg"
@@ -29131,7 +29195,7 @@
     "category": "mouse",
     "shortDesc": "PHILIPS EVNIA SPK9418W/38 SPK9418B Pixart PAW3311 sensör,52 gram, Beyaz, Şarjlı Optik Kablosuz Oyuncu Fare için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1113,
+    "marketAvgPrice": 1114,
     "specs": {
       "Marka": "PHILIPS",
       "Durum": "Stokta (Canlı)"
@@ -29139,19 +29203,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1113
+        "minPrice": 1114
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1113,
+        "price": 1114,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17789",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/17789_01.jpg"
@@ -29164,26 +29228,26 @@
     "category": "mouse",
     "shortDesc": "REDRAGON M612-R PREDATOR Gaming RGB 8000 DPI Fare için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1113,
+    "marketAvgPrice": 1114,
     "specs": {
       "Sensör": "8000 DPI"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1113
+        "minPrice": 1114
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1113,
+        "price": 1114,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12131",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/12131_01.jpg"
@@ -29197,7 +29261,7 @@
     "image": "https://inventus.com.tr/images/products/v3/7753_01.jpg",
     "shortDesc": "LOGITECH H111 Stereo 981-000593 3.5mm jak, Mikrofon, Siyah, Çoklu Cihaz Özellikli Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 974,
+    "marketAvgPrice": 975,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -29205,19 +29269,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 974
+        "minPrice": 975
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 974,
+        "price": 975,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7753",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29250,7 +29314,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7118",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29263,7 +29327,7 @@
     "image": "https://inventus.com.tr/images/products/v3/11713_01.jpg",
     "shortDesc": "RAMPAGE SN-RW9 CARISMA Siyah 7.1 Usb Surround Metalic Gaming Kulaklık+Mic Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1546,
+    "marketAvgPrice": 1547,
     "specs": {
       "Marka": "Rampage",
       "Durum": "Stokta (Canlı)"
@@ -29271,19 +29335,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1546
+        "minPrice": 1547
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1546,
+        "price": 1547,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11713",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29296,7 +29360,7 @@
     "image": "https://inventus.com.tr/images/products/v3/12125_01.jpg",
     "shortDesc": "REDRAGON H270 MENTO Gaming RGB Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 773,
+    "marketAvgPrice": 774,
     "specs": {
       "Marka": "Redragon",
       "Durum": "Stokta (Canlı)"
@@ -29304,19 +29368,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 773
+        "minPrice": 774
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 773,
+        "price": 774,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12125",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29349,7 +29413,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15036",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29362,7 +29426,7 @@
     "image": "https://inventus.com.tr/images/products/v3/10900_01.jpg",
     "shortDesc": "REDRAGON LAMIA2 H320RGB-1 7.1 mikrofonlu Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2551,
+    "marketAvgPrice": 2552,
     "specs": {
       "Marka": "Redragon",
       "Durum": "Stokta (Canlı)"
@@ -29370,19 +29434,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2551
+        "minPrice": 2552
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2551,
+        "price": 2552,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=10900",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29394,7 +29458,7 @@
     "category": "headset",
     "shortDesc": "GRAVASTAR GS-P5-WHT-V2 Sirius P5 Mecha V2 Beyaz True Wireless Bluetooth Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2783,
+    "marketAvgPrice": 2785,
     "specs": {
       "Marka": "GRAVASTAR",
       "Durum": "Stokta (Canlı)"
@@ -29402,19 +29466,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2783
+        "minPrice": 2785
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2783,
+        "price": 2785,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16118",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16118_01.jpg"
@@ -29427,7 +29491,7 @@
     "category": "headset",
     "shortDesc": "LOGITECH H540 USB 981-000480 USB, Mikrofon, Siyah Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2971,
+    "marketAvgPrice": 2973,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -29435,19 +29499,19 @@
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 2971
+        "minPrice": 2973
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2971,
+        "price": 2973,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=7005",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/7005_01.jpg"
@@ -29480,7 +29544,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15191",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/15191_01.jpg"
@@ -29513,7 +29577,7 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16121",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16121_01.jpg"
@@ -29545,7 +29609,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/inno3d-rtx5070-twin-x2-white-oc-12gb-gddr7-192bit-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Ekran-Karti/Inno3D/VGA16XNVDINN5075/VGA16XNVDINN5075-RTX5070-1.webp"
@@ -29570,6 +29634,10 @@
       },
       {
         "date": "23 Ara",
+        "minPrice": 3605
+      },
+      {
+        "date": "24 Ara",
         "minPrice": 3349
       }
     ],
@@ -29582,7 +29650,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-a520m-k-amd-am4-ddr4-micro-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/ASUS/ANAAMDAM4ASU0189/ANAAMDAM4ASU0189-1.jpg"
@@ -29616,7 +29684,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/biostar-b760mx2-e-ddr4-4400mhz-1700p-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/BIOSTAR/ANAINT1700BI0051/webp/ANAINT1700BI0051-1.webp"
@@ -29649,7 +29717,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-b650m-r-am5-ddr5-micro-atx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/ASUS/ANAAMDAM5ASU0116/webp/ANAAMDAM5ASU0116-11.webp"
@@ -29683,7 +29751,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/biostar-b850mt2-e-dj-ddr5-8000mhz-am5-matx-anakart/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Anakart/BIOSTAR/ANAAMDAM5BIO5023/webp/ANAAMDAM5BIO5023-1.webp"
@@ -29715,7 +29783,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/monitor/koorui-e1512a-156-60hz-full-hd-ips-type-c-mini-hdmi-tasinabilir-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/Koorui/MONLCD16KOOE1512/KOORUI E1512A-1.webp"
@@ -29747,7 +29815,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/monitor/npc-238-mf2408-a-120hz-5ms-ips-fhd-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/NPC/MONLCD24NPCMF248/webp/MONLCD24NPCMF248-1.webp"
@@ -29779,7 +29847,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/monitor/npc-236-md240k-v181-170hz-1ms-va-curved-fhd-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/NPC/MONLCD24NPCMD241/webp/MONLCD24NPCMD241-1-170hz.webp"
@@ -29811,7 +29879,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/cevre-birimleri/npc-mz2456-b-238-ips-180hz-1ms-qhd-gaming-monitor/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Monitor/NPC/MONLCD24NPCMZ245/webp/MONLCD24NPCMZ245-1.webp"
@@ -29835,6 +29903,10 @@
       },
       {
         "date": "23 Ara",
+        "minPrice": 232999
+      },
+      {
+        "date": "24 Ara",
         "minPrice": 229999
       }
     ],
@@ -29847,7 +29919,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/laptop/game-garaj-slayer-r9t3d-5080-amd-ryzen-9-9955hx3d/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Laptop/Gamegaraj/NTBGRJUN558Y0174/NTBGRJUN558Y0174-bag-1.webp"
@@ -29871,6 +29943,10 @@
       },
       {
         "date": "23 Ara",
+        "minPrice": 72677
+      },
+      {
+        "date": "24 Ara",
         "minPrice": 64699
       }
     ],
@@ -29883,7 +29959,7 @@
         "verified": true,
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-rtx5070-o12g-oc-12gb-gddr7-192bit-ekran-karti/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://gamegaraj.mncdn.com/mnresize/1200/630/Products/Bilgisayar-Parcalari/Ekran-Karti/Asus/VGA16XNVDASU5074/webp/VGA16XNVDASU5074-11.webp"
@@ -29918,7 +29994,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1025982/kingston-beast-black-16gb-3200mhz-cl16-intel-xmp-2-0-ddr4-ram-kf432c16bb1-16tr/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29951,7 +30027,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/636721/asus-prime-lc-360-argb-360mm-intel-amd-uyumlu-beyaz-islemci-sivi-sogutucu/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29983,7 +30059,7 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/1024877/samsung-9100-pro-4tb-pcie-nvme-5-0-okuma-14800mb-yazma-13400mb-ps5-uyumlu-m-2-ssd-mz-vap4t0bw/",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -29996,7 +30072,7 @@
     "image": "https://inventus.com.tr/images/products/v3/17492_01.jpg",
     "shortDesc": "MAXSUN MS-GT730-4H-4GD3 GT730, PCI-E 2.0, 4GB/128bit DDR3 Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5034,
+    "marketAvgPrice": 5037,
     "specs": {
       "Marka": "MAXSUN",
       "Durum": "Stokta (Canlı)"
@@ -30004,19 +30080,19 @@
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 5034
+        "minPrice": 5037
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 5034,
+        "price": 5037,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17492",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30029,7 +30105,7 @@
     "image": "https://inventus.com.tr/images/products/v3/17488_01.jpg",
     "shortDesc": "MAXSUN MS-CHL-A520M-K Challenger A520M-K DDR4 3200MHz M.2 HDMI mAtx AMD Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3547,
+    "marketAvgPrice": 3549,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz"
@@ -30037,19 +30113,19 @@
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 3547
+        "minPrice": 3549
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 3547,
+        "price": 3549,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=17488",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30062,26 +30138,26 @@
     "image": "https://inventus.com.tr/images/products/v3/9891_01.jpg",
     "shortDesc": "ADATA ASU650SS-480GT-R SU650 480GB 520-450 MB/s SATA3 2,5 inç SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6673,
+    "marketAvgPrice": 6677,
     "specs": {
       "Kapasite": "480GB"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 6673
+        "minPrice": 6677
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 6673,
+        "price": 6677,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=9891",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30094,26 +30170,26 @@
     "image": "https://inventus.com.tr/images/products/v3/13502_01.jpg",
     "shortDesc": "ADATA ALEG-710-512GCS Legend 710 512GB 2400-1600 MB/s PCIe Gen3x4 M.2 NVMe SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7364,
+    "marketAvgPrice": 7367,
     "specs": {
       "Kapasite": "512GB"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 7364
+        "minPrice": 7367
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7364,
+        "price": 7367,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13502",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30126,26 +30202,26 @@
     "image": "https://inventus.com.tr/images/products/v3/18159_01.jpg",
     "shortDesc": "ADATA ALEG-800-500GCS Legend 800 500GB 3500-2200 MB/s PCIe Gen4x4 M.2 NVMe SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7440,
+    "marketAvgPrice": 7444,
     "specs": {
       "Kapasite": "500GB"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 7440
+        "minPrice": 7444
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7440,
+        "price": 7444,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18159",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30158,26 +30234,26 @@
     "image": "https://inventus.com.tr/images/products/v3/18318_01.jpg",
     "shortDesc": "KIOXIA BK-LTC10Z960GG8 Exceria 960GB 555-540 MB/s SATA 6Gb/s 2.5 inç SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7594,
+    "marketAvgPrice": 7597,
     "specs": {
       "Kapasite": "960GB"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 7594
+        "minPrice": 7597
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7594,
+        "price": 7597,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18318",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30189,26 +30265,26 @@
     "category": "ssd",
     "shortDesc": "ADATA SLEG-860-500GCS Legend 860 500GB 5000-3000 MB/s PCIe Gen4x4 M.2 NVMe SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7748,
+    "marketAvgPrice": 7751,
     "specs": {
       "Kapasite": "500GB"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 7748
+        "minPrice": 7751
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7748,
+        "price": 7751,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18196",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/18196_01.jpg"
@@ -30221,26 +30297,26 @@
     "category": "ssd",
     "shortDesc": "XPG AGAMMIXS60-512G-CS Gammix S60 512GB 4700-1700 MB/s PCIe Gen4x4 M.2 NVMe Soğutuculu SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7748,
+    "marketAvgPrice": 7751,
     "specs": {
       "Kapasite": "512GB"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 7748
+        "minPrice": 7751
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 7748,
+        "price": 7751,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18214",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/18214_01.jpg"
@@ -30254,26 +30330,26 @@
     "image": "https://inventus.com.tr/images/products/v3/18142_01.jpg",
     "shortDesc": "THERMALTAKE CL-P143-AL12SW-A UX400 Beyaz 120Mm ARGB Fanlı, LGA1851/AM5 Uyumlu İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1820,
+    "marketAvgPrice": 1821,
     "specs": {
       "Soket": "LGA1851"
     },
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 1820
+        "minPrice": 1821
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 1820,
+        "price": 1821,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18142",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ]
   },
@@ -30285,7 +30361,7 @@
     "category": "cooling",
     "shortDesc": "THERMALTAKE CL-P004-AL08BL-A MeOrb II 80mm Fanlı, Ultra Slim, İntel / AMD Uyumlu İşlemci soğutucusu için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2339,
+    "marketAvgPrice": 2340,
     "specs": {
       "Marka": "AMD",
       "Durum": "Stokta (Canlı)"
@@ -30293,21 +30369,154 @@
     "priceHistory": [
       {
         "date": "23 Ara",
-        "minPrice": 2339
+        "minPrice": 2340
       }
     ],
     "offers": [
       {
         "store": "İnventus",
-        "price": 2339,
+        "price": 2340,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18203",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-23T18:35:59+03:00"
+        "updatedAt": "2026-12-24T00:27:14+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/18203_01.jpg"
+  },
+  {
+    "id": "ram-kingston-beast-black-8gb-3200mhz",
+    "slug": "kingston-beast-black-8gb-3200mhz-cl16-intel-xmp-2-0-ddr4-ram-kf432c16bb-",
+    "name": "Kingston Beast Black 8GB 3200MHz CL16 Intel XMP 2.0 DDR4 Ram (KF432C16BB/8TR)",
+    "brand": "Intel",
+    "category": "ram",
+    "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/05/kingston-beast-black-8gb-3200mhz-cl16-intel-xmp-2-0-ddr4-ram-kf432c16bb-8tr-1-300x300.webp",
+    "shortDesc": "Kingston Beast Black 8GB 3200MHz CL16 Intel XMP 2.0 DDR4 Ram (KF432C16BB/8TR) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4499,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Frekans": "3200 MHz",
+      "Kapasite": "8GB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 4499
+      }
+    ],
+    "offers": [
+      {
+        "store": "Gaming.Gen.TR",
+        "price": 4499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.gaming.gen.tr/urun/471473/kingston-beast-black-8gb-3200mhz-cl16-intel-xmp-2-0-ddr4-ram-kf432c16bb-8tr/",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T00:27:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-xpg-ax4u32008g16a-sbkd35-spectri",
+    "slug": "xpg-ax4u32008g16a-sbkd35-spectrix-d35-siyah-ddr4-3200-cl16-8gb-16-20-20-",
+    "name": "XPG AX4U32008G16A-SBKD35 Spectrix D35 Siyah DDR4-3200 CL16 8GB 16-20-20 1.35V Bellek",
+    "brand": "XPG",
+    "category": "ram",
+    "image": "https://inventus.com.tr/images/products/v3/18129_01.jpg",
+    "shortDesc": "XPG AX4U32008G16A-SBKD35 Spectrix D35 Siyah DDR4-3200 CL16 8GB 16-20-20 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5199,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Kapasite": "8GB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5199
+      }
+    ],
+    "offers": [
+      {
+        "store": "İnventus",
+        "price": 5199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18129",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T00:27:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-xpg-ax4u32008g16a-swhd35-spectri",
+    "slug": "xpg-ax4u32008g16a-swhd35-spectrix-d35-beyaz-ddr4-3200-cl16-8gb-16-20-20-",
+    "name": "XPG AX4U32008G16A-SWHD35 Spectrix D35 Beyaz DDR4-3200 CL16 8GB 16-20-20 1.35V Bellek",
+    "brand": "XPG",
+    "category": "ram",
+    "image": "https://inventus.com.tr/images/products/v3/18207_01.jpg",
+    "shortDesc": "XPG AX4U32008G16A-SWHD35 Spectrix D35 Beyaz DDR4-3200 CL16 8GB 16-20-20 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5199,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Kapasite": "8GB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5199
+      }
+    ],
+    "offers": [
+      {
+        "store": "İnventus",
+        "price": 5199,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18207",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T00:27:14+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ram-gskill-f4-3600c18s-16gvk-ripjaws",
+    "slug": "gskill-f4-3600c18s-16gvk-ripjaws-v-siyah-ddr4-3600-cl18-16gb-18-22-22-42",
+    "name": "GSKILL F4-3600C18S-16GVK Ripjaws V Siyah DDR4-3600 CL18 16GB 18-22-22-42 1.35V Bellek",
+    "brand": "GSKILL",
+    "category": "ram",
+    "shortDesc": "GSKILL F4-3600C18S-16GVK Ripjaws V Siyah DDR4-3600 CL18 16GB 18-22-22-42 1.35V Bellek için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 9581,
+    "specs": {
+      "Bellek Tipi": "DDR4",
+      "Kapasite": "16GB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 9581
+      }
+    ],
+    "offers": [
+      {
+        "store": "İnventus",
+        "price": 9581,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=18116",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T00:27:14+03:00"
+      }
+    ],
+    "image": "https://inventus.com.tr/images/products/v3/18116_01.jpg"
   }
 ]

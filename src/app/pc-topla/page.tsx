@@ -35,8 +35,28 @@ function pickClosest(candidates: Product[], targetPrice: number): Product | unde
   return sorted[0];
 }
 
-function buildSystemForBudget(budget: number): Partial<Record<CategoryId, string>> {
-  const byCat = (cat: CategoryId) => ALL_PRODUCTS.filter((p) => p.category === cat);
+type PlatformMode = 'all' | 'amd' | 'intel';
+
+function matchesPlatform(p: Product, platform: PlatformMode): boolean {
+  if (platform === 'all') return true;
+  const hay = `${p.brand} ${p.name} ${p.compatibility?.socket || ''} ${Object.values(p.specs).join(' ')}`.toLowerCase();
+  if (p.category === 'cpu') {
+    if (platform === 'amd') return /\b(amd|ryzen|am4|am5)\b/.test(hay);
+    return /\b(intel|core|lga\s?1700|lga\s?1851|i3|i5|i7|i9)\b/.test(hay);
+  }
+  if (p.category === 'motherboard') {
+    if (platform === 'amd') return /\b(am4|am5|a520|b550|x570|a620|b650|x670|b840|b850|x870)\b/.test(hay);
+    return /\b(lga\s?1700|lga\s?1851|1700p|h610|b660|b760|z690|z790|h810|b860|z890)\b/.test(hay);
+  }
+  return true;
+}
+
+function buildSystemForBudget(
+  budget: number,
+  platform: PlatformMode = 'all'
+): Partial<Record<CategoryId, string>> {
+  const byCat = (cat: CategoryId) =>
+    ALL_PRODUCTS.filter((p) => p.category === cat && matchesPlatform(p, platform));
 
   const gpu = pickClosest(byCat('gpu'), budget * 0.36);
   const cpu = pickClosest(byCat('cpu'), budget * 0.19);
@@ -150,11 +170,19 @@ function getBalanceVerdict(cpu?: Product, gpu?: Product): {
 }
 
 export default function PcBuilderPage() {
+  const [platform, setPlatform] = useState<PlatformMode>('all');
   const [selected, setSelected] = useState<Partial<Record<CategoryId, string>>>(() =>
-    buildSystemForBudget(45000)
+    buildSystemForBudget(45000, 'all')
   );
   const [activeBudget, setActiveBudget] = useState<number | null>(45000);
   const [copied, setCopied] = useState(false);
+
+  const handlePlatformChange = (nextPlatform: PlatformMode) => {
+    setPlatform(nextPlatform);
+    const targetBudget = activeBudget ?? 45000;
+    setSelected(buildSystemForBudget(targetBudget, nextPlatform));
+    setActiveBudget(targetBudget);
+  };
 
   // Paylaşılan URL parametrelerinden sistemi otomatik yükle (?cpu=...&gpu=...)
   useEffect(() => {
@@ -190,7 +218,7 @@ export default function PcBuilderPage() {
   };
 
   const handleApplyBudget = (amount: number) => {
-    setSelected(buildSystemForBudget(amount));
+    setSelected(buildSystemForBudget(amount, platform));
     setActiveBudget(amount);
   };
 
@@ -317,6 +345,63 @@ export default function PcBuilderPage() {
         </div>
       </div>
 
+      {/* Platform Selector: AMD Sistem Topla / Intel Sistem Topla */}
+      <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+        <button
+          type="button"
+          onClick={() => handlePlatformChange('amd')}
+          className={`flex items-center justify-between rounded-2xl border px-4 py-3.5 text-left transition-all ${
+            platform === 'amd'
+              ? 'border-rose-500/70 bg-rose-500/15 text-white shadow-md shadow-rose-950/30'
+              : 'border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/40 hover:text-white'
+          }`}
+        >
+          <div>
+            <div className="text-sm font-extrabold">AMD Sistem Topla</div>
+            <div className="text-[11px] text-slate-400">Ryzen İşlemci + AM4 / AM5 Anakart</div>
+          </div>
+          <span className="rounded-lg bg-rose-500/20 border border-rose-500/35 px-2 py-0.5 text-[10px] font-extrabold text-rose-300">
+            AMD
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => handlePlatformChange('intel')}
+          className={`flex items-center justify-between rounded-2xl border px-4 py-3.5 text-left transition-all ${
+            platform === 'intel'
+              ? 'border-sky-500/70 bg-sky-500/15 text-white shadow-md shadow-sky-950/30'
+              : 'border-slate-800 bg-slate-900/70 text-slate-300 hover:border-sky-500/40 hover:text-white'
+          }`}
+        >
+          <div>
+            <div className="text-sm font-extrabold">Intel Sistem Topla</div>
+            <div className="text-[11px] text-slate-400">Core İşlemci + LGA1700 / 1851 Anakart</div>
+          </div>
+          <span className="rounded-lg bg-sky-500/20 border border-sky-500/35 px-2 py-0.5 text-[10px] font-extrabold text-sky-300">
+            INTEL
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => handlePlatformChange('all')}
+          className={`flex items-center justify-between rounded-2xl border px-4 py-3.5 text-left transition-all ${
+            platform === 'all'
+              ? 'border-emerald-500/70 bg-emerald-500/15 text-white shadow-md shadow-emerald-950/30'
+              : 'border-slate-800 bg-slate-900/70 text-slate-300 hover:border-emerald-500/40 hover:text-white'
+          }`}
+        >
+          <div>
+            <div className="text-sm font-extrabold">Tüm Platformlar</div>
+            <div className="text-[11px] text-slate-400">AMD &amp; Intel serbest seçim</div>
+          </div>
+          <span className="rounded-lg bg-emerald-500/20 border border-emerald-500/35 px-2 py-0.5 text-[10px] font-extrabold text-emerald-300">
+            TÜMÜ
+          </span>
+        </button>
+      </div>
+
       {/* Budget Auto-Recommender */}
       <div className="mt-6 rounded-2xl border border-emerald-500/25 bg-gradient-to-br from-emerald-500/10 via-slate-900/90 to-slate-900/80 p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -378,7 +463,9 @@ export default function PcBuilderPage() {
         {/* Part Selectors */}
         <div className="min-w-0 lg:col-span-2 space-y-4">
           {SLOTS.map((slot) => {
-            const options = ALL_PRODUCTS.filter((p) => p.category === slot.key);
+            const options = ALL_PRODUCTS.filter(
+              (p) => p.category === slot.key && matchesPlatform(p, platform)
+            );
             const chosen = selectedProducts[slot.key];
             const best = chosen ? getBestOffer(chosen) : null;
 

@@ -13,6 +13,77 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
+const TELEGRAM_HISTORY_PATH = path.resolve(process.cwd(), 'src/data/telegram-history.json');
+
+const CATEGORY_ORDER = [
+  { id: 'gpu', label: 'Ekran Kartı' },
+  { id: 'cpu', label: 'İşlemci' },
+  { id: 'prebuilt', label: 'Hazır Sistem' },
+  { id: 'laptop', label: 'Gaming Laptop' },
+  { id: 'monitor', label: 'Monitör' },
+  { id: 'motherboard', label: 'Anakart' },
+  { id: 'ram', label: 'RAM' },
+  { id: 'ssd', label: 'SSD' },
+  { id: 'psu', label: 'Güç Kaynağı' },
+  { id: 'case', label: 'Bilgisayar Kasası' },
+  { id: 'cooler', label: 'Soğutucu' },
+  { id: 'keyboard', label: 'Klavye' },
+  { id: 'mouse', label: 'Mouse' },
+  { id: 'headset', label: 'Kulaklık' },
+];
+
+function getCategoryLabel(catId) {
+  return CATEGORY_ORDER.find((c) => c.id === catId)?.label || 'Donanım';
+}
+
+function getTurkeyDaySeed() {
+  return Math.floor((Date.now() + 3 * 60 * 60 * 1000) / 86_400_000);
+}
+
+function getTurkeyDateKey(ms = Date.now()) {
+  const tr = new Date(ms + 3 * 60 * 60 * 1000);
+  return tr.toISOString().slice(0, 10);
+}
+
+function loadTelegramHistory() {
+  try {
+    if (!fs.existsSync(TELEGRAM_HISTORY_PATH)) return [];
+    const parsed = JSON.parse(fs.readFileSync(TELEGRAM_HISTORY_PATH, 'utf8'));
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveTelegramHistory(entries) {
+  const trimmed = entries.slice(-80);
+  fs.writeFileSync(TELEGRAM_HISTORY_PATH, JSON.stringify(trimmed, null, 2) + '\n', 'utf8');
+}
+
+function buildDailyDeals(products) {
+  const daySeed = getTurkeyDaySeed();
+  const list = [];
+  for (let catIdx = 0; catIdx < CATEGORY_ORDER.length; catIdx++) {
+    const cat = CATEGORY_ORDER[catIdx];
+    const inCat = products
+      .filter((p) => {
+        if (p.category !== cat.id) return false;
+        const valid = p.offers.filter((o) => o.inStock && o.verified && o.price > 0);
+        return valid.length > 0;
+      })
+      .sort((a, b) => {
+        const ba = getCheapestOffer(a.offers.filter((o) => o.inStock && o.verified && o.price > 0))?.price ?? Infinity;
+        const bb = getCheapestOffer(b.offers.filter((o) => o.inStock && o.verified && o.price > 0))?.price ?? Infinity;
+        return ba - bb;
+      });
+    if (inCat.length > 0) {
+      const pool = inCat.slice(0, Math.min(12, inCat.length));
+      const pickIdx = (daySeed + catIdx * 3) % pool.length;
+      list.push(pool[pickIdx]);
+    }
+  }
+  return list;
+}
 const DEAL_THRESHOLD_PERCENT = 10;
 const REQUEST_TIMEOUT_MS = 12000;
 const DELAY_BETWEEN_REQUESTS_MS = 900;
@@ -559,64 +630,129 @@ async function main() {
     `Özet => Taranan: ${scanned} | Güncellenen: ${updated} | Aynı: ${unchanged} | WAF/403: ${blocked} | Arama/Kategori Atlanan: ${skipped}`
   );
 
-  // Her 6 saatlik taramada YALNIZCA anlık mağaza & site fiyatı %100 doğrulanan görselli fırsat gönderisi paylaş
+  // Her 6 saatlik taramada "Günün Fırsat Ürünleri"nden farklı kategoride, son 7 günde paylaşılmamış
+  // ve anlık mağaza & site fiyatı %100 doğrulanan görselli 1 ürün paylaş
   if (process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID) {
+    const history = loadTelegramHistory();
+    const sevenDaysMs = 7 * 24 * 60 * 60 * 1000;
+    const recentSlugs = new Set(
+      history
+        .filter((h) => h.slug && h.postedAt && Date.now() - new Date(h.postedAt).getTime() < sevenDaysMs)
+        .map((h) => h.slug)
+    );
+    const todayKey = getTurkeyDateKey();
+    const todayCategories = new Set(
+      history
+        .filter((h) => h.category && h.postedAt && getTurkeyDateKey(new Date(h.postedAt).getTime()) === todayKey)
+        .map((h) => h.category)
+    );
+    const lastCategory = history.length > 0 ? history[history.length - 1].category : null;
+
     let sent = false;
 
-    const sortedDrops = priceDrops.filter((d) => d.dropPct >= 3).sort((a, b) => b.dropPct - a.dropPct);
-    for (const drop of sortedDrops.slice(0, 5)) {
-      const ok = await verifyBeforeTelegram(drop.product, drop.best, freshlyVerifiedUrls);
+    // 1. Öncelik: Ana sayfadaki "Günün Fırsat Ürünleri" (her kategoriden günün en uygun ürünü)
+    const dailyDeals = buildDailyDeals(products);
+    const slotOffset = Math.floor((Date.now() + 3 * 60 * 60 * 1000) / (6 * 60 * 60 * 1000));
+    const rotatedDaily = dailyDeals.length > 0
+      ? dailyDeals.map((_, i) => dailyDeals[(slotOffset + i) % dailyDeals.length])
+      : [];
+
+    // Bugün henüz paylaşılmamış kategorileri öne al, son 7 günde paylaşılan ürünleri kesinlikle ele
+    const prioritizedDaily = [
+      ...rotatedDaily.filter((p) => !recentSlugs.has(p.slug) && !todayCategories.has(p.category) && p.category !== lastCategory),
+      ...rotatedDaily.filter((p) => !recentSlugs.has(p.slug) && (todayCategories.has(p.category) || p.category === lastCategory)),
+    ];
+
+    for (const picked of prioritizedDaily) {
+      const validOffers = picked.offers
+        .filter((o) => o.inStock && o.verified && o.price > 0)
+        .sort((a, b) => a.price - b.price);
+      const best = validOffers[0];
+      if (!best) continue;
+      const highest = validOffers[validOffers.length - 1];
+      const diff = highest ? highest.price - best.price : 0;
+
+      const ok = await verifyBeforeTelegram(picked, best, freshlyVerifiedUrls);
       if (!ok) continue;
+
+      const dropInfo = priceDrops.find((d) => d.product.slug === picked.slug && d.dropPct >= 3);
+      const catLabel = getCategoryLabel(picked.category);
       await sendTelegramProductPost({
-        product: drop.product,
-        best: drop.best,
-        header: `📉 <b>F/P Avcısı Fiyat Düşüşü (-%${drop.dropPct})</b>`,
-        extraLine: `📊 Önceki Fiyat: <s>${drop.oldPrice.toLocaleString('tr-TR')} TL</s>`,
+        product: picked,
+        best,
+        header: dropInfo
+          ? `🔥 <b>Günün Fırsat Ürünü (${catLabel}) — -%${dropInfo.dropPct} İndirim!</b>`
+          : `🔥 <b>Günün Fırsat Ürünü — ${catLabel}</b>`,
+        extraLine: dropInfo
+          ? `📊 Önceki Fiyat: <s>${dropInfo.oldPrice.toLocaleString('tr-TR')} TL</s>`
+          : diff > 0
+            ? `💸 Mağazalar arası fiyat farkı: <b>${diff.toLocaleString('tr-TR')} TL tasarruf</b>`
+            : undefined,
       });
+
+      history.push({
+        slug: picked.slug,
+        category: picked.category,
+        price: best.price,
+        postedAt: new Date().toISOString(),
+      });
+      saveTelegramHistory(history);
       sent = true;
       break;
     }
 
+    // 2. Yedek: Günün fırsat ürünlerinden canlı doğrulanabilen kalmazsa son 7 günde paylaşılmamış diğer F/P ürünleri
     if (!sent) {
-      // Fiyat düşüşü yoksa çoklu mağazada kıyaslanan ve taze doğrulanmış F/P ürünlerinden 1 tane görselli paylaş
-      const pool = products
+      const fallbackPool = products
         .filter((p) => {
+          if (recentSlugs.has(p.slug)) return false;
           const valid = p.offers.filter((o) => o.inStock && o.verified && o.price > 0);
-          return p.image && valid.length >= 2 && valid.some((o) => freshlyVerifiedUrls.has(o.url));
+          return p.image && valid.length >= 1 && valid.some((o) => freshlyVerifiedUrls.has(o.url));
         })
-        .sort((a, b) => b.fpScore - a.fpScore || a.slug.localeCompare(b.slug));
+        .sort((a, b) => {
+          const catA = todayCategories.has(a.category) ? 1 : 0;
+          const catB = todayCategories.has(b.category) ? 1 : 0;
+          if (catA !== catB) return catA - catB;
+          return b.fpScore - a.fpScore || a.slug.localeCompare(b.slug);
+        });
 
-      if (pool.length > 0) {
-        const startIdx = Math.floor(Date.now() / (6 * 60 * 60 * 1000)) % pool.length;
-        for (let offset = 0; offset < Math.min(10, pool.length); offset++) {
-          const picked = pool[(startIdx + offset) % pool.length];
-          const validOffers = picked.offers
-            .filter((o) => o.inStock && o.verified && o.price > 0)
-            .sort((a, b) => a.price - b.price);
-          const best = validOffers[0];
-          const highest = validOffers[validOffers.length - 1];
-          const diff = highest ? highest.price - best.price : 0;
+      for (const picked of fallbackPool.slice(0, 15)) {
+        const validOffers = picked.offers
+          .filter((o) => o.inStock && o.verified && o.price > 0)
+          .sort((a, b) => a.price - b.price);
+        const best = validOffers[0];
+        if (!best) continue;
+        const highest = validOffers[validOffers.length - 1];
+        const diff = highest ? highest.price - best.price : 0;
 
-          const ok = await verifyBeforeTelegram(picked, best, freshlyVerifiedUrls);
-          if (!ok) continue;
+        const ok = await verifyBeforeTelegram(picked, best, freshlyVerifiedUrls);
+        if (!ok) continue;
 
-          await sendTelegramProductPost({
-            product: picked,
-            best,
-            header: `🔥 <b>F/P Avcısı — Günün Öne Çıkan Fırsatı</b>`,
-            extraLine:
-              diff > 0
-                ? `💸 Mağazalar arası fiyat farkı: <b>${diff.toLocaleString('tr-TR')} TL tasarruf</b>`
-                : undefined,
-          });
-          sent = true;
-          break;
-        }
+        const catLabel = getCategoryLabel(picked.category);
+        await sendTelegramProductPost({
+          product: picked,
+          best,
+          header: `🔥 <b>Günün Öne Çıkan Fırsatı — ${catLabel}</b>`,
+          extraLine:
+            diff > 0
+              ? `💸 Mağazalar arası fiyat farkı: <b>${diff.toLocaleString('tr-TR')} TL tasarruf</b>`
+              : undefined,
+        });
+
+        history.push({
+          slug: picked.slug,
+          category: picked.category,
+          price: best.price,
+          postedAt: new Date().toISOString(),
+        });
+        saveTelegramHistory(history);
+        sent = true;
+        break;
       }
     }
 
     if (!sent) {
-      console.log('[Telegram Koruması] Canlı fiyat %100 doğrulanabilen aday bulunamadı; hatalı paylaşım engellendi.');
+      console.log('[Telegram Koruması] Tekrarsız ve canlı fiyatı %100 doğrulanabilen aday bulunamadı; paylaşım atlandı.');
     }
   }
 }

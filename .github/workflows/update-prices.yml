@@ -45,8 +45,8 @@ jobs:
         run: |
           git config user.name "fpavcisi-bot"
           git config user.email "bot@fpavcisi.com"
-          if [ -n "$(git status --porcelain src/data/products.json src/data/xml-feeds.json)" ]; then
-            git add src/data/products.json src/data/xml-feeds.json
+          if [ -n "$(git status --porcelain src/data/products.json src/data/xml-feeds.json src/data/telegram-history.json)" ]; then
+            git add src/data/products.json src/data/xml-feeds.json src/data/telegram-history.json
             git commit -m "chore(prices): automated 6-hour price & XML feed update"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

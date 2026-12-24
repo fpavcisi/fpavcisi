@@ -2,6 +2,50 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const PRODUCTS_PATH = path.join(process.cwd(), 'src', 'data', 'products.json');
+const TELEGRAM_HISTORY_PATH = path.join(process.cwd(), 'src', 'data', 'telegram-history.json');
+
+const CATEGORY_ORDER = [
+  { id: 'gpu', label: 'Ekran Kartı' },
+  { id: 'cpu', label: 'İşlemci' },
+  { id: 'prebuilt', label: 'Hazır Sistem' },
+  { id: 'laptop', label: 'Gaming Laptop' },
+  { id: 'monitor', label: 'Monitör' },
+  { id: 'motherboard', label: 'Anakart' },
+  { id: 'ram', label: 'RAM' },
+  { id: 'ssd', label: 'SSD' },
+  { id: 'psu', label: 'Güç Kaynağı' },
+  { id: 'case', label: 'Bilgisayar Kasası' },
+  { id: 'cooler', label: 'Soğutucu' },
+  { id: 'keyboard', label: 'Klavye' },
+  { id: 'mouse', label: 'Mouse' },
+  { id: 'headset', label: 'Kulaklık' },
+];
+
+function getCategoryLabel(catId) {
+  return CATEGORY_ORDER.find((c) => c.id === catId)?.label || 'Donanım';
+}
+
+function getTurkeyDaySeed() {
+  return Math.floor((Date.now() + 3 * 60 * 60 * 1000) / 86_400_000);
+}
+
+function getTurkeyDateKey(ms = Date.now()) {
+  return new Date(ms + 3 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
+function loadHistory() {
+  try {
+    if (!fs.existsSync(TELEGRAM_HISTORY_PATH)) return [];
+    const parsed = JSON.parse(fs.readFileSync(TELEGRAM_HISTORY_PATH, 'utf8'));
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveHistory(entries) {
+  fs.writeFileSync(TELEGRAM_HISTORY_PATH, JSON.stringify(entries.slice(-80), null, 2) + '\n', 'utf8');
+}
 
 function escapeHtml(str) {
   return String(str || '')
@@ -44,6 +88,27 @@ async function sendPhotoMultipart({ token, chatId, buffer, filename, mimeType, c
   return fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
 }
 
+function buildDailyDeals(products) {
+  const daySeed = getTurkeyDaySeed();
+  const list = [];
+  for (let catIdx = 0; catIdx < CATEGORY_ORDER.length; catIdx++) {
+    const cat = CATEGORY_ORDER[catIdx];
+    const inCat = products
+      .filter((p) => p.category === cat.id && p.offers.some((o) => o.inStock && o.verified && o.price > 0))
+      .sort((a, b) => {
+        const ba = Math.min(...a.offers.filter((o) => o.inStock && o.verified && o.price > 0).map((o) => o.price));
+        const bb = Math.min(...b.offers.filter((o) => o.inStock && o.verified && o.price > 0).map((o) => o.price));
+        return ba - bb;
+      });
+    if (inCat.length > 0) {
+      const pool = inCat.slice(0, Math.min(12, inCat.length));
+      const pickIdx = (daySeed + catIdx * 3) % pool.length;
+      list.push(pool[pickIdx]);
+    }
+  }
+  return list;
+}
+
 async function main() {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
@@ -53,22 +118,36 @@ async function main() {
   }
 
   const products = JSON.parse(fs.readFileSync(PRODUCTS_PATH, 'utf8'));
-  const targetSlug = (process.env.PRODUCT_SLUG || '').trim();
+  const history = loadHistory();
+  const sevenDaysMs = 7 * 24 * 60 * 60 * 1000;
+  const recentSlugs = new Set(
+    history
+      .filter((h) => h.slug && h.postedAt && Date.now() - new Date(h.postedAt).getTime() < sevenDaysMs)
+      .map((h) => h.slug)
+  );
+  const todayKey = getTurkeyDateKey();
+  const todayCategories = new Set(
+    history
+      .filter((h) => h.category && h.postedAt && getTurkeyDateKey(new Date(h.postedAt).getTime()) === todayKey)
+      .map((h) => h.category)
+  );
+  const lastCategory = history.length > 0 ? history[history.length - 1].category : null;
 
+  const targetSlug = (process.env.PRODUCT_SLUG || '').trim();
   let picked = targetSlug ? products.find((p) => p.slug === targetSlug) : null;
+
   if (!picked) {
-    const pool = products
-      .filter((p) => {
-        const valid = p.offers.filter((o) => o.inStock && o.verified && o.price > 0);
-        return p.image && p.image.startsWith('http') && valid.length >= 2;
-      })
-      .sort((a, b) => b.fpScore - a.fpScore || a.slug.localeCompare(b.slug));
-    const idx = Math.floor(Date.now() / (60 * 60 * 1000)) % Math.max(1, pool.length);
-    picked = pool[idx];
+    const dailyDeals = buildDailyDeals(products);
+    const slotOffset = Math.floor((Date.now() + 3 * 60 * 60 * 1000) / (6 * 60 * 60 * 1000));
+    const rotated = dailyDeals.map((_, i) => dailyDeals[(slotOffset + i) % dailyDeals.length]);
+    picked =
+      rotated.find((p) => !recentSlugs.has(p.slug) && !todayCategories.has(p.category) && p.category !== lastCategory) ||
+      rotated.find((p) => !recentSlugs.has(p.slug)) ||
+      rotated[0];
   }
 
   if (!picked) {
-    console.error('Uygun ürün bulunamadı.');
+    console.error('Uygun günün ürünü bulunamadı.');
     process.exit(1);
   }
 
@@ -90,8 +169,9 @@ async function main() {
   }
 
   const productUrl = `https://fpavcisi.com/urun/${picked.slug}/`;
+  const catLabel = getCategoryLabel(picked.category);
   const caption = [
-    `🔥 <b>F/P Avcısı — Günün Öne Çıkan Fırsatı</b>`,
+    `🔥 <b>Günün Fırsat Ürünü — ${catLabel}</b>`,
     ``,
     `📦 <b>${escapeHtml(picked.name)}</b>`,
     `💰 En Ucuz Fiyat: <b>${best.price.toLocaleString('tr-TR')} TL</b>`,
@@ -104,6 +184,8 @@ async function main() {
   const replyMarkup = {
     inline_keyboard: [[{ text: '🛒 Fırsatı İncele & Mağazaları Gör', url: productUrl }]],
   };
+
+  let sent = false;
 
   if (imageUrl && imageUrl.startsWith('http')) {
     try {
@@ -131,49 +213,63 @@ async function main() {
             replyMarkup,
           });
           if (up.ok) {
-            console.log(`[Telegram] Görselli paylaşım başarılı (multipart): ${picked.name}`);
-            return;
+            console.log(`[Telegram] Günün ürünü paylaşıldı (multipart): ${picked.name} (${catLabel})`);
+            sent = true;
+          } else {
+            console.warn('[Telegram] Multipart reddedildi:', await up.text());
           }
-          console.warn('[Telegram] Multipart reddedildi:', await up.text());
         }
       }
     } catch (e) {
       console.warn('[Telegram] Görsel indirme hatası:', e.message);
     }
 
-    const urlRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        chat_id: chatId,
-        photo: imageUrl,
-        caption,
-        parse_mode: 'HTML',
-        reply_markup: replyMarkup,
-      }),
-    });
-    if (urlRes.ok) {
-      console.log(`[Telegram] Görselli paylaşım başarılı (URL): ${picked.name}`);
-      return;
+    if (!sent) {
+      const urlRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          chat_id: chatId,
+          photo: imageUrl,
+          caption,
+          parse_mode: 'HTML',
+          reply_markup: replyMarkup,
+        }),
+      });
+      if (urlRes.ok) {
+        console.log(`[Telegram] Günün ürünü paylaşıldı (URL): ${picked.name} (${catLabel})`);
+        sent = true;
+      } else {
+        console.warn('[Telegram] URL sendPhoto reddedildi:', await urlRes.text());
+      }
     }
-    console.warn('[Telegram] URL sendPhoto reddedildi:', await urlRes.text());
   }
 
-  const fallbackPath = path.join(process.cwd(), 'public', 'og-image.jpg');
-  const fb = await sendPhotoMultipart({
-    token,
-    chatId,
-    buffer: fs.readFileSync(fallbackPath),
-    filename: 'fpavcisi.jpg',
-    mimeType: 'image/jpeg',
-    caption,
-    replyMarkup,
-  });
-  if (!fb.ok) {
-    console.error('[Telegram] Fallback başarısız:', await fb.text());
-    process.exit(1);
+  if (!sent) {
+    const fallbackPath = path.join(process.cwd(), 'public', 'og-image.jpg');
+    const fb = await sendPhotoMultipart({
+      token,
+      chatId,
+      buffer: fs.readFileSync(fallbackPath),
+      filename: 'fpavcisi.jpg',
+      mimeType: 'image/jpeg',
+      caption,
+      replyMarkup,
+    });
+    if (!fb.ok) {
+      console.error('[Telegram] Fallback başarısız:', await fb.text());
+      process.exit(1);
+    }
+    console.log(`[Telegram] Marka görselli günün ürünü paylaşıldı: ${picked.name} (${catLabel})`);
   }
-  console.log(`[Telegram] Marka görselli paylaşım başarılı: ${picked.name}`);
+
+  history.push({
+    slug: picked.slug,
+    category: picked.category,
+    price: best.price,
+    postedAt: new Date().toISOString(),
+  });
+  saveHistory(history);
 }
 
 main().catch((err) => {

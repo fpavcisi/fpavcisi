@@ -4,9 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       product_slug:
-        description: 'Optional product slug (leave blank for top multi-store F/P deal)'
+        description: 'Optional product slug (leave blank for today daily deal)'
         required: false
         default: ''
+
+permissions:
+  contents: write
 
 jobs:
   post-deal:
@@ -20,9 +23,19 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Send verified illustrated product post to Telegram
+      - name: Send verified illustrated daily deal to Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PRODUCT_SLUG: ${{ github.event.inputs.product_slug }}
         run: node scripts/send-telegram-deal.mjs
+
+      - name: Save Telegram post history
+        run: |
+          git config user.name "fpavcisi-bot"
+          git config user.email "bot@fpavcisi.com"
+          if [ -n "$(git status --porcelain src/data/telegram-history.json)" ]; then
+            git add src/data/telegram-history.json
+            git commit -m "chore(telegram): record posted daily deal"
+            git push
+          fi

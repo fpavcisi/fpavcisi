@@ -9,9 +9,10 @@ interface ProductImageProps {
   alt: string;
   category: CategoryId;
   className?: string;
+  priority?: boolean;
 }
 
-export function ProductImage({ src, alt, category, className = 'h-full w-full' }: ProductImageProps) {
+export function ProductImage({ src, alt, category, className = 'h-full w-full', priority = false }: ProductImageProps) {
   const [failed, setFailed] = useState(false);
 
   if (!src || failed) {
@@ -28,7 +29,11 @@ export function ProductImage({ src, alt, category, className = 'h-full w-full' }
       <img
         src={src}
         alt={alt}
-        loading="lazy"
+        width={240}
+        height={240}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding="async"
+        fetchPriority={priority ? 'high' : 'auto'}
         referrerPolicy="no-referrer"
         onError={() => setFailed(true)}
         className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"

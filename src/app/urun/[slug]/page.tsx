@@ -29,6 +29,7 @@ import {
   sortOffersWithSponsored,
 } from '@/lib/catalog';
 import { getBrandPageBySlug, slugifyBrand } from '@/lib/brands';
+import { getGamingTier } from '@/lib/gamingTier';
 import { getDetailedSpecs } from '@/lib/specs';
 
 interface ProductPageProps {
@@ -80,6 +81,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const highest = priceSorted[priceSorted.length - 1];
   const storeSpread = highest ? highest.price - best.price : 0;
   const specGroups = getDetailedSpecs(product);
+  const gamingTier = getGamingTier(product);
 
   // Aynı kategorideki en yakın fiyatlı 4 alternatif ürün (SEO iç linkleme + kullanıcı dönüşümü)
   const similarProducts = ALL_PRODUCTS.filter(
@@ -182,6 +184,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
               alt={product.name}
               category={product.category}
               className="h-full w-full"
+              priority
             />
           </div>
           <div className="min-w-0 flex-1">
@@ -230,6 +233,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
             <p className="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
               {product.shortDesc}
             </p>
+            {gamingTier && (
+              <div className="mt-3 flex flex-wrap items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/70 px-3.5 py-2 text-xs">
+                <span className="rounded-md bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 font-extrabold text-emerald-300">
+                  🎮 {gamingTier.badge}
+                </span>
+                <span className="font-semibold text-slate-200">{gamingTier.resolution}</span>
+                <span className="text-slate-500">•</span>
+                <span className="text-sky-300 font-medium">{gamingTier.tech}</span>
+              </div>
+            )}
           </div>
         </div>
       </div>

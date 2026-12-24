@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ChevronRight, Flame, Star, Store } from 'lucide-react';
 import { Product } from '@/data/types';
 import { formatTRY, getBestOffer, getCategoryLabel, isSponsoredProduct } from '@/lib/catalog';
+import { getGamingTier } from '@/lib/gamingTier';
 import { ProductImage } from '@/components/ProductImage';
 import { FavoriteButton } from '@/components/FavoriteButton';
 
@@ -16,6 +17,7 @@ export function ProductCard({ product }: ProductCardProps) {
   const storeSpread = highest ? highest.price - best.price : 0;
   const specEntries = Object.entries(product.specs).slice(0, 3);
   const sponsored = isSponsoredProduct(product);
+  const gamingTier = getGamingTier(product);
 
   return (
     <Link
@@ -39,6 +41,21 @@ export function ProductCard({ product }: ProductCardProps) {
             <span className="rounded-md bg-slate-800 px-2.5 py-1 text-[11px] font-semibold text-slate-300">
               {getCategoryLabel(product.category)}
             </span>
+            {gamingTier && (
+              <span
+                className={`rounded-md px-2 py-1 text-[10px] font-bold border ${
+                  gamingTier.tone === 'purple'
+                    ? 'border-purple-500/35 bg-purple-500/15 text-purple-300'
+                    : gamingTier.tone === 'emerald'
+                      ? 'border-emerald-500/35 bg-emerald-500/15 text-emerald-300'
+                      : gamingTier.tone === 'sky'
+                        ? 'border-sky-500/35 bg-sky-500/15 text-sky-300'
+                        : 'border-amber-500/35 bg-amber-500/15 text-amber-300'
+                }`}
+              >
+                {gamingTier.badge}
+              </span>
+            )}
           </div>
           <div className="flex items-center gap-1.5">
             <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-1 text-[11px] font-bold text-emerald-400 border border-emerald-500/25">

@@ -114,6 +114,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="tr">
+      <head>
+        <link rel="preconnect" href="https://www.googletagmanager.com" />
+        <link rel="dns-prefetch" href="https://cdn.vatanbilgisayar.com" />
+        <link rel="dns-prefetch" href="https://productimages.hepsiburada.net" />
+        <link rel="dns-prefetch" href="https://n11scdn.akamaized.net" />
+        <link rel="dns-prefetch" href="https://percdn.com" />
+      </head>
       <body className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
         <script
           type="application/ld+json"

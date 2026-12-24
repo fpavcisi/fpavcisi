@@ -238,14 +238,26 @@ function buildCoverHtml(totalSlides) {
       </div>
 
       <div class="hero">
-        <div class="tag">🔥 GÜNÜN POPÜLER FIRSATLARI</div>
-        <h1>Aynı Parçaya<br/><span>Binlerce TL</span><br/>Fazla Ödeme!</h1>
-        <p class="desc">6 büyük Türkiye mağazasındaki en popüler bilgisayar parçalarının anlık en ucuz fiyatlarını senin için kıyasladık.</p>
+        <div class="tag">${
+          THEME === 'monitor'
+            ? '🔥 EN UCUZ 180Hz / 240Hz MONİTÖRLER'
+            : THEME === 'gaming-laptop'
+              ? '🔥 EN UCUZ RTX GAMING LAPTOPLAR'
+              : THEME === 'hazir-sistem'
+                ? '🔥 EN UCUZ RTX / RX HAZIR SİSTEMLER'
+                : '🔥 GÜNÜN POPÜLER FIRSATLARI'
+        }</div>
+        <h1>${
+          THEME === 'monitor'
+            ? '180Hz &amp; 240Hz<br/><span>En Ucuz</span><br/>Monitörler!'
+            : 'Aynı Parçaya<br/><span>Binlerce TL</span><br/>Fazla Ödeme!'
+        }</h1>
+        <p class="desc">10 büyük Türkiye mağazasındaki en popüler bilgisayar parçalarının anlık en ucuz fiyatlarını senin için kıyasladık.</p>
 
         <div class="stats">
-          <div class="stat"><div class="stat-num">670+</div><div class="stat-lbl">Stokta Ürün</div></div>
-          <div class="stat"><div class="stat-num">6</div><div class="stat-lbl">Büyük Mağaza</div></div>
-          <div class="stat"><div class="stat-num">%20'ye</div><div class="stat-lbl">Varan Fark</div></div>
+          <div class="stat"><div class="stat-num">850+</div><div class="stat-lbl">Stokta Ürün</div></div>
+          <div class="stat"><div class="stat-num">10</div><div class="stat-lbl">Canlı Mağaza</div></div>
+          <div class="stat"><div class="stat-num">%25'e</div><div class="stat-lbl">Varan Fark</div></div>
         </div>
 
         <div class="swipe">Fırsatları Görmek İçin Kaydır →</div>
@@ -541,6 +553,11 @@ async function main() {
   } else if (THEME === 'gaming-laptop') {
     picks = pickTopN('laptop', 4, (p) => /rtx/i.test(p.name)).map((item) => ({
       label: 'Gaming Laptop',
+      item,
+    }));
+  } else if (THEME === 'monitor') {
+    picks = pickTopN('monitor', 4, (p) => /180\s*hz|200\s*hz|240\s*hz|280\s*hz/i.test(p.name)).map((item) => ({
+      label: 'Gaming Monitör',
       item,
     }));
   } else {

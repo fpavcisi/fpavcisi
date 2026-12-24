@@ -154,6 +154,60 @@ export const SEO_LANDING_PAGES: SeoLandingConfig[] = [
     category: 'keyboard',
     keywords: ['mekanik', 'mechanical', 'switch', 'tkl', 'rgb'],
   },
+  {
+    slug: '240hz-monitor',
+    title: 'En Ucuz 240Hz ve 360Hz Gaming Monitör Fiyatları',
+    h1: 'En Ucuz 240Hz+ E-Spor Monitörleri',
+    description:
+      'CS2 ve Valorant için 240Hz, 280Hz, 300Hz ve 360Hz 1ms Fast IPS oyuncu monitörlerinin en ucuz canlı fiyatları.',
+    category: 'monitor',
+    keywords: ['240hz', '240 hz', '280hz', '300hz', '360hz'],
+  },
+  {
+    slug: '2tb-nvme-ssd',
+    title: 'En Ucuz 2TB NVMe M.2 SSD Fiyatları',
+    h1: 'En Ucuz 2TB NVMe M.2 SSD Modelleri',
+    description:
+      'Gen4 ve Gen5 yüksek hızlı 2TB NVMe M.2 SSD modellerinin Türkiye mağazalarındaki en ucuz canlı fiyatları.',
+    category: 'ssd',
+    keywords: ['2tb', '2 tb', '2000gb'],
+  },
+  {
+    slug: '32gb-ddr5-ram',
+    title: 'En Ucuz 32GB DDR5 RAM Fiyatları',
+    h1: 'En Ucuz 32GB (2x16GB) DDR5 RAM Kitleri',
+    description:
+      '6000MHz CL30/CL36 EXPO ve XMP destekli 32GB DDR5 oyuncu RAM belleklerinin en ucuz mağaza fiyatları.',
+    category: 'ram',
+    keywords: ['32gb', '32 gb', '2x16'],
+  },
+  {
+    slug: 'rtx-5070-ti',
+    title: 'En Ucuz RTX 5070 Ti 16GB Ekran Kartı Fiyatları',
+    h1: 'En Ucuz RTX 5070 Ti 16GB Ekran Kartları',
+    description:
+      'NVIDIA GeForce RTX 5070 Ti 16GB GDDR7 ekran kartlarının stoktaki en ucuz Türkiye mağaza fiyatları.',
+    category: 'gpu',
+    keywords: ['5070 ti', '5070ti'],
+  },
+  {
+    slug: 'rx-9070-xt',
+    title: 'En Ucuz AMD Radeon RX 9070 XT 16GB Fiyatları',
+    h1: 'En Ucuz AMD Radeon RX 9070 XT Ekran Kartları',
+    description:
+      'AMD Radeon RX 9070 XT 16GB ekran kartlarının tüm mağazalardaki en ucuz canlı fiyatları.',
+    category: 'gpu',
+    keywords: ['9070 xt', '9070xt'],
+  },
+  {
+    slug: '750w-gold-psu',
+    title: 'En Ucuz 750W ve 850W 80+ Gold Güç Kaynağı (PSU) Fiyatları',
+    h1: 'En Ucuz 750W / 850W 80+ Gold PSU Modelleri',
+    description:
+      'ATX 3.0 / PCIe 5.0 destekli 750W, 850W ve 1000W 80+ Gold modüler güç kaynaklarının en ucuz fiyatları.',
+    category: 'psu',
+    keywords: ['750w', '850w', '1000w', 'gold'],
+  },
 ];
 
 export function matchSeoProducts(allProducts: Product[], config: SeoLandingConfig): Product[] {

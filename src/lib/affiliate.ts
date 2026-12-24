@@ -80,6 +80,19 @@ declare global {
   }
 }
 
+export function slugifyStoreKey(store: string): string {
+  return String(store || 'diger')
+    .toLowerCase()
+    .replace(/ğ/g, 'g')
+    .replace(/ü/g, 'u')
+    .replace(/ş/g, 's')
+    .replace(/ı/g, 'i')
+    .replace(/ö/g, 'o')
+    .replace(/ç/g, 'c')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '') || 'diger';
+}
+
 export function trackStoreClick(params: {
   store: string;
   productName: string;
@@ -105,8 +118,11 @@ export function trackStoreClick(params: {
         });
       }
 
-      // Global mağaza tıklama sayacını artır (her cihaz 24 saatte en fazla 1 kez sayılır)
+      // Global ve mağaza bazlı tıklama sayacını artır (her cihaz 24 saatte en fazla 1 kez sayılır)
       fetch('https://abacus.jasoncameron.dev/hit/fpavcisi.com/store-clicks', {
+        keepalive: true,
+      }).catch(() => {});
+      fetch(`https://abacus.jasoncameron.dev/hit/fpavcisi.com/store-click-${slugifyStoreKey(params.store)}`, {
         keepalive: true,
       }).catch(() => {});
 

@@ -208,5 +208,110 @@
       "Tek çubuk 16GB yerine mümkünse çift kanal (2x8GB veya 2x16GB) tercih edin.",
       "Aşırı yüksek MHz'li RAM'ler oyunlarda fiyat farkını hak edecek FPS artışı vermez."
     ]
+  },
+  {
+    "slug": "rtx-5070-ti-vs-rx-9070-xt-turkiye-fiyat-performans-analizi",
+    "title": "RTX 5070 Ti mı, RX 9070 XT mi? 2K ve 4K Oyun İçin Gerçek Türkiye F/P Hesabı",
+    "summary": "16GB VRAM sınıfında karşı karşıya gelen RTX 5070 Ti ve AMD Radeon RX 9070 XT'nin Türkiye mağaza fiyatlarını, DLSS 4 / FSR 4 performansını ve elektrik tüketimini kıyasladık.",
+    "tag": "Karşılaştırma",
+    "category": "gpu",
+    "publishedAt": "2026-12-24",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Aradaki fiyat farkı 6.000 TL'nin üzerindeyse saf oyun performansı için AMD Radeon RX 9070 XT açık ara daha mantıklı. Yayın, yapay zeka (CUDA) veya ağır Ray Tracing önceliğinizse RTX 5070 Ti farkını hissettiriyor.",
+    "paragraphs": [
+      "2K (1440p) ultra ayarlarda ve giriş seviyesi 4K oyunculukta 16GB VRAM artık lüks değil, standart haline geldi. Bu segmentte NVIDIA RTX 5070 Ti ile AMD Radeon RX 9070 XT arasındaki rekabet Türkiye fiyatlarına da doğrudan yansıyor.",
+      "Canlı mağaza verilerimize göre iki kart arasındaki fark mağazadan mağazaya 4.000 TL ile 10.000 TL arasında değişebiliyor. Saf rasterizasyon performansında RX 9070 XT, RTX 5070 Ti'a çok yakın FPS değerleri sunarken FSR 4 ile görüntü kalitesinde eski nesle kıyasla ciddi bir sıçrama yaptı.",
+      "NVIDIA cephesinde ise DLSS 4 Multi Frame Generation, daha verimli NVENC yayın motoru ve üretkenlik uygulamalarındaki CUDA avantajı RTX 5070 Ti'ı öne çıkarıyor. Karar vermeden önce mutlaka en ucuz ekran kartı sayfamızdan iki modelin güncel Türkiye fiyat farkına bakıp öyle seçin."
+    ],
+    "keyPoints": [
+      "Her iki kart da 16GB VRAM ile 2K/4K yeni nesil oyunlarda darboğaz yaşamaz.",
+      "Fiyat farkı 6.000 TL+ açıldığında RX 9070 XT net F/P kazananıdır.",
+      "Yayın, 3D render ve DLSS 4 önceliği olanlar için RTX 5070 Ti daha avantajlıdır."
+    ]
+  },
+  {
+    "slug": "ryzen-7-9800x3d-mi-i7-14700k-mi-oyun-islemcisi-secimi",
+    "title": "Ryzen 7 9800X3D mi, Intel Core i7-14700K mı? 2026 Oyun İşlemcisi Seçimi",
+    "summary": "E-spor ve yüksek Hz monitörlerde 3D V-Cache farkı gerçekten hissediliyor mu? İşlemci + anakart + soğutucu toplam maliyetine göre hangi platform daha karlı?",
+    "tag": "İşlemci Analizi",
+    "category": "cpu",
+    "publishedAt": "2026-12-23",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Sadece oyun ve maksimum %1 low FPS istiyorsanız Ryzen 7 9800X3D (veya daha uygun fiyatlı Ryzen 7 7800X3D) rakipsiz. Video kurgu, çoklu çekirdek render ve karma kullanım için Intel i7-14700K toplam maliyette çok güçlü bir alternatif.",
+    "paragraphs": [
+      "Yüksek bütçeli bir oyuncu bilgisayarı toplarken en sık sorulan sorulardan biri AM5 platformundaki Ryzen 7 9800X3D ile Intel Core i7-14700K arasındaki seçim. Kutu üzerindeki çekirdek sayısına bakanlar Intel'e yönelirken, saf oyun testlerine bakanlar 3D V-Cache etkisini görünce şaşırıyor.",
+      "AMD'nin 96MB L3 önbellekli X3D mimarisi özellikle CS2, Valorant, Rust ve Escape from Tarkov gibi işlemci ağırlıklı oyunlarda ortalama FPS'in yanında akıcılığı belirleyen %1 low FPS değerlerini ciddi oranda yukarı taşıyor. Üstelik çok daha düşük güç tüketimi sayesinde orta seviye bir soğutucuyla bile serin çalışıyor.",
+      "Intel Core i7-14700K ise 20 çekirdekli hibrit yapısıyla Premiere Pro, Blender ve çoklu görev senaryolarında belirgin şekilde önde. Ancak tam yükte iyi bir 360mm sıvı soğutucu gerektirdiğini toplam bütçeye mutlaka eklemelisiniz."
+    ],
+    "keyPoints": [
+      "Saf oyun ve 240Hz/360Hz akıcılık için Ryzen 7 9800X3D / 7800X3D lider.",
+      "Render, kurgu ve çoklu görev ağırlıklı kullanımda i7-14700K öne çıkar.",
+      "Seçim yaparken yalnızca işlemci değil, anakart + soğutucu toplam maliyetini kıyaslayın."
+    ]
+  },
+  {
+    "slug": "240hz-monitor-gercekten-gerekli-mi-180hz-farki",
+    "title": "240Hz Monitör Gerçekten Gerekli mi? 180Hz Fast IPS ile Aradaki Farkı İnceledik",
+    "summary": "180Hz ve 240Hz oyuncu monitörleri arasındaki fiyat farkı daraldı. Peki sisteminiz hangi yenileme hızını gerçekten besleyebilir?",
+    "tag": "Monitör Rehberi",
+    "category": "monitor",
+    "publishedAt": "2026-12-22",
+    "readMinutes": 3,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "CS2, Valorant veya Apex Legends gibi oyunlarda sabit 240+ FPS alıyorsanız ve aradaki fiyat farkı 1.500–2.000 TL bandındaysa 240Hz kesinlikle değer. Hikayeli AAA oyunlar içinse 2K 180Hz Fast IPS çok daha keyifli bir deneyim sunar.",
+    "paragraphs": [
+      "Birkaç yıl önce lüks sayılan 240Hz oyuncu monitörleri artık orta segment bütçelere kadar indi. Ancak her kullanıcı için 1080p 240Hz almak doğru karar olmayabilir; önemli olan oynadığınız oyun türü ve ekran kartınızın ürettiği FPS.",
+      "Rekabetçi FPS oyunlarında 180Hz'den 240Hz'e geçerken tepki süresi (motion clarity) ve hızlı kamera dönüşlerindeki netlik hissedilir derecede iyileşir. Fakat bunun karşılığını alabilmek için sisteminizin o oyunlarda 240 FPS'in altına düşmemesi gerekir.",
+      "Eğer ağırlıklı olarak hikayeli AAA oyunlar, film ve günlük işler için monitör arıyorsanız aynı bütçeyle 1080p 240Hz yerine 27 inç 2K QHD 180Hz Fast IPS bir monitör almak görüntü keskinliği açısından çok daha büyük bir yükseltme sağlar."
+    ],
+    "keyPoints": [
+      "240Hz avantajı yalnızca 240+ FPS alabildiğiniz rekabetçi oyunlarda ortaya çıkar.",
+      "Hikayeli oyunlar için 27 inç 2K 180Hz Fast IPS daha dengeli bir seçimdir.",
+      "Panel tipinde mutlaka 1ms GtG Fast IPS veya OLED modelleri tercih edin."
+    ]
+  },
+  {
+    "slug": "1tb-ssd-artik-yetiyor-mu-2tb-nvme-ssd-gecis-zamani",
+    "title": "1TB SSD Artık Yetiyor mu? 2TB NVMe SSD'ye Geçmenin Gerçek Maliyet Hesabı",
+    "summary": "Güncel AAA oyunların 120–180 GB yer kapladığı dönemde 1TB ile 2TB PCIe 4.0 NVMe SSD arasındaki GB başına maliyet farkını hesapladık.",
+    "tag": "Depolama",
+    "category": "ssd",
+    "publishedAt": "2026-12-21",
+    "readMinutes": 3,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Anakartınızda tek veya iki M.2 slotu varsa 2TB PCIe 4.0 NVMe SSD almak uzun vadede hem slot tasarrufu hem de daha yüksek TBW yazma ömrü sağlar. Bütçe kısıtlıysa 1TB Gen4 SSD ile başlayıp ikinci slota sonradan ekleme yapabilirsiniz.",
+    "paragraphs": [
+      "Windows kurulumu, temel programlar ve sadece 4-5 güncel AAA oyun yüklendiğinde 1TB bir SSD'nin %80'i anında doluyor. Üstelik NVMe SSD'ler %85 doluluk oranının üzerine çıktığında SLC önbellek daraldığı için yazma hızlarında düşüş yaşanabiliyor.",
+      "Türkiye mağazalarındaki güncel SSD fiyatlarına baktığımızda 2TB modellerde GB başına düşen maliyet çoğu zaman 1TB modellere göre daha avantajlı hale geldi. Ayrıca 2TB kapasiteli sürücüler üretici garantisinde iki kat daha yüksek TBW (toplam yazılabilir veri) ömrü sunuyor.",
+      "Özellikle tek M.2 yuvasına sahip giriş seviyesi anakart veya gaming laptop kullanıyorsanız, ileride yeniden format ve klonlama zahmetine girmemek için baştan 2TB PCIe 4.0 NVMe SSD seçmek en zahmetsiz çözümdür."
+    ],
+    "keyPoints": [
+      "Modern oyunların 150 GB'a yaklaşmasıyla 1TB SSD çok hızlı doluyor.",
+      "SSD performansını korumak için diskin en az %15-20'sini boş bırakmak gerekir.",
+      "2TB modeller hem GB başına daha ekonomik hem de 2 kat yüksek TBW ömrüne sahip."
+    ]
+  },
+  {
+    "slug": "hazir-sistem-alirken-en-sik-yapilan-5-gizli-parca-hatasi",
+    "title": "Hazır Sistem Alırken En Sık Yapılan 5 Hata: Ucuz Kasa ve PSU Tuzağına Dikkat",
+    "summary": "Sadece ekran kartı ve işlemciye bakıp hazır sistem almak neden riskli? Anakart VRM, tek kanal RAM ve isimsiz PSU detaylarını kontrol etmeden sipariş vermeyin.",
+    "tag": "Alım Rehberi",
+    "category": "prebuilt",
+    "publishedAt": "2026-12-20",
+    "readMinutes": 4,
+    "author": "F/P Avcısı Editör",
+    "editorVerdict": "Hazır sistem kampanyaları tek tek toplamaktan çoğu zaman 3.000–6.000 TL daha ucuzdur; ancak siparişi onaylamadan önce PSU markasını, RAM'in çift kanal olup olmadığını ve SSD'nin okuma/yazma değerlerini mutlaka kontrol edin.",
+    "paragraphs": [
+      "Türkiye'de hazır sistem (OEM paket) kampanyaları özellikle ekran kartı fiyatlarının yüksek olduğu dönemlerde ciddi fiyat avantajı sunuyor. Fakat bazı aşırı ucuz sistemlerde maliyeti düşürmek için görünmeyen parçalardan (PSU, anakart, SSD) kısılabiliyor.",
+      "En sık rastlanan sorunların başında koruma devresi zayıf, sertifikasız güç kaynakları ve önü tamamen kapalı, hava akışı zayıf kasalar geliyor. Bu ikili hem sistemin ısınmasına hem de elektrik dalgalanmalarında pahalı ekran kartınızın riske girmesine yol açabilir.",
+      "İkinci kritik nokta ise RAM ve SSD yapılandırması. Tek modül 16GB RAM veya DRAM'siz çok yavaş bir SSD yerine, sistem özelleştirme ekranında ufak bir farkla çift kanal RAM ve bilindik marka 80+ Bronze/Gold güç kaynağına yükseltme yapmak cihazın ömrünü yıllarca uzatır."
+    ],
+    "keyPoints": [
+      "Hazır sistemde PSU markası ve 80+ sertifikası ekran kartı kadar önemlidir.",
+      "Ön paneli mesh (ızgaralı) kasa seçimi sıcaklığı 10°C'ye kadar düşürür.",
+      "500GB SSD yerine mümkünse 1TB NVMe ve çift kanal RAM tercih edin."
+    ]
   }
 ]

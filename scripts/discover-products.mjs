@@ -14,7 +14,7 @@ import { isTitleValidForCategory } from './category-validator.mjs';
 const PRODUCTS_PATH = path.resolve(process.cwd(), 'src/data/products.json');
 const REQUEST_TIMEOUT_MS = 12000;
 const DELAY_MS = 350;
-const MAX_PRODUCTS_PER_CATEGORY = 75;
+const MAX_PRODUCTS_PER_CATEGORY = 95;
 const MAX_VATAN_ITEMS_PER_CAT = 18;
 const MAX_N11_ITEMS_PER_CAT = 15;
 const MAX_ITOPYA_ITEMS_PER_CAT = 8;
@@ -23,6 +23,7 @@ const MAX_GG_ITEMS_PER_CAT = 12;
 const MAX_TB_ITEMS_PER_CAT = 10;
 const MAX_INV_ITEMS_PER_CAT = 10;
 const MAX_GAMEGARAJ_ITEMS_PER_CAT = 10;
+const MAX_VIZYON_ITEMS_PER_CAT = 12;
 
 const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -136,6 +137,21 @@ const GAMEGARAJ_CATEGORIES = [
   { category: 'monitor', url: 'https://www.gamegaraj.com/oyuncu-monitoru/?stock=true', minPrice: 2500 },
   { category: 'laptop', url: 'https://www.gamegaraj.com/laptop/gaming-laptop/?stock=true', minPrice: 15000 },
   { category: 'prebuilt', url: 'https://www.gamegaraj.com/oem-paketler/?stock=true', minPrice: 15000 },
+];
+
+const VIZYON_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.vizyonbilgisayar.com/ekran-karti', minPrice: 4000 },
+  { category: 'cpu', url: 'https://www.vizyonbilgisayar.com/islemci', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://www.vizyonbilgisayar.com/anakart', minPrice: 2000 },
+  { category: 'ram', url: 'https://www.vizyonbilgisayar.com/ram', minPrice: 800 },
+  { category: 'ssd', url: 'https://www.vizyonbilgisayar.com/ssd', minPrice: 1200 },
+  { category: 'psu', url: 'https://www.vizyonbilgisayar.com/guc-kaynagi', minPrice: 1500 },
+  { category: 'case', url: 'https://www.vizyonbilgisayar.com/bilgisayar-kasasi', minPrice: 1500 },
+  { category: 'monitor', url: 'https://www.vizyonbilgisayar.com/monitor', minPrice: 2500 },
+  { category: 'keyboard', url: 'https://www.vizyonbilgisayar.com/klavye', minPrice: 600 },
+  { category: 'mouse', url: 'https://www.vizyonbilgisayar.com/mouse', minPrice: 500 },
+  { category: 'headset', url: 'https://www.vizyonbilgisayar.com/kulaklik', minPrice: 600 },
+  { category: 'laptop', url: 'https://www.vizyonbilgisayar.com/notebook', minPrice: 15000 },
 ];
 
 const KNOWN_BRANDS = [
@@ -253,6 +269,38 @@ function extractKeyModifiers(str) {
   };
 }
 
+const GENERIC_SKU_STOP = new Set([
+  'gddr6', 'gddr6x', 'gddr7', 'ddr4', 'ddr5', 'pcie4', 'pcie5', 'sata3', 'usb3', 'wifi6', 'wifi6e', 'wifi7',
+  'atx3', '1080p', '1440p', '2160p', '128bit', '192bit', '256bit', '384bit', '512bit',
+  '144hz', '165hz', '180hz', '200hz', '240hz', '280hz', '300hz', '360hz', '480hz',
+  '16gb', '32gb', '64gb', '12gb', '24gb', '500gb', '512gb', '1000gb', '2000gb', '1tb', '2tb', '4tb',
+  'lga1700', 'lga1851', 'am4', 'am5', 'nvme', 'gen4', 'gen5', 'm2', 'rgb', 'argb', 'matx', 'eatx', 'mitx',
+  'rtx3050', 'rtx3060', 'rtx4060', 'rtx4070', 'rtx5060', 'rtx5070', 'rtx5080', 'rtx5090',
+  'rx7600', 'rx7700', 'rx7800', 'rx9060', 'rx9070', 'dlss4', 'fsr3', 'fsr4', 'w11h', 'w11p', 'freedos',
+]);
+
+function extractSkuCodes(str) {
+  const tokens = String(str || '')
+    .toUpperCase()
+    .replace(/[^A-Z0-9-]+/g, ' ')
+    .split(/\s+/)
+    .map((t) => t.replace(/^-+|-+$/g, ''))
+    .filter((t) => t.length >= 6 && /[A-Z]/.test(t) && /\d/.test(t));
+
+  const codes = new Set();
+  for (const t of tokens) {
+    const clean = t.toLowerCase().replace(/-/g, '');
+    if (clean.length < 6 || GENERIC_SKU_STOP.has(clean)) continue;
+    // En az 2 harf ve 2 rakam içeren özgün üretici/model kodları (ör. VG249Q3A, CMK32GX5M2B6000C30, MZ-V9P2T0BW)
+    const letters = (clean.match(/[a-z]/g) || []).length;
+    const digits = (clean.match(/\d/g) || []).length;
+    if (letters >= 2 && digits >= 2) {
+      codes.add(clean);
+    }
+  }
+  return codes;
+}
+
 function isSameExactProduct(existing, candidate) {
   if (existing.category !== candidate.category) return false;
   // Marka birebir aynı olmalı (ASUS ile MSI asla eşleşmez)
@@ -266,6 +314,16 @@ function isSameExactProduct(existing, candidate) {
   if (m1.ti !== m2.ti || m1.super !== m2.super || m1.xt !== m2.xt || m1.xtx !== m2.xtx) return false;
   if (m1.gre !== m2.gre || m1.x3d !== m2.x3d || m1.white !== m2.white || m1.wifi !== m2.wifi) return false;
 
+  // 1. Özgün üretici SKU/MPN kodu birebir eşleşiyorsa (ör. VG249Q3A, PRO-B650M-P, SN850X)
+  const sku1 = extractSkuCodes(existing.name);
+  const sku2 = extractSkuCodes(candidate.name);
+  if (sku1.size > 0 && sku2.size > 0) {
+    for (const code of sku1) {
+      if (sku2.has(code)) return true;
+    }
+  }
+
+  // 2. Model token örtüşmesi
   const t1 = extractModelTokens(existing.name);
   const t2 = extractModelTokens(candidate.name);
   if (t1.size === 0 || t2.size === 0) return false;
@@ -749,6 +807,83 @@ async function discoverGameGarajCategory(catConfig) {
   return items;
 }
 
+/**
+ * Vizyon Bilgisayar kategori sayfasından stoktaki ürünleri (Sepete Ekle + Ürün Kodu + 1000px görsel) çeker.
+ */
+async function discoverVizyonCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const cards = html.split(/image-wrapper">/i).slice(1);
+
+  for (const rawCard of cards) {
+    if (items.length >= MAX_VIZYON_ITEMS_PER_CAT) break;
+    const card = rawCard.slice(0, 5000);
+    if (!/btn-cart|addCart\(/i.test(card)) continue;
+    if (/Stokta Yok|Tükendi|Haber Ver/i.test(card)) continue;
+
+    const linkMatch = card.match(/<a[^>]+href=["'](https:\/\/www\.vizyonbilgisayar\.com\/[^"']+)["'][^>]+class=["'][^"']*c-p-i-link["'][^>]+title=["']([^"']+)["']/i);
+    const priceMatch = card.match(/class=["']sale-price\s*["'][^>]*>([\d.,]+)\s*TL/i);
+    const imgMatch = card.match(/<img[^>]+src=["'](https:\/\/percdn\.com\/[^"']+)["'][^>]+class=["'][^"']*main-image["']/i);
+
+    if (!linkMatch || !priceMatch) continue;
+
+    const url = linkMatch[1].split('?')[0];
+    const name = decodeHtml(linkMatch[2]);
+    const price = parsePriceNumber(priceMatch[1]);
+
+    if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+    if (!urlMatchesTitle(url, name)) continue;
+
+    items.push({
+      store: 'Vizyon Bilgisayar',
+      category: catConfig.category,
+      name,
+      brand: detectBrand(name),
+      price,
+      url,
+      image: imgMatch ? imgMatch[1] : undefined,
+      inStock: true,
+    });
+  }
+
+  return items;
+}
+
+function mergeDuplicateProducts(products) {
+  const merged = [];
+  let mergeCount = 0;
+
+  for (const prod of products) {
+    const match = merged.find((existing) => isSameExactProduct(existing, prod));
+    if (!match) {
+      merged.push(prod);
+      continue;
+    }
+
+    // Farklı mağaza tekliflerini tek üründe birleştir
+    if (!match.image && prod.image) match.image = prod.image;
+    for (const off of prod.offers || []) {
+      const exists = match.offers.some((o) => o.url === off.url || (o.store === off.store && o.price === off.price));
+      if (!exists) {
+        match.offers.push(off);
+      }
+    }
+    const active = match.offers.filter((o) => o.inStock && o.verified && o.price > 0);
+    if (active.length > 0) {
+      match.marketAvgPrice = Math.round(active.reduce((s, o) => s + o.price, 0) / active.length);
+      const minP = Math.min(...active.map((o) => o.price));
+      if (Array.isArray(match.priceHistory) && match.priceHistory.length > 0) {
+        match.priceHistory[match.priceHistory.length - 1].minPrice = minP;
+      }
+    }
+    mergeCount++;
+  }
+
+  return { merged, mergeCount };
+}
+
 function findMatchingProduct(products, candidate) {
   // 1. Aynı URL zaten varsa doğrudan eşleştir
   for (const p of products) {
@@ -830,6 +965,14 @@ async function main() {
   for (const cat of GAMEGARAJ_CATEGORIES) {
     const found = await discoverGameGarajCategory(cat);
     console.log(`  [GameGaraj] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('Vizyon Bilgisayar kategorileri taranıyor...');
+  for (const cat of VIZYON_CATEGORIES) {
+    const found = await discoverVizyonCategory(cat);
+    console.log(`  [Vizyon Bilgisayar] ${cat.category}: ${found.length} stokta ürün bulundu`);
     discovered.push(...found);
     await sleep(DELAY_MS);
   }
@@ -925,10 +1068,12 @@ async function main() {
     addedProducts++;
   }
 
-  if (addedProducts > 0 || addedOffers > 0 || updatedOffers > 0) {
-    fs.writeFileSync(PRODUCTS_PATH, JSON.stringify(products, null, 2) + '\n', 'utf8');
+  const { merged: finalProducts, mergeCount } = mergeDuplicateProducts(products);
+
+  if (addedProducts > 0 || addedOffers > 0 || updatedOffers > 0 || mergeCount > 0) {
+    fs.writeFileSync(PRODUCTS_PATH, JSON.stringify(finalProducts, null, 2) + '\n', 'utf8');
     console.log(
-      `\nKeşif tamamlandı => Yeni ürün/model: ${addedProducts} | Yeni satıcı teklifi: ${addedOffers} | Güncellenen teklif: ${updatedOffers} | Kategori uyumsuzluğu nedeniyle elenen: ${skippedCategoryMismatch}`
+      `\nKeşif tamamlandı => Yeni ürün/model: ${addedProducts} | Yeni satıcı teklifi: ${addedOffers} | Güncellenen teklif: ${updatedOffers} | SKU ile birleştirilen ürün: ${mergeCount} | Kategori uyumsuzluğu nedeniyle elenen: ${skippedCategoryMismatch}`
     );
   } else {
     console.log('\nKeşif tamamlandı => Yeni değişiklik yok.');

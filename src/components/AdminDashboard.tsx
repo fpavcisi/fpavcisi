@@ -22,6 +22,7 @@ import {
   TrendingUp,
 } from 'lucide-react';
 import { AffiliateRule, XmlFeedConfig } from '@/data/types';
+import { slugifyStoreKey } from '@/lib/affiliate';
 import { formatTRY } from '@/lib/catalog';
 import {
   fetchAbacusValue,
@@ -113,6 +114,8 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
     total: 0,
     clicks: 0,
     last7Days: [] as { label: string; count: number }[],
+    storeClicks: [] as { store: string; clicks: number; hasAffiliate: boolean }[],
+    recentClicks: [] as { store: string; productName: string; category: string; price: number; at: string }[],
     loading: true,
   });
 
@@ -192,13 +195,18 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       const { liveKey, monthKey, totalKey, clicksKey } = getVisitorBucketKeys();
       const sevenDays = getLast7DayBuckets();
 
-      const [online, monthRaw, total, clicks, ...dayCounts] = await Promise.all([
+      const storeNames = stats.storeStats.map((s) => s.store);
+      const [online, monthRaw, total, clicks, ...restCounts] = await Promise.all([
         fetchAbacusValue(liveKey),
         fetchAbacusValue(monthKey),
         fetchAbacusValue(totalKey),
         fetchAbacusValue(clicksKey),
         ...sevenDays.map((d) => fetchAbacusValue(d.key)),
+        ...storeNames.map((name) => fetchAbacusValue(`store-click-${slugifyStoreKey(name)}`)),
       ]);
+
+      const dayCounts = restCounts.slice(0, sevenDays.length);
+      const storeClickCounts = restCounts.slice(sevenDays.length);
 
       const last7Days = sevenDays.map((d, idx) => ({
         label: d.label,
@@ -208,7 +216,35 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       const weekly = dayCounts.reduce((sum, n) => sum + (n ?? 0), 0);
       const monthly = Math.max(monthRaw, weekly);
 
-      setLiveStats({ online, today, weekly, monthly, total, clicks, last7Days, loading: false });
+      const activeAffStores = new Set(
+        stats.affiliateRules.filter((r) => r.active).map((r) => r.storeName.trim().toLowerCase())
+      );
+      const storeClicks = storeNames
+        .map((store, idx) => ({
+          store,
+          clicks: storeClickCounts[idx] ?? 0,
+          hasAffiliate: activeAffStores.has(store.trim().toLowerCase()),
+        }))
+        .sort((a, b) => b.clicks - a.clicks || a.store.localeCompare(b.store));
+
+      let recentClicks: { store: string; productName: string; category: string; price: number; at: string }[] = [];
+      try {
+        const rawLog = JSON.parse(localStorage.getItem('fpavcisi_click_log') || '[]');
+        if (Array.isArray(rawLog)) recentClicks = rawLog.slice(0, 8);
+      } catch {}
+
+      setLiveStats({
+        online,
+        today,
+        weekly,
+        monthly,
+        total,
+        clicks,
+        last7Days,
+        storeClicks,
+        recentClicks,
+        loading: false,
+      });
     };
 
     loadLiveCounts();
@@ -699,6 +735,76 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
                 </div>
               )}
             </div>
+          </div>
+
+          {/* En Çok Tıklanan Mağazalar & Affiliate Dönüşüm Raporu */}
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:p-5 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-sm font-extrabold text-white">
+                <TrendingUp className="h-4 w-4 text-emerald-400" />
+                <span>En Çok Tıklanan Mağazalar &amp; Affiliate Dönüşüm</span>
+              </div>
+              <span className="rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-bold text-emerald-300 tabular-nums">
+                Dönüşüm:{' '}
+                {liveStats.total > 0
+                  ? `%${((liveStats.clicks / liveStats.total) * 100).toFixed(1)}`
+                  : '%0.0'}
+              </span>
+            </div>
+
+            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+              {liveStats.storeClicks.map((row) => {
+                const maxC = Math.max(1, ...liveStats.storeClicks.map((r) => r.clicks));
+                const barPct = row.clicks > 0 ? Math.max(8, Math.round((row.clicks / maxC) * 100)) : 0;
+                return (
+                  <div
+                    key={row.store}
+                    className="rounded-xl border border-slate-800 bg-slate-950/70 p-3 space-y-2"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-1.5 min-w-0">
+                        <span className="truncate text-xs font-bold text-white">{row.store}</span>
+                        {row.hasAffiliate && (
+                          <span className="shrink-0 rounded bg-amber-500/20 px-1.5 py-0.5 text-[9px] font-extrabold text-amber-300 border border-amber-500/30">
+                            AFFILIATE
+                          </span>
+                        )}
+                      </div>
+                      <span className="shrink-0 text-sm font-extrabold text-emerald-400 tabular-nums">
+                        {row.clicks}
+                      </span>
+                    </div>
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
+                      <div
+                        className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400"
+                        style={{ width: `${barPct}%` }}
+                      />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            {liveStats.recentClicks.length > 0 && (
+              <div className="pt-2 border-t border-slate-800/80">
+                <div className="text-[11px] font-semibold text-slate-400 mb-2">
+                  Son Tıklanan Ürünler (Bu Tarayıcı / Test)
+                </div>
+                <div className="space-y-1.5 max-h-40 overflow-y-auto">
+                  {liveStats.recentClicks.map((c, i) => (
+                    <div
+                      key={`${c.at}-${i}`}
+                      className="flex items-center justify-between gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 px-3 py-1.5 text-xs"
+                    >
+                      <span className="truncate text-slate-200 font-medium">{c.productName}</span>
+                      <span className="shrink-0 text-[11px] font-bold text-emerald-400 tabular-nums">
+                        {c.store} • {formatTRY(c.price)}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Compact Catalog Summary */}

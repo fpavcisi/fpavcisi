@@ -180,6 +180,86 @@ export const VERSUS_PAGES: VersusPageConfig[] = [
       },
     ],
   },
+  {
+    slug: 'rtx-5070-ti-vs-rx-9070-xt',
+    title: 'RTX 5070 Ti vs RX 9070 XT Karşılaştırma ve Canlı Fiyatlar 2026',
+    h1: 'RTX 5070 Ti vs AMD Radeon RX 9070 XT: Hangisi Alınır?',
+    description:
+      '16GB VRAM sınıfında RTX 5070 Ti ve AMD Radeon RX 9070 XT ekran kartlarının 2K/4K performansı ve Türkiye canlı fiyat karşılaştırması.',
+    category: 'gpu',
+    leftLabel: 'RTX 5070 Ti',
+    leftKeywords: ['5070 ti', '5070ti'],
+    rightLabel: 'RX 9070 XT',
+    rightKeywords: ['9070 xt', '9070xt'],
+    verdict:
+      'Fiyat farkı 6.000 TL üzerinde açıldığında saf oyun F/P oranı için RX 9070 XT öne çıkar. DLSS 4 Multi Frame Generation, Ray Tracing ve yayın/CUDA işleri için RTX 5070 Ti daha güçlü bir tercihtir.',
+    faqs: [
+      {
+        q: 'RTX 5070 Ti ve RX 9070 XT için kaç Watt PSU gerekir?',
+        a: 'Her iki kart için de kaliteli, 80+ Gold sertifikalı en az 750W–850W güç kaynağı önerilir.',
+      },
+    ],
+  },
+  {
+    slug: 'ryzen-7-9800x3d-vs-i7-14700k',
+    title: 'Ryzen 7 9800X3D vs Intel i7-14700K Karşılaştırma 2026',
+    h1: 'Ryzen 7 9800X3D vs Intel Core i7-14700K: Oyun ve Render',
+    description:
+      '3D V-Cache oyun kralı Ryzen 7 9800X3D ile 20 çekirdekli Intel Core i7-14700K işlemcilerin canlı fiyat ve performans karşılaştırması.',
+    category: 'cpu',
+    leftLabel: 'Ryzen 7 9800X3D',
+    leftKeywords: ['9800x3d', '7800x3d'],
+    rightLabel: 'Intel i7-14700K',
+    rightKeywords: ['14700k', '14700kf', 'i7-14700'],
+    verdict:
+      'Saf oyun ve yüksek Hz rekabetçi performans için Ryzen 7 9800X3D liderdir. Video kurgu, 3D render ve çoklu görev ağırlıklı kullanımda Intel i7-14700K daha yüksek çok çekirdek gücü sunar.',
+    faqs: [
+      {
+        q: 'Ryzen 7 9800X3D hangi anakartla çalışır?',
+        a: 'AM5 soketli B650, B850, X670 ve X870 anakartlarla (güncel BIOS ile) tam uyumludur.',
+      },
+    ],
+  },
+  {
+    slug: 'rtx-5060-ti-vs-rx-9060-xt',
+    title: 'RTX 5060 Ti vs RX 9060 XT Karşılaştırma ve En Ucuz Fiyatlar',
+    h1: 'RTX 5060 Ti vs AMD Radeon RX 9060 XT Karşılaştırma',
+    description:
+      'Orta segmentte RTX 5060 Ti ile AMD Radeon RX 9060 XT ekran kartlarının VRAM, DLSS 4 / FSR 4 ve Türkiye canlı fiyat karşılaştırması.',
+    category: 'gpu',
+    leftLabel: 'RTX 5060 Ti',
+    leftKeywords: ['5060 ti', '5060ti', 'rtx 5060'],
+    rightLabel: 'RX 9060 XT',
+    rightKeywords: ['9060 xt', '9060xt', 'rx 7600'],
+    verdict:
+      '1080p ultra ve giriş seviyesi 2K oyun için 16GB VRAM versiyonlu modeller uzun ömürlüdür. DLSS 4 ekosistemi için RTX 5060 Ti, daha uygun başlangıç fiyatı için RX 9060 XT tercih edilebilir.',
+    faqs: [
+      {
+        q: 'RTX 5060 Ti 8GB mı yoksa 16GB mı alınmalı?',
+        a: '2026 ve sonrası güncel oyunlarda doku paketleri büyüdüğü için bütçe elveriyorsa kesinlikle 16GB sürüm önerilir.',
+      },
+    ],
+  },
+  {
+    slug: '1tb-vs-2tb-nvme-ssd',
+    title: '1TB vs 2TB NVMe SSD Karşılaştırma ve Canlı Fiyatlar 2026',
+    h1: '1TB vs 2TB NVMe M.2 SSD: Hangisi Daha Mantıklı?',
+    description:
+      'PCIe 4.0 1TB ve 2TB NVMe M.2 SSD modellerinin GB başına maliyet, TBW ömrü ve Türkiye mağaza fiyatları karşılaştırması.',
+    category: 'ssd',
+    leftLabel: '1TB NVMe SSD',
+    leftKeywords: ['1tb', '1 tb', '1000gb'],
+    rightLabel: '2TB NVMe SSD',
+    rightKeywords: ['2tb', '2 tb', '2000gb'],
+    verdict:
+      'Sadece birkaç oyun oynuyorsanız 1TB Gen4 SSD bütçe dostudur. Çok sayıda güncel AAA oyun yüklüyorsanız 2TB SSD hem GB başına daha ekonomik hem de 2 kat yüksek yazma ömrüne sahiptir.',
+    faqs: [
+      {
+        q: 'PCIe 4.0 SSD, PCIe 3.0 anakarta takılır mı?',
+        a: 'Evet, M.2 NVMe yuvaları geriye dönük uyumludur; PCIe 3.0 hız sınırında (~3500 MB/s) sorunsuz çalışır.',
+      },
+    ],
+  },
 ];
 
 export function getVersusBySlug(slug: string): VersusPageConfig | undefined {

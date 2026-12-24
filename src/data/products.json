@@ -7,7 +7,7 @@
     "category": "gpu",
     "shortDesc": "1080p yüksek ayarlar ve DLSS 3 Frame Generation için en popüler F/P ekran kartı.",
     "fpScore": 94,
-    "marketAvgPrice": 27037,
+    "marketAvgPrice": 27021,
     "specs": {
       "VRAM": "8 GB GDDR6",
       "Veri Yolu": "128-bit",
@@ -108,6 +108,15 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14629",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 26956,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-rtx-3050-ventus-2x-xs-8g-oc-ekran-karti-n-13736",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/34/91/60/IMG-6005143091656635750.jpg"
@@ -120,7 +129,7 @@
     "category": "cpu",
     "shortDesc": "3D V-Cache mimarisiyle rekabetçi ve AAA oyunlarda en yüksek FPS verimliliği.",
     "fpScore": 93,
-    "marketAvgPrice": 19052,
+    "marketAvgPrice": 19024,
     "specs": {
       "Soket": "AM5",
       "Çekirdek / İzlek": "8 / 16",
@@ -156,7 +165,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 15699
+        "minPrice": 15499
       }
     ],
     "offers": [
@@ -199,13 +208,13 @@
       },
       {
         "store": "N11",
-        "price": 15779,
+        "price": 15499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/amd-ryzen-7-7800x3d-42-ghz-am5-96-mb-cache-120-w-islemci-tray-44584446",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "N11",
@@ -284,7 +293,7 @@
     "category": "motherboard",
     "shortDesc": "4 RAM slotu, çift M.2 yuvası ve sağlam VRM yapısıyla en mantıklı AM5 anakart.",
     "fpScore": 95,
-    "marketAvgPrice": 7763,
+    "marketAvgPrice": 6614,
     "specs": {
       "Soket": "AM5",
       "RAM Desteği": "4x DDR5 (6000+ MHz)",
@@ -318,7 +327,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 7763
+        "minPrice": 6614
       }
     ],
     "offers": [
@@ -340,6 +349,15 @@
         "url": "https://www.incehesap.com/msi-pro-b650m-p-amd-b650-am5-soket-ddr5-6000oc-mhz-matx-anakart-fiyati-65935/",
         "updatedAt": "2026-12-21T09:15:00+03:00",
         "verified": false
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6614,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-pro-b650m-b-anakart-n-18132",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://productimages.hepsiburada.net/s/444/424-600/110000478627658.jpg"
@@ -352,7 +370,7 @@
     "category": "ssd",
     "shortDesc": "6000 MB/s okuma hızıyla bütçe dostu sistemlerin en çok tercih edilen Gen4 SSD'si.",
     "fpScore": 95,
-    "marketAvgPrice": 8861,
+    "marketAvgPrice": 9173,
     "specs": {
       "Kapasite": "1 TB",
       "Arayüz": "PCIe 4.0 x4 NVMe",
@@ -413,6 +431,15 @@
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/kingston-nv3-1tb-pcie-4.0-x4-nvme-ssd",
         "updatedAt": "2026-12-24T09:20:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 9796,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/kingston-nv3-snv3s-1000g-ssd-n-17788",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://productimages.hepsiburada.net/s/777/424-600/110001193819416.jpg"
@@ -425,7 +452,7 @@
     "category": "psu",
     "shortDesc": "Güvenilir tek 12V hattı ve sessiz fanıyla RTX 4060 / 4070 sistemler için sağlam PSU.",
     "fpScore": 92,
-    "marketAvgPrice": 3427,
+    "marketAvgPrice": 3337,
     "specs": {
       "Güç": "650W",
       "Sertifika": "80+ Bronze",
@@ -458,7 +485,7 @@
       },
       {
         "date": "21 Ara",
-        "minPrice": 3170
+        "minPrice": 3127
       }
     ],
     "offers": [
@@ -483,12 +510,12 @@
       },
       {
         "store": "N11",
-        "price": 3399,
+        "price": 3127,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/fsp-hyper-80-pro-h3-650-650w-guc-kaynagi-2002356",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "İnventus",
@@ -684,7 +711,7 @@
     "category": "keyboard",
     "shortDesc": "Kompakt TKL tasarım, IP32 suya dayanıklılık ve sessiz Whisper-Quiet tuşlarıyla en popüler F/P klavye.",
     "fpScore": 94,
-    "marketAvgPrice": 1949,
+    "marketAvgPrice": 2224,
     "specs": {
       "Düzen": "Türkçe Q (TKL)",
       "Switch": "Whisper-Quiet Sessiz",
@@ -745,6 +772,15 @@
         "verified": true,
         "url": "https://www.hepsiburada.com/steelseries-apex-3-tkl-gaming-klavye-8-bolge-rgb-aydinlatma-ip32-suya-ve-toza-dayaniklilik-turkce-qwerty-p-HBCV00001OXMDH",
         "updatedAt": "2026-12-22T13:29:56+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 2499,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/steelseries-apex-3-tkl-turkce-rgb-gaming-klavye.html",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://img.yenieera22.com/cdn/1000/kilo-ce3d6b.png"
@@ -1992,7 +2028,7 @@
     "category": "gpu",
     "shortDesc": "ASUS DUAL GeForce RTX 5060 OC 8GB GDDR7 128Bit DLSS 4 Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 34111,
+    "marketAvgPrice": 33884,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -2015,12 +2051,12 @@
       },
       {
         "store": "N11",
-        "price": 36935,
+        "price": 33980,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/asus-dual-rtx5060-o8g-nvidia-geforce-rtx-5060-8gb-gddr7-128bit-o-81357108",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Hepsiburada",
@@ -4192,7 +4228,7 @@
     "category": "gpu",
     "shortDesc": "ASUS PRIME RADEON RX 9060 XT OC 8GB GDDR6 128Bit AMD Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 33289,
+    "marketAvgPrice": 35848,
     "specs": {
       "VRAM": "8GB GDDR6"
     },
@@ -4211,6 +4247,24 @@
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/asus-prime-radeon-rx-9060-xt-oc-8gb-gddr6-128bit-amd-ekran-karti.html",
         "updatedAt": "2026-12-24T09:20:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 36816,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-amd-radeon-rx-9060-xt-prime-oc-ekran-karti-prime-rx9060xt-o8g-n-9061",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 37440,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-amd-radeon-rx-9060-xt-dual-oc-ekran-karti-dual-rx9060xt-8g-n-9060",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/152122-1_small.jpg"
@@ -5543,7 +5597,7 @@
     "category": "psu",
     "shortDesc": "ASUS TUF GAMING 650W 80PLUS BRONZE GÜÇ KAYNAĞI için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 4807,
+    "marketAvgPrice": 4651,
     "specs": {
       "Güç": "650W"
     },
@@ -5590,6 +5644,15 @@
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/754554/asus-prime-750w-bronze-80-guc-kaynagi/",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Vatan Bilgisayar",
+        "price": 4029,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.vatanbilgisayar.com/asus-prime-gaming-750w-80plus-bronze-guc-kaynagi.html",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/117831_small.jpg"
@@ -6063,7 +6126,7 @@
     "category": "case",
     "shortDesc": "MSI MAG FORGE 121A B75 AIRFLOW PCIE5 750W 80 PLUS BRONZE RGB FANLI ATX KASA için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 5679,
+    "marketAvgPrice": 5514,
     "specs": {
       "Güç": "750W"
     },
@@ -6095,12 +6158,12 @@
       },
       {
         "store": "N11",
-        "price": 6199,
+        "price": 5703,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/msi-forge-121a-b75-750w-bronz-pcie5-gaming-kasa-82480783",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/151757-1_small.jpg"
@@ -6587,7 +6650,7 @@
     "category": "cooling",
     "shortDesc": "ASUS PRIME LC 360 ARGB 360mm INTEL/AMD Uyumlu Sıvı Soğutucu için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 5531,
+    "marketAvgPrice": 5592,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -6622,10 +6685,10 @@
         "store": "Gaming.Gen.TR",
         "price": 5899,
         "shipping": "Ücretsiz Kargo",
-        "inStock": false,
+        "inStock": true,
         "verified": true,
         "url": "https://www.gaming.gen.tr/urun/810661/asus-max-gaming-lc-360-argb-lcd-360mm-intel-amd-uyumlu-islemci-sivi-sogutucu/",
-        "updatedAt": "2026-12-24T06:38:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Gaming.Gen.TR",
@@ -6963,7 +7026,7 @@
     "category": "monitor",
     "shortDesc": "SAMSUNG 32\" ODYSSEY G5 1Ms 180Hz 2K IPS GAMING MONITOR için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 11499,
+    "marketAvgPrice": 10449,
     "specs": {
       "Yenileme Hızı": "180 Hz"
     },
@@ -6976,13 +7039,13 @@
     "offers": [
       {
         "store": "Vatan Bilgisayar",
-        "price": 14499,
+        "price": 12399,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/samsung-32-odyssey-g5-1ms-180hz-2k-ips-gaming-monitor.html",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vatan Bilgisayar",
@@ -7036,26 +7099,26 @@
     "category": "monitor",
     "shortDesc": "SAMSUNG 24\" ODYSSEY G3 LS24DG302EUXUF 1Ms 180Hz FULL HD GAMING MONITOR için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 6599,
+    "marketAvgPrice": 5499,
     "specs": {
       "Yenileme Hızı": "180 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6599
+        "minPrice": 5499
       }
     ],
     "offers": [
       {
         "store": "Vatan Bilgisayar",
-        "price": 6599,
+        "price": 5499,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/samsung-24-odyssey-g3-1ms-180hz-full-hd-freesync-gaming-monitor.html",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/samsung/thumb/147020-1_small.jpg"
@@ -8159,26 +8222,26 @@
     "category": "laptop",
     "shortDesc": "Lenovo Ideapad Slim 3 3.Nesil Core 3 304-8Gb-512Gb Ssd-15.3inc-W11 için tüm mağazalardaki en ucuz stoktaki satıcılar ve canlı fiyat karşılaştırması.",
     "fpScore": 90,
-    "marketAvgPrice": 48039,
+    "marketAvgPrice": 49999,
     "specs": {
       "Kapasite": "8GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 36079
+        "minPrice": 39999
       }
     ],
     "offers": [
       {
         "store": "Vatan Bilgisayar",
-        "price": 36079,
+        "price": 39999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vatanbilgisayar.com/lenovo-ideapad-slim-3-3-nesil-core-3-304-8gb-512gb-ssd-15-3inc-w11.html",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vatan Bilgisayar",
@@ -8588,7 +8651,7 @@
     "category": "motherboard",
     "shortDesc": "MSI PRO H610M-E DDR4 Intel H610 Soket 1700 3200MHz(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4038,
+    "marketAvgPrice": 4293,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz"
@@ -8656,6 +8719,24 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13954",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 4867,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-pro-h610m-e-h610-ddr4-anakart-n-14566",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 4992,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-pro-h610m-e-h610-ddr5-anakart-n-1499",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/136193-1_small.jpg"
@@ -8740,7 +8821,7 @@
     "category": "motherboard",
     "shortDesc": "MSI A520M-A PRO Amd A520 Soket AM4 DDR4 4600 MHz(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3150,
+    "marketAvgPrice": 3393,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4",
@@ -8790,6 +8871,15 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11689",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 4368,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-a520m-a-pro-anakart-n-14572",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/msi/thumb/109409_small.jpg"
@@ -8802,7 +8892,7 @@
     "category": "motherboard",
     "shortDesc": "ASUS PRIME B650M-R AMD B650M Soket AM5 mATX DDR5 7000MHz (OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6399,
+    "marketAvgPrice": 6504,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -8872,6 +8962,15 @@
         "url": "https://www.gamegaraj.com/bilgisayar-parcalari/asus-prime-b650m-r-am5-ddr5-micro-atx-anakart/",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6926,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-prime-b650m-r-matx-anakart-n-18126",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/144066-1_small.jpg"
@@ -8884,7 +8983,7 @@
     "category": "motherboard",
     "shortDesc": "ASUS PRIME A620M-K 6400MHz(OC) DDR5 Soket AM5 M.2 HDMI VGA mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5784,
+    "marketAvgPrice": 5742,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -8951,6 +9050,15 @@
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-prime-h810m-e-csm-ddr5-6400mhz-intel-soket-lga1851-matx-anakart",
         "updatedAt": "2026-12-24T09:20:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5491,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-prime-a620m-k-ddr5-matx-anakart-n-14940",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/140832-1_small.jpg"
@@ -9016,7 +9124,7 @@
     "category": "motherboard",
     "shortDesc": "ASUS PRIME H610M-K ARGB 5600MHz DDR5 Soket 1700 M.2 HDMI VGA mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4085,
+    "marketAvgPrice": 4378,
     "specs": {
       "Bellek Tipi": "DDR5",
       "Frekans": "5600 MHz"
@@ -9121,6 +9229,24 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14608",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5491,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-prime-h610m-k-d4-h610-ddr4-matx-anakart-n-13737",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5616,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-prime-h610m-k-ddr5-matx-anakart-n-17194",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/asus/thumb/141516-1_small.jpg"
@@ -9247,7 +9373,7 @@
     "category": "motherboard",
     "shortDesc": "MSI MPG B550 GAMING PLUS Amd B550 Soket AM4 DDR4 4400(OC) M.2 Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6352,
+    "marketAvgPrice": 6193,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4"
@@ -9271,12 +9397,12 @@
       },
       {
         "store": "N11",
-        "price": 5978,
+        "price": 5500,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/msi-b550m-pro-vdh-amd-b550-4400-mhz-oc-ddr4-soket-am4-matx-anakart-1725773",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Hepsiburada",
@@ -9525,26 +9651,26 @@
     "category": "gpu",
     "shortDesc": "Turbox AMD Radeon RX560 4 GB GDDR5 128 Bit Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5999,
+    "marketAvgPrice": 5519,
     "specs": {
       "VRAM": "4 GB GDDR5"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5999
+        "minPrice": 5519
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 5999,
+        "price": 5519,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/turbox-amd-radeon-rx560-4-gb-gddr5-128-bit-ekran-karti-43586452",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/06/95/10/40/IMG-8988327756575604165.jpg"
@@ -9805,7 +9931,7 @@
     "category": "cpu",
     "shortDesc": "AMD Ryzen 5 5600 3.5 GHz AM4 32 MB Cache 65 W İşlemci Tray için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6687,
+    "marketAvgPrice": 6776,
     "specs": {
       "Soket": "AM4"
     },
@@ -9888,6 +10014,15 @@
         "verified": true,
         "url": "https://www.hepsiburada.com/amd-ryzen-5-5600x-3-7-ghz-32-mb-cache-am4-islemci-pm-HBC000011Z4Z4",
         "updatedAt": "2026-12-22T13:29:56+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 7488,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-5-5600-tray-islemci-n-5603",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/13/64/60/45/IMG-6170830286565378434.jpg"
@@ -10290,7 +10425,7 @@
     "category": "motherboard",
     "shortDesc": "Dragos B450m Dragmode Ddr4 3200mhz Usb 3.0 M2 Hdmı Vga Ses Ethernet Am4 Amd Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3432,
+    "marketAvgPrice": 3157,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4",
@@ -10299,19 +10434,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3432
+        "minPrice": 3157
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3432,
+        "price": 3157,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/dragos-b450m-dragmode-ddr4-3200mhz-usb-30-m2-hdmi-vga-ses-ethernet-am4-amd-anakart-111249610",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/10/92/15/75/IMG-352531821681661837.jpg"
@@ -10366,7 +10501,7 @@
     "category": "motherboard",
     "shortDesc": "Msı B550 Gamıng Wıfı Am4 Ddr4 4866 Oc Hdmı Dp 2x M.2 Usb 10gbps 1g Lan Wıfı 5 Atx için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8185,
+    "marketAvgPrice": 7524,
     "specs": {
       "Soket": "AM4",
       "Bellek Tipi": "DDR4"
@@ -10374,19 +10509,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 8185
+        "minPrice": 7517
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 8185,
+        "price": 7530,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/msi-b550-gaming-wifi-am4-ddr4-4866-oc-hdmi-dp-2x-m2-usb-10gbps-1g-lan-wifi-5-atx-119171475",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "N11",
+        "price": 7517,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/msi-mb-b550-gaming-wifi6e-am4-ddr4-4800-oc-hdmi-dp-2x-m2-usb-10gbps-1g-lan-wifi6e-atx-143151255",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/15/72/61/56/IMG-3635493342591689693.jpg"
@@ -10432,7 +10576,7 @@
     "category": "motherboard",
     "shortDesc": "Gıgabyte B760m D3hp Wıfı6, 4xddr5, 2xm.2, Dp, Hdmı, Vga, Wi-fi 6e, Bluetooth V5.3, 12-13.14.nesil, L için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9603,
+    "marketAvgPrice": 8835,
     "specs": {
       "Marka": "Gigabyte",
       "Durum": "Stokta (Canlı)"
@@ -10440,19 +10584,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 9603
+        "minPrice": 8835
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 9603,
+        "price": 8835,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/gigabyte-b760m-d3hp-wifi6-4xddr5-2xm2-dp-hdmi-vga-wi-fi-6e-bluetooth-v53-12-1314nesil-l-131120769",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/05/23/35/34/IMG-4645188626851103544.jpg"
@@ -10547,7 +10691,7 @@
     "category": "ram",
     "shortDesc": "Kingston Beast KF432C16BB/8TR 8 GB DDR4 3200 MHz CL16 Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5021,
+    "marketAvgPrice": 4619,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -10556,19 +10700,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 5021
+        "minPrice": 4619
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 5021,
+        "price": 4619,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/kingston-beast-kf432c16bb8tr-8-gb-ddr4-3200-mhz-cl16-ram-53905345",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/10/02/77/57/IMG-7984479541634703921.jpg"
@@ -10754,7 +10898,7 @@
     "category": "ram",
     "shortDesc": "Crucial NTB CT16G4SFRA32A 16 GB DDR4 3200 MHz CL22 Notebook Ram için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5974,
+    "marketAvgPrice": 5973,
     "specs": {
       "Bellek Tipi": "DDR4",
       "Frekans": "3200 MHz",
@@ -10779,12 +10923,12 @@
       },
       {
         "store": "N11",
-        "price": 6749,
+        "price": 6744,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/crucial-ct16g4dfra32a-16-gb-ddr4-3200-mhz-cl22-ram-1694146",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Hepsiburada",
@@ -11107,26 +11251,26 @@
     "category": "psu",
     "shortDesc": "Archon ARC-700 700W 80+ Bronze Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1847,
+    "marketAvgPrice": 1699,
     "specs": {
       "Güç": "700W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1847
+        "minPrice": 1699
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1847,
+        "price": 1699,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/archon-arc-700-700w-80-bronze-guc-kaynagi-39835972",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/21/49/49/IMG-6992828318745408398.jpg"
@@ -11139,26 +11283,26 @@
     "category": "psu",
     "shortDesc": "Zalman Decamax ZM600-LX3 600 W 80 Plus Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2400,
+    "marketAvgPrice": 2208,
     "specs": {
       "Güç": "600W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2400
+        "minPrice": 2208
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 2400,
+        "price": 2208,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zalman-decamax-zm600-lx3-600-w-80-plus-guc-kaynagi-59797257",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/03/60/38/67/IMG-4576371051819905058.png"
@@ -11203,26 +11347,26 @@
     "category": "psu",
     "shortDesc": "Archon ARC-650 650W 80+ Plus Bronze Power Supply Bilgisayar Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1799,
+    "marketAvgPrice": 1655,
     "specs": {
       "Güç": "650W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1799
+        "minPrice": 1655
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1799,
+        "price": 1655,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/archon-arc-650-650w-80-plus-bronze-power-supply-bilgisayar-guc-kaynagi-39836113",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/16/68/65/88/IMG-7999114279168050347.jpg"
@@ -11235,26 +11379,26 @@
     "category": "psu",
     "shortDesc": "UP-1000W DC12V'tan AC220V'a Dönüştürücü - 1000W inverter için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1987,
+    "marketAvgPrice": 1828,
     "specs": {
       "Güç": "1000W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1987
+        "minPrice": 1828
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1987,
+        "price": 1828,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/up-1000w-dc12vtan-ac220va-donusturucu-1000w-inverter-36921620",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/15/01/15/59/IMG-4462196647913134452.jpg"
@@ -11373,7 +11517,7 @@
     "category": "case",
     "shortDesc": "Zoko Amiral DK431 4x12 Cm ARGB Fanlı Mesh Panel Temperli Cam E-ATX Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2890,
+    "marketAvgPrice": 2659,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11381,19 +11525,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2890
+        "minPrice": 2659
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 2890,
+        "price": 2659,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-amiral-dk431-4x12-cm-argb-fanli-mesh-panel-temperli-cam-e-atx-bilgisayar-kasasi-37765271",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/12/83/68/56/IMG-749151388553056035.jpg"
@@ -11406,7 +11550,7 @@
     "category": "case",
     "shortDesc": "Alpha Elite 7x Argb Fan Kumanda Ve Kontrolcü Atx Boş Bilgisayar Kasası Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3995,
+    "marketAvgPrice": 3675,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11414,19 +11558,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3995
+        "minPrice": 3675
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3995,
+        "price": 3675,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/alpha-elite-7x-argb-fan-kumanda-ve-kontrolcu-atx-bos-bilgisayar-kasasi-siyah-92185840",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/03/93/46/11/IMG-3803096266965588204.jpg"
@@ -11439,7 +11583,7 @@
     "category": "case",
     "shortDesc": "Zoko Alpha Siyah 7x12cm Kumandalı Argb Fanlı Gaming Akvaryum Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3475,
+    "marketAvgPrice": 3197,
     "specs": {
       "Marka": "Zoko",
       "Durum": "Stokta (Canlı)"
@@ -11447,29 +11591,29 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3350
+        "minPrice": 3082
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3350,
+        "price": 3082,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-alpha-siyah-7x12cm-kumandali-argb-fanli-gaming-akvaryum-kasa-129650197",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "N11",
-        "price": 3600,
+        "price": 3312,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-emperor-siyah-7x12cm-argb-fanli-atx-gaming-akvaryum-kasa-127336704",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/13/03/74/38/IMG-4312241507523868828.jpg"
@@ -11515,26 +11659,26 @@
     "category": "case",
     "shortDesc": "Fazeon F1 650w 80plus Bronze Mesh 4x120mm Rainbow Fanlı Matx için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6072,
+    "marketAvgPrice": 5586,
     "specs": {
       "Güç": "650W"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 6072
+        "minPrice": 5586
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 6072,
+        "price": 5586,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/fazeon-f1-650w-80plus-bronze-mesh-4x120mm-rainbow-fanli-matx-75924038",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/08/29/33/13/IMG-6884252122231132542.jpg"
@@ -11547,7 +11691,7 @@
     "category": "case",
     "shortDesc": "Orion Cube 3x Tuştan Değişen Rgb Fanlı M-atx Boş Bilgisayar Kasası Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1795,
+    "marketAvgPrice": 1651,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11555,19 +11699,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1795
+        "minPrice": 1651
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1795,
+        "price": 1651,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/orion-cube-3x-tustan-degisen-rgb-fanli-m-atx-bos-bilgisayar-kasasi-siyah-121463935",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/07/15/40/16/IMG-7097559800516622447.jpg"
@@ -11580,7 +11724,7 @@
     "category": "case",
     "shortDesc": "Zeiron Montreal 4x12CM RGB Fanlı Mesh Panel Oyuncu Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1830,
+    "marketAvgPrice": 1684,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11588,19 +11732,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1830
+        "minPrice": 1684
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1830,
+        "price": 1684,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zeiron-montreal-4x12cm-rgb-fanli-mesh-panel-oyuncu-bilgisayar-kasasi-40146977",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/03/13/47/28/IMG-1700471864550107690.jpg"
@@ -11613,7 +11757,7 @@
     "category": "case",
     "shortDesc": "Alpha Elite 7x Argb Fan Kumanda Ve Kontrolcü Atx Boş Bilgisayar Kasası Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3795,
+    "marketAvgPrice": 3491,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11621,19 +11765,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3795
+        "minPrice": 3491
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3795,
+        "price": 3491,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/alpha-elite-7x-argb-fan-kumanda-ve-kontrolcu-atx-bos-bilgisayar-kasasi-beyaz-92182768",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/10/15/10/95/IMG-4178751554369894314.jpg"
@@ -11646,7 +11790,7 @@
     "category": "case",
     "shortDesc": "Zoko Smıle Siyah 5x12cm Argb Fanlı Temper Camlı Atx Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1990,
+    "marketAvgPrice": 1831,
     "specs": {
       "Marka": "Zoko",
       "Durum": "Stokta (Canlı)"
@@ -11654,19 +11798,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1990
+        "minPrice": 1831
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1990,
+        "price": 1831,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-smile-siyah-5x12cm-argb-fanli-temper-camli-atx-gaming-kasa-81889130",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/09/00/43/38/IMG-3675843843301031761.png"
@@ -11679,7 +11823,7 @@
     "category": "case",
     "shortDesc": "Orion Neon 6x Argb Fan Kumanda Ve Kontrolcü Micro Atx Boş Bilgisayar Kasası Siyah için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3095,
+    "marketAvgPrice": 2847,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11687,19 +11831,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3095
+        "minPrice": 2847
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3095,
+        "price": 2847,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/orion-neon-6x-argb-fan-kumanda-ve-kontrolcu-micro-atx-bos-bilgisayar-kasasi-siyah-119770157",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/13/67/18/93/IMG-2359433647297508298.jpg"
@@ -11745,7 +11889,7 @@
     "category": "case",
     "shortDesc": "Zoko Venüs Siyah 6x12cm Argb Fan Temper Cam M.atx Oyuncu Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3540,
+    "marketAvgPrice": 3257,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -11753,19 +11897,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3540
+        "minPrice": 3257
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3540,
+        "price": 3257,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-venus-siyah-6x12cm-argb-fan-temper-cam-matx-oyuncu-bilgisayar-kasasi-134733137",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/04/12/58/39/IMG-1588762280427426193.png"
@@ -11778,26 +11922,26 @@
     "category": "cooling",
     "shortDesc": "Intel Laminar RM1 1700P/1851P İşlemci Soğutucusu (M23901-001) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 761,
+    "marketAvgPrice": 700,
     "specs": {
       "Soket": "1700P"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 761
+        "minPrice": 700
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 761,
+        "price": 700,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/intel-laminar-rm1-1700p1851p-islemci-sogutucusu-m23901-001-59219135",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/04/05/28/58/IMG-444523474803184937.jpg"
@@ -11918,7 +12062,7 @@
     "category": "cooling",
     "shortDesc": "Zoko Ice Pro Bp6 Siyah Auto Rainbow Fanlı Kule İşlemci Fanı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1125,
+    "marketAvgPrice": 1035,
     "specs": {
       "Marka": "Zoko",
       "Durum": "Stokta (Canlı)"
@@ -11926,28 +12070,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1050
+        "minPrice": 966
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1200,
+        "price": 1104,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-ice-pro-bp6-siyah-auto-rainbow-fanli-kule-islemci-fani-59997999",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "N11",
-        "price": 1050,
+        "price": 966,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-ice-pro-bp4-siyah-auto-rainbow-fanli-kule-islemci-fani-59998185",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/03/11/88/16/IMG-4995061344810343857.jpg"
@@ -11960,7 +12104,7 @@
     "category": "cooling",
     "shortDesc": "Ng-240 Nitro Cool 240mm Argb Fanlı Sıvı Cpu Soğutucu Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2149,
+    "marketAvgPrice": 1977,
     "specs": {
       "Marka": "Ng-240",
       "Durum": "Stokta (Canlı)"
@@ -11968,19 +12112,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 2149
+        "minPrice": 1977
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 2149,
+        "price": 1977,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/ng-240-nitro-cool-240mm-argb-fanli-sivi-cpu-sogutucu-beyaz-118095303",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/06/87/96/00/IMG-2603608110669715977.jpg"
@@ -12026,7 +12170,7 @@
     "category": "cooling",
     "shortDesc": "Thermal Grizzly Kryonaut Extreme 2gr 14.2w Multilingual Vpe 50 Yüksek Performanslı Termal Macun için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1019,
+    "marketAvgPrice": 937,
     "specs": {
       "Marka": "Thermal",
       "Durum": "Stokta (Canlı)"
@@ -12034,19 +12178,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 1019
+        "minPrice": 937
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1019,
+        "price": 937,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/thermal-grizzly-kryonaut-extreme-2gr-142w-multilingual-vpe-50-yuksek-performansli-termal-macun-61133222",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/12/81/56/93/IMG-3009376501817026954.jpg"
@@ -12231,26 +12375,26 @@
     "category": "monitor",
     "shortDesc": "Samsung Essential S3 S31D LS24D310EAUXUF 24\" 5 MS Full HD 75 Hz Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 3899,
+    "marketAvgPrice": 3905,
     "specs": {
       "Yenileme Hızı": "75 Hz"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 3899
+        "minPrice": 3905
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 3899,
+        "price": 3905,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
-        "verified": false,
+        "verified": true,
         "url": "https://www.n11.com/urun/samsung-essential-s3-s31d-ls24d310eauxuf-24-5-ms-full-hd-75-hz-monitor-72715740",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-21T14:20:13+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/01/55/39/00/IMG-6812222983155217837.jpg"
@@ -13337,7 +13481,7 @@
     "category": "mouse",
     "shortDesc": "Logitech M705 Marathon Kablosuz Optik Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1902,
+    "marketAvgPrice": 2449,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -13358,6 +13502,15 @@
         "url": "https://www.n11.com/urun/logitech-m705-marathon-kablosuz-optik-mouse-53236",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T09:20:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 2995,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-m705-marathon-910-001949-mouse-n-9097",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/01/07/63/16/IMG-2672775789247907006.jpg"
@@ -13607,26 +13760,26 @@
     "category": "laptop",
     "shortDesc": "Acer Aspire Go NX.JT2EY.002 i5-120U 16 GB 512 GB SSD 16\" Dos Dizüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 34080,
+    "marketAvgPrice": 33799,
     "specs": {
       "Kapasite": "16 GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 34080
+        "minPrice": 33799
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 34080,
+        "price": 33799,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/acer-aspire-go-nxjt2ey002-i5-120u-16-gb-512-gb-ssd-16-dos-dizustu-bilgisayar-138797035",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://n11scdn.akamaized.net/a1/640/02/88/90/39/IMG-4242633703540756782.png"
@@ -14702,7 +14855,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/02/80/70/85/IMG-8622616923085654653.jpg",
     "shortDesc": "Lenovo IdeaCentre F0JW0010TR Ultra 7 256V 16 GB 512 GB 27\" Free Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 58102,
+    "marketAvgPrice": 58583,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -14710,28 +14863,28 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 56097
+        "minPrice": 56428
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 60106,
+        "price": 60738,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/lenovo-ideacentre-f0jw0010tr-ultra-7-256v-16-gb-512-gb-27-free-dos-aio-masaustu-bilgisayar-131869347",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "N11",
-        "price": 56097,
+        "price": 56428,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/lenovo-ideacentre-f0jy001atr-ultra-7-256v-16-gb-512-gb-ssd-24-free-dos-aio-masaustu-bilgisayar-131866785",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -14744,7 +14897,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/14/12/38/30/IMG-9034046125711003830.webp",
     "shortDesc": "Asus Expertcenter P600 Aio PM640KA-AI516512W0D Ryzen Aı 5 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 47499,
+    "marketAvgPrice": 47999,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -14752,19 +14905,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 47499
+        "minPrice": 47999
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 47499,
+        "price": 47999,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/asus-expertcenter-p600-aio-pm640ka-ai516512w0d-ryzen-ai-5-16-gb-512-gb-ssd-238-dos-aio-masaustu-bilgisayar-137393768",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -14843,7 +14996,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/11/23/26/79/IMG-3747911196645349817.jpg",
     "shortDesc": "Asus Expertcenter P600 PM670KA-AI7321TBW0D Aı7-350 32 GB 1 TB Dos Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 77063,
+    "marketAvgPrice": 78011,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -14851,19 +15004,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 77063
+        "minPrice": 78011
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 77063,
+        "price": 78011,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/asus-expertcenter-p600-pm670ka-ai7321tbw0d-ai7-350-32-gb-1-tb-dos-masaustu-bilgisayar-138475525",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -14876,7 +15029,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/04/41/38/53/IMG-5560111702195162566.jpg",
     "shortDesc": "Lenovo ThinkCentre Neo 50A G5 12SC000QTR i5-13420H 16 GB 512 GB SSD 23.8\" Dos AIO Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 58424,
+    "marketAvgPrice": 59039,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -14884,19 +15037,19 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 58424
+        "minPrice": 59039
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 58424,
+        "price": 59039,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/lenovo-thinkcentre-neo-50a-g5-12sc000qtri5-13420h-16-gb-512-gb-ssd-238-dos-aio-masaustu-bilgisayar-65353863",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-22T13:29:56+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -16148,7 +16301,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001193819274.jpg",
     "shortDesc": "Samsung 1Tb 990 Pro Mz-V9P1T0Bw 7450-6900Mb-S Pcie Nvme M.2 Ssd Harddisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 13376,
+    "marketAvgPrice": 14637,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -16177,6 +16330,15 @@
         "verified": true,
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=13636",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 17160,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/samsung-990-pro-1tb-mz-v9p1t0bw-ssd-n-14119",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -16189,7 +16351,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001303226509.jpg",
     "shortDesc": "500GB WD BLUE SN5100 M.2 NVME 6600/5600MB/s WDS500G5B0E SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5765,
+    "marketAvgPrice": 7999,
     "specs": {
       "Kapasite": "500GB"
     },
@@ -16219,6 +16381,15 @@
         "url": "https://www.hepsiburada.com/wd-blue-sn5100-1tb-nvme-m-2-ssd-7100-mb-s-okuma-hizi-6700-mb-s-yazma-hizi-ile-yuksek-performans-7100-6700-pm-HBC0000AHG01L",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T16:29:45+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 10233,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/western-digital-blue-sn5100-1tb-wds100t5b0e-ssd-n-18676",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -16272,7 +16443,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110003105889934.jpg",
     "shortDesc": "Kioxia Exceria Basic 2TB M.2 NVMe PCIe 4.0 SSD 7300/6800 MB/s (LSF10Z002TG8) için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 15299,
+    "marketAvgPrice": 16354,
     "specs": {
       "Kapasite": "2TB"
     },
@@ -16292,6 +16463,15 @@
         "url": "https://www.hepsiburada.com/kioxia-exceria-basic-2tb-m-2-nvme-pcie-4-0-ssd-7300-6800-mb-s-lsf10z002tg8-pm-HBC0000BP1X85",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T09:20:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 17409,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/kioxia-exceria-basic-2-tb-lsf10z002tg8-ssd-n-18976",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -18371,7 +18551,7 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001043445167.jpg",
     "shortDesc": "Logitech Pro 2 Lightspeed Hero 2 Kablosuz Siyah Gaming (Oyuncu) Mouse - 910-007296 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4999,
+    "marketAvgPrice": 8486,
     "specs": {
       "Marka": "Logitech",
       "Durum": "Stokta (Canlı)"
@@ -18379,7 +18559,7 @@
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 4999
+        "minPrice": 8486
       }
     ],
     "offers": [
@@ -18392,6 +18572,15 @@
         "url": "https://www.hepsiburada.com/logitech-pro-2-lightspeed-hero-2-32k-dpi-sensor-500-ips-pc-mac-icin-kablosuz-oyun-mouse-u-siyah-pm-HBC00006X2M8N",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-21T16:29:45+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 8486,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-910-007296-g-pro-2-lightspeed-kablosuz-n-18945",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -18926,26 +19115,26 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110001043709438.jpg",
     "shortDesc": "Casper Excalibur G870 Intel Core i7 13620H 16GB 500GB SSD RTX4050 Freedos 15.6\" Taşınabilir Bilgisayar G870.1362-BVA0X-C için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 57299,
+    "marketAvgPrice": 57168,
     "specs": {
       "Kapasite": "16GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 57299
+        "minPrice": 57168
       }
     ],
     "offers": [
       {
         "store": "Hepsiburada",
-        "price": 57299,
+        "price": 57168,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.hepsiburada.com/casper-excalibur-g870-intel-core-i7-13620h-16gb-500gb-ssd-rtx4050-freedos-15-6-tasinabilir-bilgisayar-g870-1362-bva0x-c-p-HBCV00005KBEVK",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -19160,26 +19349,26 @@
     "image": "https://productimages.hepsiburada.net/s/777/222-222/110002987468564.jpg",
     "shortDesc": "Asus Vivobook 15 X1504VA-BQ4126W Intel Core 5 120U 8GB 512GB SSD Windows 11 Home 15.6\" Taşınabilir Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 32204,
+    "marketAvgPrice": 32869,
     "specs": {
       "Kapasite": "8GB"
     },
     "priceHistory": [
       {
         "date": "21 Ara",
-        "minPrice": 32204
+        "minPrice": 32869
       }
     ],
     "offers": [
       {
         "store": "Hepsiburada",
-        "price": 32204,
+        "price": 32869,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.hepsiburada.com/asus-vivobook-15-x1504va-bq4126w-intel-core-5-120u-8gb-512gb-ssd-windows-11-home-15-6-tasinabilir-bilgisayar-pm-HBC0000DNIMN5",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -21108,7 +21297,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/07/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-beyaz-mid-tower-gaming-kasa-y1-300x300.jpg",
     "shortDesc": "ASUS A21 Plus ARGB Temperli Cam USB 3.2 mATX Mesh Beyaz Mid Tower Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4962,
+    "marketAvgPrice": 5583,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21141,12 +21330,12 @@
       },
       {
         "store": "Vizyon Bilgisayar",
-        "price": 4889,
+        "price": 6752,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-a21-plus-argb-temperli-cam-matx-beyaz-bilgisayar-kasasi",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -21159,7 +21348,7 @@
     "image": "https://www.gaming.gen.tr/wp-content/uploads/2024/03/asus-a21-plus-argb-temperli-cam-usb-3-2-matx-mesh-siyah-mid-tower-gaming-kasa-y1-300x300.jpg",
     "shortDesc": "ASUS A21 Plus ARGB Temperli Cam USB 3.2 mATX Mesh Siyah Mid Tower Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 5690,
+    "marketAvgPrice": 5296,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -21192,12 +21381,12 @@
       },
       {
         "store": "Vizyon Bilgisayar",
-        "price": 5971,
+        "price": 4791,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-a21-plus-argb-temperli-cam-matx-siyah-gaming-kasa",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -22949,7 +23138,7 @@
     "image": "https://www.teknobiyotik.com/media/catalog/product/cache/4/small_image/228x/9df78eab33525d08d6e5fb8d27136e95/v/c/vcc.jpg",
     "shortDesc": "Asus GT 730 GT730-SL-2GD5-BRK 64 Bit GDDR5 2 GB Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6502,
+    "marketAvgPrice": 6310,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -22980,6 +23169,15 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=12931",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5928,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-gt730-2gb-ekran-karti-gt730-sl-2gd5-brk-n-57",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -24522,26 +24720,26 @@
     "image": "https://n11scdn.akamaized.net/a1/640/07/32/08/45/IMG-7775457018810361599.jpg",
     "shortDesc": "Archon ARC-600 600w 80+ Plus Bronze Power Supply Bilgisayar Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1649,
+    "marketAvgPrice": 1517,
     "specs": {
       "Güç": "600W"
     },
     "priceHistory": [
       {
         "date": "22 Ara",
-        "minPrice": 1649
+        "minPrice": 1517
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1649,
+        "price": 1517,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/archon-arc-600-600w-80-plus-bronze-power-supply-bilgisayar-guc-kaynagi-39836138",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -25561,7 +25759,7 @@
     "image": "https://inventus.com.tr/images/products/v3/16248_01.jpg",
     "shortDesc": "MSI GeForce RTX 3050 VENTUS 2X E 6G OC RTX3050, PCI-E16 4.0, 6GB/96bit GDDR6, 2xHDMI, DisplayPort Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 18656,
+    "marketAvgPrice": 19468,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -25582,6 +25780,15 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16248",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 20280,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-rtx-3050-ventus-2x-e-6g-oc-ekran-karti-n-18778",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -25659,7 +25866,7 @@
     "category": "gpu",
     "shortDesc": "MSI GeForce RTX 3060 VENTUS 2X 12G OC RTX3060, PCI-E16 4.0, 12GB/192bit GDDR6, HDMI, 3xDisplayPort Ekran kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 33248,
+    "marketAvgPrice": 34346,
     "specs": {
       "Marka": "MSI",
       "Durum": "Stokta (Canlı)"
@@ -25684,6 +25891,15 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=11577",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 35443,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-rtx-3060-ventus-2x-12g-oc-ekran-karti-n-13374",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/11577_01.jpg"
@@ -25899,7 +26115,7 @@
     "category": "motherboard",
     "shortDesc": "MSI PRO A620M-E AMD A620, AM5, DDR5 6800+MHz(OC), PCIe 4.0, HDMI, VGA, Gbit LAN, MicroATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4702,
+    "marketAvgPrice": 5003,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5"
@@ -25920,6 +26136,15 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=14326",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5304,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-pro-a620m-e-ddr5-anakart-n-14944",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/14326_01.jpg"
@@ -26328,7 +26553,7 @@
     "category": "ssd",
     "shortDesc": "SAMSUNG MZ-V9S1T0BW 1TB 990 EVO Plus PCIe 4.0 7150-6300MB/s SSD NVMe M.2 SSD sabitdisk için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 14250,
+    "marketAvgPrice": 14488,
     "specs": {
       "Kapasite": "1TB"
     },
@@ -26352,6 +26577,15 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=16205",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T06:38:40+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 14726,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/samsung-990-evo-plus-1tb-mz-v9s1t0bw-ssd-n-18050",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ],
     "image": "https://inventus.com.tr/images/products/v3/16205_01.jpg"
@@ -29434,7 +29668,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/10/55/47/03/IMG-3221903706750083217.jpg",
     "shortDesc": "Zoko King Kumandalı ARGB Fanlı Temper Camlı Oyuncu Kasası 7 x 12 CM Beyaz için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4200,
+    "marketAvgPrice": 3864,
     "specs": {
       "Marka": "Zoko",
       "Durum": "Stokta (Canlı)"
@@ -29442,19 +29676,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 4200
+        "minPrice": 3864
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 4200,
+        "price": 3864,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/zoko-king-kumandali-argb-fanli-temper-camli-oyuncu-kasasi-7-x-12-cm-beyaz-51426221",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -29467,7 +29701,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/14/86/18/27/IMG-2734841017616084738.jpg",
     "shortDesc": "Thermal Grizzly Putty Advance 30 Gram Tg-p-a-030-r Azaz4thg0025 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 1495,
+    "marketAvgPrice": 1376,
     "specs": {
       "Marka": "Thermal",
       "Durum": "Stokta (Canlı)"
@@ -29475,19 +29709,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 1495
+        "minPrice": 1376
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 1495,
+        "price": 1376,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/thermal-grizzly-putty-advance-30-gram-tg-p-a-030-r-azaz4thg0025-114619650",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -29727,7 +29961,7 @@
     "image": "https://n11scdn.akamaized.net/a1/640/07/62/91/42/IMG-8725502978348176265.jpg",
     "shortDesc": "Turbox TX9065 i5-14400F 16 GB 512 GB SSD GT730 Free Dos Oem Paket Masaüstü Bilgisayar için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 26729,
+    "marketAvgPrice": 27010,
     "specs": {
       "Marka": "LG",
       "Durum": "Stokta (Canlı)"
@@ -29735,19 +29969,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 26729
+        "minPrice": 27010
       }
     ],
     "offers": [
       {
         "store": "N11",
-        "price": 26729,
+        "price": 27010,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.n11.com/urun/turbox-tx9065-i5-14400f-16-gb-512-gb-ssd-gt730-free-dos-oem-paket-masaustu-bilgisayar-126244153",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -30859,7 +31093,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-ex-b650em-v7-plus-8200mhzoc-ddr5-amd-soket-am5-matx-anakart-75134898-sw1000sh1000.png",
     "shortDesc": "ASUS EX-B650EM-V7-PLUS 8200MHz(OC) DDR5 AMD Soket AM5 mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8150,
+    "marketAvgPrice": 6908,
     "specs": {
       "Soket": "AM5",
       "Bellek Tipi": "DDR5",
@@ -30868,19 +31102,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 8150
+        "minPrice": 6908
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 8150,
+        "price": 6908,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-ex-b650em-v7-plus-8200mhz-ddr5-amd-soket-am5-matx-anakart",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -31471,7 +31705,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-rog-thor-1000p3-1000w-platinum-iii-rog-equalizer-argb-80-platinum-tam-moduler-atx-3-68819487-sw1000sh1000.png",
     "shortDesc": "ASUS ROG THOR 1000P3 1000W Platinum III (ROG Equalizer) ARGB 80+ Platinum Tam Modüler ATX 3.1 Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 23465,
+    "marketAvgPrice": 23310,
     "specs": {
       "Güç": "1000W"
     },
@@ -31484,13 +31718,13 @@
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 32913,
+        "price": 32603,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-rog-thor-1000p3-1000w-platinum-iii-rog-equalizer-argb-80-platinum-tam-moduler-atx-3-1-guc-kaynagi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vizyon Bilgisayar",
@@ -31608,35 +31842,35 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/69d8dd10a30df-58914564-sw1000sh1000.png",
     "shortDesc": "ASUS TUF Gaming 750G EVO 750W 80 PLUS Gold Tam Modüler Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 8425,
+    "marketAvgPrice": 7907,
     "specs": {
       "Güç": "750W"
     },
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 8279
+        "minPrice": 7369
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 8611,
+        "price": 7369,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-tuf-gaming-750g-evo-750w-80-plus-gold-tam-moduler-guc-kaynagi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vizyon Bilgisayar",
-        "price": 8384,
+        "price": 8073,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-prime-750g-black-750w-80-plus-gold-tam-moduler-pcie-atx-3-1-guc-kaynagi",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vizyon Bilgisayar",
@@ -31690,26 +31924,26 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-rog-thor-1200p3-hatsune-miku-edition-1200w-platinum-iii-argb-80-platinum-tam-moduler-atx-3-30867893-sw1000sh1000.png",
     "shortDesc": "ASUS ROG THOR 1200P3 Hatsune Miku Edition 1200W Platinum III ARGB 80+ Platinum Tam Modüler ATX 3.1 Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 35708,
+    "marketAvgPrice": 23288,
     "specs": {
       "Güç": "1200W"
     },
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 35708
+        "minPrice": 23288
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 35708,
+        "price": 23288,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-rog-thor-1200p3-hatsune-miku-edition-1200w-platinum-iii-argb-80-platinum-tam-moduler-atx-3-1-guc-kaynagi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -31722,7 +31956,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-rog-cronox-argb-panoramik-temperli-cam-lcd-ekranli-e-atx-full-tower-gaming-bilgisayar-kasasi-24415248-sw1000sh1000.png",
     "shortDesc": "ASUS ROG Cronox ARGB White Edition Panoramik Temperli Cam LCD Ekranlı e-ATX Full-Tower Beyaz Gaming Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 34155,
+    "marketAvgPrice": 33534,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -31730,19 +31964,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 34155
+        "minPrice": 33534
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 34155,
+        "price": 33534,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-rog-cronox-argb-white-edition-panoramik-temperli-cam-lcd-ekranli-e-atx-full-tower-beyaz-gaming-bilgisayar-kasasi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -31755,7 +31989,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-prime-ap303-white-edition-temperli-cam-1x-fanli-mid-tower-atx-kompakt-beyaz-gaming-kasa-54698410-sw1000sh1000.png",
     "shortDesc": "ASUS Prime AP303 White Edition Temperli Cam 1x Fanlı Mid Tower ATX Kompakt Beyaz Gaming Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7102,
+    "marketAvgPrice": 6791,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -31763,19 +31997,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 7102
+        "minPrice": 6791
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 7102,
+        "price": 6791,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-prime-ap303-white-edition-temperli-cam-1x-fanli-mid-tower-atx-kompakt-beyaz-gaming-kasa",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -31886,7 +32120,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-rog-strix-helios-ii-gx601s-argb-4x-140-mm-fanli-mid-tower-e-atx-gaming-bilgisayar-kasasi-73647750-sw1000sh1000.png",
     "shortDesc": "ASUS ROG Strix Helios II GX601S ARGB 4x 140 mm Fanlı Mid-Tower e-ATX Gaming Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 21413,
+    "marketAvgPrice": 19550,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -31894,19 +32128,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 21413
+        "minPrice": 19550
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 21413,
+        "price": 19550,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-rog-strix-helios-ii-gx601s-argb-4x-140-mm-fanli-mid-tower-e-atx-gaming-bilgisayar-kasasi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -31952,7 +32186,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-a23-plus-gizli-baglanti-destekli-4x-argb-fanli-matx-mid-tower-kasa-71839669-sw1000sh1000.png",
     "shortDesc": "ASUS A23 PLUS Gizli Bağlantı Destekli 4X ARGB Fanlı mATX Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 6567,
+    "marketAvgPrice": 7375,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -31960,19 +32194,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 6567
+        "minPrice": 7375
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 6567,
+        "price": 7375,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-a23-plus-gizli-baglanti-destekli-4x-argb-fanli-matx-kasa",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -31985,7 +32219,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/69c69e1925c2e-5430079-sw1000sh1000.png",
     "shortDesc": "ASUS TUF Gaming GT302 ARGB 4X Fanlı Mid-Tower Bilgisayar Kasası için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9371,
+    "marketAvgPrice": 11917,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -31993,19 +32227,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 9371
+        "minPrice": 11917
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 9371,
+        "price": 11917,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-tuf-gaming-gt302-argb-4x-fanli-mid-tower-bilgisayar-kasasi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -32275,14 +32509,14 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-27-vy279hgr-120hz-1ms-eye-care-adaptive-sync-1080p-ips-led-gaming-monitor-48936241-sw1000sh1000.png",
     "shortDesc": "ASUS 27 VY279HGR 120Hz 1ms Eye Care Adaptive-Sync 1080p IPS LED Gaming Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 7049,
+    "marketAvgPrice": 6756,
     "specs": {
       "Yenileme Hızı": "120 Hz"
     },
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 5713
+        "minPrice": 5127
       }
     ],
     "offers": [
@@ -32298,12 +32532,12 @@
       },
       {
         "store": "Vizyon Bilgisayar",
-        "price": 5713,
+        "price": 5127,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-23-8-vz249hg-w-120hz-1ms-eye-care-adaptive-sync-1080p-ips-led-gaming-monitor",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -32621,7 +32855,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/673d8b69de8be-92276522-sw1000sh1000.png",
     "shortDesc": "ASUS ROG Falchion RX Low Profile %65 RGB Kablosuz Mekanik Red Switch Türkçe Q Beyaz TKL Gaming Klavye için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 9568,
+    "marketAvgPrice": 7457,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -32629,19 +32863,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 9568
+        "minPrice": 7457
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 9568,
+        "price": 7457,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-rog-falchion-rx-low-profile-65-rgb-kablosuz-mekanik-red-switch-turkce-q-beyaz-tkl-gaming-klavye",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -33310,7 +33544,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-tuf-gaming-h3-wireless-71-silver-siyah-oyuncu-kulakligi-190770370-sw600sh600.png",
     "shortDesc": "ASUS TUF GAMING H3 WIRELESS 7.1 SILVER-SİYAH OYUNCU KULAKLIGI için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 4968,
+    "marketAvgPrice": 5589,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -33318,19 +33552,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 4968
+        "minPrice": 5589
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 4968,
+        "price": 5589,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/viz-asus-tuf-gaming-h3-wireless-71-silver-oyuncu-kulakligi-pc-mac-ps4-nintendo-switch-mobil-ve-xbox",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -33343,7 +33577,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-tuf-gaming-h3-7-39942752-sw1000sh1000.png",
     "shortDesc": "ASUS TUF GAMING H3 7.1 GUN METAL OYUNCU KULAKLIĞI için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 2835,
+    "marketAvgPrice": 3766,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -33351,19 +33585,19 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 2835
+        "minPrice": 3766
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 2835,
+        "price": 3766,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-tuf-gaming-h3-7-1-gun-metal-oyuncu-kulakligi",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -33509,7 +33743,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-vivobook-15-x1504va-bq5456-notebook-zenscreen-mb166c-15-19607184-sw1000sh1000.png",
     "shortDesc": "ASUS Vivobook 15 X1504VA-BQ5456 Notebook + ZenScreen MB166C 15.6 Taşınabilir Monitör Bundle için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 41077,
+    "marketAvgPrice": 38670,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -33523,22 +33757,22 @@
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 42487,
+        "price": 40779,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-vivobook-15-x1504va-bq5456-notebook-zenscreen-mb166c-15-6-tasinabilir-monitor-bundle",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vizyon Bilgisayar",
-        "price": 46213,
+        "price": 38295,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-vivobook-15-a1504ma-bq1248w-notebook-zenscreen-mb166c-15-6-tasinabilir-monitor-bundle",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vizyon Bilgisayar",
@@ -33569,7 +33803,7 @@
     "image": "https://percdn.com/f/145222/bzR6YWFtNG0vcUp3ZUdGdkg4OG5hcmdQYmNFPQ/p/asus-vivobook-15-a1504ma-bq1248w-notebook-asus-cobble-gri-m-859035-sw1000sh1000.png",
     "shortDesc": "ASUS Vivobook 15 A1504MA-BQ1248W Notebook + ASUS Cobble Gri M.2 NVMe Harici SSD Kutusu Bundle için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
     "fpScore": 90,
-    "marketAvgPrice": 41530,
+    "marketAvgPrice": 35320,
     "specs": {
       "Marka": "ASUS",
       "Durum": "Stokta (Canlı)"
@@ -33577,28 +33811,28 @@
     "priceHistory": [
       {
         "date": "24 Ara",
-        "minPrice": 40365
+        "minPrice": 34155
       }
     ],
     "offers": [
       {
         "store": "Vizyon Bilgisayar",
-        "price": 42694,
+        "price": 36484,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-vivobook-15-a1504ma-bq1248w-notebook-asus-cobble-gri-m-2-nvme-harici-ssd-kutusu-bundle",
         "badge": "Canlı Fiyat",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       },
       {
         "store": "Vizyon Bilgisayar",
-        "price": 40365,
+        "price": 34155,
         "shipping": "Ücretsiz Kargo",
         "inStock": true,
         "verified": true,
         "url": "https://www.vizyonbilgisayar.com/asus-vivobook-15-a1504ma-bq1248w-intel-core-5-315-8-gb-ddr5-512gb-ssd-15-6-1080p-60hz-ips-freedos-notebook",
-        "updatedAt": "2026-12-24T09:20:40+03:00"
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   },
@@ -33632,6 +33866,1255 @@
         "url": "https://www.vizyonbilgisayar.com/asus-expertbook-b1-b1503cva-is79131-intel-core-5-120h-8gb-ddr5-512gb-nvme-15-6-1080p-freedos-notebook-bilgisayar",
         "badge": "Canlı Fiyat",
         "updatedAt": "2026-12-24T09:20:40+03:00"
+      }
+    ]
+  },
+  {
+    "id": "psu-nzxt-c750-bronze-pa-7b3bb-eu-750",
+    "slug": "nzxt-c750-bronze-pa-7b3bb-eu-750w-80-bronze-non-moduler-guc-kaynagi",
+    "name": "Nzxt C750 Bronze Pa-7b3bb-eu 750w 80+ Bronze Non Modüler Güç Kaynağı",
+    "brand": "Nzxt",
+    "category": "psu",
+    "image": "https://n11scdn.akamaized.net/a1/640/05/65/75/94/IMG-7283076188324249151.jpg",
+    "shortDesc": "Nzxt C750 Bronze Pa-7b3bb-eu 750w 80+ Bronze Non Modüler Güç Kaynağı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3599,
+    "specs": {
+      "Güç": "750W"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 3599
+      }
+    ],
+    "offers": [
+      {
+        "store": "N11",
+        "price": 3599,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.n11.com/urun/nzxt-c750-bronze-pa-7b3bb-eu-750w-80-bronze-non-moduler-guc-kaynagi-106833849",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "case-msi-mag-forge-m100r-temperli-cam",
+    "slug": "msi-mag-forge-m100r-temperli-cam-argb-matx-mid-tower-kasa",
+    "name": "MSI MAG Forge M100R Temperli Cam ARGB mATX Mid Tower Kasa",
+    "brand": "MSI",
+    "category": "case",
+    "image": "https://productimages.hepsiburada.net/s/777/222-222/110001067543198.jpg",
+    "shortDesc": "MSI MAG Forge M100R Temperli Cam ARGB mATX Mid Tower Kasa için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2391,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 2391
+      }
+    ],
+    "offers": [
+      {
+        "store": "Hepsiburada",
+        "price": 2391,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.hepsiburada.com/msi-mag-forge-m100r-temperli-cam-3x120mm-1x120mm-argb-fan-matx-gaming-bilgisayar-kasasi-pm-HBC00002JLDVY",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-gt710-2gb-gddr3-64-bit-gt-71",
+    "slug": "msi-gt710-2gb-gddr3-64-bit-gt-710-2gd3h-lp-ekran-karti",
+    "name": "MSI GT710 2GB GDDR3 64 Bit (Gt 710 2GD3H Lp) Ekran Kartı",
+    "brand": "MSI",
+    "category": "gpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=MSI-GT-710-2GD3H-LP.jpg",
+    "shortDesc": "MSI GT710 2GB GDDR3 64 Bit (Gt 710 2GD3H Lp) Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 4867,
+    "specs": {
+      "VRAM": "2GB GDDR3"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 4867
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 4867,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-gt710-gt-710-2gd3h-lp-ekran-karti-n-77",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-msi-geforce-rtx-5050-8g-shadow-2",
+    "slug": "msi-geforce-rtx-5050-8g-shadow-2x-oc-8gb-gddr6-128-bit-ekran-karti-g5050",
+    "name": "MSI Geforce RTX 5050 8G Shadow 2X OC, 8GB, GDDR6, 128-BIT Ekran Kartı G5050-8S2C",
+    "brand": "MSI",
+    "category": "gpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=MSI-GeForce-RTX-5050-8G-SHADOW-2X-OC-1.jpg",
+    "shortDesc": "MSI Geforce RTX 5050 8G Shadow 2X OC, 8GB, GDDR6, 128-BIT Ekran Kartı G5050-8S2C için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 31574,
+    "specs": {
+      "Marka": "MSI",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 31200
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 31200,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-geforce-rtx-5060-8g-shadow-2x-oc-g5050-8s2c-ekran-karti-n-18137",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 31948,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-geforce-rtx-5060-8g-shadow-2x-oc-g5050-8s2c-ekran-karti-n-18621",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-asus-geforce-rtx-5060-8gb-8gb-12",
+    "slug": "asus-geforce-rtx-5060-8gb-8gb-128-bit-gddr7-prime-rtx5050-o8g-ekran-kart",
+    "name": "ASUS Geforce RTX 5060 8GB, 8GB, 128 Bit, GDDR7 PRIME-RTX5050-O8G Ekran Kartı",
+    "brand": "ASUS",
+    "category": "gpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=Asus-PRIME-RTX5050-O8G.jpg",
+    "shortDesc": "ASUS Geforce RTX 5060 8GB, 8GB, 128 Bit, GDDR7 PRIME-RTX5050-O8G Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 38626,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 37440
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 37440,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-geforce-rtx-5060-prime-rtx5050-o8g-ekran-karti-n-18903",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 39811,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-geforce-rtx-5060-dual-rtx5060-o8g-ekran-karti-n-18119",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "gpu-pny-nvidia-rtx-a1000-8gb-vcnrtxa",
+    "slug": "pny-nvidia-rtx-a1000-8gb-vcnrtxa1000-sb-128bit-gddr6-profesyonel-ekran-k",
+    "name": "PNY Nvidia RTX A1000 8GB VCNRTXA1000-SB, 128BIT, GDDR6 Profesyonel Ekran Kartı",
+    "brand": "PNY",
+    "category": "gpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=PNY-RTX-A1000.jpg",
+    "shortDesc": "PNY Nvidia RTX A1000 8GB VCNRTXA1000-SB, 128BIT, GDDR6 Profesyonel Ekran Kartı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 40622,
+    "specs": {
+      "Marka": "PNY",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 40622
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 40622,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/pny-nvidia-rtx-a1000-8gb-vcnrtxa1000-sb-ekran-karti-n-1000",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5500-3-6-4-2-ghz-6-c",
+    "slug": "amd-ryzen-5-5500-3-6-4-2-ghz-6-cekirdekli-16-mb-am4-65w-tray-i-slemci",
+    "name": "AMD Ryzen 5 5500 3.6-4.2 GHz, 6 Çekirdekli, 16 Mb, AM4, 65W Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=AMD-5600-Tray.jpg",
+    "shortDesc": "AMD Ryzen 5 5500 3.6-4.2 GHz, 6 Çekirdekli, 16 Mb, AM4, 65W Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5616,
+    "specs": {
+      "Soket": "AM4"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5616
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5616,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-5-5500-tray-islemci-n-5500",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-8400f-4-2-4-7-ghz-6-",
+    "slug": "amd-ryzen-5-8400f-4-2-4-7-ghz-6-cekirdek-22mb-l2-l3-am5-65w-tray-i-slemc",
+    "name": "AMD Ryzen 5 8400F 4.2-4.7 Ghz, 6 Çekirdek, 22MB(L2+L3), AM5, 65W Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=AMD-Ryzen-5-7600-Tray.jpg",
+    "shortDesc": "AMD Ryzen 5 8400F 4.2-4.7 Ghz, 6 Çekirdek, 22MB(L2+L3), AM5, 65W Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8549,
+    "specs": {
+      "Soket": "AM5"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 7238
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 7238,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-5-8400f-tray-islemci-n-8400",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 8486,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-5-7500f-tray-islemci-n-7501",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 8923,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-7-8700f-tray-islemci-n-8702",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 9547,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-5-7600-tray-islemci-n-7600",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-225f-3-3-4-9-",
+    "slug": "intel-core-ultra-5-225f-3-3-4-9-ghz-10-cekirdek-lga-1851-121w-tray-i-sle",
+    "name": "Intel Core Ultra 5 225F 3.3-4.9 GHz, 10 Çekirdek, LGA 1851, 121W Tray İşlemci",
+    "brand": "Intel",
+    "category": "cpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=INTEL-Core-Ultra-7-265K-Tray.jpg",
+    "shortDesc": "Intel Core Ultra 5 225F 3.3-4.9 GHz, 10 Çekirdek, LGA 1851, 121W Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8611,
+    "specs": {
+      "Soket": "LGA1851",
+      "Güç": "121W"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 8611
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 8611,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/intel-core-ultra-5-225f-tray-islemci-n-226",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7600x-4-7-5-3-ghz-6-",
+    "slug": "amd-ryzen-5-7600x-4-7-5-3-ghz-6-cekirdek-38-mb-l2-l3-am5-105w-tray-i-sle",
+    "name": "AMD Ryzen 5 7600X 4.7-5.3 Ghz, 6 Çekirdek, 38 MB(L2+L3), AM5, 105W Tray İşlemci",
+    "brand": "AMD",
+    "category": "cpu",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=AMD-Ryzen-5-7600X-Tray.jpg",
+    "shortDesc": "AMD Ryzen 5 7600X 4.7-5.3 Ghz, 6 Çekirdek, 38 MB(L2+L3), AM5, 105W Tray İşlemci için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 10171,
+    "specs": {
+      "Soket": "AM5",
+      "Güç": "105W"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 10171
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 10171,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/amd-ryzen-5-7600x-tray-islemci-n-17268",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-b550m-k-amd-b550-ddr4",
+    "slug": "asus-prime-b550m-k-amd-b550-ddr4-4600mhz-am4-matx-anakart",
+    "name": "ASUS Prime B550M-K, AMD B550, DDR4 4600Mhz, AM4 mATX Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=ASUS-B550M-K.jpg",
+    "shortDesc": "ASUS Prime B550M-K, AMD B550, DDR4 4600Mhz, AM4 mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6115,
+    "specs": {
+      "Soket": "AM4",
+      "Bellek Tipi": "DDR4",
+      "Frekans": "4600 MHz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6115
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6115,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-prime-b550m-k-amd-b550-ddr4-matx-anakart-n-13146",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-msi-pro-h810m-b-h810-ddr5-6400-p",
+    "slug": "msi-pro-h810m-b-h810-ddr5-6400-pcie-5-0-socket-1851-1xm2-2-5gbps-lan-mat",
+    "name": "MSI PRO H810M-B, H810, DDR5 6400, PCIe 5.0, Socket 1851, 1XM2, 2.5GBPS Lan mATX Anakart",
+    "brand": "MSI",
+    "category": "motherboard",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=MSI-PRO-H810M-B.jpg",
+    "shortDesc": "MSI PRO H810M-B, H810, DDR5 6400, PCIe 5.0, Socket 1851, 1XM2, 2.5GBPS Lan mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6489,
+    "specs": {
+      "Bellek Tipi": "DDR5"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6489
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6489,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-msi-pro-h810m-b-anakart-n-18405",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "motherboard-asus-prime-h810m-k-h810-ddr5-640",
+    "slug": "asus-prime-h810m-k-h810-ddr5-6400-pcie-5-0-socket-1851-1xm2-2-5gbps-lan-",
+    "name": "ASUS Prime H810M-K, H810, DDR5 6400, PCIe 5.0, Socket 1851, 1XM2, 2.5GBPS Lan mATX Anakart",
+    "brand": "ASUS",
+    "category": "motherboard",
+    "image": "https://www.novabilgisayar.com/BOYUTA.asp?resim=Asus-PRIME-H810M-K.jpg",
+    "shortDesc": "ASUS Prime H810M-K, H810, DDR5 6400, PCIe 5.0, Socket 1851, 1XM2, 2.5GBPS Lan mATX Anakart için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6864,
+    "specs": {
+      "Bellek Tipi": "DDR5"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6864
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6864,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-prime-h810m-k-anakart-n-19010",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-twinmos-alphapro-512gb-nvme512gb",
+    "slug": "twinmos-alphapro-512gb-nvme512gb2280ap-3600-3250-mb-s-nvme-ssd",
+    "name": "TWINMOS Alphapro 512GB NVME512GB2280AP 3600-3250 Mb/s NVMe SSD",
+    "brand": "TWINMOS",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Twinmos-NVMe512GB2280AP.jpg",
+    "shortDesc": "TWINMOS Alphapro 512GB NVME512GB2280AP 3600-3250 Mb/s NVMe SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6302,
+    "specs": {
+      "Kapasite": "512GB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6302
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6302,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/twinmos-alphapro-512gb-nvme512gb2280ap-ssd-n-17222",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-kingston-nv3-500gb-5000-3000-mb-",
+    "slug": "kingston-nv3-500gb-5000-3000-mb-s-nvme-m-2-gen4-ssd-snv3s-500g",
+    "name": "KINGSTON NV3 500GB 5000/3000 Mb/s NVMe M.2 GEN4 SSD SNV3S/500G",
+    "brand": "Kingston",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=kingston-500gb-nv3.jpg",
+    "shortDesc": "KINGSTON NV3 500GB 5000/3000 Mb/s NVMe M.2 GEN4 SSD SNV3S/500G için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6739,
+    "specs": {
+      "Kapasite": "500GB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6739
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6739,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/kingston-snv3s500g-ssd-n-18725",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-twinmos-alphapro-1tb-nvme1tb2280",
+    "slug": "twinmos-alphapro-1tb-nvme1tb2280ap-3600-3250-mb-s-nvme-ssd",
+    "name": "TWINMOS Alphapro 1TB NVME1TB2280AP 3600-3250 Mb/s NVMe SSD",
+    "brand": "TWINMOS",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Twinmos-NVMe1TB2280AP.jpg",
+    "shortDesc": "TWINMOS Alphapro 1TB NVME1TB2280AP 3600-3250 Mb/s NVMe SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 10171,
+    "specs": {
+      "Kapasite": "1TB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 10171
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 10171,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/twinmos-alphapro-1tb-nvme1tb2280ap-ssd-n-17223",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-twinmos-xtreme-1tb-nv1tbg42280-7",
+    "slug": "twinmos-xtreme-1tb-nv1tbg42280-7500-6800-mb-s-nvme-gen-4-sogutuculu-ssd",
+    "name": "TWINMOS Xtreme 1TB NV1TBG42280 7500/6800 Mb/s NVMe Gen 4 Soğutuculu SSD",
+    "brand": "TWINMOS",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Twinmos-NV1TBG42280.jpg",
+    "shortDesc": "TWINMOS Xtreme 1TB NV1TBG42280 7500/6800 Mb/s NVMe Gen 4 Soğutuculu SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 12355,
+    "specs": {
+      "Kapasite": "1TB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 12355
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 12355,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/twinmos-xtreme-1tb-nv1tbg42280-ssd-n-17230",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-msi-spatium-m470-pro-1tb-gen-4-n",
+    "slug": "msi-spatium-m470-pro-1tb-gen-4-nvme-pcie-m-2-6000-4500-mb-sn-ssd",
+    "name": "MSI Spatium M470 PRO 1TB Gen 4 NVMe PCIe M.2 6000/4500 Mb/sn SSD",
+    "brand": "MSI",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=MSI-SPATIUM-M470-PRO.jpg",
+    "shortDesc": "MSI Spatium M470 PRO 1TB Gen 4 NVMe PCIe M.2 6000/4500 Mb/sn SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 13977,
+    "specs": {
+      "Kapasite": "1TB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 13977
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 13977,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-spatium-m470-pro-1tb-gen4-ssd-n-18130",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-msi-spatium-m560-1tb-nvme-pcie-5",
+    "slug": "msi-spatium-m560-1tb-nvme-pcie-5-0-m-2-10200-8400-mb-sn-gen-5-ssd",
+    "name": "MSI Spatium M560 1TB NVMe PCIe 5.0 M.2 10200/8400 Mb/sn Gen 5 SSD",
+    "brand": "MSI",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=MSI-SPATIUM-M560-1.jpg",
+    "shortDesc": "MSI Spatium M560 1TB NVMe PCIe 5.0 M.2 10200/8400 Mb/sn Gen 5 SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 15600,
+    "specs": {
+      "Kapasite": "1TB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 15600
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 15600,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-spatium-m560-1tb-gen5-ssd-n-18803",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "ssd-western-digital-blue-sn5000-2tb-",
+    "slug": "western-digital-blue-sn5000-2tb-nvme-gen4-5150-4850-mb-s-wds200t4b0e-ssd",
+    "name": "WESTERN DIGITAL Blue SN5000 2TB NVME Gen4 5150/4850 Mb/s WDS200T4B0E SSD",
+    "brand": "WD",
+    "category": "ssd",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=wd-2tb-blue-sn5000.jpg",
+    "shortDesc": "WESTERN DIGITAL Blue SN5000 2TB NVME Gen4 5150/4850 Mb/s WDS200T4B0E SSD için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 16536,
+    "specs": {
+      "Kapasite": "2TB"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 16536
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 16536,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/western-digital-blue-sn5000-2tb-wds200t4b0e-ssd-n-18511",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-philips-24e2n1110-01-23-8-full-h",
+    "slug": "philips-24e2n1110-01-23-8-full-hd-1ms-120hz-hdmi-vga-ips-monitor",
+    "name": "PHILIPS 24E2N1110-01 23.8 Full Hd, 1ms, 120Hz Hdmi-vga IPS Monitör",
+    "brand": "PHILIPS",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=PHILIPS-24E2N1110-00.jpg",
+    "shortDesc": "PHILIPS 24E2N1110-01 23.8 Full Hd, 1ms, 120Hz Hdmi-vga IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5616,
+    "specs": {
+      "Yenileme Hızı": "120 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5616
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5616,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/philips-24e2n1110-01-ips-monitor-n-18585",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-asus-vz249hg-23-8-inc-1ms-120hz-",
+    "slug": "asus-vz249hg-23-8-inc-1ms-120hz-full-hd-hdmi-ips-monitor",
+    "name": "ASUS VZ249HG 23.8 inc, 1ms, 120Hz, Full HD HDMI IPS Monitör",
+    "brand": "ASUS",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Asus-VZ249HG.jpg",
+    "shortDesc": "ASUS VZ249HG 23.8 inc, 1ms, 120Hz, Full HD HDMI IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6287,
+    "specs": {
+      "Yenileme Hızı": "120 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5740
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5740,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-vz249hg-ips-monitor-n-18566",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5928,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-va249hg-ips-monitor-n-18586",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6614,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-vy249hgr-ips-monitor-n-18567",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6864,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-tuf-gaming-vg249qe5a-monitor-n-18568",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-dell-se2425hm-23-8-inc-5ms-100hz",
+    "slug": "dell-se2425hm-23-8-inc-5ms-100hz-hdmi-ips-monitor",
+    "name": "DELL SE2425HM 23.8 inc, 5ms, 100Hz, Hdmı IPS Monitör",
+    "brand": "Dell",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Dell-SE2425HM.jpg",
+    "shortDesc": "DELL SE2425HM 23.8 inc, 5ms, 100Hz, Hdmı IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6708,
+    "specs": {
+      "Yenileme Hızı": "100 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5928
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5928,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/dell-se2425hm-monitor-n-18806",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      },
+      {
+        "store": "Nova Bilgisayar",
+        "price": 7488,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/dell-e2425hsm-pivot-monitor-n-19028",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-msi-pro-mp252-e2-24-5-inc-120hz-",
+    "slug": "msi-pro-mp252-e2-24-5-inc-120hz-1ms-dp-hdmi-full-hd-ips-monitor",
+    "name": "MSI PRO MP252 E2 24.5 inc, 120Hz, 1ms, DP-HDMI, Full HD IPS Monitör",
+    "brand": "MSI",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=MSI-PRO-MP252-E2.jpg",
+    "shortDesc": "MSI PRO MP252 E2 24.5 inc, 120Hz, 1ms, DP-HDMI, Full HD IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6614,
+    "specs": {
+      "Yenileme Hızı": "120 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6614
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6614,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-pro-mp252-e2-monitor-n-18583",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-philips-27e2n1110-00-27-full-hd-",
+    "slug": "philips-27e2n1110-00-27-full-hd-1ms-120hz-hdmi-vga-ips-monitor",
+    "name": "PHILIPS 27E2N1110-00 27 Full Hd, 1ms, 120Hz Hdmi-vga IPS Monitör",
+    "brand": "PHILIPS",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Philips-27E2N1110.jpg",
+    "shortDesc": "PHILIPS 27E2N1110-00 27 Full Hd, 1ms, 120Hz Hdmi-vga IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 6739,
+    "specs": {
+      "Yenileme Hızı": "120 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 6739
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 6739,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/philips-27e2n1110-00-ips-monitor-n-18662",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-philips-27e2n1500l-01-27-inc-2k-",
+    "slug": "philips-27e2n1500l-01-27-inc-2k-qhd-2560x1440-4ms-75hz-dp-hdmi-ips-monit",
+    "name": "PHILIPS 27E2N1500L-01 27 inc, 2K QHD 2560X1440, 4ms, 75Hz Dp-hdmi IPS Monitör",
+    "brand": "PHILIPS",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Philips-27E2N1500L.jpg",
+    "shortDesc": "PHILIPS 27E2N1500L-01 27 inc, 2K QHD 2560X1440, 4ms, 75Hz Dp-hdmi IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7238,
+    "specs": {
+      "Yenileme Hızı": "75 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 7238
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 7238,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/philips-27e2n1500l-01-ips-2k-monitor-n-19022",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-asus-tuf-gaming-vg249q5r-23-8-in",
+    "slug": "asus-tuf-gaming-vg249q5r-23-8-inc-0-3ms-200hz-full-hd-hdmi-fast-ips-moni",
+    "name": "ASUS TUF Gaming VG249Q5R 23.8 inc, 0.3ms, 200Hz, Full HD HDMI Fast IPS Monitör",
+    "brand": "ASUS",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Asus-VG249Q5R.jpg",
+    "shortDesc": "ASUS TUF Gaming VG249Q5R 23.8 inc, 0.3ms, 200Hz, Full HD HDMI Fast IPS Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8424,
+    "specs": {
+      "Yenileme Hızı": "200 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 8424
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 8424,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-tuf-gaming-vg249q5r-monitor-n-18570",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "monitor-msi-g255f-24-5-inc-180-hz-1ms-hd",
+    "slug": "msi-g255f-24-5-inc-180-hz-1ms-hdmi-dp-full-hd-gaming-flat-monitor",
+    "name": "MSI G255F 24.5 inc, 180 Hz, 1Ms, HDMI/DP, Full HD, Gaming Flat Monitör",
+    "brand": "MSI",
+    "category": "monitor",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=MSI-G255F.jpg",
+    "shortDesc": "MSI G255F 24.5 inc, 180 Hz, 1Ms, HDMI/DP, Full HD, Gaming Flat Monitör için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 8486,
+    "specs": {
+      "Yenileme Hızı": "180 Hz"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 8486
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 8486,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/msi-g255f-gaming-flat-monitor-n-255",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-m171-wireless-black-mou",
+    "slug": "logitech-m171-wireless-black-mouse-910-004424",
+    "name": "Logitech M171 Wireless Black Mouse 910-004424",
+    "brand": "Logitech",
+    "category": "mouse",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=LOGITECH_M185.jpg",
+    "shortDesc": "Logitech M171 Wireless Black Mouse 910-004424 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1372,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 1372
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 1372,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-m171-wireless-black-910-004424-mouse-n-8666",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-asus-rog-strix-impact-iii-kablol",
+    "slug": "asus-rog-strix-impact-iii-kablolu-oyuncu-mouse",
+    "name": "ASUS Rog Strix Impact III Kablolu Oyuncu Mouse",
+    "brand": "ASUS",
+    "category": "mouse",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=ASUS-ROG-STRIX-IMPACT-III.jpg",
+    "shortDesc": "ASUS Rog Strix Impact III Kablolu Oyuncu Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 3619,
+    "specs": {
+      "Marka": "ASUS",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 3619
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 3619,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/asus-rog-strix-impact-iii-kablolu-oyuncu-mouse-n-18943",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-g-g502-x-kablolu-oyuncu",
+    "slug": "logitech-g-g502-x-kablolu-oyuncu-mouse-siyah-910-006139",
+    "name": "Logitech G G502 X Kablolu Oyuncu Mouse Siyah 910-006139",
+    "brand": "Logitech",
+    "category": "mouse",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Logitech-910-006139.jpg",
+    "shortDesc": "Logitech G G502 X Kablolu Oyuncu Mouse Siyah 910-006139 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 5366,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 5366
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 5366,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-g-g502-x-910-006139-mouse-n-14337",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-mx-anywhere-3s-kablosuz",
+    "slug": "logitech-mx-anywhere-3s-kablosuz-siyah-910-006139-mouse",
+    "name": "Logitech Mx Anywhere 3S Kablosuz Siyah 910-006139 Mouse",
+    "brand": "Logitech",
+    "category": "mouse",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Logitech-910-006958.jpg",
+    "shortDesc": "Logitech Mx Anywhere 3S Kablosuz Siyah 910-006139 Mouse için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 7176,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 7176
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 7176,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-910-006139-mx-anywhere-3s-n-18947",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "mouse-logitech-g-pro-x-superlight-2c-k",
+    "slug": "logitech-g-pro-x-superlight-2c-kompakt-kablosuz-oyuncu-mouse-siyah-910-0",
+    "name": "Logitech G PRO X Superlight 2C Kompakt Kablosuz Oyuncu Mouse-siyah 910-007532",
+    "brand": "Logitech",
+    "category": "mouse",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Logitech-910-007532.jpg",
+    "shortDesc": "Logitech G PRO X Superlight 2C Kompakt Kablosuz Oyuncu Mouse-siyah 910-007532 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 9422,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 9422
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 9422,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-910-007532-g-pro-x-superlight-2c-kompakt-kablosuz-n-18944",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "headset-hp-dhe-8010um-mikrofonlu-kulak-u",
+    "slug": "hp-dhe-8010um-mikrofonlu-kulak-ustu-oyuncu-kulakligi",
+    "name": "HP DHE-8010UM Mikrofonlu Kulak Üstü Oyuncu Kulaklığı",
+    "brand": "HP",
+    "category": "headset",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=HP-DHE-8010UM.jpg",
+    "shortDesc": "HP DHE-8010UM Mikrofonlu Kulak Üstü Oyuncu Kulaklığı için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1310,
+    "specs": {
+      "Marka": "HP",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 1310
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 1310,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/hp-dhe-8010um-kulaklik-n-18533",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "headset-hp-dhh-1206-katlanabilir-kablolu",
+    "slug": "hp-dhh-1206-katlanabilir-kablolu-kulak-ustu-kulaklik",
+    "name": "HP DHH-1206 Katlanabilir Kablolu Kulak Üstü Kulaklık",
+    "brand": "HP",
+    "category": "headset",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=HP-DHH-1206-WT.jpg",
+    "shortDesc": "HP DHH-1206 Katlanabilir Kablolu Kulak Üstü Kulaklık için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 1622,
+    "specs": {
+      "Marka": "HP",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 1622
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 1622,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/hp-dhh-1206-kulaklik-n-18534",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
+      }
+    ]
+  },
+  {
+    "id": "headset-logitech-h390-mikrofonlu-usb-kul",
+    "slug": "logitech-h390-mikrofonlu-usb-kulaklik-981-000406",
+    "name": "LOGITECH H390 Mikrofonlu USB Kulaklık 981-000406",
+    "brand": "Logitech",
+    "category": "headset",
+    "image": "https://www.novabilgisayar.com/BOYUTA.ASP?resim=Logitech-H390.jpg",
+    "shortDesc": "LOGITECH H390 Mikrofonlu USB Kulaklık 981-000406 için stoktaki mağaza fiyatları ve doğrudan satın alma bağlantıları.",
+    "fpScore": 90,
+    "marketAvgPrice": 2745,
+    "specs": {
+      "Marka": "Logitech",
+      "Durum": "Stokta (Canlı)"
+    },
+    "priceHistory": [
+      {
+        "date": "24 Ara",
+        "minPrice": 2745
+      }
+    ],
+    "offers": [
+      {
+        "store": "Nova Bilgisayar",
+        "price": 2745,
+        "shipping": "Ücretsiz Kargo",
+        "inStock": true,
+        "verified": true,
+        "url": "https://www.novabilgisayar.com/logitech-h390-981-000406-kulaklik-n-13929",
+        "badge": "Canlı Fiyat",
+        "updatedAt": "2026-12-24T09:47:05+03:00"
       }
     ]
   }

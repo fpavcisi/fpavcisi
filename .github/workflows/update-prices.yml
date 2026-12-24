@@ -37,6 +37,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/update-prices.mjs
 
+      - name: Update automated live Turkish hardware price report article
+        run: node scripts/generate-weekly-report.mjs
+
       - name: Ping IndexNow for instant search indexing
         run: node scripts/ping-indexnow.mjs
 
@@ -45,8 +48,8 @@ jobs:
         run: |
           git config user.name "fpavcisi-bot"
           git config user.email "bot@fpavcisi.com"
-          if [ -n "$(git status --porcelain src/data/products.json src/data/xml-feeds.json src/data/telegram-history.json)" ]; then
-            git add src/data/products.json src/data/xml-feeds.json src/data/telegram-history.json
+          if [ -n "$(git status --porcelain src/data/products.json src/data/xml-feeds.json src/data/telegram-history.json src/data/articles.json)" ]; then
+            git add src/data/products.json src/data/xml-feeds.json src/data/telegram-history.json src/data/articles.json
             git commit -m "chore(prices): automated 6-hour price & XML feed update"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

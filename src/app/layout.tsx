@@ -138,7 +138,7 @@ export default function RootLayout({
             </Link>
 
             <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-              <Link href="/#firsatlar" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
+              <Link href="/firsatlar/" className="flex items-center gap-1.5 whitespace-nowrap hover:text-emerald-400 transition-colors">
                 <Flame className="h-4 w-4 text-amber-400" />
                 Günün Fırsatları
               </Link>
@@ -222,7 +222,7 @@ export default function RootLayout({
               <div>
                 <h3 className="text-sm font-semibold text-white">Hızlı Erişim</h3>
                 <ul className="mt-3 space-y-2 text-sm text-slate-400">
-                  <li><Link href="/#firsatlar" className="hover:text-emerald-400">Günün F/P Fırsatları</Link></li>
+                  <li><Link href="/firsatlar/" className="hover:text-emerald-400">Fiyatı Düşenler &amp; Fırsatlar</Link></li>
                   <li><Link href="/#kategoriler" className="hover:text-emerald-400">Tüm Kategoriler</Link></li>
                   <li><Link href="/karsilastir/" className="hover:text-emerald-400">Yan Yana Karşılaştır</Link></li>
                   <li><Link href="/favoriler/" className="hover:text-emerald-400">Favori Ürünlerim</Link></li>

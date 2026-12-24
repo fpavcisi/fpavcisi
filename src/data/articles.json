@@ -1,5 +1,27 @@
 [
   {
+    "slug": "haftalik-turkiye-donanim-fiyat-raporu-ve-en-ucuz-firsatlar",
+    "title": "Güncel Türkiye Donanım Fiyat Raporu (24 Aralık 2026): En Ucuz Parçalar ve Mağaza Farkları",
+    "summary": "10 büyük Türkiye mağazasındaki 856 canlı ürün ve 196 çoklu mağaza karşılaştırmasından çıkan güncel dip fiyat raporu.",
+    "tag": "Fiyat Raporu",
+    "category": "gpu",
+    "publishedAt": "2026-12-24",
+    "readMinutes": 3,
+    "author": "F/P Avcısı Veri Ekibi",
+    "editorVerdict": "Bu haftanın canlı verilerine göre aynı donanım modelinde mağazalar arası fark 121.581 TL seviyesine kadar çıkıyor. Satın almadan önce mutlaka tüm mağaza tekliflerini kıyaslayın.",
+    "paragraphs": [
+      "24 Aralık 2026 itibarıyla fpavcisi.com üzerinde 10 güvenilir Türkiye mağazasından toplam 856 stoktaki bilgisayar parçası, gaming laptop ve hazır sistem anlık olarak takip ediliyor. Bu rapor, canlı veritabanımızdaki en güncel başlangıç fiyatlarını ve gerçek mağaza farklarını özetliyor.",
+      "Kategori bazında stoktaki en uygun başlangıç fiyatlarına baktığımızda: ekran kartı tarafında MSI GeForce GT 710 2GB DDR3 64Bit NVIDIA Ekran Kartı (4.259 TL — Vatan Bilgisayar), işlemci tarafında Intel Core i7-4790 3.6 GHz LGA1150 8 MB Cache 84 W İşlemci Tray (2.821 TL — N11), monitörlerde Koorui E1512A 15.6\" 60Hz Full HD IPS Type-C Mini HDMI Taşınabilir Monitör (3.199 TL — GameGaraj) ve SSD tarafında Hiksemi Hs-Ssd-Wave(S) 128GB SATA 3 530MB/S Okuma Hızı 400MB/S Yazma Hızı ile Yüksek Performans (1.625 TL — Hepsiburada) öne çıkıyor.",
+      "Hazır sistem arayanlar için şu an en uygun giriş seviyesi model Hepsiburada mağazasında 16.995 TL fiyatla listeleniyor. Çoklu mağaza karşılaştırmalarında ise şu an en büyük fiyat farkı ASUS EX-B650M-V7 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart modelinde yakalandı: en ucuz mağaza (Gaming.Gen.TR) ile en pahalı satıcı arasında tam 121.581 TL fark bulunuyor."
+    ],
+    "keyPoints": [
+      "Aktif takip: 10 mağazada 856 stoktaki ürün ve 196 çoklu mağaza karşılaştırması.",
+      "Haftanın en büyük mağaza farkı: ASUS EX-B650M-V7 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart — 121.581 TL tasarruf.",
+      "En ucuz stoktaki ekran kartı: 4.259 TL (Vatan Bilgisayar).",
+      "En ucuz stoktaki hazır sistem: 16.995 TL (Hepsiburada)."
+    ]
+  },
+  {
     "slug": "rtx-5070-vs-rx-9070-xt-2k-oyunculuk-gercek-kazanan",
     "title": "RTX 5070 vs RX 9070: 2K Oyunculukta Gerçek F/P Kazananı Kim?",
     "summary": "2K (1440p) monitör sahipleri için en büyük ikilem: NVIDIA DLSS 4 ekosistemiyle RTX 5070 mi, yoksa yüksek VRAM avantajıyla AMD Radeon RX 9070 mi?",

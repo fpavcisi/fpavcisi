@@ -20,20 +20,29 @@ interface CategoryViewProps {
   products: Product[];
 }
 
-type SortKey = 'price-asc' | 'price-desc' | 'fp';
+type SortKey = 'price-asc' | 'price-desc' | 'fp' | 'savings';
 const ITEMS_PER_PAGE = 8;
+
+function getSpread(p: Product): number {
+  if (p.offers.length < 2) return 0;
+  const prices = p.offers.map((o) => o.price).sort((a, b) => a - b);
+  return prices[prices.length - 1] - prices[0];
+}
 
 export function CategoryView({ category, products }: CategoryViewProps) {
   const [query, setQuery] = useState('');
   const [brandFilter, setBrandFilter] = useState('all');
   const [storeFilter, setStoreFilter] = useState('all');
+  const [minPriceInput, setMinPriceInput] = useState('');
+  const [maxPriceInput, setMaxPriceInput] = useState('');
+  const [multiStoreOnly, setMultiStoreOnly] = useState(false);
   const [sortBy, setSortBy] = useState<SortKey>('price-asc');
   const [page, setPage] = useState(1);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     setPage(1);
-  }, [query, brandFilter, storeFilter, sortBy]);
+  }, [query, brandFilter, storeFilter, minPriceInput, maxPriceInput, multiStoreOnly, sortBy]);
 
   const brands = useMemo(() => {
     const set = new Set(products.map((p) => p.brand));
@@ -55,10 +64,16 @@ export function CategoryView({ category, products }: CategoryViewProps) {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const minP = Number(minPriceInput) || 0;
+    const maxP = Number(maxPriceInput) || 0;
     return products
       .filter((p) => {
         if (brandFilter !== 'all' && p.brand !== brandFilter) return false;
         if (storeFilter !== 'all' && !p.offers.some((o) => o.store === storeFilter)) return false;
+        if (multiStoreOnly && p.offers.length < 2) return false;
+        const bestPrice = getBestOffer(p).price;
+        if (minP > 0 && bestPrice < minP) return false;
+        if (maxP > 0 && bestPrice > maxP) return false;
         if (q) {
           const hay = `${p.name} ${p.brand} ${Object.values(p.specs).join(' ')}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -71,9 +86,10 @@ export function CategoryView({ category, products }: CategoryViewProps) {
         if (sa !== sb) return sb - sa;
         if (sortBy === 'price-asc') return getBestOffer(a).price - getBestOffer(b).price;
         if (sortBy === 'price-desc') return getBestOffer(b).price - getBestOffer(a).price;
+        if (sortBy === 'savings') return getSpread(b) - getSpread(a) || getBestOffer(a).price - getBestOffer(b).price;
         return b.fpScore - a.fpScore || getBestOffer(a).price - getBestOffer(b).price;
       });
-  }, [products, query, brandFilter, storeFilter, sortBy]);
+  }, [products, query, brandFilter, storeFilter, minPriceInput, maxPriceInput, multiStoreOnly, sortBy]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
   const safePage = Math.min(page, totalPages);
@@ -206,6 +222,42 @@ export function CategoryView({ category, products }: CategoryViewProps) {
                 </option>
               ))}
             </select>
+
+            <div className="flex items-center gap-1.5">
+              <input
+                type="number"
+                min={0}
+                inputMode="numeric"
+                value={minPriceInput}
+                onChange={(e) => setMinPriceInput(e.target.value)}
+                placeholder="Min TL"
+                aria-label="Minimum fiyat"
+                className="w-24 min-w-0 max-w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-base sm:text-xs text-slate-200 placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
+              />
+              <span className="text-slate-500 text-xs">–</span>
+              <input
+                type="number"
+                min={0}
+                inputMode="numeric"
+                value={maxPriceInput}
+                onChange={(e) => setMaxPriceInput(e.target.value)}
+                placeholder="Max TL"
+                aria-label="Maksimum fiyat"
+                className="w-24 min-w-0 max-w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-base sm:text-xs text-slate-200 placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
+              />
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setMultiStoreOnly((v) => !v)}
+              className={`rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                multiStoreOnly
+                  ? 'border-emerald-500/60 bg-emerald-500/20 text-emerald-300'
+                  : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-500'
+              }`}
+            >
+              Sadece Çoklu Mağaza
+            </button>
           </div>
 
           <div className="flex items-center gap-2">
@@ -218,6 +270,7 @@ export function CategoryView({ category, products }: CategoryViewProps) {
             >
               <option value="price-asc">En Düşük Fiyat</option>
               <option value="price-desc">En Yüksek Fiyat</option>
+              <option value="savings">En Yüksek Tasarruf</option>
               <option value="fp">En Yüksek F/P Skoru</option>
             </select>
           </div>
@@ -234,6 +287,9 @@ export function CategoryView({ category, products }: CategoryViewProps) {
               setQuery('');
               setBrandFilter('all');
               setStoreFilter('all');
+              setMinPriceInput('');
+              setMaxPriceInput('');
+              setMultiStoreOnly(false);
             }}
             className="mt-4 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
           >

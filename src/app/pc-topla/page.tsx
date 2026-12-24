@@ -1,13 +1,16 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   AlertTriangle,
   ArrowUpRight,
+  Check,
   CheckCircle2,
   Cpu,
+  Gauge,
   RotateCcw,
+  Share2,
   Sparkles,
   Wrench,
   Zap,
@@ -89,11 +92,102 @@ const SLOTS: { key: CategoryId; label: string }[] = [
   { key: 'psu', label: 'Güç Kaynağı (PSU)' },
 ];
 
+function estimatePartWatt(p: Product): number {
+  if (p.compatibility?.wattage) return p.compatibility.wattage;
+  const n = p.name.toLowerCase();
+  if (p.category === 'gpu') {
+    if (/5090/.test(n)) return 575;
+    if (/5080|4080/.test(n)) return 360;
+    if (/5070\s*ti|9070\s*xt|7900/.test(n)) return 300;
+    if (/5070|4070|9070|7800/.test(n)) return 240;
+    if (/5060\s*ti|4060\s*ti|7700|9060/.test(n)) return 180;
+    return 145;
+  }
+  if (p.category === 'cpu') {
+    if (/9950|9900|14900|14700|285k|265k/.test(n)) return 170;
+    if (/9800x3d|7800x3d|9700|7700|14600/.test(n)) return 115;
+    return 75;
+  }
+  if (p.category === 'psu') {
+    const m = p.name.match(/\b(\d{3,4})\s*W\b/i);
+    return m ? Number(m[1]) : 650;
+  }
+  return 0;
+}
+
+function getBalanceVerdict(cpu?: Product, gpu?: Product): {
+  level: 'good' | 'warn';
+  title: string;
+  detail: string;
+} | null {
+  if (!cpu || !gpu) return null;
+  const cpuPrice = getBestOffer(cpu).price;
+  const gpuPrice = getBestOffer(gpu).price;
+  const gpuName = gpu.name.toLowerCase();
+  const isHighGpu = /5090|5080|5070\s*ti|9070\s*xt|5070|9070/.test(gpuName);
+  const isEntryCpu = /5500|5600|12100|12400|13100|13400/.test(cpu.name.toLowerCase());
+
+  if (isHighGpu && isEntryCpu) {
+    return {
+      level: 'warn',
+      title: '1080p Darboğaz Uyarısı',
+      detail: 'Seçilen ekran kartı bu işlemciye göre çok güçlü. 2K/4K monitör kullanın veya işlemciyi Ryzen 5 7500F / Ryzen 7 7800X3D seviyesine yükseltin.',
+    };
+  }
+  if (cpuPrice > gpuPrice * 1.15 && gpuPrice > 0) {
+    return {
+      level: 'warn',
+      title: 'Oyun İçin Bütçe Dengesizliği',
+      detail: 'İşlemci ekran kartından daha pahalı. Oyun odaklı sistemde bütçenin büyük kısmını ekran kartına ayırmak daha yüksek FPS verir.',
+    };
+  }
+  const targetRes = isHighGpu ? '2K QHD / 4K Ultra' : '1080p Yüksek / 2K Dengeli';
+  return {
+    level: 'good',
+    title: `Dengeli Sistem (${targetRes})`,
+    detail: 'İşlemci ve ekran kartı eşleşmesi darboğaz olmadan yüksek akıcılık sunar.',
+  };
+}
+
 export default function PcBuilderPage() {
   const [selected, setSelected] = useState<Partial<Record<CategoryId, string>>>(() =>
     buildSystemForBudget(45000)
   );
   const [activeBudget, setActiveBudget] = useState<number | null>(45000);
+  const [copied, setCopied] = useState(false);
+
+  // Paylaşılan URL parametrelerinden sistemi otomatik yükle (?cpu=...&gpu=...)
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const fromUrl: Partial<Record<CategoryId, string>> = {};
+      let foundAny = false;
+      for (const slot of SLOTS) {
+        const val = params.get(slot.key);
+        if (val && ALL_PRODUCTS.some((p) => p.id === val)) {
+          fromUrl[slot.key] = val;
+          foundAny = true;
+        }
+      }
+      if (foundAny) {
+        setSelected(fromUrl);
+        setActiveBudget(null);
+      }
+    } catch {}
+  }, []);
+
+  const handleCopyShareLink = async () => {
+    try {
+      const params = new URLSearchParams();
+      for (const slot of SLOTS) {
+        if (selected[slot.key]) params.set(slot.key, selected[slot.key]!);
+      }
+      const shareUrl = `${window.location.origin}/pc-topla/?${params.toString()}`;
+      await navigator.clipboard.writeText(shareUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {}
+  };
 
   const handleApplyBudget = (amount: number) => {
     setSelected(buildSystemForBudget(amount));
@@ -150,26 +244,38 @@ export default function PcBuilderPage() {
   const totals = useMemo(() => {
     const picked = Object.values(selectedProducts).filter((p): p is Product => Boolean(p));
     if (picked.length === 0) {
-      return { bestTotal: 0, marketTotal: 0, savings: 0, estWatt: 0, count: 0 };
+      return { bestTotal: 0, marketTotal: 0, savings: 0, estWatt: 0, recPsu: 0, selectedPsuWatt: 0, count: 0 };
     }
     let bestTotal = 0;
     let marketTotal = 0;
-    let estWatt = 80; // base system
+    let estWatt = 75; // anakart, ram, ssd, fanlar
+    let selectedPsuWatt = 0;
     for (const p of picked) {
       bestTotal += getBestOffer(p).price;
       marketTotal += p.marketAvgPrice;
-      if (p.category !== 'psu' && p.compatibility?.wattage) {
-        estWatt += p.compatibility.wattage;
+      if (p.category === 'psu') {
+        selectedPsuWatt = estimatePartWatt(p);
+      } else {
+        estWatt += estimatePartWatt(p);
       }
     }
+    const rawRec = Math.ceil((estWatt * 1.35) / 50) * 50;
+    const recPsu = Math.max(550, rawRec);
     return {
       bestTotal,
       marketTotal,
       savings: Math.max(0, marketTotal - bestTotal),
       estWatt,
+      recPsu,
+      selectedPsuWatt,
       count: picked.length,
     };
   }, [selectedProducts]);
+
+  const balanceVerdict = useMemo(
+    () => getBalanceVerdict(selectedProducts.cpu, selectedProducts.gpu),
+    [selectedProducts.cpu, selectedProducts.gpu]
+  );
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
@@ -187,17 +293,28 @@ export default function PcBuilderPage() {
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={() => {
-            setSelected({});
-            setActiveBudget(null);
-          }}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-300 hover:border-slate-500 hover:text-white"
-        >
-          <RotateCcw className="h-3.5 w-3.5" />
-          Listeyi Sıfırla
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={handleCopyShareLink}
+            disabled={totals.count === 0}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 disabled:opacity-40 transition-colors"
+          >
+            {copied ? <Check className="h-3.5 w-3.5" /> : <Share2 className="h-3.5 w-3.5" />}
+            {copied ? 'Sistem Linki Kopyalandı!' : 'Sistemi Paylaş'}
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setSelected({});
+              setActiveBudget(null);
+            }}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-300 hover:border-slate-500 hover:text-white"
+          >
+            <RotateCcw className="h-3.5 w-3.5" />
+            Listeyi Sıfırla
+          </button>
+        </div>
       </div>
 
       {/* Budget Auto-Recommender */}
@@ -342,11 +459,34 @@ export default function PcBuilderPage() {
             <div className="flex justify-between text-slate-400">
               <span className="inline-flex items-center gap-1">
                 <Zap className="h-4 w-4 text-amber-400" />
-                Tahmini Güç Tüketimi
+                Tahmini Güç / Önerilen PSU
               </span>
-              <span className="font-semibold text-slate-200 tabular-nums">~{totals.estWatt}W</span>
+              <span className="font-semibold text-slate-200 tabular-nums">
+                ~{totals.estWatt}W / min {totals.recPsu}W
+              </span>
             </div>
+            {totals.selectedPsuWatt > 0 && totals.selectedPsuWatt < totals.recPsu && (
+              <div className="rounded-lg border border-rose-500/35 bg-rose-500/10 px-3 py-2 text-xs text-rose-200">
+                Seçilen PSU ({totals.selectedPsuWatt}W), önerilen {totals.recPsu}W değerinin altında!
+              </div>
+            )}
           </div>
+
+          {balanceVerdict && (
+            <div
+              className={`mt-4 rounded-xl border p-3 text-xs leading-relaxed ${
+                balanceVerdict.level === 'good'
+                  ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-200'
+                  : 'border-amber-500/35 bg-amber-500/10 text-amber-200'
+              }`}
+            >
+              <div className="flex items-center gap-1.5 font-extrabold mb-1">
+                <Gauge className="h-3.5 w-3.5 shrink-0" />
+                {balanceVerdict.title}
+              </div>
+              <p>{balanceVerdict.detail}</p>
+            </div>
+          )}
 
           <div className="mt-5 border-t border-slate-800 pt-4">
             <div className="text-xs text-slate-400">En Ucuz Mağazalar Toplamı</div>

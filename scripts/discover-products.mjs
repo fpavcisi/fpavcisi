@@ -24,6 +24,7 @@ const MAX_TB_ITEMS_PER_CAT = 10;
 const MAX_INV_ITEMS_PER_CAT = 10;
 const MAX_GAMEGARAJ_ITEMS_PER_CAT = 10;
 const MAX_VIZYON_ITEMS_PER_CAT = 12;
+const MAX_NOVA_ITEMS_PER_CAT = 12;
 
 const TR_MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -152,6 +153,16 @@ const VIZYON_CATEGORIES = [
   { category: 'mouse', url: 'https://www.vizyonbilgisayar.com/mouse', minPrice: 500 },
   { category: 'headset', url: 'https://www.vizyonbilgisayar.com/kulaklik', minPrice: 600 },
   { category: 'laptop', url: 'https://www.vizyonbilgisayar.com/notebook', minPrice: 15000 },
+];
+
+const NOVA_CATEGORIES = [
+  { category: 'gpu', url: 'https://www.novabilgisayar.com/Ekran-Kartlari', minPrice: 4000 },
+  { category: 'cpu', url: 'https://www.novabilgisayar.com/Islemciler', minPrice: 2500 },
+  { category: 'motherboard', url: 'https://www.novabilgisayar.com/Anakartlar', minPrice: 2000 },
+  { category: 'ssd', url: 'https://www.novabilgisayar.com/SSD-Diskler', minPrice: 1200 },
+  { category: 'monitor', url: 'https://www.novabilgisayar.com/Monitorler', minPrice: 2500 },
+  { category: 'mouse', url: 'https://www.novabilgisayar.com/Mouse', minPrice: 500 },
+  { category: 'headset', url: 'https://www.novabilgisayar.com/Kulakliklar', minPrice: 600 },
 ];
 
 const KNOWN_BRANDS = [
@@ -851,6 +862,56 @@ async function discoverVizyonCategory(catConfig) {
   return items;
 }
 
+/**
+ * Nova Bilgisayar kategori sayfasından yalnızca STOKTA rozetli ürünleri çeker.
+ */
+async function discoverNovaCategory(catConfig) {
+  const html = await fetchHtml(catConfig.url);
+  if (!html) return [];
+
+  const items = [];
+  const cards = html.split(/class=["']product-img-wrap["']/i).slice(1);
+
+  for (const rawCard of cards) {
+    if (items.length >= MAX_NOVA_ITEMS_PER_CAT) break;
+    const card = rawCard.slice(0, 3000);
+    if (!/stock-badge[^>]*>\s*STOKTA\s*</i.test(card)) continue;
+
+    const linkMatch = card.match(/<h3[^>]+class=["']product-title["'][^>]*>\s*<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+    const priceMatch = card.match(/class=["']price-val["'][^>]*>([\d.,]+)</i);
+    const imgMatch = card.match(/<img[^>]+src=["']([^"']+)["']/i);
+
+    if (!linkMatch || !priceMatch) continue;
+
+    const relUrl = linkMatch[1].replace(/^\/+/, '');
+    const url = relUrl.startsWith('http') ? relUrl : `https://www.novabilgisayar.com/${relUrl}`;
+    const name = decodeHtml(linkMatch[2]);
+    const price = parsePriceNumber(priceMatch[1]);
+    const rawImg = imgMatch ? imgMatch[1].trim() : '';
+    const image = rawImg
+      ? rawImg.startsWith('http')
+        ? rawImg
+        : `https://www.novabilgisayar.com/${rawImg.replace(/^\/+/, '')}`
+      : undefined;
+
+    if (!name || !price || price < catConfig.minPrice || price > 250000) continue;
+    if (!urlMatchesTitle(url, name)) continue;
+
+    items.push({
+      store: 'Nova Bilgisayar',
+      category: catConfig.category,
+      name,
+      brand: detectBrand(name),
+      price,
+      url,
+      image,
+      inStock: true,
+    });
+  }
+
+  return items;
+}
+
 function mergeDuplicateProducts(products) {
   const merged = [];
   let mergeCount = 0;
@@ -973,6 +1034,14 @@ async function main() {
   for (const cat of VIZYON_CATEGORIES) {
     const found = await discoverVizyonCategory(cat);
     console.log(`  [Vizyon Bilgisayar] ${cat.category}: ${found.length} stokta ürün bulundu`);
+    discovered.push(...found);
+    await sleep(DELAY_MS);
+  }
+
+  console.log('Nova Bilgisayar kategorileri taranıyor...');
+  for (const cat of NOVA_CATEGORIES) {
+    const found = await discoverNovaCategory(cat);
+    console.log(`  [Nova Bilgisayar] ${cat.category}: ${found.length} stokta ürün bulundu`);
     discovered.push(...found);
     await sleep(DELAY_MS);
   }

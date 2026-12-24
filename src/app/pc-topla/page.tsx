@@ -51,6 +51,52 @@ function matchesPlatform(p: Product, platform: PlatformMode): boolean {
   return true;
 }
 
+function detectSocket(p?: Product): 'AM4' | 'AM5' | 'LGA1700' | 'LGA1851' | null {
+  if (!p) return null;
+  const raw = `${p.compatibility?.socket || ''} ${p.specs?.['Soket'] || ''} ${p.name}`.toUpperCase();
+  if (/\bAM5\b|A620|B650|B840|B850|X670|X870/.test(raw)) return 'AM5';
+  if (/\bAM4\b|A520|B450|B550|X570/.test(raw)) return 'AM4';
+  if (/LGA\s?1851|\b1851\b|H810|B860|Z890|ULTRA\s*[579]\s*2\d{2}/.test(raw)) return 'LGA1851';
+  if (/LGA\s?1700|\b1700P?\b|H610|B660|B760|Z690|Z790/.test(raw)) return 'LGA1700';
+  if (p.category === 'cpu') {
+    if (/RYZEN\s*[579]\s*[789]\d{3}/.test(raw)) return 'AM5';
+    if (/RYZEN\s*[3579]\s*[345]\d{3}/.test(raw)) return 'AM4';
+    if (/I[3579][-\s]*1[234]\d{3}/.test(raw)) return 'LGA1700';
+  }
+  return null;
+}
+
+function detectRamType(p?: Product): 'DDR4' | 'DDR5' | null {
+  if (!p) return null;
+  const raw = `${p.compatibility?.ramType || ''} ${p.specs?.['Bellek Tipi'] || ''} ${p.name}`.toUpperCase();
+  if (/\bDDR5\b/.test(raw)) return 'DDR5';
+  if (/\bDDR4\b/.test(raw)) return 'DDR4';
+  if (p.category === 'motherboard') {
+    const sock = detectSocket(p);
+    if (sock === 'AM5' || sock === 'LGA1851') return 'DDR5';
+    if (sock === 'AM4') return 'DDR4';
+  }
+  return null;
+}
+
+function detectGpuTier(p?: Product): number {
+  if (!p) return 2;
+  const n = p.name.toLowerCase();
+  if (/5090|5080|4090|4080|7900\s*xtx/.test(n)) return 4;
+  if (/5070\s*ti|9070\s*xt|5070|9070|4070|7800\s*xt|7900/.test(n)) return 3;
+  if (/5060\s*ti|5060|4060\s*ti|4060|9060|7700|7600|3060/.test(n)) return 2;
+  return 1;
+}
+
+function detectCpuTier(p?: Product): number {
+  if (!p) return 2;
+  const n = p.name.toLowerCase();
+  if (/9800x3d|7800x3d|9950|9900|7950|7900|14900|14700|ultra\s*[79]/.test(n)) return 4;
+  if (/9700|9600|7700|7600|7500f|5800x3d|5700x3d|14600|13600|ultra\s*5/.test(n)) return 3;
+  if (/5600|5700|14400|13400|12400|8400f/.test(n)) return 2;
+  return 1;
+}
+
 function buildSystemForBudget(
   budget: number,
   platform: PlatformMode = 'all'
@@ -58,35 +104,44 @@ function buildSystemForBudget(
   const byCat = (cat: CategoryId) =>
     ALL_PRODUCTS.filter((p) => p.category === cat && matchesPlatform(p, platform));
 
-  const gpu = pickClosest(byCat('gpu'), budget * 0.36);
-  const cpu = pickClosest(byCat('cpu'), budget * 0.19);
+  // 1. Bütçeye uygun en dengeli ekran kartını seç (%38-42 bütçe payı)
+  const gpu = pickClosest(byCat('gpu'), budget * 0.4);
+  const gpuTier = detectGpuTier(gpu);
 
-  // Match motherboard socket to CPU if available
-  const cpuSocket = cpu?.compatibility?.socket;
+  // 2. Ekran kartıyla DARBOĞAZ yapmayacak seviyede işlemci seç (cpuTier >= gpuTier - 1 ve <= gpuTier + 1)
+  const allCpus = byCat('cpu');
+  const balancedCpus = allCpus.filter((c) => {
+    const t = detectCpuTier(c);
+    if (gpuTier >= 3) return t >= 3; // 2K/4K kartlarda giriş seviyesi işlemciyi engelle
+    return t >= Math.max(1, gpuTier - 1) && t <= Math.min(4, gpuTier + 1);
+  });
+  const cpu = pickClosest(balancedCpus.length > 0 ? balancedCpus : allCpus, budget * 0.19);
+
+  // 3. İşlemcinin soketiyle %100 uyumlu anakart seç (AM4/AM5/LGA1700/LGA1851)
+  const cpuSocket = detectSocket(cpu);
   const mbCandidates = byCat('motherboard');
-  const compatibleMbs = cpuSocket
-    ? mbCandidates.filter((m) => !m.compatibility?.socket || m.compatibility.socket === cpuSocket)
+  const exactMbs = cpuSocket
+    ? mbCandidates.filter((m) => detectSocket(m) === cpuSocket)
     : mbCandidates;
-  const mb = pickClosest(compatibleMbs.length > 0 ? compatibleMbs : mbCandidates, budget * 0.12);
+  const mb = pickClosest(exactMbs.length > 0 ? exactMbs : mbCandidates, budget * 0.12);
 
-  // Match RAM type to motherboard if available
-  const mbRamType = mb?.compatibility?.ramType;
+  // 4. Anakartın DDR4/DDR5 tipine %100 uyumlu RAM seç
+  const mbRamType = detectRamType(mb);
   const ramCandidates = byCat('ram');
-  const compatibleRams = mbRamType
-    ? ramCandidates.filter((r) => !r.compatibility?.ramType || r.compatibility.ramType === mbRamType)
+  const exactRams = mbRamType
+    ? ramCandidates.filter((r) => detectRamType(r) === mbRamType)
     : ramCandidates;
-  const ram = pickClosest(compatibleRams.length > 0 ? compatibleRams : ramCandidates, budget * 0.09);
+  const ram = pickClosest(exactRams.length > 0 ? exactRams : ramCandidates, budget * 0.09);
 
   const ssd = pickClosest(byCat('ssd'), budget * 0.07);
   const cooling = pickClosest(byCat('cooling'), budget * 0.05);
   const pcCase = pickClosest(byCat('case'), budget * 0.06);
 
-  // Match PSU minimum wattage to GPU recommendation
-  const minPsu = gpu?.compatibility?.recommendedPsu ?? 550;
+  // 5. Sistem güç tüketimine göre %35 güvenlik paylı PSU seç
+  const estTotalWatt = 75 + (cpu ? estimatePartWatt(cpu) : 75) + (gpu ? estimatePartWatt(gpu) : 180);
+  const minPsu = Math.max(550, Math.ceil((estTotalWatt * 1.35) / 50) * 50);
   const psuCandidates = byCat('psu');
-  const compatiblePsus = psuCandidates.filter(
-    (p) => !p.compatibility?.wattage || p.compatibility.wattage >= minPsu
-  );
+  const compatiblePsus = psuCandidates.filter((p) => estimatePartWatt(p) >= minPsu);
   const psu = pickClosest(compatiblePsus.length > 0 ? compatiblePsus : psuCandidates, budget * 0.06);
 
   const result: Partial<Record<CategoryId, string>> = {};
@@ -141,31 +196,35 @@ function getBalanceVerdict(cpu?: Product, gpu?: Product): {
   detail: string;
 } | null {
   if (!cpu || !gpu) return null;
-  const cpuPrice = getBestOffer(cpu).price;
-  const gpuPrice = getBestOffer(gpu).price;
-  const gpuName = gpu.name.toLowerCase();
-  const isHighGpu = /5090|5080|5070\s*ti|9070\s*xt|5070|9070/.test(gpuName);
-  const isEntryCpu = /5500|5600|12100|12400|13100|13400/.test(cpu.name.toLowerCase());
+  const cpuTier = detectCpuTier(cpu);
+  const gpuTier = detectGpuTier(gpu);
 
-  if (isHighGpu && isEntryCpu) {
+  if (gpuTier - cpuTier >= 2) {
     return {
       level: 'warn',
-      title: '1080p Darboğaz Uyarısı',
-      detail: 'Seçilen ekran kartı bu işlemciye göre çok güçlü. 2K/4K monitör kullanın veya işlemciyi Ryzen 5 7500F / Ryzen 7 7800X3D seviyesine yükseltin.',
+      title: 'Darboğaz Uyarısı (İşlemci Zayıf)',
+      detail: 'Seçilen ekran kartı bu işlemciye göre çok güçlü. Darboğaz yaşamamak için işlemciyi bir üst segmente yükseltin.',
     };
   }
-  if (cpuPrice > gpuPrice * 1.15 && gpuPrice > 0) {
+  if (cpuTier - gpuTier >= 2) {
     return {
       level: 'warn',
-      title: 'Oyun İçin Bütçe Dengesizliği',
-      detail: 'İşlemci ekran kartından daha pahalı. Oyun odaklı sistemde bütçenin büyük kısmını ekran kartına ayırmak daha yüksek FPS verir.',
+      title: 'Oyun İçin Ekran Kartı Zayıf',
+      detail: 'İşlemci bu ekran kartına göre çok güçlü. Oyun odaklı sistemde bütçeyi ekran kartına kaydırmak daha yüksek FPS verir.',
     };
   }
-  const targetRes = isHighGpu ? '2K QHD / 4K Ultra' : '1080p Yüksek / 2K Dengeli';
+  const targetRes =
+    gpuTier >= 4
+      ? '4K Ultra / 2K 240Hz+'
+      : gpuTier === 3
+        ? '2K QHD Ultra'
+        : gpuTier === 2
+          ? '1080p Ultra / 2K Dengeli'
+          : '1080p E-Spor & Giriş';
   return {
     level: 'good',
-    title: `Dengeli Sistem (${targetRes})`,
-    detail: 'İşlemci ve ekran kartı eşleşmesi darboğaz olmadan yüksek akıcılık sunar.',
+    title: `Darboğazsız Dengeli Sistem (${targetRes})`,
+    detail: 'İşlemci ve ekran kartı aynı performans sınıfında; yüksek akıcılık ve maksimum F/P dengesi sunar.',
   };
 }
 
@@ -242,26 +301,29 @@ export default function PcBuilderPage() {
     const gpu = selectedProducts.gpu;
     const psu = selectedProducts.psu;
 
-    if (cpu?.compatibility?.socket && mb?.compatibility?.socket) {
-      if (cpu.compatibility.socket !== mb.compatibility.socket) {
-        issues.push(
-          `Soket uyumsuzluğu: ${cpu.name} (${cpu.compatibility.socket}) ile ${mb.name} (${mb.compatibility.socket}) uyumlu değil.`
-        );
-      }
+    const cpuSocket = detectSocket(cpu);
+    const mbSocket = detectSocket(mb);
+    if (cpuSocket && mbSocket && cpuSocket !== mbSocket) {
+      issues.push(
+        `Soket uyumsuzluğu: ${cpu?.name} (${cpuSocket}) ile ${mb?.name} (${mbSocket}) uyumlu değil.`
+      );
     }
 
-    if (mb?.compatibility?.ramType && ram?.compatibility?.ramType) {
-      if (mb.compatibility.ramType !== ram.compatibility.ramType) {
-        issues.push(
-          `RAM uyumsuzluğu: Anakart ${mb.compatibility.ramType} destekliyor, seçilen RAM ${ram.compatibility.ramType}.`
-        );
-      }
+    const mbRam = detectRamType(mb);
+    const ramType = detectRamType(ram);
+    if (mbRam && ramType && mbRam !== ramType) {
+      issues.push(
+        `RAM uyumsuzluğu: Anakart ${mbRam} destekliyor, seçilen RAM ${ramType}.`
+      );
     }
 
-    if (gpu?.compatibility?.recommendedPsu && psu?.compatibility?.wattage) {
-      if (psu.compatibility.wattage < gpu.compatibility.recommendedPsu) {
+    if (gpu && psu) {
+      const estW = 75 + (cpu ? estimatePartWatt(cpu) : 75) + estimatePartWatt(gpu);
+      const minRec = Math.max(550, Math.ceil((estW * 1.35) / 50) * 50);
+      const psuW = estimatePartWatt(psu);
+      if (psuW > 0 && psuW < minRec) {
         issues.push(
-          `Güç kaynağı uyarısı: ${gpu.name} için önerilen minimum PSU ${gpu.compatibility.recommendedPsu}W, seçilen PSU ${psu.compatibility.wattage}W.`
+          `Güç kaynağı uyarısı: Bu sistem için önerilen minimum PSU ${minRec}W, seçilen PSU ${psuW}W.`
         );
       }
     }

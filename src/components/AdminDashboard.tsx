@@ -195,7 +195,12 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       const { liveKey, monthKey, totalKey, clicksKey } = getVisitorBucketKeys();
       const sevenDays = getLast7DayBuckets();
 
-      const storeNames = stats.storeStats.map((s) => s.store);
+      const storeNames = Array.from(
+        new Set([
+          ...stats.storeStats.map((s) => s.store),
+          ...stats.affiliateRules.filter((r) => r.active).map((r) => r.storeName),
+        ])
+      );
       const [online, monthRaw, total, clicks, ...restCounts] = await Promise.all([
         fetchAbacusValue(liveKey),
         fetchAbacusValue(monthKey),

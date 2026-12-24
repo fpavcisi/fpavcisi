@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "amazon-tr-default",
+    "storeName": "Amazon TR",
+    "affiliateValue": "tag=fpavcisi0c-21",
+    "active": true,
+    "createdAt": "2026-12-24T11:00:00+03:00"
+  }
+]

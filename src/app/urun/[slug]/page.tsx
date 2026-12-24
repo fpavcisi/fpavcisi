@@ -261,6 +261,34 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </div>
 
             <div className="divide-y divide-slate-800/80">
+              {/* Amazon Türkiye Resmi Satış Ortaklığı (tag=fpavcisi0c-21) — En Üstte */}
+              <div className="flex flex-col gap-2 bg-gradient-to-r from-amber-500/12 via-slate-900/80 to-slate-900/60 px-5 py-4">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-1 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+                      <Star className="h-3 w-3 fill-slate-950 stroke-[2]" />
+                      ÖNERİLEN MAĞAZA
+                    </span>
+                    <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/20 border border-amber-500/35 px-2 py-0.5 text-[10px] font-extrabold text-amber-300">
+                      PRIME &amp; TAKSİT
+                    </span>
+                    <span className="text-sm sm:text-base font-bold text-white">Amazon Türkiye</span>
+                  </div>
+                  <StoreGoButton
+                    url={`https://www.amazon.com.tr/s?k=${encodeURIComponent(product.name.slice(0, 75))}`}
+                    store="Amazon TR"
+                    productName={product.name}
+                    category={product.category}
+                    price={best.price}
+                    isPrimary
+                    label="Amazon'da Fiyat Bak"
+                  />
+                </div>
+                <p className="text-[11px] text-slate-400">
+                  Amazon.com.tr üzerindeki güncel Prime teslimat, vade farksız taksit ve anlık kampanya fiyatlarını kontrol et.
+                </p>
+              </div>
+
               {sortedOffers.map((offer) => {
                 const diffFromBest = offer.price - best.price;
                 const isCheapest = offer.price === best.price;
@@ -341,29 +369,6 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   </div>
                 );
               })}
-
-              {/* Amazon Türkiye Resmi Satış Ortaklığı (tag=fpavcisi0c-21) */}
-              <div className="rounded-xl border border-amber-500/30 bg-gradient-to-r from-amber-500/10 via-slate-950/80 to-slate-950/70 p-4 space-y-2">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/20 border border-amber-500/35 px-2 py-0.5 text-[10px] font-extrabold text-amber-300">
-                      PRIME &amp; TAKSİT
-                    </span>
-                    <span className="text-sm sm:text-base font-bold text-white">Amazon Türkiye</span>
-                  </div>
-                  <StoreGoButton
-                    url={`https://www.amazon.com.tr/s?k=${encodeURIComponent(product.name.slice(0, 75))}`}
-                    store="Amazon TR"
-                    productName={product.name}
-                    category={product.category}
-                    price={best.price}
-                    label="Amazon'da Fiyat Bak"
-                  />
-                </div>
-                <p className="text-[11px] text-slate-400">
-                  Amazon.com.tr üzerindeki güncel Prime teslimat, vade farksız taksit ve anlık kampanya fiyatlarını kontrol et.
-                </p>
-              </div>
             </div>
           </div>
 

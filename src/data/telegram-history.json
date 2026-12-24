@@ -4,5 +4,11 @@
     "category": "gpu",
     "price": 64699,
     "postedAt": "2026-12-23T21:47:58.000Z"
+  },
+  {
+    "slug": "asus-prime-h610m-k-intel-h610-lga1700-ddr5-hdmi-d-sub-microatx-anakart",
+    "category": "motherboard",
+    "price": 3420,
+    "postedAt": "2026-12-24T02:52:10.099Z"
   }
 ]

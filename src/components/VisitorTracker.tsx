@@ -71,14 +71,47 @@ export function getDateRangeBuckets(startIso: string, endIso: string): { key: st
 }
 
 export async function fetchAbacusValue(key: string): Promise<number> {
-  try {
-    const res = await fetch(`${API_BASE}/get/${NAMESPACE}/${key}`, { cache: 'no-store' });
-    if (!res.ok) return 0;
-    const data = await res.json();
-    return typeof data?.value === 'number' ? data.value : 0;
-  } catch {
-    return 0;
+  const val = await fetchAbacusValueSafe(key);
+  return val ?? 0;
+}
+
+export async function fetchAbacusValueSafe(key: string): Promise<number | null> {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(`${API_BASE}/get/${NAMESPACE}/${key}`, { cache: 'no-store' });
+      if (res.status === 404) return 0;
+      if (res.status === 429 || res.status >= 500) {
+        if (attempt === 0) {
+          await new Promise((r) => setTimeout(r, 400));
+          continue;
+        }
+        return null;
+      }
+      if (!res.ok) return null;
+      const data = await res.json();
+      return typeof data?.value === 'number' ? data.value : 0;
+    } catch {
+      if (attempt === 0) {
+        await new Promise((r) => setTimeout(r, 400));
+        continue;
+      }
+      return null;
+    }
   }
+  return null;
+}
+
+export async function fetchAbacusBatch(keys: string[], batchSize = 4, delayMs = 150): Promise<(number | null)[]> {
+  const results: (number | null)[] = [];
+  for (let i = 0; i < keys.length; i += batchSize) {
+    const chunk = keys.slice(i, i + batchSize);
+    const chunkRes = await Promise.all(chunk.map((k) => fetchAbacusValueSafe(k)));
+    results.push(...chunkRes);
+    if (i + batchSize < keys.length) {
+      await new Promise((r) => setTimeout(r, delayMs));
+    }
+  }
+  return results;
 }
 
 export function hitAbacusKey(key: string) {

@@ -25,7 +25,7 @@ import { AffiliateRule, XmlFeedConfig } from '@/data/types';
 import { slugifyStoreKey } from '@/lib/affiliate';
 import { formatTRY } from '@/lib/catalog';
 import {
-  fetchAbacusValue,
+  fetchAbacusBatch,
   getDateRangeBuckets,
   getLast7DayBuckets,
   getTodayIsoTr,
@@ -146,9 +146,13 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
       return;
     }
     setRangeResult({ loading: true, total: 0, days: [], error: '' });
-    const counts = await Promise.all(buckets.map((b) => fetchAbacusValue(b.key)));
+    const counts = await fetchAbacusBatch(
+      buckets.map((b) => b.key),
+      4,
+      140
+    );
     const days = buckets.map((b, i) => ({ label: b.label, count: counts[i] ?? 0 }));
-    const total = counts.reduce((s, n) => s + (n ?? 0), 0);
+    const total = days.reduce((s, d) => s + d.count, 0);
     setRangeResult({ loading: false, total, days, error: '' });
   };
 
@@ -187,11 +191,18 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
           setAffiliateRules(parsed);
         }
       }
+      const cachedStats = localStorage.getItem('fpavcisi_admin_stats_cache');
+      if (cachedStats) {
+        const parsed = JSON.parse(cachedStats);
+        if (parsed && typeof parsed.total === 'number') {
+          setLiveStats((prev) => ({ ...prev, ...parsed, loading: false }));
+        }
+      }
     } catch {
       // ignore
     }
 
-    const loadLiveCounts = async () => {
+    const loadLiveCounts = async (includeStores = true) => {
       const { liveKey, monthKey, totalKey, clicksKey } = getVisitorBucketKeys();
       const sevenDays = getLast7DayBuckets();
 
@@ -201,36 +212,21 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
           ...stats.affiliateRules.filter((r) => r.active).map((r) => r.storeName),
         ])
       );
-      const [online, monthRaw, total, clicks, ...restCounts] = await Promise.all([
-        fetchAbacusValue(liveKey),
-        fetchAbacusValue(monthKey),
-        fetchAbacusValue(totalKey),
-        fetchAbacusValue(clicksKey),
-        ...sevenDays.map((d) => fetchAbacusValue(d.key)),
-        ...storeNames.map((name) => fetchAbacusValue(`store-click-${slugifyStoreKey(name)}`)),
-      ]);
 
-      const dayCounts = restCounts.slice(0, sevenDays.length);
-      const storeClickCounts = restCounts.slice(sevenDays.length);
-
-      const last7Days = sevenDays.map((d, idx) => ({
-        label: d.label,
-        count: dayCounts[idx] ?? 0,
-      }));
-      const today = last7Days[last7Days.length - 1]?.count ?? 0;
-      const weekly = dayCounts.reduce((sum, n) => sum + (n ?? 0), 0);
-      const monthly = Math.max(monthRaw, weekly);
-
-      const activeAffStores = new Set(
-        stats.affiliateRules.filter((r) => r.active).map((r) => r.storeName.trim().toLowerCase())
+      // 429 rate-limit engellemek için 4'lü küçük gruplar halinde çek
+      const coreResults = await fetchAbacusBatch([liveKey, monthKey, totalKey, clicksKey], 4, 150);
+      const dayResults = await fetchAbacusBatch(
+        sevenDays.map((d) => d.key),
+        4,
+        150
       );
-      const storeClicks = storeNames
-        .map((store, idx) => ({
-          store,
-          clicks: storeClickCounts[idx] ?? 0,
-          hasAffiliate: activeAffStores.has(store.trim().toLowerCase()),
-        }))
-        .sort((a, b) => b.clicks - a.clicks || a.store.localeCompare(b.store));
+      const storeClickResults = includeStores
+        ? await fetchAbacusBatch(
+            storeNames.map((name) => `store-click-${slugifyStoreKey(name)}`),
+            3,
+            180
+          )
+        : null;
 
       let recentClicks: { store: string; productName: string; category: string; price: number; at: string }[] = [];
       try {
@@ -238,22 +234,66 @@ export function AdminDashboard({ stats }: AdminDashboardProps) {
         if (Array.isArray(rawLog)) recentClicks = rawLog.slice(0, 8);
       } catch {}
 
-      setLiveStats({
-        online,
-        today,
-        weekly,
-        monthly,
-        total,
-        clicks,
-        last7Days,
-        storeClicks,
-        recentClicks,
-        loading: false,
+      const activeAffStores = new Set(
+        stats.affiliateRules.filter((r) => r.active).map((r) => r.storeName.trim().toLowerCase())
+      );
+
+      setLiveStats((prev) => {
+        const online = coreResults[0] !== null ? coreResults[0] : prev.online;
+        const monthRaw = coreResults[1] !== null ? coreResults[1] : prev.monthly;
+        const total = coreResults[2] !== null ? Math.max(coreResults[2], prev.total) : prev.total;
+        const clicks = coreResults[3] !== null ? Math.max(coreResults[3], prev.clicks) : prev.clicks;
+
+        const last7Days = sevenDays.map((d, idx) => {
+          const prevDay = prev.last7Days.find((p) => p.label === d.label)?.count ?? 0;
+          const fresh = dayResults[idx];
+          return {
+            label: d.label,
+            count: fresh !== null ? fresh : prevDay,
+          };
+        });
+
+        const today = last7Days[last7Days.length - 1]?.count ?? prev.today;
+        const weekly = last7Days.reduce((sum, item) => sum + item.count, 0);
+        const monthly = Math.max(monthRaw, weekly);
+
+        const storeClicks = storeClickResults
+          ? storeNames
+              .map((store, idx) => {
+                const prevStore = prev.storeClicks.find((s) => s.store === store)?.clicks ?? 0;
+                const fresh = storeClickResults[idx];
+                return {
+                  store,
+                  clicks: fresh !== null ? Math.max(fresh, prevStore) : prevStore,
+                  hasAffiliate: activeAffStores.has(store.trim().toLowerCase()),
+                };
+              })
+              .sort((a, b) => b.clicks - a.clicks || a.store.localeCompare(b.store))
+          : prev.storeClicks;
+
+        const nextState = {
+          online,
+          today,
+          weekly,
+          monthly,
+          total,
+          clicks,
+          last7Days,
+          storeClicks,
+          recentClicks,
+          loading: false,
+        };
+
+        try {
+          localStorage.setItem('fpavcisi_admin_stats_cache', JSON.stringify(nextState));
+        } catch {}
+
+        return nextState;
       });
     };
 
-    loadLiveCounts();
-    const poll = setInterval(loadLiveCounts, 15000);
+    loadLiveCounts(true);
+    const poll = setInterval(() => loadLiveCounts(false), 45000);
     return () => clearInterval(poll);
   }, [stats.xmlFeeds.length, stats.affiliateRules.length]);
 

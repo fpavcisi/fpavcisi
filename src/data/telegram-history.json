@@ -40,5 +40,11 @@
     "category": "headset",
     "price": 1095,
     "postedAt": "2026-12-25T04:02:30.195Z"
+  },
+  {
+    "slug": "acer-aspire-go-16-ag16-71p-592y-intel-core-5-120u-16gb-ddr5-ram-512gb-ss",
+    "category": "laptop",
+    "price": 32292,
+    "postedAt": "2026-12-25T10:25:33.997Z"
   }
 ]

@@ -46,5 +46,11 @@
     "category": "laptop",
     "price": 32292,
     "postedAt": "2026-12-25T10:25:33.997Z"
+  },
+  {
+    "slug": "maxsun-ms-gt730-4h-4gd3-gt730-pci-e-2-0-4gb-128bit-ddr3-ekran-karti",
+    "category": "gpu",
+    "price": 5038,
+    "postedAt": "2026-12-25T15:56:21.850Z"
   }
 ]

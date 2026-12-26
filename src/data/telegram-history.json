@@ -58,5 +58,11 @@
     "category": "motherboard",
     "price": 3349,
     "postedAt": "2026-12-25T21:49:01.587Z"
+  },
+  {
+    "slug": "gskill-f4-3200c16s-8gvkb-g-skill-ripjawsv-ddr4-3200mhz-c16-8gb-1x8gb-16-",
+    "category": "ram",
+    "price": 4462,
+    "postedAt": "2026-12-26T04:00:58.494Z"
   }
 ]

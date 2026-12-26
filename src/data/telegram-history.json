@@ -76,5 +76,11 @@
     "category": "headset",
     "price": 2069,
     "postedAt": "2026-12-26T16:12:32.244Z"
+  },
+  {
+    "slug": "msi-geforce-rtx-3050-ventus-2x-6gb-gddr6-96-bit-dx12-nvidia-dlss-ekran-k",
+    "category": "gpu",
+    "price": 18257,
+    "postedAt": "2026-12-26T21:46:25.813Z"
   }
 ]

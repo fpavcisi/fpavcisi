@@ -94,5 +94,11 @@
     "category": "laptop",
     "price": 49680,
     "postedAt": "2026-12-27T09:49:25.082Z"
+  },
+  {
+    "slug": "asus-prime-a620m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart",
+    "category": "motherboard",
+    "price": 5199,
+    "postedAt": "2026-12-27T16:13:55.510Z"
   }
 ]

@@ -100,5 +100,11 @@
     "category": "motherboard",
     "price": 5199,
     "postedAt": "2026-12-27T16:13:55.510Z"
+  },
+  {
+    "slug": "gskill-f4-3600c18s-8gvk-g-skill-ripjawsv-siyah-ddr4-3600mhz-c18-8gb-1x8g",
+    "category": "ram",
+    "price": 4213,
+    "postedAt": "2026-12-27T21:46:17.490Z"
   }
 ]

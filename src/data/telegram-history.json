@@ -82,5 +82,11 @@
     "category": "gpu",
     "price": 18257,
     "postedAt": "2026-12-26T21:46:25.813Z"
+  },
+  {
+    "slug": "intel-core-i5-14400f-2-50-ghz-20-mb-100-w-tray-i-slemci",
+    "category": "cpu",
+    "price": 7953,
+    "postedAt": "2026-12-27T04:02:07.747Z"
   }
 ]

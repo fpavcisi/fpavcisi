@@ -88,5 +88,11 @@
     "category": "cpu",
     "price": 7953,
     "postedAt": "2026-12-27T04:02:07.747Z"
+  },
+  {
+    "slug": "dell-pro-15-essential-pv15250-intel-core-i7-1355u-16gb-ddr5-ram-512gb-ss",
+    "category": "laptop",
+    "price": 49680,
+    "postedAt": "2026-12-27T09:49:25.082Z"
   }
 ]

@@ -565,15 +565,8 @@ async function main() {
         }
       } else if (result.status === 'http-error' && (result.code === 403 || result.code === 429 || result.code === 503)) {
         blocked++;
-        // 48 saatten uzun süredir canlı doğrulanamayan teklifleri bayat fiyat riskine karşı gizle
-        if (offer.verified && offer.updatedAt) {
-          const ageHours = (Date.now() - new Date(offer.updatedAt).getTime()) / (1000 * 60 * 60);
-          if (Number.isFinite(ageHours) && ageHours > 48) {
-            offer.verified = false;
-            anyFileChange = true;
-            console.log(`[BAYAT FİYAT GİZLENDİ >48s] ${offer.store} | ${offer.url}`);
-          }
-        }
+        // Datacenter IP (GitHub Actions) WAF engelinde mevcut doğrulanmış fiyatı bozma/gizleme;
+        // yalnızca gerçek 404 veya stok dışı (OutOfStock) yanıtlarında teklifi kaldır.
         console.log(`[WAF/BOT KORUMASI ${result.code}] ${offer.store} | ${offer.url}`);
       } else {
         console.log(`[ATLANDI: ${result.status}] ${offer.store} | ${offer.url}`, result.parsedPrice ?? result.code ?? result.message ?? '');

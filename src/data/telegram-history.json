@@ -118,5 +118,11 @@
     "category": "mouse",
     "price": 608,
     "postedAt": "2026-12-28T10:12:09.839Z"
+  },
+  {
+    "slug": "msi-mag-a650bn-650w-80-bronze-psu",
+    "category": "psu",
+    "price": 3011,
+    "postedAt": "2026-12-28T16:04:22.110Z"
   }
 ]

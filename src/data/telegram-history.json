@@ -130,5 +130,11 @@
     "category": "motherboard",
     "price": 3560,
     "postedAt": "2026-12-28T21:56:58.451Z"
+  },
+  {
+    "slug": "amd-ryzen-7-7800x3d-am5",
+    "category": "cpu",
+    "price": 15799,
+    "postedAt": "2026-12-29T05:21:39.010Z"
   }
 ]

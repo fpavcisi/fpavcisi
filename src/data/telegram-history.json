@@ -136,5 +136,11 @@
     "category": "cpu",
     "price": 15799,
     "postedAt": "2026-12-29T05:21:39.010Z"
+  },
+  {
+    "slug": "fsp-hyper-80-pro-650w-bronze",
+    "category": "psu",
+    "price": 3179,
+    "postedAt": "2026-12-29T10:08:30.011Z"
   }
 ]

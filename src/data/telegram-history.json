@@ -154,5 +154,11 @@
     "category": "monitor",
     "price": 4658,
     "postedAt": "2026-12-29T21:54:40.281Z"
+  },
+  {
+    "slug": "asus-geforce-dual-rtx3050-o6g-rtx3050-pci-e16-4-0-6gb-96bit-gddr6-dvi-d-",
+    "category": "gpu",
+    "price": 17767,
+    "postedAt": "2026-12-30T04:08:23.470Z"
   }
 ]

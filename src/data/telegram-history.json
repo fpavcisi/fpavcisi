@@ -160,5 +160,11 @@
     "category": "gpu",
     "price": 17767,
     "postedAt": "2026-12-30T04:08:23.470Z"
+  },
+  {
+    "slug": "adata-aleg-710-512gcs-legend-710-512gb-2400-1600-mb-s-pcie-gen3x4-m-2-nv",
+    "category": "ssd",
+    "price": 7394,
+    "postedAt": "2026-12-30T10:06:54.953Z"
   }
 ]

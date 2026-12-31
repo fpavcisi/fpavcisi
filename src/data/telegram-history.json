@@ -196,5 +196,11 @@
     "category": "monitor",
     "price": 4761,
     "postedAt": "2026-12-31T16:04:21.579Z"
+  },
+  {
+    "slug": "lexar-nm610pro-500gb-pcie-gen3-x4-okuma-3300mb-yazma-1700mb-m-2-ssd-lnm6",
+    "category": "ssd",
+    "price": 5199,
+    "postedAt": "2026-12-31T21:52:11.669Z"
   }
 ]

@@ -190,5 +190,11 @@
     "category": "headset",
     "price": 646,
     "postedAt": "2026-12-31T10:08:41.932Z"
+  },
+  {
+    "slug": "npc-23-8-mf2408-a-120hz-5ms-ips-fhd-gaming-monitor",
+    "category": "monitor",
+    "price": 4761,
+    "postedAt": "2026-12-31T16:04:21.579Z"
   }
 ]

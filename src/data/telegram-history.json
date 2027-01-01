@@ -220,5 +220,11 @@
     "category": "headset",
     "price": 4878,
     "postedAt": "2027-01-01T16:33:02.043Z"
+  },
+  {
+    "slug": "asus-vivobook-15-a1504ma-bq1248w-notebook-asus-cobble-gri-m-2-nvme-haric",
+    "category": "laptop",
+    "price": 34155,
+    "postedAt": "2027-01-01T21:54:27.819Z"
   }
 ]

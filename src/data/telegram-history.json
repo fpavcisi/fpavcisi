@@ -214,5 +214,11 @@
     "category": "psu",
     "price": 2796,
     "postedAt": "2027-01-01T10:06:16.975Z"
+  },
+  {
+    "slug": "razer-blackshark-v2-x-7-1-oyuncu-kulakligi",
+    "category": "headset",
+    "price": 4878,
+    "postedAt": "2027-01-01T16:33:02.043Z"
   }
 ]

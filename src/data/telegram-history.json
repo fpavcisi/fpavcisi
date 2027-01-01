@@ -208,5 +208,11 @@
     "category": "monitor",
     "price": 4899,
     "postedAt": "2027-01-01T04:40:50.911Z"
+  },
+  {
+    "slug": "cooler-master-mpw-7001-acbw-700w-80-eu-kutusuz-guc-kaynagi",
+    "category": "psu",
+    "price": 2796,
+    "postedAt": "2027-01-01T10:06:16.975Z"
   }
 ]

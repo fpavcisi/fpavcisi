@@ -238,5 +238,11 @@
     "category": "ssd",
     "price": 5504,
     "postedAt": "2027-01-02T09:53:20.637Z"
+  },
+  {
+    "slug": "amd-ryzen-5-5500-tray-3-6ghz-4-2ghz-16mb-65w-6-12-am4-i-slemci",
+    "category": "cpu",
+    "price": 5467,
+    "postedAt": "2027-01-02T15:47:52.333Z"
   }
 ]

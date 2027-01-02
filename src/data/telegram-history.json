@@ -232,5 +232,11 @@
     "category": "monitor",
     "price": 3199,
     "postedAt": "2027-01-02T04:01:24.374Z"
+  },
+  {
+    "slug": "kingston-nv3-500gb-pcie-gen-4-0x4-nvme-m-2-ssd",
+    "category": "ssd",
+    "price": 5504,
+    "postedAt": "2027-01-02T09:53:20.637Z"
   }
 ]
